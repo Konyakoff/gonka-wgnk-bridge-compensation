@@ -3,8 +3,8 @@
  "name": "gonka-wgnk-bridge-compensation",
  "title": "WGNK bridge hack (18 Nov 2026): three compensation options — open data for community review",
  "description": "Draft for community discussion, not an official position of Gonka or its Core Team. Column meanings: DATA_DICTIONARY.md.",
- "version": "0.1-draft",
- "created": "2026-11-23",
+ "version": "0.2-draft",
+ "created": "2026-12-09",
  "homepage": "https://github.com/Konyakoff/gonka-wgnk-bridge-compensation",
  "licenses": [
   {
@@ -399,6 +399,15 @@
    "mediatype": "application/json"
   },
   {
+   "name": "data-raw-eth-block-miner-json-gz",
+   "path": "data/raw/eth/block_miner.json.gz",
+   "bytes": 5579,
+   "hash": "sha256:015f69e85ebcc8a2162ef09d7bae9f2e8dfdb94595276be1451af57ffbe498a1",
+   "format": "json",
+   "compression": "gz",
+   "mediatype": "application/json"
+  },
+  {
    "name": "data-raw-eth-block-ts-json-gz",
    "path": "data/raw/eth/block_ts.json.gz",
    "bytes": 8253,
@@ -453,10 +462,19 @@
    "mediatype": "application/json"
   },
   {
+   "name": "data-raw-eth-payee-code-json-gz",
+   "path": "data/raw/eth/payee_code.json.gz",
+   "bytes": 28271,
+   "hash": "sha256:de93f66018adc4695b1217eb2f48e9039b80f30603359a17cbce8cd9d77115bb",
+   "format": "json",
+   "compression": "gz",
+   "mediatype": "application/json"
+  },
+  {
    "name": "data-raw-eth-post-internal-json-gz",
    "path": "data/raw/eth/post_internal.json.gz",
-   "bytes": 113768,
-   "hash": "sha256:e0729495a1cace26abf15f6600d0fe952de31a39323023c17fb076d72ac97067",
+   "bytes": 185830,
+   "hash": "sha256:93932cd168ccbfcddeee05f5750ce86181cfe8c17851d24006c8dcccf295acbb",
    "format": "json",
    "compression": "gz",
    "mediatype": "application/json"
@@ -554,6 +572,15 @@
    }
   },
   {
+   "name": "data-raw-eth-wgnk-mint-events-json-gz",
+   "path": "data/raw/eth/wgnk_mint_events.json.gz",
+   "bytes": 155723,
+   "hash": "sha256:bd72ceb28f7151abe22eb80f50d82c921d93c5708ee0cc5d15dcebde37b75f6e",
+   "format": "json",
+   "compression": "gz",
+   "mediatype": "application/json"
+  },
+  {
    "name": "data-raw-eth-wgnk-transfers-parquet",
    "path": "data/raw/eth/wgnk_transfers.parquet",
    "bytes": 1869443,
@@ -606,6 +633,15 @@
    "bytes": 800,
    "hash": "sha256:4a5036dee3d1aee65ffc3f5aa321e0a268528e2d7db0b21a4cc909246d3728d1",
    "format": "json",
+   "mediatype": "application/json"
+  },
+  {
+   "name": "data-raw-gonka-bridge-request-ids-json-gz",
+   "path": "data/raw/gonka/bridge_request_ids.json.gz",
+   "bytes": 378250,
+   "hash": "sha256:329fc73b23d734df72e9abb3fcf0061456ce127942d499d906966c99a501d06c",
+   "format": "json",
+   "compression": "gz",
    "mediatype": "application/json"
   },
   {
@@ -799,8 +835,8 @@
   {
    "name": "model-critique-address-groups-csv",
    "path": "model/critique/address_groups.csv",
-   "bytes": 23963,
-   "hash": "sha256:e1f7f03bda61041ffa4382cb407b83623158ebc02d7dd983b55515c007f44363",
+   "bytes": 1625,
+   "hash": "sha256:3b2be863cc2501645e6e2e6332e9aac5a9a1ea1b33764f33329eb68add366d9e",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -872,8 +908,8 @@
   {
    "name": "model-critique-bridge-requests-not-minted-csv",
    "path": "model/critique/bridge_requests_not_minted.csv",
-   "bytes": 9633,
-   "hash": "sha256:955d37ec43d6ed76f9fd26f0bad37a093ca00f5ab7544c1f1874260f1ac96276",
+   "bytes": 12752,
+   "hash": "sha256:66fc095a33b306b8c6d22d07d349150d599e9f3e5ba2fec0d36ba0d8bccc5398",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -908,6 +944,14 @@
       "type": "boolean"
      },
      {
+      "name": "request_id",
+      "type": "string"
+     },
+     {
+      "name": "match",
+      "type": "string"
+     },
+     {
       "name": "already_in_register",
       "type": "boolean"
      }
@@ -915,10 +959,99 @@
    }
   },
   {
+   "name": "model-critique-contract-payees-csv",
+   "path": "model/critique/contract_payees.csv",
+   "bytes": 9841,
+   "hash": "sha256:2770d38ecdead9858d0b4151abaf5507be530f7b40f553fa568056240a8b984d",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "payee_address_kind",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "v1_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "v1_usdt",
+      "type": "number"
+     },
+     {
+      "name": "v1_usdc",
+      "type": "number"
+     },
+     {
+      "name": "v1_eth",
+      "type": "number"
+     },
+     {
+      "name": "v2_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "v2_usdt",
+      "type": "number"
+     },
+     {
+      "name": "v2_usdc",
+      "type": "number"
+     },
+     {
+      "name": "v2_eth",
+      "type": "number"
+     },
+     {
+      "name": "v3_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdt",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdc",
+      "type": "number"
+     },
+     {
+      "name": "v3_eth",
+      "type": "number"
+     },
+     {
+      "name": "what_it_is",
+      "type": "string"
+     },
+     {
+      "name": "tokens_can_be_moved",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "basis",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
    "name": "model-critique-pending-burns-after-attack-csv",
    "path": "model/critique/pending_burns_after_attack.csv",
-   "bytes": 6643,
-   "hash": "sha256:f9e0b137ee79be7fba9b84d50ccfab870cf1b4cd740ff4ce61fe782132e6ca1f",
+   "bytes": 5409,
+   "hash": "sha256:adcaae72a04775e1191f8b0baeae3b9e749b85cf03f24445999b52a58c5a9b96",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -964,10 +1097,171 @@
    }
   },
   {
+   "name": "model-critique-plain-transfer-links-not-applied-csv",
+   "path": "model/critique/plain_transfer_links_not_applied.csv",
+   "bytes": 26212,
+   "hash": "sha256:5eaadbc6b5e5bc463bb05117aa32ee9965e34fd4b40635428948bc18a0395f3c",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "address",
+      "type": "string"
+     },
+     {
+      "name": "group_under_v01_rule",
+      "type": "string"
+     },
+     {
+      "name": "group_size_under_v01_rule",
+      "type": "integer"
+     },
+     {
+      "name": "category_v02",
+      "type": "string"
+     },
+     {
+      "name": "v1_gnk_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v1_gnk_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v1_usdt_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v1_usdt_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v1_usdc_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v1_usdc_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v1_dai_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v1_dai_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v1_eth_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v1_eth_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v1_change_usd",
+      "type": "number"
+     },
+     {
+      "name": "v2_gnk_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v2_gnk_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v2_usdt_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v2_usdt_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v2_usdc_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v2_usdc_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v2_dai_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v2_dai_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v2_eth_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v2_eth_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v2_change_usd",
+      "type": "number"
+     },
+     {
+      "name": "v3_gnk_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v3_gnk_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdt_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdt_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdc_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdc_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v3_dai_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v3_dai_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v3_eth_one_address",
+      "type": "number"
+     },
+     {
+      "name": "v3_eth_grouped",
+      "type": "number"
+     },
+     {
+      "name": "v3_change_usd",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "model-critique-plain-transfer-pairs-csv",
    "path": "model/critique/plain_transfer_pairs.csv",
-   "bytes": 37908,
-   "hash": "sha256:bd91b9dd8aa1be8590037bbfccbc9aeef157db9c8b276c9b2ebe258e0d9a3e18",
+   "bytes": 38320,
+   "hash": "sha256:b9487c659c19ab24eaeac89cc5908e7e08f1260d91ceb4d665dddd1269ccd6f0",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -991,6 +1285,10 @@
      },
      {
       "name": "merged",
+      "type": "boolean"
+     },
+     {
+      "name": "would_merge_under_v01_rule",
       "type": "boolean"
      },
      {
@@ -1055,8 +1353,8 @@
   {
    "name": "model-critique-profit-kept-csv",
    "path": "model/critique/profit_kept.csv",
-   "bytes": 21057,
-   "hash": "sha256:c7aa3e9047796e9396584e1c81a318934fa9fe2034eb3e915834d073e4e58a5d",
+   "bytes": 20257,
+   "hash": "sha256:bd0e53f53e73c3e5c006c0c2418403de29c60e20d68f5d806753cd758ec9358b",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1104,8 +1402,8 @@
   {
    "name": "model-critique-top-recipients-csv",
    "path": "model/critique/top_recipients.csv",
-   "bytes": 1851,
-   "hash": "sha256:ade809b4914d3998966d276993fd5238be1dab1a3308b0f166585542af59bdb5",
+   "bytes": 1723,
+   "hash": "sha256:3fccd0e73f8486f9c1a67a9c9622ec612f84fbd6fa5c6cfcb180b063d3b70eee",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1151,10 +1449,59 @@
    }
   },
   {
+   "name": "model-critique-untracked-token-trades-csv",
+   "path": "model/critique/untracked_token_trades.csv",
+   "bytes": 318,
+   "hash": "sha256:a30fd78d59f2f78006d7e0b040c13047236b644320e10f1a7f5fb10bae4224ee",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "tx",
+      "type": "string"
+     },
+     {
+      "name": "block",
+      "type": "integer"
+     },
+     {
+      "name": "window",
+      "type": "string"
+     },
+     {
+      "name": "address",
+      "type": "string"
+     },
+     {
+      "name": "owner",
+      "type": "string"
+     },
+     {
+      "name": "d_wgnk",
+      "type": "number"
+     },
+     {
+      "name": "side",
+      "type": "string"
+     },
+     {
+      "name": "other_tokens",
+      "type": "string"
+     },
+     {
+      "name": "pool_leg_usd",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "model-critique-json",
    "path": "model/critique.json",
-   "bytes": 17429,
-   "hash": "sha256:a08dc8112ccb791bae964f47d4e2e182086f9f43d1af1dd5753d4576fbf6f006",
+   "bytes": 20154,
+   "hash": "sha256:69445f102cddb7044ffd950fc2995821840a26b6a46e135e84e235b85ebb8adf",
    "format": "json",
    "mediatype": "application/json"
   },
@@ -1162,7 +1509,7 @@
    "name": "model-lp-positions-csv",
    "path": "model/lp_positions.csv",
    "bytes": 155230,
-   "hash": "sha256:b5d2fb1349f80ccc2274991996b02ae2e7c904f04d169db8538efc37dd1d2aeb",
+   "hash": "sha256:3f1f530e765a5356c7201b95c1c800befdb54d0847f6ce911e22ed5729582327",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1232,10 +1579,18 @@
    }
   },
   {
+   "name": "model-payee-address-check-json",
+   "path": "model/payee_address_check.json",
+   "bytes": 3288,
+   "hash": "sha256:70a286dcf7596af194250b2f1cd147a55fcf5cc1aedbe8dd4f194f29f0b5fe14",
+   "format": "json",
+   "mediatype": "application/json"
+  },
+  {
    "name": "model-payees-csv",
    "path": "model/payees.csv",
-   "bytes": 1064642,
-   "hash": "sha256:998993e906d7458e738ff57e3a409f8e993388dbb4b385600f32a2745ace9cff",
+   "bytes": 1048216,
+   "hash": "sha256:31f06e33b8bbf2cdb8013dc381f93bd9eb83cd7f903492517b9e205c93678bd8",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1683,16 +2038,16 @@
   {
    "name": "model-summary-three-options-json",
    "path": "model/summary_three_options.json",
-   "bytes": 23143,
-   "hash": "sha256:8ec4a86db425e515b13d90da52b3385144202df2a3d01a6d09a269c394b1e9c1",
+   "bytes": 23138,
+   "hash": "sha256:b3c3fb4ad3fb6f5ad5f5b3f5c149d219f22dfb8ebdcf0a8bcd3eead4169452b3",
    "format": "json",
    "mediatype": "application/json"
   },
   {
    "name": "model-tx-deltas-windows-csv",
    "path": "model/tx_deltas_windows.csv",
-   "bytes": 1131209,
-   "hash": "sha256:50f76c50e1e6a58f7b8ae1c96ecf3a90737a39f3e88aad087948e45a23520eda",
+   "bytes": 1169085,
+   "hash": "sha256:91727a74e18a39989ca3b25a26ec1049647a360b186ea42f5c5fca148137d3c2",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -1755,6 +2110,14 @@
       "type": "string"
      },
      {
+      "name": "via_detail",
+      "type": "string"
+     },
+     {
+      "name": "valued_how",
+      "type": "string"
+     },
+     {
       "name": "win",
       "type": "string"
      },
@@ -1780,8 +2143,8 @@
   {
    "name": "model-variants-csv",
    "path": "model/variants.csv",
-   "bytes": 960630,
-   "hash": "sha256:2dadd5a8e30d5d7db30b9c03dae30d575cd7419231d667e8236ccf3f47e21d89",
+   "bytes": 985072,
+   "hash": "sha256:bf96a3a1c899ea40b10e5d40ae429fb30889cb76a9293bfe9a638e2e6095aec7",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -2221,8 +2584,8 @@
   {
    "name": "registers-gonka-compensation-register-3-options-xlsx",
    "path": "registers/Gonka_Compensation_Register_3_Options.xlsx",
-   "bytes": 491745,
-   "hash": "sha256:e865ad93964cbe23346cdd9524be2c32a4199b4ab0e1c617ecc8cdfd8f26d10c",
+   "bytes": 1035673,
+   "hash": "sha256:236a4a6df22e47c390bfe860c48c3a91464891f8ab2833b4b2828f288aafd635",
    "format": "xlsx"
   },
   {
@@ -2251,10 +2614,63 @@
    }
   },
   {
+   "name": "registers-below-payout-threshold-csv",
+   "path": "registers/below_payout_threshold.csv",
+   "bytes": 23639,
+   "hash": "sha256:d48041ffdb325d2e6bbcb1c9f813343f597fccbd7410c182605704106464c83f",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "payee_eth_address_checksum",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "v1_gnk",
+      "type": "number"
+     },
+     {
+      "name": "v2_gnk",
+      "type": "number"
+     },
+     {
+      "name": "v3_gnk",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdt",
+      "type": "number"
+     },
+     {
+      "name": "v3_usdc",
+      "type": "number"
+     },
+     {
+      "name": "v3_eth",
+      "type": "number"
+     },
+     {
+      "name": "v3_value_usd",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "registers-bridge-requests-in-flight-csv",
    "path": "registers/bridge_requests_in_flight.csv",
-   "bytes": 9359,
-   "hash": "sha256:8d76cd8b631868d1a82d47abd23e3a8ed0f1203c16115ff2d2a645267f30d014",
+   "bytes": 14063,
+   "hash": "sha256:c2a08d616bba161c0e6dfff327e1804ae2047dd44883f8bc34da34b66ceebd35",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -2287,6 +2703,18 @@
      {
       "name": "after_attack",
       "type": "boolean"
+     },
+     {
+      "name": "request_id",
+      "type": "string"
+     },
+     {
+      "name": "match",
+      "type": "string"
+     },
+     {
+      "name": "payout_form",
+      "type": "string"
      }
     ]
    }
@@ -2353,10 +2781,364 @@
    }
   },
   {
+   "name": "registers-change-reasons-csv",
+   "path": "registers/change_reasons.csv",
+   "bytes": 9304,
+   "hash": "sha256:66318a0afafdb9a3c80a90b318c383cb843eb0578f96b0b60616d6b40a057f9d",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "address",
+      "type": "string"
+     },
+     {
+      "name": "thesis",
+      "type": "string"
+     },
+     {
+      "name": "corrections",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "registers-changes-vs-v0-1-csv",
+   "path": "registers/changes_vs_v0.1.csv",
+   "bytes": 31100,
+   "hash": "sha256:93ae751640aff8ab28c0922ff667235a7cc3dac775ecd64e9dfcccd01349c19b",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "option",
+      "type": "integer"
+     },
+     {
+      "name": "currency",
+      "type": "string"
+     },
+     {
+      "name": "v0.1",
+      "type": "number"
+     },
+     {
+      "name": "v0.2",
+      "type": "number"
+     },
+     {
+      "name": "change",
+      "type": "number"
+     },
+     {
+      "name": "thesis",
+      "type": "string"
+     },
+     {
+      "name": "corrections",
+      "type": "string"
+     },
+     {
+      "name": "reason",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "registers-contract-payee-notes-csv",
+   "path": "registers/contract_payee_notes.csv",
+   "bytes": 6960,
+   "hash": "sha256:99f72e43614a450f51191350059e1fb806127ee29905d000136d7d583f8bd434",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "what_it_is",
+      "type": "string"
+     },
+     {
+      "name": "tokens_can_be_moved",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     },
+     {
+      "name": "basis",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "registers-option-1-payouts-csv",
+   "path": "registers/option_1_payouts.csv",
+   "bytes": 176182,
+   "hash": "sha256:3aa3a3b72368be3d077e80fcb446aedbca3bb3e1f0c6f469e95498cd0f3aa06e",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "payee_eth_address_checksum",
+      "type": "string"
+     },
+     {
+      "name": "payee_address_kind",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "usdt",
+      "type": "number"
+     },
+     {
+      "name": "usdc",
+      "type": "number"
+     },
+     {
+      "name": "eth",
+      "type": "number"
+     },
+     {
+      "name": "gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "gnk_native_gonka_address",
+      "type": "string"
+     },
+     {
+      "name": "wgnk_v2_units",
+      "type": "integer"
+     },
+     {
+      "name": "usdt_units",
+      "type": "integer"
+     },
+     {
+      "name": "usdc_units",
+      "type": "integer"
+     },
+     {
+      "name": "eth_wei",
+      "type": "string"
+     },
+     {
+      "name": "gnk_native_ngonka",
+      "type": "integer"
+     },
+     {
+      "name": "value_usd",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "registers-option-2-payouts-csv",
+   "path": "registers/option_2_payouts.csv",
+   "bytes": 183776,
+   "hash": "sha256:ac70df5bde1082e9decd8213163f5c9d3f181a495a3a972d221328a90006c35b",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "payee_eth_address_checksum",
+      "type": "string"
+     },
+     {
+      "name": "payee_address_kind",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "usdt",
+      "type": "number"
+     },
+     {
+      "name": "usdc",
+      "type": "number"
+     },
+     {
+      "name": "eth",
+      "type": "number"
+     },
+     {
+      "name": "gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "gnk_native_gonka_address",
+      "type": "string"
+     },
+     {
+      "name": "wgnk_v2_units",
+      "type": "integer"
+     },
+     {
+      "name": "usdt_units",
+      "type": "integer"
+     },
+     {
+      "name": "usdc_units",
+      "type": "integer"
+     },
+     {
+      "name": "eth_wei",
+      "type": "string"
+     },
+     {
+      "name": "gnk_native_ngonka",
+      "type": "integer"
+     },
+     {
+      "name": "value_usd",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "registers-option-3-payouts-csv",
+   "path": "registers/option_3_payouts.csv",
+   "bytes": 185403,
+   "hash": "sha256:e5e7903db4112b1a657cce31f4dcd829da5a524c5b9cad9b55f29de22ea2722b",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "payee_eth_address",
+      "type": "string"
+     },
+     {
+      "name": "payee_eth_address_checksum",
+      "type": "string"
+     },
+     {
+      "name": "payee_address_kind",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "usdt",
+      "type": "number"
+     },
+     {
+      "name": "usdc",
+      "type": "number"
+     },
+     {
+      "name": "eth",
+      "type": "number"
+     },
+     {
+      "name": "gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "gnk_native_gonka_address",
+      "type": "string"
+     },
+     {
+      "name": "wgnk_v2_units",
+      "type": "integer"
+     },
+     {
+      "name": "usdt_units",
+      "type": "integer"
+     },
+     {
+      "name": "usdc_units",
+      "type": "integer"
+     },
+     {
+      "name": "eth_wei",
+      "type": "string"
+     },
+     {
+      "name": "gnk_native_ngonka",
+      "type": "integer"
+     },
+     {
+      "name": "value_usd",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "registers-parameters-and-totals-csv",
    "path": "registers/parameters_and_totals.csv",
-   "bytes": 1517,
-   "hash": "sha256:5ce885958ff016c9ef13186c921c781aa3e3b31e9263bc7c7999cef7195497f2",
+   "bytes": 1751,
+   "hash": "sha256:2f55497ff74dced360059ae8616c7dcd960961da62061afb698ff198e6ea48c9",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -2374,10 +3156,47 @@
    }
   },
   {
+   "name": "registers-payout-form-summary-csv",
+   "path": "registers/payout_form_summary.csv",
+   "bytes": 1431,
+   "hash": "sha256:ebb3b747bc940415d478024b94535d2abff3ceccb8dfe73071152dd6df8f8013",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "option",
+      "type": "integer"
+     },
+     {
+      "name": "form",
+      "type": "string"
+     },
+     {
+      "name": "paid_to",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string"
+     },
+     {
+      "name": "recipients",
+      "type": "integer"
+     },
+     {
+      "name": "total",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "registers-register-csv",
    "path": "registers/register.csv",
-   "bytes": 191966,
-   "hash": "sha256:b5fbf08b2be5e03f37aa5b5d6b23e8152a304af232cd1898347d0f4da1b82104",
+   "bytes": 292253,
+   "hash": "sha256:be005c9e382a2bd2778c01efa2049b0945424ba6ee2979106683e82264eec46c",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -2420,6 +3239,14 @@
       "type": "number"
      },
      {
+      "name": "option1_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "option1_gnk_native",
+      "type": "number"
+     },
+     {
       "name": "option2_gnk",
       "type": "number"
      },
@@ -2437,6 +3264,14 @@
      },
      {
       "name": "option2_eth",
+      "type": "number"
+     },
+     {
+      "name": "option2_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "option2_gnk_native",
       "type": "number"
      },
      {
@@ -2458,6 +3293,22 @@
      {
       "name": "option3_eth",
       "type": "number"
+     },
+     {
+      "name": "option3_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "option3_gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "payee_address_kind",
+      "type": "string"
+     },
+     {
+      "name": "payee_eth_address_checksum",
+      "type": "string"
      }
     ]
    }
@@ -2465,8 +3316,8 @@
   {
    "name": "registers-register-detailed-csv",
    "path": "registers/register_detailed.csv",
-   "bytes": 627460,
-   "hash": "sha256:a04d9f155a56e93223c861c18600ff0e430def384690ddf65772c8d79c304852",
+   "bytes": 810223,
+   "hash": "sha256:16aa067d4266ab1a8d6bd28ee31d359225ac5e62a4f34d6cb3740f07a34b605e",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
@@ -2570,7 +3421,7 @@
      },
      {
       "name": "v1_dai_wei",
-      "type": "string"
+      "type": "integer"
      },
      {
       "name": "v1_eth_wei",
@@ -2618,7 +3469,7 @@
      },
      {
       "name": "v2_dai_wei",
-      "type": "string"
+      "type": "integer"
      },
      {
       "name": "v2_eth_wei",
@@ -2666,7 +3517,7 @@
      },
      {
       "name": "v3_dai_wei",
-      "type": "string"
+      "type": "integer"
      },
      {
       "name": "v3_eth_wei",
@@ -2679,6 +3530,70 @@
      {
       "name": "v3_paid",
       "type": "boolean"
+     },
+     {
+      "name": "payee_eth_address_checksum",
+      "type": "string"
+     },
+     {
+      "name": "v1_gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "v1_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "v1_gnk_native_ngonka",
+      "type": "integer"
+     },
+     {
+      "name": "v1_wgnk_v2_units",
+      "type": "integer"
+     },
+     {
+      "name": "v2_gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "v2_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "v2_gnk_native_ngonka",
+      "type": "integer"
+     },
+     {
+      "name": "v2_wgnk_v2_units",
+      "type": "integer"
+     },
+     {
+      "name": "v3_gnk_native",
+      "type": "number"
+     },
+     {
+      "name": "v3_wgnk_v2",
+      "type": "number"
+     },
+     {
+      "name": "v3_gnk_native_ngonka",
+      "type": "integer"
+     },
+     {
+      "name": "v3_wgnk_v2_units",
+      "type": "integer"
+     },
+     {
+      "name": "gnk_native_gonka_address",
+      "type": "string"
+     },
+     {
+      "name": "payee_address_kind",
+      "type": "string"
+     },
+     {
+      "name": "payee_is_contract",
+      "type": "string"
      }
     ]
    }

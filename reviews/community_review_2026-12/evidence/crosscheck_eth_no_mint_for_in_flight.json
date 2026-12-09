@@ -1,0 +1,260 @@
+{
+"topic0": "0x6442a4f70e05dd24cec271c3b349fc9f1004f398824c44660ddf01298068f82b",
+"method": "Etherscan logs.getLogs(address=WGNK, topic0=mint event, topic2=request_id), blocks 25,080,000–26,475,449",
+"executed_control": [
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1
+],
+"in_flight": [
+{
+"gonka_tx": "85031db6ed88913dea8fb9bab8c5aae7e3bf00aea7cfbc8d2ade830907b66674",
+"request_id": "0x578be60da7a5ee09959fdbeb18e2881aba677367fc47e9d90a635726c1f3ce94",
+"mint_events": 1
+},
+{
+"gonka_tx": "b40422e8da3c1360fa2eb654817318d04d4725420ba5eab8d7db828f7475bd5b",
+"request_id": "0x392c398796b3fd061d6c533961b08ae714302d054cefce9021fd888b41efd6de",
+"mint_events": 1
+},
+{
+"gonka_tx": "ebe35f0eee4bc20553e02175f5ed04c4b8e4108b764b22101a204bcc08024ade",
+"request_id": "0x00f8a7db0dbc142fbc83ffc2d54fac3acb6b51466cb2ad680c3b199660c76d73",
+"mint_events": 0
+},
+{
+"gonka_tx": "ce1105f93ff3020bba693e087d417a9300823211e23ae86c0b0e52069ff1a0bc",
+"request_id": "0x71195edc2a96a571b77b7ec82bea4cf135a1f3f977fa999405e9f2fcb7ee308c",
+"mint_events": 0
+},
+{
+"gonka_tx": "06e59ac6130537517b609cc651a06776ec2ad12725918acda2fbfdf0729b0331",
+"request_id": "0x168fa4b9166068eb333587b951d65f43696da40b964aa2ad1003733d1462ce92",
+"mint_events": 0
+},
+{
+"gonka_tx": "52af70dfd2eb042d56b39877e6d4f36e3527e995b23c11493a81e8bc82c46306",
+"request_id": "0xf56c16a934ae9dacffd946275896dea26cc2d4c5dd4848a20d233fee794279d1",
+"mint_events": 0
+},
+{
+"gonka_tx": "5ca5693ae2d44560d842e8f2c0d7c30117ecd430e9cacd462c38b4a5c37642bf",
+"request_id": "0x45b166799ff55e8323fb6b9089bcb30b488d3cf4e30943333af0df46a17fbd38",
+"mint_events": 0
+},
+{
+"gonka_tx": "734a7e3d6107ea776d65c86587b866bf5ce716d8bf8987242c1efda922e60139",
+"request_id": "0xf32edcdd9d48122d2d36f2d36b9832d41d45b203eb1a99fb280d33bfce54d64d",
+"mint_events": 0
+},
+{
+"gonka_tx": "c915695a9c7627577a93e7ae76fb8ada336f195218a13f46f666777ef4622ed6",
+"request_id": "0x248133aedee2523a06491044f2e82fec7178e55262dc48ff467a806088edc497",
+"mint_events": 0
+},
+{
+"gonka_tx": "ea4d11304f30961e83a3c5c4b7b25af9dd572f186e2419f91b8b37a0bce12d8a",
+"request_id": "0x4b74e1019e5b43c84a09cad063145b20190b1a88a7e6be9679f5b35d5d073241",
+"mint_events": 0
+},
+{
+"gonka_tx": "f660cc8824320fada3233211c4987b9e1d7fdb7129fa8d3d071fabd538d70123",
+"request_id": "0x1ac71b4ce44eed3b40785a7be803d1a716dd0c5ae11d56376b1484b295cf5f6a",
+"mint_events": 0
+},
+{
+"gonka_tx": "273e6347c1005076ecf33bb8d9f384628c4397158bf6712c4f7dd359dcf98260",
+"request_id": "0x101ed41131002170945da227d6eb7993643579c7f1c7857549c7517e04f88278",
+"mint_events": 0
+},
+{
+"gonka_tx": "e159a755b05dbf020e73907ebd9d4064379285d3addf78c4dfbf7770382f9cf6",
+"request_id": "0x21a5e7d30d3fa92138ff5056e61829ca68bb6e2cff0b3f0b9d0fed1772545b65",
+"mint_events": 0
+},
+{
+"gonka_tx": "740c4f50d9a8ff7fe339bf0daafa1cb4cdab9017382836692f5d3048be8b8f02",
+"request_id": "0xb0fda6a03b4889836eb72eb97b7b9a637e94c5db4dfc794eee760c270b88df05",
+"mint_events": 0
+},
+{
+"gonka_tx": "f221bfbff89231ff009e24fc4a0949ed1b3c39c80d9c00706a1e79487855a85c",
+"request_id": "0x1339a0a5ae09aa18428b75868d32a7864b8c86fe4a1844beb36f33fac0022e0e",
+"mint_events": 0
+},
+{
+"gonka_tx": "aabe569ddc03aa00352a0928b8c428cc1372122a92c28280fadb6288d2de2100",
+"request_id": "0x9e72c375684088b3a82d9ab21dd582f7a1a71ae4114a8ff131e9f78b6001e489",
+"mint_events": 0
+},
+{
+"gonka_tx": "e76c721ff7ba1738daf86ba219aaf782f9471f8732c37a263480439119d6195e",
+"request_id": "0x7a2026086a23dabae934227b9ff263b0856b5d958b6ddecb9e7f034656ad6f25",
+"mint_events": 0
+},
+{
+"gonka_tx": "dbe9854c7f9dba66107be16288ae6f77e3657cb3d14f39118a497c9ddfa8d7e4",
+"request_id": "0x1d4b98eccf951032ba12f87093a905483ab4cdd671b73c7d32398b6d45ffcafb",
+"mint_events": 0
+},
+{
+"gonka_tx": "25017411978e13c7d19afe32f0464883e97cda873df63f2b10593cd56c7396d6",
+"request_id": "0x51d6e0985162703747409f3218ac4a4a224cc580986daf6128f4c92121601a28",
+"mint_events": 0
+},
+{
+"gonka_tx": "21e97714126ec4a2149ff43c1e93939ded3abc1e6acfa261b4f05ae08eaf1f78",
+"request_id": "0xb706e88c5313a7710ad489829bc703242e5b4436c43a64d636c1d83524275d48",
+"mint_events": 0
+},
+{
+"gonka_tx": "a87c4fea50e063f7b66cf46a0295bd1c96240a5218bbcebe490561fbc24c423c",
+"request_id": "0xa6cdb2ac1018d1b8fede492896472227eb73fd4a65be343f100c4fd878a7aed9",
+"mint_events": 0
+},
+{
+"gonka_tx": "ba90968fec4520055055f31bc2371a6c6d7c7aec5616991e360ca659cdcadc9a",
+"request_id": "0xa1385c1e43dfc8aa4fafd754f614a0c9d0d424fb3440db504628ccee44d39224",
+"mint_events": 0
+},
+{
+"gonka_tx": "a810798a51875d6a75039d6c75e8c0425ed99f401fbc9ff0977597ffe6d391f8",
+"request_id": "0xcaaf60fbfd7082900b8b3dbb731c9c7431b17b8d62599e992b502307b7c25141",
+"mint_events": 0
+},
+{
+"gonka_tx": "94910ba4d17fa127dfd831d188af8fe3d2fccb47dd67d00af2debf7bb94bdf52",
+"request_id": "0x07201302a27275547f1f751292a721f9c1c9b9dfae6d1a0eb04be2d0ee6df97b",
+"mint_events": 0
+},
+{
+"gonka_tx": "c9546f3ffb47dbf579496c7d52762b5bf0588274ebd9a025cc66336ada9414a7",
+"request_id": "0xeecbdc4ba1e4d246bf858af8e0e104e4c1580991b7904b79984bdf8c010d2d71",
+"mint_events": 0
+},
+{
+"gonka_tx": "29e139a0d3f5e1f178734b9cfcdb2afb5324a85792a8fa3eba7d7783b9d6fa4e",
+"request_id": "0x65a3073c6e6e857dc28b67ed1734d1390000ecc5ab9c35b81450b427dd5603a7",
+"mint_events": 0
+},
+{
+"gonka_tx": "dd5282395dc493eb70c63013c428adba2f117acd3c1f47193561274907f47a46",
+"request_id": "0x0b8cd84a991cc0190df0dcff7bb604d18139044a821b84291f49873757c064f4",
+"mint_events": 0
+},
+{
+"gonka_tx": "5a4af5c2c073edd2c51fa9faebb865610c34885848b4a9f16c9ccbad586eb86f",
+"request_id": "0x4ae7ea0c3ac78ef5d3ffeee1274ef780e6a6b1ff1b1a8c989d3fd4177ef4202d",
+"mint_events": 0
+},
+{
+"gonka_tx": "07c1de67da1c6ff41304a0193df7f348a22dc0af1d8cab4a0f084377eaa6a666",
+"request_id": "0xc210d4953fb3e0f2fa83aac28c5e47c144ff1fdd4e7d97920ac59f6b624acae1",
+"mint_events": 0
+},
+{
+"gonka_tx": "f735492422d458d56d2f4d7d372840e4987af4813e61867cbe2b28c27579679d",
+"request_id": "0x4845454e3d6cadbb90f0e3f175da56d6914ee76888e255d63458fc8e6655e604",
+"mint_events": 0
+},
+{
+"gonka_tx": "b2fbb89ca6df1dcb630b513342a3b904c6af32513d239913de45f8743a03e198",
+"request_id": "0xca62c66cfa5ffde259e82b0af6e34916bf4e37bfb70d4f5b6b3f56f6f0e782ff",
+"mint_events": 0
+},
+{
+"gonka_tx": "831d1f67a41d1cac1edc66a16248e6834e6ea2fc5a35890a4a25bb0f90bc6119",
+"request_id": "0xcfd1f468dd3a958a67a9627aa9539e527259b73a10241be283f29a0afaa74d4b",
+"mint_events": 0
+},
+{
+"gonka_tx": "c3947491bcf7600749f566ca35b48085c2f9c0080d834eafec7345c593808c46",
+"request_id": "0xeee812f28a854e592f0b7a73fdf4a961ea49983915b6bfe44476346120280fa3",
+"mint_events": 0
+},
+{
+"gonka_tx": "c671282e76a835608d1e0970adbf364d7be0baafd9717f4ea75d11496902e0d0",
+"request_id": "0x4dc2df861454ce8a8ca4e4ad451452c29595cc5da45fb5dd99bb6214b85d179e",
+"mint_events": 0
+},
+{
+"gonka_tx": "5931bb94407512e9f44b6e737c6bff73e19c396b290eb34475a3dffe0716f8b9",
+"request_id": "0xb3964103f81028ba5b3fd711bae43fbad69f56db800e91e5b3ac024bcfd7320d",
+"mint_events": 0
+},
+{
+"gonka_tx": "68488692dfd1ed42c08982b76ef54d5d086b126875178bb16b8760e3e6d08eb6",
+"request_id": "0x009a5137749448449163b949cafc2a17564019b7b2da846be14ab2b53bf5228d",
+"mint_events": 0
+},
+{
+"gonka_tx": "1ba0574e52dcbcca471d17503150eecf9407ebfb7783ab9136430b637f3a5b8a",
+"request_id": "0xe762771cc743c4a42446e1b482d5682dfa01cb71fbe2e45cc1bfc82b8e960ed4",
+"mint_events": 0
+},
+{
+"gonka_tx": "ffcfdd74e9ccb3371eeaabb39318d76276989925a2a5b82620b9eb57dfee73b1",
+"request_id": "0x7d620641c59f12fcec0acfca28ffa61d16fe935f54ac0f8cd6f42c935da32925",
+"mint_events": 0
+},
+{
+"gonka_tx": "9da31057c921dd4554806ab0850844aa7e17316ff6fe80d6bce185b86b81ff47",
+"request_id": "0x3de5c253c6d5bb3225392950da7ad6c2dbce9c5761ff7cf16bf8dc1a28b9fa38",
+"mint_events": 0
+},
+{
+"gonka_tx": "4e64e4a4a638628699be32ba2396250123c5d882a55def306db9b5d45adc671c",
+"request_id": "0xbfa96265feb0dcce337b69114e663fdf0366513a6f49ae6fd29a32719996a513",
+"mint_events": 0
+},
+{
+"gonka_tx": "c7036db9b0fa362f714c43f76e0c7147a0b168c0111a6cb441316c0d728b0f73",
+"request_id": "0x6bba76df897f566083cf29035aa6011f010d51579050a979b878e68e3a57a82f",
+"mint_events": 0
+},
+{
+"gonka_tx": "33ddca9569d63abd0694c47f1264781c8f52e9a58c72a12125092dab668ec7b8",
+"request_id": "0xbeb571ca89706249bc670ae314169749ca64d03e06365cf4d59c15f0a63f0eb4",
+"mint_events": 0
+},
+{
+"gonka_tx": "bed5f689e69eaaf7dde636a7a4480db1f9eab81bdf68bb7223c9f242fe7cb9e9",
+"request_id": "0xc41be84923e326fc182d43693f415660dcd201dba1a263c3ae145c368e6bc4c5",
+"mint_events": 0
+},
+{
+"gonka_tx": "b5db61501cfd89ef3fa1a459eceb545945acf228377ba6882cdc5d7b4ed9975f",
+"request_id": "0xa3a0268585735fef7f80af862672fd41a0bcc916c5e5d40d1ac5d4933f56cda9",
+"mint_events": 0
+},
+{
+"gonka_tx": "95efe74aa6928b610be848c4b43e543cb25178f1481ee381acf862f2bd3e7e42",
+"request_id": "0x98d3d0bc5a28aec2e3335c0dee98d92cb498664f58eea792df4b21e6a84255e9",
+"mint_events": 0
+},
+{
+"gonka_tx": "5505674e6d4328c207762c25bdaf52220abfc649acc4015b10aee7229340b6f1",
+"request_id": "0xce6618ca1e386d123abf96ede36b7f3131fcb22e1328b6ab6366e4c7cc2d56bf",
+"mint_events": 0
+},
+{
+"gonka_tx": "22134787bf45089e0ef32ff3bf557de64c26f1ba527680b5d2071db8a39d5f69",
+"request_id": "0xb0bfe2b191d339c14517f2d12e7fed1a82ea46fcd45d9ed973dab46a84e886c7",
+"mint_events": 0
+}
+],
+"note": "Проверка 07.12.2026 по первой версии списка (47 заявок): у 45 событий выпуска нет; у двух (85031db6…, b40422e8…, по 0,000000001 GNK) событие есть — это два первых выпуска 28.05.2026, которых не было в таблице из базы. После добавления полного списка выпусков эти две заявки из списка «зависших» исключены: осталось 45."
+}

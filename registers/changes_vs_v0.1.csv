@@ -1,0 +1,158 @@
+payee_eth_address,option,currency,v0.1,v0.2,change,thesis,corrections,reason
+0xfca1224c7ef5e1599990c20a55d548f043e8b48a,1,DAI,22.329879,0.0,-22.329879,1.1,C-2,An intermediate USDC to DAI conversion on the route was counted as a second payment.
+0xfca1224c7ef5e1599990c20a55d548f043e8b48a,2,DAI,22.329879,0.0,-22.329879,1.1,C-2,An intermediate USDC to DAI conversion on the route was counted as a second payment.
+0xfca1224c7ef5e1599990c20a55d548f043e8b48a,3,DAI,22.329879,0.0,-22.329879,1.1,C-2,An intermediate USDC to DAI conversion on the route was counted as a second payment.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,1,DAI,4.555657,0.0,-4.555657,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,1,ETH,2.7606999999999805e-05,0.000229607,0.0002020000000000002,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,2,DAI,8.073130852166557,0.0,-8.073130852166557,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,2,ETH,0.0005939988572669,0.0007570277289979,0.00016302887173099995,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,2,USDT,44.86043250443083,40.0,-4.8604325044308325,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,3,DAI,13.502068,0.0,-13.502068,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,3,ETH,0.0014681789999999,0.0015691789999999,0.00010099999999999996,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x3ee18b2214aff97000d974cf647e7c347e8fa585,3,USDT,52.362118,40.0,-12.362118000000002,1.2,C-2+C-3+C-8,Intermediate DAI/USDT conversions were counted as second payments; block-builder tips were counted as proceeds or as a purchase price.
+0x0430bb160287e3ca6fbadd938ecdbf8446c0d653,1,ETH,0.043586768,0.0,-0.043586768,1.3,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x0430bb160287e3ca6fbadd938ecdbf8446c0d653,2,ETH,0.043586768,0.0,-0.043586768,1.3,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x0430bb160287e3ca6fbadd938ecdbf8446c0d653,3,ETH,0.043586768,0.0,-0.043586768,1.3,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x756452eb4e75884644f76609846b01f10af23c99,1,GNK,519.105259361,389.5982358122623,-129.50702354873766,1.4,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x756452eb4e75884644f76609846b01f10af23c99,2,GNK,519.105259361,389.5982358122623,-129.50702354873766,1.4,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x756452eb4e75884644f76609846b01f10af23c99,3,GNK,519.105259361,389.5982358122623,-129.50702354873766,1.4,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x2f8fe66f77501257e565eb427831d73450d30423,1,ETH,0.017,0.002978433,-0.014021567000000002,1.5,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x2f8fe66f77501257e565eb427831d73450d30423,2,ETH,0.017,0.002978433,-0.014021567000000002,1.5,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x2f8fe66f77501257e565eb427831d73450d30423,3,ETH,0.017,0.002978433,-0.014021567000000002,1.5,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x14202656b90685e6dce1b72825d4fac53607f587,1,ETH,0.0163,0.0040026619999999,-0.012297338000000099,1.6,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x14202656b90685e6dce1b72825d4fac53607f587,2,ETH,0.0163,0.0040026619999999,-0.012297338000000099,1.6,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x14202656b90685e6dce1b72825d4fac53607f587,3,ETH,0.0163,0.0040026619999999,-0.012297338000000099,1.6,C-1,"Sale proceeds in ETH (internal transfer, Uniswap v4) were missing from the data."
+0x1c11241222f3a739e5712c555cf1503be8b988e4,3,ETH,0.0293650771212954,0.0292911010988358,-7.397602245960005e-05,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x339989d747f94f8db486f20e50e95390a883b094,3,USDT,0.0,9.829367999999988,9.829367999999988,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x34b9a31cd689bb73707f671b4cededad87afd99f,1,GNK,37145.52080582854,41824.0,4678.4791941714575,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x34b9a31cd689bb73707f671b4cededad87afd99f,2,GNK,37145.52080582854,41824.0,4678.4791941714575,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x34b9a31cd689bb73707f671b4cededad87afd99f,3,GNK,37145.52080582854,41824.0,4678.4791941714575,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x4b42bc73423bc6fa243c2f164cb8974ac83a4cf6,1,GNK,0.0,0.1,0.1,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x4b42bc73423bc6fa243c2f164cb8974ac83a4cf6,2,GNK,0.0,0.1,0.1,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x4b42bc73423bc6fa243c2f164cb8974ac83a4cf6,3,GNK,0.0,0.1,0.1,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x4fa15a23bc907a05980d024ad296c749756ed86e,1,GNK,9776.162623035973,11310.428269946717,1534.2656469107442,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x4fa15a23bc907a05980d024ad296c749756ed86e,2,GNK,9976.545118494269,11310.428269946717,1333.8831514524481,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x4fa15a23bc907a05980d024ad296c749756ed86e,3,GNK,11379.22258670235,11310.428269946717,-68.79431675563319,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x57332cae5d5a032bf90d2b7a057661bc03b55226,3,ETH,3.6340367126614456e-05,0.00011,7.365963287338554e-05,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0xf5075ecad7bc7838d2f3007a43b3709e9d289a5d,1,GNK,0.822806009,0.722806009,-0.09999999999999998,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0xf5075ecad7bc7838d2f3007a43b3709e9d289a5d,2,GNK,0.822806009,0.722806009,-0.09999999999999998,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0xf5075ecad7bc7838d2f3007a43b3709e9d289a5d,3,GNK,0.822806009,0.722806009,-0.09999999999999998,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0xf91395985887892886c2b7c23ebeec71a8e58ca0,1,USDC,0.0,1.0,1.0,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0xf91395985887892886c2b7c23ebeec71a8e58ca0,2,USDC,0.0,1.0,1.0,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0xf91395985887892886c2b7c23ebeec71a8e58ca0,3,USDC,0.0,1.0,1.0,B-1,P-1,One address = one person: the address is no longer merged with addresses linked to it by a plain WGNK transfer.
+0x111ac775b6a84b4bbbaf8d9fb69441f9192c0e7a,2,ETH,0.00178043775,0.001477789,-0.00030264875,D-2,C-8,A block-builder tip paid by a third party was recorded as part of the purchase price.
+0x111ac775b6a84b4bbbaf8d9fb69441f9192c0e7a,3,ETH,0.007121751,0.005911156,-0.001210595,D-2,C-8,A block-builder tip paid by a third party was recorded as part of the purchase price.
+0x0c0988e882ceffff0f8da4a645759265d2ca51a5,2,ETH,0.0013871175,0.0,-0.0013871175,D-2+D-7,C-8+C-9,A block-builder tip paid by a bot operator had been recorded as this address's expense; the address only received a fee taken in WGNK and is not a buyer.
+0x0c0988e882ceffff0f8da4a645759265d2ca51a5,3,ETH,0.00554847,0.0,-0.00554847,D-2+D-7,C-8+C-9,A block-builder tip paid by a bot operator had been recorded as this address's expense; the address only received a fee taken in WGNK and is not a buyer.
+0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96,1,ETH,0.000234249,0.0,-0.000234249,D-2+D-7,C-8+C-9,A block-builder tip paid by a bot operator had been recorded as this address's expense; the address only received a fee taken in WGNK and is not a buyer.
+0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96,2,ETH,0.00024115375,0.0,-0.00024115375,D-2+D-7,C-8+C-9,A block-builder tip paid by a bot operator had been recorded as this address's expense; the address only received a fee taken in WGNK and is not a buyer.
+0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96,3,ETH,0.000261868,0.0,-0.000261868,D-2+D-7,C-8+C-9,A block-builder tip paid by a bot operator had been recorded as this address's expense; the address only received a fee taken in WGNK and is not a buyer.
+0xf417e097e376a3e1a3477ff36912a706a2b5b3a5,2,USDT,8.183796,8.239484999999998,0.05568899999999921,D-3,C-2,A fee kept by the swap service was recorded as the seller's proceeds.
+0xf417e097e376a3e1a3477ff36912a706a2b5b3a5,3,USDT,32.735184,32.957939999999994,0.22275599999999685,D-3,C-2,A fee kept by the swap service was recorded as the seller's proceeds.
+0x291d8463971a74ca5ab4e9f6b87896ad565b99e5,2,USDC,0.0665547743398608,0.06788975,0.0013349756601391954,D-4,C-6+C-11+C-12,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x291d8463971a74ca5ab4e9f6b87896ad565b99e5,2,USDT,1.999343605138889,2.901398875,0.9020552698611108,D-4,C-6+C-11+C-12,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x291d8463971a74ca5ab4e9f6b87896ad565b99e5,3,USDC,0.5324381947188871,0.543118,0.010679805281112897,D-4,C-6+C-11+C-12,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x291d8463971a74ca5ab4e9f6b87896ad565b99e5,3,USDT,15.994748841111116,23.211191,7.216442158888883,D-4,C-6+C-11+C-12,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x2c84c67ef47c83a0dda2ff9d399575cd14a8380b,2,USDC,0.0,33.55241275,33.55241275,D-4,C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x2c84c67ef47c83a0dda2ff9d399575cd14a8380b,3,USDC,0.0,134.209651,134.209651,D-4,C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x4c6c610f5aaac7b0dbc389744d73de279d8877e0,2,USDT,6.476648750000001,4.928323634644705,-1.5483251153552962,D-4,C-6+C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x4c6c610f5aaac7b0dbc389744d73de279d8877e0,3,USDT,61.200506,46.569748,-14.630758,D-4,C-6+C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xb71bd28c18517df861f26a2b6e84f58d0060e443,1,USDT,1.194448,3.109849,1.9154010000000001,D-4,C-6,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xb71bd28c18517df861f26a2b6e84f58d0060e443,2,USDT,1.194448,3.109849,1.9154010000000001,D-4,C-6,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xb71bd28c18517df861f26a2b6e84f58d0060e443,3,USDT,1.194448,3.109849,1.9154010000000001,D-4,C-6,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xb96e251ece7e8eb0d4903d8b486027d2a28a94e1,2,USDT,19.379118983605604,17.879370153320746,-1.499748830284858,D-4,C-6,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xb96e251ece7e8eb0d4903d8b486027d2a28a94e1,3,USDT,130.223685,120.145682,-10.078002999999995,D-4,C-6,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xfe087b5faeac2f4ba5f65650feb8c2bffe5988ca,1,USDT,1126.358206383,1151.346594,24.98838761700017,D-4,C-6+C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xfe087b5faeac2f4ba5f65650feb8c2bffe5988ca,2,USDT,1126.358206383,1151.346594,24.98838761700017,D-4,C-6+C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0xfe087b5faeac2f4ba5f65650feb8c2bffe5988ca,3,USDT,1126.358206383,1151.346594,24.98838761700017,D-4,C-6+C-11,A trade settled in a token outside USDT/USDC/DAI/ETH was not valued.
+0x12ff7e2aea4162b63c6d1ed3b4f7e1f54a985c7b,3,USDT,47.656444,49.642129,1.9856849999999966,D-5,C-6,Pool-leg valuation ignored Uniswap v4 pools.
+0xfcabab61e617d76f91184db56168d33c91c924c1,2,USDT,0.0,1.7703946421087495,1.7703946421087495,D-5,C-6+C-11,Pool-leg valuation ignored Uniswap v4 pools.
+0xfcabab61e617d76f91184db56168d33c91c924c1,3,USDT,0.0,14.163157136869998,14.163157136869998,D-5,C-6+C-11,Pool-leg valuation ignored Uniswap v4 pools.
+0x60a1b0ce0357aeb7f1f5548cd8f4f48fcdb34673,2,ETH,1.0989125e-05,0.0,-1.0989125e-05,D-6,C-6,A gas refund from the smart-wallet entry point was recorded as a payment.
+0x60a1b0ce0357aeb7f1f5548cd8f4f48fcdb34673,3,ETH,8.7913e-05,0.0,-8.7913e-05,D-6,C-6,A gas refund from the smart-wallet entry point was recorded as a payment.
+0xa41b94c1ff1106ffb6462cca1b35186f59bd5b98,2,ETH,1.197875e-05,0.0,-1.197875e-05,D-6,C-6,A gas refund from the smart-wallet entry point was recorded as a payment.
+0xa41b94c1ff1106ffb6462cca1b35186f59bd5b98,3,ETH,9.583e-05,0.0,-9.583e-05,D-6,C-6,A gas refund from the smart-wallet entry point was recorded as a payment.
+0x0c258a011da68c2be7d48316a9ba06a28a2af6c3,2,ETH,4.511e-06,0.0,-4.511e-06,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x0c258a011da68c2be7d48316a9ba06a28a2af6c3,3,ETH,1.8044e-05,0.0,-1.8044e-05,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x0e331a293bb22e93e2e5e417d84d755ae185da02,1,USDC,6.00830209,0.0,-6.00830209,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x0e331a293bb22e93e2e5e417d84d755ae185da02,2,USDC,6.00830209,0.0,-6.00830209,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x0e331a293bb22e93e2e5e417d84d755ae185da02,3,USDC,6.026786379,0.0,-6.026786379,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x25c364cea897cf9b896a6d15cbdc2d1c4631ee2e,1,USDT,196.885221644,196.936151,0.05092935599998327,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x25c364cea897cf9b896a6d15cbdc2d1c4631ee2e,2,USDT,196.885221644,196.936151,0.05092935599998327,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x25c364cea897cf9b896a6d15cbdc2d1c4631ee2e,3,USDT,196.885221644,196.936151,0.05092935599998327,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e,1,USDC,0.378342061,0.0,-0.378342061,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e,2,USDC,0.378342061,0.0,-0.378342061,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e,3,USDC,0.378342061,0.0,-0.378342061,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x2f380c64fb20d23c007f0782b864c77e52021f9c,1,USDT,92.364958561,94.022068,1.6571094390000098,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x2f380c64fb20d23c007f0782b864c77e52021f9c,2,USDT,92.364958561,94.022068,1.6571094390000098,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x2f380c64fb20d23c007f0782b864c77e52021f9c,3,USDT,92.364958561,94.022068,1.6571094390000098,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x328f6f72b6446cdd29e90fc54223235baf6d9814,2,ETH,0.0185058805940247,0.0185626492935549,5.6768699530199834e-05,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x328f6f72b6446cdd29e90fc54223235baf6d9814,3,ETH,0.110462643,0.110801466,0.000338823000000002,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x37730f7d7b108ec75f6900c8cae65ac69cf65766,1,USDT,1017.18440179,1018.667534,1.483132210000008,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x37730f7d7b108ec75f6900c8cae65ac69cf65766,2,USDT,1017.18440179,1018.667534,1.483132210000008,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x37730f7d7b108ec75f6900c8cae65ac69cf65766,3,USDT,1017.18440179,1018.667534,1.483132210000008,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x3e07be15370d8b12d80a159a7ef14b9e51869497,1,USDT,2.29711592,0.0,-2.29711592,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x3e07be15370d8b12d80a159a7ef14b9e51869497,2,USDT,3.348008494,0.0,-3.348008494,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x3e07be15370d8b12d80a159a7ef14b9e51869497,3,USDT,6.66695981,0.0,-6.66695981,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x407beb78f486f6bbfe02cbb028e35d4f41afebec,1,USDT,40.125176102,40.259756,0.13457989800000547,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x407beb78f486f6bbfe02cbb028e35d4f41afebec,2,USDT,40.125176102,40.259756,0.13457989800000547,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x407beb78f486f6bbfe02cbb028e35d4f41afebec,3,USDT,40.125176102,40.259756,0.13457989800000547,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x513d42e93b051fd7e01d6e833f5dd441462c0785,1,USDT,40.500361467787,40.711588852787,0.21122738500000082,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x513d42e93b051fd7e01d6e833f5dd441462c0785,2,USDT,40.500361467787,40.711588852787,0.21122738500000082,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x513d42e93b051fd7e01d6e833f5dd441462c0785,3,USDT,40.500361467787,40.711588852787,0.21122738500000082,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x6c5ca0453dc5aeb37ab300708327f860c2f3b1f3,2,USDT,36.98910499425,37.0248325,0.035727505750003274,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x6c5ca0453dc5aeb37ab300708327f860c2f3b1f3,3,USDT,295.912839954,296.19866,0.2858200460000262,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71196be3dc0804fb3d91c3c81775f58ea948f1bd,1,USDC,0.8998605213359875,1.0254404776824322,0.1255799563464447,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71196be3dc0804fb3d91c3c81775f58ea948f1bd,1,USDT,6.449896351552874,7.460728082206436,1.0108317306535621,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71196be3dc0804fb3d91c3c81775f58ea948f1bd,2,USDC,0.8998605213359875,1.0254404776824322,0.1255799563464447,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71196be3dc0804fb3d91c3c81775f58ea948f1bd,2,USDT,6.449896351552874,7.460728082206436,1.0108317306535621,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71196be3dc0804fb3d91c3c81775f58ea948f1bd,3,USDC,0.8998605213359875,1.0254404776824322,0.1255799563464447,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71196be3dc0804fb3d91c3c81775f58ea948f1bd,3,USDT,6.449896351552874,7.460728082206436,1.0108317306535621,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71197cee615c73e6e71404fc3e5e280ff230e730,2,ETH,0.0311955977499999,0.03125,5.440225000009902e-05,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x71197cee615c73e6e71404fc3e5e280ff230e730,3,ETH,0.1247823909999999,0.125,0.00021760900000010464,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x72f34112d237558a74a744f154921ba31708fa4a,3,USDT,529.70187718,531.295785,1.5939078200000267,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x73a11b7007d6eba63724974aef6bf758ab78ce0d,2,USDT,24.01743874825,24.057977,0.04053825175000014,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x73a11b7007d6eba63724974aef6bf758ab78ce0d,3,USDT,96.069754993,96.231908,0.16215300700000057,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x83657ce84ede30baa04cdbdd57579db62f709c39,1,USDT,38.898728155,39.151268,0.25253984500000115,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x83657ce84ede30baa04cdbdd57579db62f709c39,2,USDT,38.898728155,39.151268,0.25253984500000115,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x83657ce84ede30baa04cdbdd57579db62f709c39,3,USDT,38.898728155,39.151268,0.25253984500000115,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5,2,ETH,4.989125e-05,0.0,-4.989125e-05,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5,3,ETH,0.000199565,0.0,-0.000199565,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x9a0bfac3c94a5f14de3cbf5df4b3f213559afd62,1,USDT,220.974775277,222.385424,1.4106487230000084,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x9a0bfac3c94a5f14de3cbf5df4b3f213559afd62,2,USDT,220.974775277,222.385424,1.4106487230000084,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x9a0bfac3c94a5f14de3cbf5df4b3f213559afd62,3,USDT,220.974775277,222.385424,1.4106487230000084,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xa1e1845eefb077621eca6ef08da1b05756145991,2,USDT,8.086429714,8.110762,0.024332285999999925,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xa1e1845eefb077621eca6ef08da1b05756145991,3,USDT,64.691437712,64.886096,0.1946582879999994,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xa8c2679f1f824949ad3e2e06e68a0f2aacf84a56,1,USDT,950.214321825,951.057946,0.843624175000059,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xa8c2679f1f824949ad3e2e06e68a0f2aacf84a56,2,USDT,950.214321825,951.057946,0.843624175000059,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xa8c2679f1f824949ad3e2e06e68a0f2aacf84a56,3,USDT,950.214321825,951.057946,0.843624175000059,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xae63e50b79a0ce1dfa090b2436894d1e2eae9228,2,USDT,24.553894125375,24.590806125,0.03691199962500136,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xae63e50b79a0ce1dfa090b2436894d1e2eae9228,3,USDT,344.164097003,344.45939300000003,0.2952959970000393,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xc0d2158fe22a671cd67b7fed752b63299a06d90a,3,USDT,5.110885429,5.134249,0.023363570999999972,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xc6c128e168675f32e0f8808a612b2e9c87a45fd2,1,USDC,92.23398891,98.242291,6.008302090000001,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xc6c128e168675f32e0f8808a612b2e9c87a45fd2,2,USDC,92.23398891,98.242291,6.008302090000001,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xc6c128e168675f32e0f8808a612b2e9c87a45fd2,3,USDC,92.23398891,98.242291,6.008302090000001,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xcfd3dcbf1db398f4e75d3a6ec264fd53cc1cebe1,2,USDT,15.696856136750002,16.332147499999998,0.6352913632499959,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xcfd3dcbf1db398f4e75d3a6ec264fd53cc1cebe1,3,USDT,62.78742454700001,65.32858999999999,2.5411654529999836,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xd0a67cb08be17475f4315a04c5f0be3e200ef66c,1,USDC,0.027664,0.0,-0.027664,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xd0a67cb08be17475f4315a04c5f0be3e200ef66c,2,USDC,0.027664,0.0,-0.027664,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xd0a67cb08be17475f4315a04c5f0be3e200ef66c,3,USDC,0.027664,0.0,-0.027664,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xd44f4a2033f18ba58f138bb683c3428511bdbdf9,3,USDC,3.424491711,3.4429760000000003,0.01848428900000032,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xd4ddb2428756bb368c2fe837c931cffe96bd5256,2,USDT,5.06062649075,5.4350095,0.3743830092499998,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xd4ddb2428756bb368c2fe837c931cffe96bd5256,3,USDT,20.242505963,21.740038,1.4975320369999991,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xef34782298287a143d36b04530240d935ed3f59d,1,USDT,545.313139972,546.209958,0.8968180279999842,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xef34782298287a143d36b04530240d935ed3f59d,2,USDT,545.313139972,546.209958,0.8968180279999842,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xef34782298287a143d36b04530240d935ed3f59d,3,USDT,545.313139972,546.209958,0.8968180279999842,D-7,C-11,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xf5c4f3dc02c3fb9279495a8fef7b0741da956157,1,USDC,1.593490428,0.0,-1.593490428,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xf5c4f3dc02c3fb9279495a8fef7b0741da956157,1,USDT,2.140454859,0.0,-2.140454859,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xf5c4f3dc02c3fb9279495a8fef7b0741da956157,2,USDC,1.593490428,0.0,-1.593490428,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xf5c4f3dc02c3fb9279495a8fef7b0741da956157,2,USDT,2.140454859,0.0,-2.140454859,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xf5c4f3dc02c3fb9279495a8fef7b0741da956157,3,USDC,1.593490428,0.0,-1.593490428,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0xf5c4f3dc02c3fb9279495a8fef7b0741da956157,3,USDT,2.140454859,0.0,-2.140454859,D-7,C-9,A recipient of a fee taken in WGNK was treated as a buyer; the whole payment belongs to the main buyer.
+0x437a7520c38d794cf9d5fbe01ae4ea99d04d55d8,3,USDC,30.0,10.966820000000002,-19.033179999999998,D-8,C-10,A private pool and its creator were treated as different owners.
+0xb2423de403f9944cde3799daff8ed2f6d78f8e76,2,USDT,10.392717482954549,3.56680834762968,-6.825909135324869,D-8,C-10,A private pool and its creator were treated as different owners.
+0xb2423de403f9944cde3799daff8ed2f6d78f8e76,3,USDT,96.269383,60.04991200000004,-36.21947099999996,D-8,C-10,A private pool and its creator were treated as different owners.
+0x5ec2ea4ecfa01e864c3c115c96613e93d99adaa7,2,USDC,0.8333336766743895,0.8333336756475298,-1.0268597083751274e-09,D-9,C-13,The market weight of option 2 ignored Uniswap v4 pools.
+0x780e76c5a65a78fbeb38527ede89803b8ec917e5,2,USDT,66.32704723912121,66.3001248357571,-0.026922403364110892,D-9,C-13,The market weight of option 2 ignored Uniswap v4 pools.
+0xd9a22cd1c6f1520e51340e0a9505b9640d97fa3d,2,USDT,414.2966339346852,414.2125298883894,-0.08410404629580626,D-9,C-13,The market weight of option 2 ignored Uniswap v4 pools.
+0xef62df9f0452764d85d9852b12dea61b2342c7aa,2,USDT,24.10648779191924,24.09276926848864,-0.013718523430597429,D-9,C-13,The market weight of option 2 ignored Uniswap v4 pools.

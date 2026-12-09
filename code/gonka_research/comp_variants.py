@@ -19,7 +19,7 @@ import pandas as pd
 
 from .lite import Paths, save_json, save_parquet
 from .exploit_const import FREEZE_TS, GRADIENT, GRADIENT_ALT_0913, KEY_BLOCK, SNAP_BLOCK, WARN_TS, ex_paths
-from .exploit_model import GAS, KIND_TOKENS, TOKEN_ALIAS, _eth_price, _load, balances
+from .exploit_model import GAS, KIND_TOKENS, TOKEN_ALIAS, _eth_price, _load, balances, pool_legs
 
 VARIANTS = ("v1", "v2", "v3")
 ALL_V = list(VARIANTS) + ["v0_ignore_b", "v2_exp", "v2_ladder10", "v2_ladder0913"]
@@ -110,7 +110,14 @@ def compute(paths: Paths) -> dict:
     sw = sw[sw["block_number"] > t1_block].copy()
     sw["ts"] = pd.to_datetime(sw["block_time"], utc=True).astype("int64") // 10 ** 9
     sw["usd"] = sw["usd_value"].astype(float)
-    k_pool = {name: float((sw["ts"].map(fn) * sw["usd"]).sum() / sw["usd"].sum()) if sw["usd"].sum() else 0.0 for name, fn in SCHEMES.items()}
+    # v0.2: вес считается по сделкам всех пулов WGNK после предупреждения — v3 и v4 (в таблице из базы был один пул v4 из 25).
+    bts_ = d.get("block_ts") or {}
+    lr = pd.DataFrame([r for r in pool_legs(d)["_rows"] if r["block"] > t1_block])
+    if len(lr):
+        lr["ts"] = lr["block"].map(lambda b_: float(bts_.get(str(b_)) or WARN_TS + (b_ - t1_block) * 12))
+        k_pool = {name: float((lr["ts"].map(fn) * lr["usd"]).sum() / lr["usd"].sum()) if lr["usd"].sum() else 0.0 for name, fn in SCHEMES.items()}
+    else:
+        k_pool = {name: 0.0 for name in SCHEMES}
 
     qty = {w: defaultdict(lambda: defaultdict(float)) for w in "AB"}
     usd = {w: defaultdict(lambda: defaultdict(float)) for w in "AB"}
@@ -353,14 +360,34 @@ def split_checks(vt: pd.DataFrame, pt: pd.DataFrame) -> dict:
 
 
 def bridge_in_flight(ex: Paths, d: dict) -> pd.DataFrame:
-    """Успешные заявки MsgRequestBridgeMint, по которым WGNK так и не выпущен: GNK отправителя заперты в залоге моста."""
-    cols = ["gonka_sender", "eth_destination", "gnk", "gonka_height", "time_utc", "gonka_tx", "after_attack"]
+    """Успешные заявки MsgRequestBridgeMint, по которым WGNK так и не выпущен: GNK отправителя заперты в залоге моста.
+
+    v0.2 (ТЗ-4): заявка сопоставляется с выпуском WGNK по идентификатору заявки моста (он есть и в событии заявки в сети
+    Gonka, и в событии выпуска в Ethereum), а не по паре «адрес + сумма». Прежний способ давал верные суммы по отправителям,
+    но при нескольких одинаковых заявках одного отправителя мог назвать «зависшей» не ту (замечание сообщества, п. 1.7).
+    Если файла идентификаторов нет — прежний способ (столбец match показывает, каким способом получена строка).
+    """
+    cols = ["gonka_sender", "eth_destination", "gnk", "gonka_height", "time_utc", "gonka_tx", "after_attack", "request_id", "match"]
     p = ex.raw / "db" / "bridge_requests_status.parquet"
     if not p.exists():
         return pd.DataFrame(columns=cols)
     rq = pd.read_parquet(p)
     rq = rq[rq["success"]].sort_values("height")
     m = d["bridge"][d["bridge"]["kind"] == "mint"]
+    ids_p = ex.raw / "gonka" / "bridge_request_ids.json"
+    ids = json.loads(ids_p.read_text()) if ids_p.exists() else {}
+    row = lambda q, rid, how: {"gonka_sender": q.signer, "eth_destination": (q.dest or "").lower(), "gnk": float(q.gnk), "gonka_height": int(q.height),
+                               "time_utc": str(q.block_time), "gonka_tx": q.tx_hash, "after_attack": pd.Timestamp(q.block_time).timestamp() >= 1_795_024_859,
+                               "request_id": rid, "match": how}
+    rid_of = {h.lower(): (v or {}).get("request_id") for h, v in ids.items()}
+    if ids and all(rid_of.get(str(q.tx_hash).lower()) for q in rq.itertuples()):
+        minted = set(m["request_id"].dropna().str.lower())
+        # Полный список событий выпуска с момента развёртывания контракта (в таблице из базы нет двух первых выпусков 28.05.2026).
+        mp = ex.raw / "eth" / "wgnk_mint_events.json"
+        if mp.exists():
+            minted |= {x["topics"][2].lower() for x in json.loads(mp.read_text())["logs"] if len(x.get("topics") or []) > 2}
+        rows = [row(q, rid_of[str(q.tx_hash).lower()], "request_id") for q in rq.itertuples() if rid_of[str(q.tx_hash).lower()].lower() not in minted]
+        return pd.DataFrame(rows, columns=cols)
     free = defaultdict(list)
     for i, r in m.iterrows():
         free[r["recipient"].lower()].append([i, float(r["amount_wgnk"])])
@@ -371,8 +398,7 @@ def bridge_in_flight(ex: Paths, d: dict) -> pd.DataFrame:
         if hit:
             free[dest].remove(hit)
         else:
-            rows.append({"gonka_sender": q.signer, "eth_destination": dest, "gnk": float(q.gnk), "gonka_height": int(q.height),
-                         "time_utc": str(q.block_time), "gonka_tx": q.tx_hash, "after_attack": pd.Timestamp(q.block_time).timestamp() >= 1_795_024_859})
+            rows.append(row(q, rid_of.get(str(q.tx_hash).lower()), "address+amount"))
     return pd.DataFrame(rows, columns=cols)
 
 

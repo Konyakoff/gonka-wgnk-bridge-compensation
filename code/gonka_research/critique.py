@@ -121,7 +121,8 @@ def clusters(d: dict) -> dict:
             if w_to_payer > 0:
                 counter += m["usd"]
         rows.append({"addr_1": x, "addr_2": y, "entity_1": d["ent_of"].get(x, ""), "entity_2": d["ent_of"].get(y, ""),
-                     "merged": (not hub) and d["ent_of"].get(x) == d["ent_of"].get(y), "via_hub": hub, "transfers": p["n"],
+                     "merged": (not hub) and d["ent_of"].get(x) == d["ent_of"].get(y), "would_merge_under_v01_rule": not hub,
+                     "via_hub": hub, "transfers": p["n"],
                      "wgnk_1_to_2": p["wgnk_ab"], "wgnk_2_to_1": p["wgnk_ba"], "first_block": p["first_block"],
                      "b0_1": float(b0.get(x, 0.0)), "b0_2": float(b0.get(y, 0.0)),
                      "money_1_usd": float(money_by_addr.get(x, 0.0)), "money_2_usd": float(money_by_addr.get(y, 0.0)),
@@ -157,6 +158,7 @@ def clusters(d: dict) -> dict:
     otc = df[(df["counter_payment_usd"] >= OTC_MIN_USD) & ~df["hacker"]]
     tot = _tot(d)
     return {"id": "address_groups", "pairs": int(len(df)), "pairs_merged": int(df["merged"].sum()), "pairs_via_hub": int(df["via_hub"].sum()),
+            "pairs_would_merge_under_v01_rule": int(df["would_merge_under_v01_rule"].sum()), "grouping_by_plain_transfers": bool(M.GROUP_BY_PLAIN_TRANSFERS),
             "groups": int(len(g)), "addresses": int(g["n"].sum()), "gnk": float(g["v1_pay_gnk"].sum()), "money_usd": float(g["v1_money_usd"].sum()),
             "share_gnk": float(g["v1_pay_gnk"].sum() / tot["gnk"]), "share_money": float(g["v1_money_usd"].sum() / tot["money"]),
             "payee_not_holder": {"groups": int(len(wrong_gnk)), "gnk": float(wrong_gnk["v1_pay_gnk"].sum())},
@@ -167,6 +169,61 @@ def clusters(d: dict) -> dict:
             "otc_pairs_n": int(len(otc)), "otc_counter_usd": float(otc["counter_payment_usd"].sum()),
             "pairs_with_any_money_48h": int((df["money_between_usd_48h"] >= OTC_MIN_USD).sum()),
             "hubs": {a: len(x) for a, x in deg.items() if len(x) > M.HUB_DEGREE}}
+
+
+# ── 1a. «Один адрес — один человек»: сколько стоит отказ от объединения адресов ─
+
+def one_address_principle(d: dict) -> dict:
+    """v0.2 не объединяет адреса по простым переводам WGNK. Здесь — справочный пересчёт по прежнему правилу v0.1
+    (те же данные, GROUP_BY_PLAIN_TRANSFERS = True) и разница выплат по каждому адресу, который попал бы в группу."""
+    from . import comp_variants as CV
+    ex = d["ex"]
+    alt = Paths(ex.root / "alt_grouped")
+    alt.root.mkdir(parents=True, exist_ok=True)
+    if not alt.raw.exists():
+        alt.raw.symlink_to(ex.raw.resolve(), target_is_directory=True)
+    saved, flag = dict(M.CLUSTERS), M.GROUP_BY_PLAIN_TRANSFERS
+    try:
+        M.GROUP_BY_PLAIN_TRANSFERS = True
+        M.build(alt)
+        alt_sum = CV.compute(alt)
+    finally:
+        M.GROUP_BY_PLAIN_TRANSFERS = flag
+        M.CLUSTERS.clear()
+        M.CLUSTERS.update(saved)
+    a = pd.read_parquet(ex.model / "parquet" / "payees.parquet").set_index("entity")           # v0.2: по адресам
+    b = pd.read_parquet(alt.model / "parquet" / "payees.parquet").set_index("entity")          # правило v0.1: группы
+    s, p0 = d["comp3"], d["p0"]
+    px = s["eth_usd_now"]
+    PAYK = ("gnk", "usdt", "usdc", "dai", "eth")
+    usd = {"gnk": p0, "usdt": 1.0, "usdc": 1.0, "dai": 1.0, "eth": px}
+    val = lambda df, x, v: float(sum(df.at[x, f"{v}_pay_{k}"] * usd[k] for k in PAYK)) if x in df.index else 0.0
+    own_pool = set(M.OWN_POOLS) | {c for c, _ in M.OWN_POOLS.values()}
+    grouped = [x for x in b.index if int(b.at[x, "group_size"]) > 1 and x not in own_pool]
+    rows, res = [], {"id": "one_address_principle", "groups_not_applied": int(b.loc[grouped, "owner"].nunique()) if grouped else 0,
+                     "addresses_in_those_groups": len(grouped), "options": {}}
+    for x in sorted(grouped):
+        r = {"address": x, "group_under_v01_rule": b.at[x, "owner"], "group_size_under_v01_rule": int(b.at[x, "group_size"]),
+             "category_v02": a.at[x, "category"] if x in a.index else None}
+        for v in ("v1", "v2", "v3"):
+            for k in PAYK:
+                r[f"{v}_{k}_one_address"] = float(a.at[x, f"{v}_pay_{k}"]) if x in a.index else 0.0
+                r[f"{v}_{k}_grouped"] = float(b.at[x, f"{v}_pay_{k}"])
+            r[f"{v}_change_usd"] = val(a, x, v) - val(b, x, v)
+        rows.append(r)
+    df = pd.DataFrame(rows)
+    df.to_csv(ex.model / "critique" / "plain_transfer_links_not_applied.csv", index=False)
+    for v in ("v1", "v2", "v3"):
+        diff = {x: val(a, x, v) - val(b, x, v) for x in set(a.index) | set(b.index)}
+        ch = {x: y for x, y in diff.items() if abs(y) > 0.005}
+        res["options"][v] = {"addresses_changed": len(ch), "get_more": int(sum(y > 0 for y in ch.values())), "more_usd": float(sum(y for y in ch.values() if y > 0)),
+                             "get_less": int(sum(y < 0 for y in ch.values())), "less_usd": float(sum(y for y in ch.values() if y < 0)),
+                             "net_usd": float(sum(ch.values())), "outside_groups": int(sum(1 for x in ch if x not in set(grouped))),
+                             "top_up_one_address_usd": float(s["variants"][v]["cost_usd"]), "top_up_grouped_usd": float(alt_sum["variants"][v]["cost_usd"]),
+                             "recipients_one_address": int(s["variants"][v]["recipients"]), "recipients_grouped": int(alt_sum["variants"][v]["recipients"])}
+    top = sorted(((x, val(a, x, "v1") - val(b, x, "v1")) for x in grouped), key=lambda t: -abs(t[1]))[:5]
+    res["largest_v1"] = [{"address": x, "change_usd": float(y)} for x, y in top if abs(y) > 0.005]
+    return res
 
 
 # ── 2. Сверка «никто не потерян»: выпуск WGNK на снимке ─────────────────────
@@ -481,7 +538,7 @@ def fixes(d: dict) -> dict:
     return out
 
 
-CHECKS = (clusters, supply, bridge_in_flight, untracked_tokens, profit_kept, concentration, cutoff, after_freeze, p0_sensitivity,
+CHECKS = (clusters, one_address_principle, supply, bridge_in_flight, untracked_tokens, profit_kept, concentration, cutoff, after_freeze, p0_sensitivity,
           recipients_quality, passive_after_warning, nft_transfers, pending_burns, fixes)
 
 

@@ -85,6 +85,32 @@ def main() -> int:
 
     print(f"[1/5] raw data → {work} ({materialise(work)} files)")
     paths = Paths(work)
+    # v0.2: completeness of the raw data the corrections depend on
+    raw_eth = work / "raw" / "eth"
+    rcs = json.loads((raw_eth / "post_receipts.json").read_text())
+    ints = json.loads((raw_eth / "post_internal.json").read_text())
+    txs_ = json.loads((raw_eth / "post_txs.json").read_text())
+    if any(h not in ints for h in rcs):
+        problems.append(f"internal ETH transfers are missing for {sum(1 for h in rcs if h not in ints)} of {len(rcs)} transactions")
+    miners = json.loads((raw_eth / "block_miner.json").read_text()) if (raw_eth / "block_miner.json").exists() else {}
+    blocks = {str(int(t["blockNumber"], 16) if isinstance(t["blockNumber"], str) else int(t["blockNumber"])) for t in txs_.values()}
+    if blocks - set(miners):
+        problems.append(f"block fee recipients are missing for {len(blocks - set(miners))} of {len(blocks)} blocks")
+    rid_p = work / "raw" / "gonka" / "bridge_request_ids.json"
+    rq_ = pd.read_parquet(work / "raw" / "db" / "bridge_requests_status.parquet")
+    rids = json.loads(rid_p.read_text()) if rid_p.exists() else {}
+    no_id = [h for h in rq_.loc[rq_["success"], "tx_hash"] if not (rids.get(str(h).lower()) or {}).get("request_id")]
+    if no_id:
+        problems.append(f"bridge request ids are missing for {len(no_id)} successful GNK → WGNK requests")
+    mint_p = raw_eth / "wgnk_mint_events.json"
+    be_ = pd.read_parquet(work / "raw" / "db" / "bridge_events.parquet")
+    db_mints = set(be_.loc[be_["kind"] == "mint", "request_id"].dropna().str.lower())
+    all_mints = {x["topics"][2].lower() for x in json.loads(mint_p.read_text())["logs"]} if mint_p.exists() else set()
+    if not all_mints or db_mints - all_mints:
+        problems.append("the complete list of WGNK mint events is missing or does not cover the mints of the database table")
+    print(f"      WGNK mint events: {len(all_mints)} in the complete list, {len(db_mints)} in the database table")
+    print(f"      raw data complete: internal ETH transfers {len(ints)}/{len(rcs)}, fee recipients {len(blocks & set(miners))}/{len(blocks)} blocks, "
+          f"bridge request ids {int(rq_['success'].sum()) - len(no_id)}/{int(rq_['success'].sum())}")
     print("[2/5] model: balances, transactions, liquidity positions, owners …")
     exploit_model.build(paths)
     print("[3/5] three options …")
@@ -115,6 +141,18 @@ def main() -> int:
             d = (simple[f"option{n}_{k}"].astype(float) - paid.loc[simple.index, f"{v}_{k}"].astype(float)).abs()
             if float(d.max()) > 1e-5:
                 problems.append(f"register.csv option{n}_{k} differs from register_detailed.csv by up to {float(d.max()):.9f}")
+    # v0.2, payout form: WGNK v2 + native GNK = the GNK-equivalent total in every row; native GNK only for pre-attack burns;
+    # the kind of the address is recorded for every paid payee
+    for v in OPTIONS:
+        units = det[f"{v}_wgnk_v2_units"].map(int) + det[f"{v}_gnk_native_ngonka"].map(int) - det[f"{v}_gnk_ngonka"].map(int)
+        if int(units.abs().max()) or float((det[f"{v}_wgnk_v2"] + det[f"{v}_gnk_native"] - det[f"{v}_gnk"]).abs().max()) > 1e-9:
+            problems.append(f"{v}: WGNK v2 + native GNK does not equal the GNK-equivalent total")
+        if ((det[f"{v}_gnk_native"] > 0) & (det["b0_pending_burn_wgnk"] <= 0)).any():
+            problems.append(f"{v}: native GNK is listed for an address with no pre-attack burn")
+    code_p = raw_eth / "payee_code.json"
+    code = json.loads(code_p.read_text())["addresses"] if code_p.exists() else {}
+    if set(paid.index) - set(code):
+        problems.append(f"the kind of the address is missing for {len(set(paid.index) - set(code))} paid payees (data/raw/eth/payee_code.json.gz)")
     published = json.loads((REPO / "model" / "summary_three_options.json").read_text())
     for v in OPTIONS:
         problems += numeric_diffs({k: summary["variants"][v][k] for k in ("recipients", "totals", "gnk_gap", "eth_gap", "cost_usd")},

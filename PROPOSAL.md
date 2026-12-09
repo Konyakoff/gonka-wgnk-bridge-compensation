@@ -9,9 +9,8 @@
 
 # Proposal: how to make people whole after the WGNK bridge hack
 
-This is the proposal in words. The slides in [`presentations/`](presentations/) show the same content visually; the
-calculation is specified in [`METHODOLOGY.md`](METHODOLOGY.md); the weak points of this proposal are in
-[`CRITIQUE.md`](CRITIQUE.md).
+This is the proposal in words, version 0.2. The calculation is specified in [`METHODOLOGY.md`](METHODOLOGY.md); the weak
+points of this proposal are in [`CRITIQUE.md`](CRITIQUE.md); what changed since v0.1 is in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## 1. What happened
 
@@ -28,14 +27,20 @@ calculation is specified in [`METHODOLOGY.md`](METHODOLOGY.md); the weak points 
 
 Returned: 99.2% of the GNK and 97.8% of the ETH. Not returned: 13.3 ETH and 99,599 GNK.
 
-## 2. Three rules, the same for everyone
+## 2. Four rules, the same for everyone
 
 1. **What was yours before the hack is yours.** WGNK in a wallet, in a liquidity position or in transit through the bridge
-   at the end of block 26,443,612 is honoured one for one in native GNK (or, at the holder's choice, in new WGNK).
+   at the end of block 26,443,612 is honoured one for one in the form it had at that moment. WGNK in a wallet or in a
+   liquidity position comes back as **WGNK v2** — the token of the relaunched bridge — to the same Ethereum address.
+   WGNK already burned towards Gonka, and GNK locked by a GNK → WGNK request that was never minted, come back as native GNK
+   on Gonka. Nobody is asked to choose a form or to register an address.
 2. **Lost money is returned in the same currency.** What a person paid for WGNK after the hack, minus what they received,
    comes back in the currency they paid: USDT, USDC, DAI, ETH.
 3. **Payouts let nobody profit.** WGNK bought after the hack is voided; a gain made on trading is deducted from the payout;
    the attacker and linked addresses get nothing.
+4. **One address is one person.** Addresses are not merged on a guess: a gain is deducted only from the address that
+   made it. (v0.1 merged addresses linked by a plain WGNK transfer; a wrong link would have reduced an innocent person's
+   payout by someone else's gain.)
 
 Where WGNK and money have to be compared, the pre-hack price **p0 = $0.142881** is used — the volume-weighted price of all
 118 Uniswap trades in the 24 hours before the attack.
@@ -76,43 +81,53 @@ A gain made after the warning is deducted in every option. A net loss made after
 
 | | Option 1 | Option 2 | Option 3 |
 |---|---:|---:|---:|
-| Recipients (payee addresses) | 948 | 989 | 997 |
-| GNK (or new WGNK) | 13,032,441 | 13,035,064 | 13,037,901 |
-| USDT | 213,395.34 | 215,650.17 | 225,171.55 |
-| USDC | 21,880.08 | 22,345.27 | 24,192.27 |
-| DAI | 26.89 | 30.40 | 35.83 |
-| ETH | 34.1599 | 34.3856 | 35.5408 |
+| Recipients (payee addresses) | 946 | 986 | 994 |
+| WGNK v2, to the Ethereum address | 13,037,329 | 13,039,751 | 13,041,186 |
+| Native GNK (WGNK burned before the attack, not delivered) | 1,195.80 | 1,195.80 | 1,195.80 |
+| USDT | 213,425.76 | 215,668.56 | 225,164.32 |
+| USDC | 21,879.21 | 22,377.95 | 24,306.58 |
+| ETH | 34.0900 | 34.3139 | 35.4641 |
 | Bridge reserve restored | $884,799 | $884,799 | $884,799 |
-| **Protocol top-up** | **$158,074** | **$161,563** | **$175,340** |
-| Share of the community pool | 0.96% | 0.98% | 1.06% |
+| **Protocol top-up** | **$158,825** | **$162,300** | **$175,918** |
+| Share of the community pool | 0.96% | 0.98% | 1.07% |
 
-Only 90 recipients are paid differently under the three options; the other 907 get the same in each. The choice
-between options moves the cost by $17,266: it is a choice of principle more than of money.
+Only 84 recipients are paid differently under the three options; the other 910 get the same in each. The choice
+between options moves the cost by $17,094: it is a choice of principle more than of money.
 
 ## 5. Who gets what (option 1)
 
 | Who | What they receive | Addresses | Total |
 |---|---|---:|---|
-| Held WGNK and did not trade | GNK one for one | 761 | 7,092,186 GNK |
-| Sold cheap after the hack | pre-hack WGNK minus proceeds / p0, in GNK | 3 | 8,899 GNK |
-| Bought cheap or traded at a loss | money spent minus money received, same currency | 92 | $44,124 + 9.53 ETH |
-| Held and traded | GNK one for one plus net money spent | 72 | 1,129,986 GNK + $56,560 + 2.67 ETH |
-| Liquidity providers | WGNK of the position one for one, plus the money and fees taken out of it | 20 | 4,801,369 GNK + $134,618 + 21.96 ETH |
+| Held WGNK and did not trade | WGNK v2 one for one | 772 | 7,319,207 WGNK v2 |
+| Sold cheap after the hack | pre-hack WGNK minus proceeds / p0, in WGNK v2 | 4 | 9,289 WGNK v2 |
+| Bought cheap or traded at a loss | money spent minus money received, same currency | 94 | $45,713 + 11.02 ETH |
+| Held and traded | WGNK v2 one for one plus net money spent | 57 | 908,063 WGNK v2 + $54,974 + 1.11 ETH |
+| Liquidity providers | WGNK of the position one for one, plus the money and fees taken out of it | 19 | 4,800,769 WGNK v2 + $134,618 + 21.96 ETH |
+| Burned WGNK before the attack, GNK not delivered | native GNK to the Gonka address recorded by the bridge | 3 on Gonka (also counted above) | 1,195.80 GNK |
 | Holders of bridged USDT/USDC on Gonka | nothing is sent: the backing is restored in the new bridge | 18 on Gonka | 884,150.87 USDT + 647.74 USDC |
-| Sent GNK into the bridge, WGNK never minted | the locked GNK goes back to the sender | 27 on Gonka | 1,509.70 GNK |
+| Sent GNK into the bridge, WGNK never minted | the locked GNK goes back to the sender as native GNK | 27 on Gonka | 1,509.70 GNK |
 | Traded at a profit; the attacker | nothing | — | 0 |
 
-Money columns are USDT, USDC and DAI together. The full per-address list is in [`registers/`](registers/).
+Money columns are USDT and USDC together (no payout in DAI remains in v0.2). The full per-address list is in
+[`registers/`](registers/): one list per option (`option_1_payouts.csv`, `option_2_payouts.csv`, `option_3_payouts.csv`)
+and the register with every address.
 
 ## 6. Where the money comes from (option 1)
 
-- **Money.** The attacker returned 593.435 ETH ($1,026,136 at $1,729.15). Needed: 34.1599 ETH and
-  $235,302 in stablecoins to people, and $884,799 for the bridge reserve. Shortfall: 88.50 ETH.
-- **GNK.** Needed: 13,033,951 GNK. Available: 12,900,401 GNK returned by the attacker (already in the community
-  pool) and 98,277 GNK still in the bridge escrow. Shortfall: 35,273 GNK.
-- **Protocol top-up** = the two shortfalls = **$158,074**, or 0.96% of the community pool (115,520,511 GNK).
+- **Money.** The attacker returned 593.435 ETH ($1,026,136 at $1,729.15). Needed: 34.0900 ETH and
+  $235,305 in stablecoins to people, and $884,799 for the bridge reserve. Shortfall: 88.43 ETH.
+- **GNK.** Needed: 13,040,034 GNK — locked in the relaunched bridge as the one-for-one backing of WGNK v2, plus the
+  native GNK refunds. Available: 12,900,401 GNK returned by the attacker (already in the community
+  pool) and 98,277 GNK still in the bridge escrow. Shortfall: 41,357 GNK.
+- **Protocol top-up** = the two shortfalls = **$158,825**, or 0.96% of the community pool (115,520,511 GNK).
 - The stablecoins are bought with the returned ETH, so the figure depends on the ETH price: at ETH −10% the top-up is
-  $254,780, at +10% it is $61,367. Converting right after the decision removes this exposure.
+  $255,543, at +10% it is $62,106. Converting right after the decision removes this exposure.
+- **Open question — the ETH price.** The figures above use the ETH price at the data freeze ($1,729.15). As of
+  2026-12-09 06:21 UTC the returned ETH has not been converted and ETH is at $1,419.54: the return is worth $842,405
+  instead of $1,071,794 on the day it arrived, and the top-up at this price would be $332,000 (option 1).
+  Claims in ETH are paid in ETH and are not affected. Who bears the difference on the stablecoin claims — the community
+  pool, the holders of those claims pro rata, or both — is for the community to decide; the register assumes nothing and
+  lists every stablecoin claim one for one (see [`CRITIQUE.md`](CRITIQUE.md) section 3.6).
 
 ## 7. Steps to payout
 
@@ -120,17 +135,21 @@ Money columns are USDT, USDC and DAI together. The full per-address list is in [
    are decided only by on-chain governance.
 2. **Check yourself in the register.** Address, category and amount under every option; an objection window; a separate
    review for those who can show they could not have seen the warning.
-3. **Confirm the address.** GNK goes to the Gonka address of the same key; another address, or new WGNK instead of GNK, on
-   a signature with the Ethereum key.
+3. **Nothing to register.** WGNK v2, USDT, USDC and ETH go to the Ethereum address of the register row; no Gonka address
+   and no signature is needed. Payees that are contracts (27 addresses, 4,744.73 WGNK v2) need a decision before
+   anything is sent to them ([`CRITIQUE.md`](CRITIQUE.md) section 3.8).
 4. **Preconditions.** Cancel by governance the bridge claims for unbacked WGNK (1,280,942 WGNK are pending), stop the old
-   WGNK contract, convert the returned ETH.
-5. **Payout.** GNK from the community pool and the escrow; USDT, USDC and ETH from the returned ETH. Old WGNK is voided.
+   WGNK contract, relaunch the bridge with the WGNK v2 token, convert the returned ETH.
+5. **Payout.** WGNK v2 is issued by the relaunched bridge against GNK locked from the community pool and the old escrow;
+   native GNK refunds on Gonka; USDT, USDC and ETH from the returned ETH. Old WGNK is voided. The order and timing of the
+   payouts are not part of this proposal.
 
 ## 8. What you are asked to check
 
 - Is the dividing line right — or should it be earlier (the first public alert at 18:28) or softer?
 - Which option for trades after the warning?
 - Is your address in the register, with the right amounts?
-- The weak points listed in [`CRITIQUE.md`](CRITIQUE.md): profit that stays with traders ($96,606), the generosity of
-  the line, the concentration of payouts, the pending bridge claims, addresses that are not people, the ETH price.
+- The weak points listed in [`CRITIQUE.md`](CRITIQUE.md): profit that stays with traders ($102,471), the generosity of
+  the line, the concentration of payouts, the pending bridge claims, the price of the rule “one address is one person”,
+  the contracts among the payees, and above all the ETH price.
 - Everything else: the code, the data, the arithmetic. See [`AGENTS.md`](AGENTS.md) and [`verify/`](verify/).

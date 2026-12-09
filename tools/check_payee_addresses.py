@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Re-check of every payee address and of the payout form (v0.2): offline, from the registers and data/raw.
+
+    python tools/check_payee_addresses.py [--out model/payee_address_check.json]
+
+The GNK part of a payout is paid as WGNK v2 to the payee's Ethereum address; only WGNK that had been burned before the
+attack (and the GNK → WGNK requests that were never minted) are paid as native GNK on Gonka. The script checks that
+every address is a well-formed Ethereum address that is listed once and is not the attacker's, that the WGNK v2 amount
+rests on WGNK the address really had at the snapshot (the wallet balance is recomputed here from the raw transfer log,
+independently of the model), that the two forms add up to the checked total, and it lists payees that are contracts.
+Exit code 1 on any problem.
+"""
+from __future__ import annotations
+
+import argparse
+import gzip
+import json
+import re
+import sys
+from decimal import Decimal
+from pathlib import Path
+
+import pandas as pd
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from eip55 import checksum_address  # noqa: E402
+
+SNAP_BLOCK = 26_443_612
+OPTIONS = ("v1", "v2", "v3")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=str(REPO / "model" / "payee_address_check.json"))
+    args = ap.parse_args()
+    reg = REPO / "registers"
+    det = pd.read_csv(reg / "register_detailed.csv")
+    paid_any = det[det[[f"{v}_paid" for v in OPTIONS]].any(axis=1)]
+    problems: list[str] = []
+    out: dict = {"payees_paid_in_any_option": int(len(paid_any))}
+
+    # 1. the address itself
+    bad_fmt = [a for a in det["payee_eth_address"] if not re.fullmatch(r"0x[0-9a-f]{40}", str(a))]
+    bad_sum = [a for a, c in zip(det["payee_eth_address"], det["payee_eth_address_checksum"]) if checksum_address(a) != c or c.lower() != a]
+    dup = det["payee_eth_address"][det["payee_eth_address"].duplicated()].tolist()
+    att = pd.read_csv(reg / "attacker_addresses.csv")
+    att_eth = set(att.loc[att["chain"] == "Ethereum", "address"].str.lower())
+    att_paid = sorted(set(paid_any["payee_eth_address"]) & att_eth) + paid_any.loc[paid_any["category"] == "hacker", "payee_eth_address"].tolist()
+    for name, lst in (("malformed address", bad_fmt), ("checksum form does not match", bad_sum), ("address listed twice", dup), ("attacker address is paid", att_paid)):
+        if lst:
+            problems.append(f"{name}: {len(lst)}, e.g. {lst[0]}")
+    out["address_format"] = {"rows": int(len(det)), "malformed": len(bad_fmt), "checksum_mismatch": len(bad_sum), "duplicates": len(dup), "attacker_paid": len(att_paid)}
+
+    # 2. what the WGNK v2 amount rests on: WGNK in the wallet at the snapshot (recomputed from the raw log) or in a liquidity position
+    tr = pd.read_parquet(REPO / "data" / "raw" / "eth" / "wgnk_transfers.parquet")
+    tr = tr[tr["block_number"] <= SNAP_BLOCK]
+    bal: dict[str, int] = {}
+    for f, t, raw in zip(tr["from_addr"], tr["to_addr"], tr["value_raw"]):
+        bal[f] = bal.get(f, 0) - int(raw)
+        bal[t] = bal.get(t, 0) + int(raw)
+    mine = det["payee_eth_address"].map(lambda a: bal.get(a, 0) / 1e9)
+    d_wallet = (mine - det["b0_wallet_wgnk"]).abs()
+    out["wallet_balance_at_snapshot"] = {"recomputed_from": "data/raw/eth/wgnk_transfers.parquet", "rows": int(len(det)), "largest_difference_wgnk": float(d_wallet.max())}
+    if float(d_wallet.max()) > 1e-6:
+        problems.append(f"wallet balance at the snapshot differs for {int((d_wallet > 1e-6).sum())} addresses, e.g. {det.loc[d_wallet.idxmax(), 'payee_eth_address']}")
+    lp = pd.read_csv(REPO / "model" / "lp_positions.csv")
+    lp_owners = set(lp.loc[(lp["state"] == "snap") & (lp["wgnk"] > 0), "owner"].str.lower()) | set(lp.loc[(lp["state"] == "snap") & (lp["wgnk"] > 0), "entity"].str.lower())
+    no_basis, lp_not_owner = [], []
+    for v in OPTIONS:
+        x = det[det[f"{v}_paid"] & (det[f"{v}_wgnk_v2"] > 0)]
+        no_basis += x.loc[(x["b0_wallet_wgnk"] + x["lp_wgnk_before"]) <= 0, "payee_eth_address"].tolist()
+        lp_not_owner += x.loc[(x["lp_wgnk_before"] > 0) & ~x["payee_eth_address"].isin(lp_owners), "payee_eth_address"].tolist()
+    if no_basis:
+        problems.append(f"WGNK v2 without WGNK at the snapshot: {len(set(no_basis))}, e.g. {no_basis[0]}")
+    if lp_not_owner:
+        problems.append(f"liquidity WGNK credited to an address that is not the position owner: {len(set(lp_not_owner))}, e.g. {lp_not_owner[0]}")
+    out["wgnk_v2_basis"] = {"without_wgnk_at_snapshot": len(set(no_basis)), "lp_wgnk_not_position_owner": len(set(lp_not_owner))}
+
+    # 3. the two forms add up; the native part exists only where WGNK had been burned before the attack
+    tw = json.loads(gzip.decompress((REPO / "data" / "raw" / "eth" / "twins.json.gz").read_bytes()))
+    forms = {}
+    for v in OPTIONS:
+        u = det[f"{v}_wgnk_v2_units"].map(int) + det[f"{v}_gnk_native_ngonka"].map(int) - det[f"{v}_gnk_ngonka"].map(int)
+        fl = (det[f"{v}_wgnk_v2"] + det[f"{v}_gnk_native"] - det[f"{v}_gnk"]).abs()
+        if int(u.abs().max()) or float(fl.max()) > 1e-9:
+            problems.append(f"{v}: WGNK v2 + native GNK does not equal the GNK-equivalent total")
+        nat = det[det[f"{v}_gnk_native"] > 0]
+        wrong = nat[nat["b0_pending_burn_wgnk"] <= 0]
+        if len(wrong):
+            problems.append(f"{v}: native GNK without a pre-attack burn: {len(wrong)}")
+        for a, g in zip(nat["payee_eth_address"], nat["gnk_native_gonka_address"]):
+            derived = (tw.get(a) or {}).get("gonka")
+            if not isinstance(g, str) or not re.fullmatch(r"gonka1[0-9a-z]{38}", g) or g != derived:
+                problems.append(f"{v}: Gonka address of the native part of {a} is {g!r}, derived from the key: {derived!r}")
+        x = det[det[f"{v}_paid"]]
+        forms[v] = {"wgnk_v2_recipients": int((x[f"{v}_wgnk_v2"] > 0).sum()), "wgnk_v2_units": str(sum(Decimal(s) for s in x[f"{v}_wgnk_v2_units"].map(str))),
+                    "gnk_native_recipients": int((x[f"{v}_gnk_native"] > 0).sum()), "gnk_native_ngonka": str(sum(Decimal(s) for s in x[f"{v}_gnk_native_ngonka"].map(str))),
+                    "gnk_equivalent_ngonka": str(sum(Decimal(s) for s in x[f"{v}_gnk_ngonka"].map(str)))}
+        o = pd.read_csv(reg / f"option_{v[1]}_payouts.csv")
+        if list(o["payee_eth_address"]) != list(x.sort_values([f"{v}_value_usd", "payee_eth_address"], ascending=[False, True])["payee_eth_address"]):
+            problems.append(f"{v}: the per-option list does not list exactly the paid rows of the register")
+        j = o.set_index("payee_eth_address").join(x.set_index("payee_eth_address"), rsuffix="_r")
+        for a_, b_ in (("wgnk_v2_units", f"{v}_wgnk_v2_units"), ("gnk_native_ngonka", f"{v}_gnk_native_ngonka"), ("usdt_units", f"{v}_usdt_units"),
+                       ("usdc_units", f"{v}_usdc_units"), ("eth_wei", f"{v}_eth_wei")):
+            if (j[a_].map(str) != j[b_].map(str)).any():
+                problems.append(f"{v}: {a_} of the per-option list differs from the register")
+    out["payout_form"] = forms
+
+    # 4. requests in flight: native GNK to the Gonka sender
+    fl_ = pd.read_csv(reg / "bridge_requests_in_flight.csv")
+    bad_s = [s for s in fl_["gonka_sender"] if not re.fullmatch(r"gonka1[0-9a-z]{38}", str(s))]
+    per_sender = fl_.groupby("gonka_sender")["gnk"].transform("sum")
+    want = ["native GNK to the Gonka sender" if g >= 0.5 else "below the payout threshold (0.5 GNK per sender) - not paid" for g in per_sender]
+    if bad_s or list(fl_["payout_form"]) != want:
+        problems.append(f"requests in flight: malformed sender or payout form ({len(bad_s)})")
+    refunded = fl_[per_sender >= 0.5]
+    out["requests_in_flight"] = {"requests": int(len(fl_)), "senders": int(fl_["gonka_sender"].nunique()), "gnk": float(fl_["gnk"].sum()),
+                                 "senders_refunded": int(refunded["gonka_sender"].nunique()), "gnk_refunded": float(refunded["gnk"].sum()),
+                                 "senders_below_threshold": int(fl_.loc[per_sender < 0.5, "gonka_sender"].nunique()), "gnk_below_threshold": float(fl_.loc[per_sender < 0.5, "gnk"].sum())}
+
+    # 5. kind of every payee address now, against the kind recorded on 19 Nov 2026
+    code = json.loads(gzip.decompress((REPO / "data" / "raw" / "eth" / "payee_code.json.gz").read_bytes()))
+    missing = sorted(set(paid_any["payee_eth_address"]) - set(code["addresses"]))
+    if missing:
+        problems.append(f"address kind was not read for {len(missing)} payees, e.g. {missing[0]}")
+    then = paid_any["payee_eth_address"].map(lambda a: (tw.get(a) or {}).get("kind"))
+    now = paid_any["payee_address_kind"]
+    changed = paid_any[(then == "contract") != now.str.startswith("contract")]
+    if len(changed):
+        problems.append(f"{len(changed)} payees changed between a key address and a contract since 19 Nov 2026, e.g. {changed['payee_eth_address'].iloc[0]}")
+    cols = ["payee_eth_address", "payee_address_kind", "category"] + [f"{v}_{k}" for v in OPTIONS for k in ("wgnk_v2", "usdt", "usdc", "eth")]
+    contracts = paid_any.loc[paid_any["payee_is_contract"] == True, cols].sort_values("v3_wgnk_v2", ascending=False)  # noqa: E712
+    notes = pd.read_csv(reg / "contract_payee_notes.csv")           # kept by hand: what each contract is and whether a token sent there can be moved
+    if set(notes["payee_eth_address"]) != set(contracts["payee_eth_address"]) or notes["payee_eth_address"].duplicated().any():
+        problems.append(f"contract_payee_notes.csv does not cover exactly the contract payees: {sorted(set(notes['payee_eth_address']) ^ set(contracts['payee_eth_address']))[:3]}")
+    if not set(notes["tokens_can_be_moved"]) <= {"yes", "needs confirmation", "unlikely", "no"}:
+        problems.append("contract_payee_notes.csv: unknown value of tokens_can_be_moved")
+    contracts = contracts.merge(notes, on="payee_eth_address", how="left")
+    contracts.to_csv(REPO / "model" / "critique" / "contract_payees.csv", index=False)
+    by_move = {k: {"contracts": int(len(g)), **{f"{v}_wgnk_v2": float(g[f"{v}_wgnk_v2"].sum()) for v in OPTIONS}, **{f"{v}_usdt": float(g[f"{v}_usdt"].sum()) for v in OPTIONS}}
+               for k, g in contracts.groupby("tokens_can_be_moved")}
+    deleg = paid_any[now.str.contains("7702")]
+    if ((det["payee_address_kind"] == "") | det["payee_address_kind"].isna()).ne(det["payee_is_contract"].isna()).any():
+        problems.append("payee_is_contract must be empty exactly where the kind of the address was not read")
+    out["address_kind"] = {"read_at_block": code["read_at_block"], "read_at_utc": code["block_time_utc"], "by_kind": now.value_counts().to_dict(),
+                           "key_addresses_that_got_a_7702_delegation_since_19_nov": int(((then == "eoa") & now.str.contains("7702")).sum()),
+                           "contracts": int(len(contracts)), "contracts_by_whether_tokens_can_be_moved": by_move,
+                           "delegated_7702": {"payees": int(len(deleg)), **{f"{v}_wgnk_v2": float(deleg.loc[deleg[f"{v}_paid"], f"{v}_wgnk_v2"].sum()) for v in OPTIONS}},
+                           "contracts_wgnk_v2": {v: float(contracts[f"{v}_wgnk_v2"].sum()) for v in OPTIONS},
+                           "contracts_usdt": {v: float(contracts[f"{v}_usdt"].sum()) for v in OPTIONS},
+                           "contracts_eth": {v: float(contracts[f"{v}_eth"].sum()) for v in OPTIONS}}
+    never_sent = paid_any[paid_any["gonka_address_status"].str.startswith("no outgoing tx")]
+    out["never_sent_a_transaction"] = {"payees": int(len(never_sent)), **{f"{v}_wgnk_v2": float(never_sent.loc[never_sent[f"{v}_paid"], f"{v}_wgnk_v2"].sum()) for v in OPTIONS}}
+    out["problems"] = problems
+    Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

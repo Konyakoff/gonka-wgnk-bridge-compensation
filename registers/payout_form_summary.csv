@@ -1,0 +1,19 @@
+option,form,paid_to,unit,recipients,total
+1,WGNK v2,payee's Ethereum address,WGNK v2,845,13037328.778792568
+1,"native GNK (burned before the attack, not delivered)",Gonka address recorded by the bridge,GNK,3,1195.7994135794042
+1,USDT,payee's Ethereum address,USDT,82,213425.75950866254
+1,USDC,payee's Ethereum address,USDC,29,21879.208886070322
+1,ETH,payee's Ethereum address,ETH,68,34.08998701662776
+1,native GNK (GNK → WGNK requests never minted),Gonka sender of the request,GNK,27,1509.7000000100002
+2,WGNK v2,payee's Ethereum address,WGNK v2,845,13039750.821774608
+2,"native GNK (burned before the attack, not delivered)",Gonka address recorded by the bridge,GNK,3,1195.7994135794042
+2,USDT,payee's Ethereum address,USDT,114,215668.55740999494
+2,USDC,payee's Ethereum address,USDC,43,22377.95423526534
+2,ETH,payee's Ethereum address,ETH,85,34.31394277514466
+2,native GNK (GNK → WGNK requests never minted),Gonka sender of the request,GNK,27,1509.7000000100002
+3,WGNK v2,payee's Ethereum address,WGNK v2,845,13041185.693584343
+3,"native GNK (burned before the attack, not delivered)",Gonka address recorded by the bridge,GNK,3,1195.7994135794042
+3,USDT,payee's Ethereum address,USDT,124,225164.3196416618
+3,USDC,payee's Ethereum address,USDC,45,24306.583821399057
+3,ETH,payee's Ethereum address,ETH,92,35.46414487291342
+3,native GNK (GNK → WGNK requests never minted),Gonka sender of the request,GNK,27,1509.7000000100002

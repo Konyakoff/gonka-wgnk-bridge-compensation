@@ -1,0 +1,22 @@
+import pandas as pd, json, hashlib, os
+pd.set_option("display.width", 300); pd.set_option("display.max_columns", 80); pd.set_option("display.max_colwidth", 60)
+for f in ("eth/post_receipts.json", "eth/post_txs.json", "eth/post_internal.json", "eth/eth_usd.json", "db/swaps.parquet", "eth/wgnk_transfers.parquet", "eth/block_miner.json", "meta.json", "gonka/gonka.json", "db/lp_events.parquet", "eth/v4_modify.parquet", "db/bridge_events.parquet", "return.json"):
+    a = hashlib.sha256(open("/work/cand/raw/" + f, "rb").read()).hexdigest(); b = hashlib.sha256(open("/work/f1/raw/" + f, "rb").read()).hexdigest()
+    if a != b: print("RAW DIFF", f)
+d = pd.read_parquet("/work/f1/model/parquet/tx_deltas.parquet"); c5 = pd.read_parquet("/work/c5/model/parquet/tx_deltas.parquet")
+print(d.shape, c5.shape, "entity != address rows:", (d.entity != d.address).sum(), d[d.entity != d.address].entity.unique())
+m = d.merge(c5, on=["tx_hash", "address"], how="outer", suffixes=("", "_c5"), indicator=True)
+print(m._merge.value_counts().to_dict(), "tokens changed vs c5:", (m.tokens != m.tokens_c5).sum(), "via changed:", (m.via_third_party.fillna("") != m.via_third_party_c5.fillna("")).sum())
+print(m[m.tokens != m.tokens_c5][["tx_hash", "address", "tokens", "tokens_c5"]].head(10).to_string())
+part = pd.read_parquet("/work/f1/model/parquet/participants.parquet"); print(part.shape, list(part.columns)); print("multi-address entities:", part[part.addresses.str.contains(";")][["entity", "addresses"]].to_string())
+pos = pd.read_parquet("/work/f1/model/parquet/lp_positions.parquet"); pb = pd.read_parquet("/work/base/model/parquet/lp_positions.parquet"); print(pos.shape, list(pos.columns))
+print(pos.head(3).T)
+print("positions entity != owner:", (pos.entity != pos.owner.str.lower()).sum()); print(pos[pos.entity != pos.owner.str.lower()][["owner", "entity", "state", "wgnk", "money_amount"]].drop_duplicates(["owner", "entity"]).to_string())
+cols = [c for c in pos.columns if c != "entity"]
+print("positions equal to v0.1 except entity:", pos[cols].reset_index(drop=True).equals(pb[cols].reset_index(drop=True)))
+reg = pd.read_csv("/v/02_work_v0.2/registers/register_detailed.csv"); print(reg.shape, list(reg.columns)[:20], reg.group_size.value_counts().to_dict())
+pt = pd.read_parquet("/work/f1/model/parquet/payees.parquet"); print(pt.shape)
+s = json.load(open("/work/f1/model/comp3.json")); print(s["counts"], s["checks"])
+ex = json.load(open("/work/f1/model/ex_model.json")); print(ex.keys()); print(len(ex["pending_pre"]), ex["pending_pre"][:2], len(ex["credited_post"]), ex["credited_post"][:2])
+print(open("/v/02_work_v0.2/registers/attacker_addresses.csv").read())
+g = json.load(open("/work/f1/raw/gonka/gonka.json")); print(g.keys()); print(len(g["bridge_transactions"]), g["bridge_transactions"][0])
