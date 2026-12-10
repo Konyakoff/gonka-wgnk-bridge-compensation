@@ -73,7 +73,7 @@ Fingerprints of `v0.2-draft`:
 - Software Heritage: `swh:1:rev:8105e3e036f4b1f79c472ef92f1b53e64539f28f` — https://archive.softwareheritage.org/swh:1:rev:8105e3e036f4b1f79c472ef92f1b53e64539f28f;origin=https://github.com/Konyakoff/gonka-wgnk-bridge-compensation
 - discussion thread, where the same fingerprints are quoted: https://github.com/gonka-ai/gonka/discussions/2306
 
-### 9 Dec 2026 — fingerprints added (no new tag)
+### 10 Dec 2026 — fingerprints added (no new tag)
 
 `README.md`, `README.ru.md` and this file now list the fingerprints above. No data, register, method or code file was
 changed; `SHA256SUMS` was regenerated because the three text files changed.
