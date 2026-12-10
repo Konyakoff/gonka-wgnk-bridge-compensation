@@ -66,8 +66,17 @@ have a new column with the address in mixed case and new columns with the form o
 
 **Credit:** the six rows and the bridge-request list were found by a community member who reviewed v0.1 line by line.
 
-Fingerprints of `v0.2-draft` (commit, release archive, Software Heritage) are quoted in the release notes and in the
-discussion thread at publication and are added here by the next commit, which changes nothing else.
+Fingerprints of `v0.2-draft`:
+
+- commit `8105e3e036f4b1f79c472ef92f1b53e64539f28f`
+- release archive `gonka-wgnk-bridge-compensation-v0.2-draft.zip`, SHA-256 `bbf210b3102d91be67f65fd2cf9da664d34d673ff42d27ea179023bff52aa8a2`; the release is immutable (GitHub locks its tag and archive)
+- Software Heritage: `swh:1:rev:8105e3e036f4b1f79c472ef92f1b53e64539f28f` — https://archive.softwareheritage.org/swh:1:rev:8105e3e036f4b1f79c472ef92f1b53e64539f28f;origin=https://github.com/Konyakoff/gonka-wgnk-bridge-compensation
+- discussion thread, where the same fingerprints are quoted: https://github.com/gonka-ai/gonka/discussions/2306
+
+### 9 Dec 2026 — fingerprints added (no new tag)
+
+`README.md`, `README.ru.md` and this file now list the fingerprints above. No data, register, method or code file was
+changed; `SHA256SUMS` was regenerated because the three text files changed.
 
 ## v0.1-draft — 23 Nov 2026
 
