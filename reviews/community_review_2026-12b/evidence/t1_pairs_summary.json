@@ -1,0 +1,35 @@
+{
+ "pairs": 67,
+ "by_class": {
+  "funding_before_buy": 6,
+  "round_trip": 5,
+  "other": 6,
+  "small_eth": 17,
+  "proceeds_returned": 2,
+  "no_money": 31
+ },
+ "pairs_with_any_payment": 36,
+ "pairs_with_counter_payment_over_0.005": 15,
+ "pairs_with_counter_payment_over_5": 11,
+ "counter_payment_total_usd": 7250.99,
+ "critique_json_otc_pairs": 11,
+ "critique_json_address_groups_keys": {
+  "id": "address_groups",
+  "pairs": 67,
+  "pairs_merged": 1,
+  "pairs_via_hub": 9,
+  "pairs_would_merge_under_v01_rule": 58,
+  "grouping_by_plain_transfers": false,
+  "groups": 3,
+  "addresses": 6,
+  "gnk": 0.0,
+  "money_usd": 0.0,
+  "share_gnk": 0.0,
+  "share_money": 0.0,
+  "otc_checked": true,
+  "history_addresses": 104,
+  "otc_pairs_n": 11,
+  "otc_counter_usd": 7244.504512694676,
+  "pairs_with_any_money_48h": 21
+ }
+}

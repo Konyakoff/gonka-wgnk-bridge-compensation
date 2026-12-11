@@ -7,7 +7,7 @@ The GNK part of a payout is paid as WGNK v2 to the payee's Ethereum address; onl
 attack (and the GNK → WGNK requests that were never minted) are paid as native GNK on Gonka. The script checks that
 every address is a well-formed Ethereum address that is listed once and is not the attacker's, that the WGNK v2 amount
 rests on WGNK the address really had at the snapshot (the wallet balance is recomputed here from the raw transfer log,
-independently of the model), that the two forms add up to the checked total, and it lists payees that are contracts.
+independently of the model), that the two forms add up to the checked total, and (v0.3, C-21) that every contract of the register has a decision and is paid only as that decision says.
 Exit code 1 on any problem.
 """
 from __future__ import annotations
@@ -69,7 +69,7 @@ def main() -> int:
     no_basis, lp_not_owner = [], []
     for v in OPTIONS:
         x = det[det[f"{v}_paid"] & (det[f"{v}_wgnk_v2"] > 0)]
-        no_basis += x.loc[(x["b0_wallet_wgnk"] + x["lp_wgnk_before"]) <= 0, "payee_eth_address"].tolist()
+        no_basis += x.loc[(x["b0_wallet_wgnk"] + x["lp_wgnk_before"] + x["via_contract_wgnk"]) <= 0, "payee_eth_address"].tolist()
         lp_not_owner += x.loc[(x["lp_wgnk_before"] > 0) & ~x["payee_eth_address"].isin(lp_owners), "payee_eth_address"].tolist()
     if no_basis:
         problems.append(f"WGNK v2 without WGNK at the snapshot: {len(set(no_basis))}, e.g. {no_basis[0]}")
@@ -126,26 +126,62 @@ def main() -> int:
         problems.append(f"address kind was not read for {len(missing)} payees, e.g. {missing[0]}")
     then = paid_any["payee_eth_address"].map(lambda a: (tw.get(a) or {}).get("kind"))
     now = paid_any["payee_address_kind"]
-    changed = paid_any[(then == "contract") != now.str.startswith("contract")]
+    changed = paid_any[then.notna() & ((then == "contract") != now.str.startswith("contract"))]      # an address not seen on 19 Nov has no earlier kind
     if len(changed):
         problems.append(f"{len(changed)} payees changed between a key address and a contract since 19 Nov 2026, e.g. {changed['payee_eth_address'].iloc[0]}")
     cols = ["payee_eth_address", "payee_address_kind", "category"] + [f"{v}_{k}" for v in OPTIONS for k in ("wgnk_v2", "usdt", "usdc", "eth")]
+    # v0.3 (C-21): every contract in the register has a decision kept by hand (registers/contract_payee_notes.csv); the register
+    # pays a contract only where the decision is pay_contract, and the beneficiaries of a contract only by the listed shares
+    is_c = det["payee_is_contract"] == True  # noqa: E712
     contracts = paid_any.loc[paid_any["payee_is_contract"] == True, cols].sort_values("v3_wgnk_v2", ascending=False)  # noqa: E712
-    notes = pd.read_csv(reg / "contract_payee_notes.csv")           # kept by hand: what each contract is and whether a token sent there can be moved
-    if set(notes["payee_eth_address"]) != set(contracts["payee_eth_address"]) or notes["payee_eth_address"].duplicated().any():
-        problems.append(f"contract_payee_notes.csv does not cover exactly the contract payees: {sorted(set(notes['payee_eth_address']) ^ set(contracts['payee_eth_address']))[:3]}")
-    if not set(notes["tokens_can_be_moved"]) <= {"yes", "needs confirmation", "unlikely", "no"}:
-        problems.append("contract_payee_notes.csv: unknown value of tokens_can_be_moved")
-    contracts = contracts.merge(notes, on="payee_eth_address", how="left")
-    contracts.to_csv(REPO / "model" / "critique" / "contract_payees.csv", index=False)
-    by_move = {k: {"contracts": int(len(g)), **{f"{v}_wgnk_v2": float(g[f"{v}_wgnk_v2"].sum()) for v in OPTIONS}, **{f"{v}_usdt": float(g[f"{v}_usdt"].sum()) for v in OPTIONS}}
-               for k, g in contracts.groupby("tokens_can_be_moved")}
+    notes = pd.read_csv(reg / "contract_payee_notes.csv")
+    bens = pd.read_csv(reg / "contract_beneficiaries.csv", dtype=str)
+    table = pd.read_csv(REPO / "model" / "critique" / "contract_payees.csv")
+    known = set(det.loc[is_c, "payee_eth_address"])
+    if set(notes["payee_eth_address"]) != known or notes["payee_eth_address"].duplicated().any():
+        problems.append(f"contract_payee_notes.csv does not cover exactly the contracts of the register: {sorted(set(notes['payee_eth_address']) ^ known)[:3]}")
+    if not set(notes["decision"]) <= {"pay_contract", "pay_beneficiaries", "not_paid"}:
+        problems.append("contract_payee_notes.csv: unknown decision")
+    dec = dict(zip(notes["payee_eth_address"], notes["decision"]))
+    wrong_paid = [a for a in contracts["payee_eth_address"] if dec.get(a) != "pay_contract"]
+    if wrong_paid:
+        problems.append(f"a contract is paid without the decision pay_contract: {wrong_paid[:3]}")
+    if set(det.loc[det["contract_decision"].fillna("") != "", "payee_eth_address"]) - set(dec) or any(
+            dec.get(a) != d_ for a, d_ in zip(det["payee_eth_address"], det["contract_decision"].fillna("")) if d_):
+        problems.append("the decision column of the register differs from contract_payee_notes.csv")
+    if set(bens["contract_eth_address"]) != {a for a, d_ in dec.items() if d_ == "pay_beneficiaries"}:
+        problems.append("contract_beneficiaries.csv must list beneficiaries exactly for the contracts with the decision pay_beneficiaries")
+    drow = det.set_index("payee_eth_address")
+    trow = table.set_index("payee_eth_address")
+    for c, g in bens.groupby("contract_eth_address"):
+        share = sum(Decimal(n_) / Decimal(d_) for n_, d_ in zip(g["share_numerator"], g["share_denominator"]))
+        if share > 1:
+            problems.append(f"{c}: the shares of the beneficiaries add up to more than one")
+        for b in g.itertuples(index=False):
+            a = b.beneficiary_eth_address
+            if a not in drow.index:
+                problems.append(f"{c}: beneficiary {a} is not in the register")
+                continue
+            kind = str(drow.at[a, "payee_address_kind"])
+            if kind.startswith("contract") and dec.get(a) != "pay_contract":
+                problems.append(f"{c}: beneficiary {a} is a contract without the decision pay_contract")
+            want = float(trow.at[c, "v1_wgnk_v2"]) * int(b.share_numerator) / int(b.share_denominator)
+            if float(drow.at[a, "v1_gnk"]) + 1e-6 < want:
+                problems.append(f"{c}: beneficiary {a} is paid less WGNK v2 than its share of the contract's amount")
+    if set(table["payee_eth_address"]) != set(notes["payee_eth_address"]):
+        problems.append("model/critique/contract_payees.csv does not list exactly the contracts of contract_payee_notes.csv (run tools/build_outputs.py)")
+    by_dec = {k: {"contracts": int(len(g)), **{f"{v}_wgnk_v2": float(g[f"{v}_wgnk_v2"].sum()) for v in OPTIONS}, **{f"{v}_usdt": float(g[f"{v}_usdt"].sum()) for v in OPTIONS},
+                  **{f"{v}_eth": float(g[f"{v}_eth"].sum()) for v in OPTIONS}}
+              for k, g in table[table["payee_eth_address"].isin(set(notes["payee_eth_address"]) - set(bens["beneficiary_eth_address"]))].groupby("decision")}
+    by_reason = {k: {"contracts": int(len(g)), "v1_wgnk_v2": float(g["v1_wgnk_v2"].sum()), "v3_usdt": float(g["v3_usdt"].sum())}
+                 for k, g in table[table["decision"] == "not_paid"].groupby("reason")}
     deleg = paid_any[now.str.contains("7702")]
     if ((det["payee_address_kind"] == "") | det["payee_address_kind"].isna()).ne(det["payee_is_contract"].isna()).any():
         problems.append("payee_is_contract must be empty exactly where the kind of the address was not read")
     out["address_kind"] = {"read_at_block": code["read_at_block"], "read_at_utc": code["block_time_utc"], "by_kind": now.value_counts().to_dict(),
                            "key_addresses_that_got_a_7702_delegation_since_19_nov": int(((then == "eoa") & now.str.contains("7702")).sum()),
-                           "contracts": int(len(contracts)), "contracts_by_whether_tokens_can_be_moved": by_move,
+                           "contracts": int(len(contracts)), "contracts_in_the_register": int(len(notes)), "contracts_by_decision": by_dec,
+                           "contracts_not_paid_by_reason": by_reason,
                            "delegated_7702": {"payees": int(len(deleg)), **{f"{v}_wgnk_v2": float(deleg.loc[deleg[f"{v}_paid"], f"{v}_wgnk_v2"].sum()) for v in OPTIONS}},
                            "contracts_wgnk_v2": {v: float(contracts[f"{v}_wgnk_v2"].sum()) for v in OPTIONS},
                            "contracts_usdt": {v: float(contracts[f"{v}_usdt"].sum()) for v in OPTIONS},

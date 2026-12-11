@@ -1,0 +1,180 @@
+rows before/after: 1350 1351 | only before: [] | only after: ['0x74eb970cb623634168904a92ca4c54d2d25a6e64']
+contracts in notes: 27 {'not_paid': 16, 'pay_contract': 9, 'pay_beneficiaries': 2} | beneficiaries: ['0x57fb054732068abc075e72b26b8ace60c1d28dcf', '0x74eb970cb623634168904a92ca4c54d2d25a6e64', '0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a']
+
+=== (a) addresses that are neither one of the 27 contracts nor a beneficiary ===
+OK   a0: every such address of the old register is in the new one | 1322
+OK   a1: amount columns of the three options equal to 1e-9 | max |diff| = 0.000e+00 over 1322 addresses x 24 columns
+OK   a2: base-unit columns exactly equal | 0 differing cells over 21 columns
+OK   a3: every other common column (category, paid flags, kind, balances…) unchanged | {}
+OK   a4: new columns empty for them (contract_decision empty, via_contract_wgnk = 0)
+
+=== (b) contracts with decisions not_paid and pay_beneficiaries ===
+OK   b0: all of them are in both registers | []
+OK   b1: every amount and unit column is zero now | 18 contracts
+OK   b2: not one of them is flagged paid
+OK   b3: amounts before the rule = model/critique/contract_payees.csv (and DAI = 0) | max |diff| = 0.000e+00
+OK   b3a: for these contracts GNK was all WGNK v2 before (no native part)
+OK   b4: contract_decision in the register = notes | {'not_paid': 16, 'pay_contract': 8, 'pay_beneficiaries': 2}
+OK   b5: pay_contract rows that were in the register before keep every amount | 8 of 9 rows, max |diff| = 0.000e+00
+OK   b6: units of pay_contract rows unchanged
+OK   b7: contract_payees.csv lists exactly the addresses of the notes | 27
+OK   b8: decision/reason in contract_payees.csv = notes
+    before-rule amounts of the not-paid contracts (float sums):
+    not_paid 16 {'v1_gnk': 949.263514991, 'v1_usdt': 40.0, 'v1_eth': 0.001800051, 'v2_gnk': 949.263514991, 'v2_usdt': 81.15265, 'v2_eth': 0.002327472, 'v3_gnk': 949.263514991, 'v3_usdt': 294.9133, 'v3_eth': 0.003139623}
+OK   b9[not_paid]: sums = summary contract_rule.by_decision
+    pay_beneficiaries 2 {'v1_gnk': 3492.400789834, 'v1_usdt': 113.810904, 'v2_gnk': 3492.400789834, 'v2_usdt': 122.192340588, 'v3_gnk': 3492.400789834, 'v3_usdt': 161.305936}
+OK   b9[pay_beneficiaries]: sums = summary contract_rule.by_decision
+    pay_contract 8 {'v1_gnk': 303.06602869, 'v2_gnk': 303.06602869, 'v3_gnk': 303.06602869}
+OK   b9[pay_contract]: sums = summary contract_rule.by_decision
+    not-paid contracts: paid flags BEFORE the rule: {'v1': 17, 'v2': 18, 'v3': 18} of 18
+OK   b10[not_confirmed]: sums = summary not_paid_by_reason | {'v1_gnk': 33.743505, 'v1_eth': 0.00157, 'v2_gnk': 33.743505, 'v2_usdt': 41.15265, 'v2_eth': 0.00157, 'v3_gnk': 33.743505, 'v3_usdt': 254.9133, 'v3_eth': 0.00157}
+OK   b10[other_network]: sums = summary not_paid_by_reason | {'v1_gnk': 431.159992, 'v1_usdt': 40.0, 'v1_eth': 0.00023, 'v2_gnk': 431.159992, 'v2_usdt': 40.0, 'v2_eth': 0.000757, 'v3_gnk': 431.159992, 'v3_usdt': 40.0, 'v3_eth': 0.001569}
+OK   b10[protocol_service]: sums = summary not_paid_by_reason | {'v1_gnk': 484.360018, 'v2_gnk': 484.360018, 'v3_gnk': 484.360018}
+
+=== (c) beneficiaries: own amount before + contract amount x share ===
+    0xa1e16bc461142117207382f02f365407722bfca7: shares add up to 1.000000000000000 (1 - sum = 0.000e+00)
+    0xd0162a989355b507f696feec3b835f073fe092d3: shares add up to 0.999999986591394 (1 - sum = 1.341e-08)
+beneficiary opt  cur       before       added         now     units_now  units_expected(floor)
+ 0x57fb0547  v1  gnk 3.000000e-09 2891.584908 2891.584908 2891584907505          2891584907505
+ 0x57fb0547  v1 usdt 0.000000e+00  113.778800  113.778800     113778800              113778800
+ 0x57fb0547  v2  gnk 3.000000e-09 2891.584908 2891.584908 2891584907505          2891584907505
+ 0x57fb0547  v2 usdt 0.000000e+00  122.157873  122.157873     122157872              122157872
+ 0x57fb0547  v3  gnk 3.000000e-09 2891.584908 2891.584908 2891584907505          2891584907505
+ 0x57fb0547  v3 usdt 0.000000e+00  161.260435  161.260435     161260435              161260435
+ 0x74eb970c  v1  gnk 0.000000e+00    0.815844    0.815844     815843548              815843548
+ 0x74eb970c  v1 usdt 0.000000e+00    0.032102    0.032102         32102                  32102
+ 0x74eb970c  v2  gnk 0.000000e+00    0.815844    0.815844     815843548              815843548
+ 0x74eb970c  v2 usdt 0.000000e+00    0.034466    0.034466         34466                  34466
+ 0x74eb970c  v3  gnk 0.000000e+00    0.815844    0.815844     815843548              815843548
+ 0x74eb970c  v3 usdt 0.000000e+00    0.045499    0.045499         45498                  45498
+ 0xa4a80480  v1  gnk 3.813161e+00  600.000000  603.813161  603813161235           603813161235
+ 0xa4a80480  v1 usdt 7.000000e+00    0.000000    7.000000       6999999                6999999
+ 0xa4a80480  v2  gnk 3.813161e+00  600.000000  603.813161  603813161235           603813161235
+ 0xa4a80480  v2 usdt 7.000000e+00    0.000000    7.000000       6999999                6999999
+ 0xa4a80480  v3  gnk 3.813161e+00  600.000000  603.813161  603813161235           603813161235
+ 0xa4a80480  v3 usdt 7.000000e+00    0.000000    7.000000       6999999                6999999
+OK   c1: new = old + contract x share, floats, every option and currency | max |diff| = 1.421e-14
+OK   c2: base units = floor(new amount) | []
+    0x57fb054732068abc075e72b26b8ace60c1d28dcf category transfers -> lp | kind: key address with EIP-7702 delegation | via_contract_wgnk 2891.58490750237 | paid before: [False, False, False] now: [True, True, True] | net_a_usd 0.0 net_b_usd 0.0
+        other columns changed: {'category': ('transfers', 'lp'), 'v1_paid': (np.False_, np.True_), 'v2_paid': (np.False_, np.True_), 'v3_paid': (np.False_, np.True_), 'payee_address_kind': (nan, 'key address with EIP-7702 delegation'), 'payee_is_contract': (nan, False)}
+    0x74eb970cb623634168904a92ca4c54d2d25a6e64 category (not in the register before) -> lp | kind: contract: multisig wallet | via_contract_wgnk 0.8158435485683809 | paid before: None now: [True, True, True] | net_a_usd 0.0 net_b_usd 0.0
+    0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a category lp -> lp | kind: key address | via_contract_wgnk 600.0 | paid before: [True, True, True] now: [True, True, True] | net_a_usd 6.999999998298283 net_b_usd 0.0
+        other columns changed: {}
+    undistributed remainder (float): {'v1_gnk': 3.8783061642256666e-05, 'v1_usdt': 1.5260455331455908e-06, 'v2_gnk': 3.8783061642256666e-05, 'v2_usdt': 1.638428911331422e-06, 'v3_gnk': 3.8783061642256666e-05, 'v3_usdt': 2.1628876887109926e-06}
+OK   c3: remainder = summary contract_rule.unassigned | {'v1_unassigned_gnk': 3.878306163114221e-05, 'v1_unassigned_usdt': 1.5260455327082562e-06, 'v2_unassigned_gnk': 3.878306163114221e-05, 'v2_unassigned_usdt': 1.6384289108618807e-06, 'v3_unassigned_gnk': 3.878306163114221e-05, 'v3_unassigned_usdt': 2.162887688091152e-06}
+    units 0xa1e16bc4 v1 gnk: contract before 600000000000, beneficiaries' increase 600000000000, not distributed 0 base units
+    units 0xa1e16bc4 v1 usdt: contract before 0, beneficiaries' increase 0, not distributed 0 base units
+    units 0xa1e16bc4 v2 gnk: contract before 600000000000, beneficiaries' increase 600000000000, not distributed 0 base units
+    units 0xa1e16bc4 v2 usdt: contract before 0, beneficiaries' increase 0, not distributed 0 base units
+    units 0xa1e16bc4 v3 gnk: contract before 600000000000, beneficiaries' increase 600000000000, not distributed 0 base units
+    units 0xa1e16bc4 v3 usdt: contract before 0, beneficiaries' increase 0, not distributed 0 base units
+    units 0xd0162a98 v1 gnk: contract before 2892400789834, beneficiaries' increase 2892400751050, not distributed 38784 base units
+    units 0xd0162a98 v1 usdt: contract before 113810904, beneficiaries' increase 113810902, not distributed 2 base units
+    units 0xd0162a98 v2 gnk: contract before 2892400789834, beneficiaries' increase 2892400751050, not distributed 38784 base units
+    units 0xd0162a98 v2 usdt: contract before 122192340, beneficiaries' increase 122192338, not distributed 2 base units
+    units 0xd0162a98 v3 gnk: contract before 2892400789834, beneficiaries' increase 2892400751050, not distributed 38784 base units
+    units 0xd0162a98 v3 usdt: contract before 161305936, beneficiaries' increase 161305933, not distributed 3 base units
+
+=== (d) totals ===
+OK   d1[v1]: recipients now = 931 = summary = parameters | before 946 (summary before_contract_rule 946, summary at 801700e 946)
+OK   d2[v1]: recipients before - not-paid contracts paid before + new = now | 946 - 17 + 2 = 931; new: ['0x57fb0547', '0x74eb970c']; left besides contracts: []
+OK   d3[v1 gnk]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 13038474.769574154 now 13037525.506020384 diff -949.263553770 | not paid 949.263514991 remainder 3.878e-05 | before - not_paid - remainder = 13037525.506020380 (diff to now +3.725e-09)
+OK   d3[v1 usdt]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 213425.759508663 now 213385.759507136 diff -40.000001526 | not paid 40.000000000 remainder 1.526e-06 | before - not_paid - remainder = 213385.759507136 (diff to now +0.000e+00)
+OK   d3[v1 usdc]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 21879.208886070 now 21879.208886070 diff +0.000000000 | not paid 0.000000000 remainder 0.000e+00 | before - not_paid - remainder = 21879.208886070 (diff to now +0.000e+00)
+OK   d3[v1 dai]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 0.000000000 now 0.000000000 diff +0.000000000 | not paid 0.000000000 remainder 0.000e+00 | before - not_paid - remainder = 0.000000000 (diff to now +0.000e+00)
+OK   d3[v1 eth]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 34.089987017 now 34.088186966 diff -0.001800051 | not paid 0.001800051 remainder 0.000e+00 | before - not_paid - remainder = 34.088186966 (diff to now +0.000e+00)
+OK   d4[v1]: WGNK v2 / native totals = parameters = payout_form_summary | 13036330.561702190 / 1194.944318195
+OK   d5[v1 WGNK v2]: payout_form_summary | 831 / 13036330.561702
+OK   d5[v1 native GNK]: payout_form_summary | 3 / 1194.944318
+OK   d5[v1 USDT]: payout_form_summary | 82 / 213385.759507
+OK   d5[v1 USDC]: payout_form_summary | 29 / 21879.208886
+OK   d5[v1 ETH]: payout_form_summary | 66 / 34.088187
+OK   d6[v1]: summary before_contract_rule.recipients = paid rows of the register at 801700e
+OK   d7[v1]: summary before_contract_rule.cost_usd vs cost in the summary of 801700e | 158820.417893 vs 158820.417893
+OK   d1[v2]: recipients now = 969 = summary = parameters | before 985 (summary before_contract_rule 985, summary at 801700e 985)
+OK   d2[v2]: recipients before - not-paid contracts paid before + new = now | 985 - 18 + 2 = 969; new: ['0x57fb0547', '0x74eb970c']; left besides contracts: []
+OK   d3[v2 gnk]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 13040899.244002398 now 13039949.980448626 diff -949.263553772 | not paid 949.263514991 remainder 3.878e-05 | before - not_paid - remainder = 13039949.980448624 (diff to now +1.863e-09)
+OK   d3[v2 usdt]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 215668.546787995 now 215587.394136356 diff -81.152651638 | not paid 81.152650000 remainder 1.638e-06 | before - not_paid - remainder = 215587.394136356 (diff to now +2.910e-11)
+OK   d3[v2 usdc]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 22377.954235265 now 22377.954235265 diff +0.000000000 | not paid 0.000000000 remainder 0.000e+00 | before - not_paid - remainder = 22377.954235265 (diff to now +3.638e-12)
+OK   d3[v2 dai]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 0.000000000 now 0.000000000 diff +0.000000000 | not paid 0.000000000 remainder 0.000e+00 | before - not_paid - remainder = 0.000000000 (diff to now +0.000e+00)
+OK   d3[v2 eth]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 34.313942775 now 34.311615303 diff -0.002327472 | not paid 0.002327472 remainder 0.000e+00 | before - not_paid - remainder = 34.311615303 (diff to now +7.105e-15)
+OK   d4[v2]: WGNK v2 / native totals = parameters = payout_form_summary | 13038755.036130430 / 1194.944318195
+OK   d5[v2 WGNK v2]: payout_form_summary | 831 / 13038755.036130
+OK   d5[v2 native GNK]: payout_form_summary | 3 / 1194.944318
+OK   d5[v2 USDT]: payout_form_summary | 112 / 215587.394136
+OK   d5[v2 USDC]: payout_form_summary | 43 / 22377.954235
+OK   d5[v2 ETH]: payout_form_summary | 83 / 34.311615
+OK   d6[v2]: summary before_contract_rule.recipients = paid rows of the register at 801700e
+OK   d7[v2]: summary before_contract_rule.cost_usd vs cost in the summary of 801700e | 162295.804295 vs 162295.804295
+OK   d1[v3]: recipients now = 977 = summary = parameters | before 993 (summary before_contract_rule 993, summary at 801700e 993)
+OK   d2[v3]: recipients before - not-paid contracts paid before + new = now | 993 - 18 + 2 = 977; new: ['0x57fb0547', '0x74eb970c']; left besides contracts: []
+OK   d3[v3 gnk]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 13042335.556254612 now 13041386.292700840 diff -949.263553772 | not paid 949.263514991 remainder 3.878e-05 | before - not_paid - remainder = 13041386.292700838 (diff to now +1.863e-09)
+OK   d3[v3 usdt]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 225164.298638662 now 224869.385336499 diff -294.913302163 | not paid 294.913300000 remainder 2.163e-06 | before - not_paid - remainder = 224869.385336499 (diff to now -2.910e-11)
+OK   d3[v3 usdc]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 24306.583821399 now 24306.583821399 diff +0.000000000 | not paid 0.000000000 remainder 0.000e+00 | before - not_paid - remainder = 24306.583821399 (diff to now +0.000e+00)
+OK   d3[v3 dai]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 0.000000000 now 0.000000000 diff +0.000000000 | not paid 0.000000000 remainder 0.000e+00 | before - not_paid - remainder = 0.000000000 (diff to now +0.000e+00)
+OK   d3[v3 eth]: sum now = before - contracts taken out + paid to beneficiaries = summary = parameters | before 35.464144873 now 35.461005250 diff -0.003139623 | not paid 0.003139623 remainder 0.000e+00 | before - not_paid - remainder = 35.461005250 (diff to now +0.000e+00)
+OK   d4[v3]: WGNK v2 / native totals = parameters = payout_form_summary | 13040191.348382646 / 1194.944318195
+OK   d5[v3 WGNK v2]: payout_form_summary | 831 / 13040191.348383
+OK   d5[v3 native GNK]: payout_form_summary | 3 / 1194.944318
+OK   d5[v3 USDT]: payout_form_summary | 122 / 224869.385336
+OK   d5[v3 USDC]: payout_form_summary | 45 / 24306.583821
+OK   d5[v3 ETH]: payout_form_summary | 90 / 35.461005
+OK   d6[v3]: summary before_contract_rule.recipients = paid rows of the register at 801700e
+OK   d7[v3]: summary before_contract_rule.cost_usd vs cost in the summary of 801700e | 175914.222003 vs 175914.222003
+OK   d8: summary conservation_max_diff small | 7.742073648842052e-11
+
+=== (e) per-option lists, register.csv, WGNK v2 + native = GNK ===
+OK   e1[v1]: option_1_payouts.csv = paid rows of the detailed register | 931 rows, max |diff| 0.00e+00, unit cells differing 0
+OK   e1a[v1]: no not-paid contract in the list; contract kinds in the list | {'key address': 691, 'key address with EIP-7702 delegation': 231, 'contract: has an owner': 5, 'contract: multisig wallet': 2, 'contract: smart account': 2}
+OK   e2[v1]: WGNK v2 units + native units = GNK units for every row | 1351 rows; []
+OK   e3[v1]: the same in floats | 1.14e-13
+OK   e1[v2]: option_2_payouts.csv = paid rows of the detailed register | 969 rows, max |diff| 0.00e+00, unit cells differing 0
+OK   e1a[v2]: no not-paid contract in the list; contract kinds in the list | {'key address': 717, 'key address with EIP-7702 delegation': 243, 'contract: has an owner': 5, 'contract: multisig wallet': 2, 'contract: smart account': 2}
+OK   e2[v2]: WGNK v2 units + native units = GNK units for every row | 1351 rows; []
+OK   e3[v2]: the same in floats | 1.14e-13
+OK   e1[v3]: option_3_payouts.csv = paid rows of the detailed register | 977 rows, max |diff| 0.00e+00, unit cells differing 0
+OK   e1a[v3]: no not-paid contract in the list; contract kinds in the list | {'key address': 722, 'key address with EIP-7702 delegation': 246, 'contract: has an owner': 5, 'contract: multisig wallet': 2, 'contract: smart account': 2}
+OK   e2[v3]: WGNK v2 units + native units = GNK units for every row | 1351 rows; []
+OK   e3[v3]: the same in floats | 1.14e-13
+OK   e4: register.csv = rows paid in any option, amounts rounded | 977 rows, max |diff| 0.00e+00
+OK   e5: register.csv has no not-paid contract
+    register.csv rows with a non-zero amount in an option where the row is not flagged paid: 0 []
+    below_payout_threshold.csv rows: 150 | contracts of the notes in it: []
+
+=== (f) changes_vs_v0.2.csv ===
+OK   f1: my set of differing cells (|diff| > 1e-9) = the listed set | mine 125, listed 125, addresses 40; only mine []; only listed []
+OK   f2: listed old/new values = the two registers | 0.00e+00
+OK   f3: every listed cell has corrections and a reason
+    cells that differ by less than 1e-9 (float noise, not listed): 1; max |diff| 9.92e-13
+OK   f4: no base-unit cell differs from v0.2 without being listed | []
+    by corrections: cells / addresses
+             cells  addresses   sum_change
+    corrections                               
+    C-15             3          3    -0.000121
+    C-16             2          1    -0.031505
+    C-20            43         15  -143.122477
+    C-21            77         21 -3263.863884
+    C-21 by currency (sum of change):
+                 cells      change
+    option currency                   
+    1      ETH           2   -0.001800
+           GNK          19 -949.263554
+           USDT          4  -40.000002
+    2      ETH           2   -0.002327
+           GNK          19 -949.263554
+           USDT          5  -81.152652
+    3      ETH           2   -0.003140
+           GNK          19 -949.263554
+           USDT          5 -294.913302
+    at 801700e: cells 48 addresses 19 {'cells': {'C-15': 3, 'C-16': 2, 'C-20': 43}, 'addresses': {'C-15': 3, 'C-16': 1, 'C-20': 15}}
+    rows of 801700e missing now: []
+    rows of 801700e whose values/correction/reason changed: 0
+OK   f5: every row of 801700e (C-15/C-16/C-20) is still there with the same numbers and reason, except not-paid contracts/beneficiaries
+    new rows since 801700e: 77 | corrections: {'C-21': 77} | addresses: 21
+OK   f6: every new row belongs to a contract of the notes or to a beneficiary | []
+    C-21 addresses: 21 | of them contracts zeroed: 18 | beneficiaries: 3
+    addresses that had a change before the rule (C-15/16/20) and are now C-21: []
+    zeroed contracts not in changes_vs_v0.2 (nothing in v0.2 either?): []
+    zeroed contracts whose amount at 801700e differed from v0.2 (another correction is hidden under C-21): []
+
+FAILED: none

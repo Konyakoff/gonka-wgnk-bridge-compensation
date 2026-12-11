@@ -1,0 +1,6 @@
+rows of unattributed_money.csv whose WGNK did change (below the 1 WGNK dust threshold): 62 of 3585 | largest |change|: 0.870259686 WGNK | addresses: 15 | kinds: {'money in both directions': 18, 'only received money': 30, 'other payer': 3, 'moved tokens outside the currency list': 11} | sum |d_usd|: 702283.46
+   (0.870259686, '0xc51bebccb95061552a9da2bcc260ad0d1543444478a359c0c7442fd91b6d6a1a', '0x00acd5005200e7009beb000000e35e1e002b5565', 'moved tokens outside the currency list', 0.060101)
+   (0.087801808, '0x7f5430e2d558dd647eae090fb70cd3e2855d4f6ad946b3753d3ffa4d44dd75d6', '0x1f2f10d1c40777ae1da742455c65828ff36df387', 'only received money', 16.757136)
+   (0.086599206, '0x72e4f2cb214f079fac2f92a135541cfa9b93361bb8fa25168712e05102fde6a0', '0x1f2f10d1c40777ae1da742455c65828ff36df387', 'other payer', -2.102544)
+   (0.077024639, '0xb5a2fa13880174ec0337e8d0969a1c02b802f23e99a9d9947afaf474fe189b3c', '0x1f2f10d1c40777ae1da742455c65828ff36df387', 'only received money', 8.572314)
+   (0.076898859, '0xc12d16fcf1cc8f223b882e7dd42b210bf9ad103d82713762d4d33d9a3ec05853', '0x1f2f10d1c40777ae1da742455c65828ff36df387', 'money in both directions', -7.429005)

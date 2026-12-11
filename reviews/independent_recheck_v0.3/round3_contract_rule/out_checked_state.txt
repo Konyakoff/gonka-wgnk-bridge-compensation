@@ -1,0 +1,43 @@
+checked commit: 7b54f5b3587dc92882f5c42bb0fbcdfb1b806e4b (2026-12-11 10:10:11 +0000)
+register before the rule: commit 801700e (801700e24ec52dde31ff94468b30db5aae824a3e)
+working tree differs from HEAD only in texts/presentations (git status --short):
+    M AGENTS.md
+    M CHANGELOG.md
+    M CRITIQUE.md
+    M CRITIQUE.ru.md
+    M DATA_DICTIONARY.md
+    M METHODOLOGY.md
+    M METHODOLOGY.ru.md
+    M PROPOSAL.md
+    M PROPOSAL.ru.md
+    M README.md
+    M README.ru.md
+    M SHA256SUMS
+    M datapackage.json
+    M presentations/Gonka_Compensation_3_Options_EN.pdf
+    M presentations/Gonka_Compensation_3_Options_RU.pdf
+    M presentations/Gonka_Compensation_Critique_EN.pdf
+    M presentations/Gonka_Compensation_Critique_RU.pdf
+    M presentations/Gonka_Compensation_Register_3_Options_EN.pdf
+    M presentations/Gonka_Compensation_Register_3_Options_RU.pdf
+    M presentations/preview/en-02.png
+    M presentations/preview/en-10.png
+    M presentations/preview/ru-02.png
+    M presentations/preview/ru-10.png
+sha256 of the checked files:
+50985de8f45799fa89044ad03288190a134aca6994488625ba398f42e6ca785a  registers/contract_payee_notes.csv
+ff6d9507b715b89fb956a9fc63b9afc4a82db10ad49084e3543f0aa63be59647  registers/contract_beneficiaries.csv
+0717595268ee28cd710a5d6bd7a0ae8a504ca39d16ffb554037bf07fb84cf1c3  registers/register_detailed.csv
+203393057fe21e926dbfca6aa32e0d6348e402d82356b34628461deea628294f  registers/register.csv
+f448c3c1596740bb01371618be7417feb7db4cc4f8900ba5f37150b15483fb67  registers/option_1_payouts.csv
+fe77d294913e8665ef3bf9b731914882af82cabafeab6e7e27a824dcf1b4472e  registers/option_2_payouts.csv
+cf75b74d1e828b5658fceca09894bb5b91d730f69f0e32682f6ed4789ad5b54c  registers/option_3_payouts.csv
+408b3af74b5a63a0c5c9c7a948f4230a935fa58753bdbc9a4db1f9f4f5b55fbe  registers/changes_vs_v0.2.csv
+b924a155f34fc317dc621552e3ced562858bf2f8551cd8ccebc8c4fda4212e89  registers/parameters_and_totals.csv
+f88c62303c741ac06e9e1c405e3e53e5be88d0584d35d1310b9172d536e1a0bd  registers/payout_form_summary.csv
+3325271a43c95091f8d983605ea94337867aa7d63b53b17c030c8261d845f964  model/summary_three_options.json
+6fc6338fc46f4ec22770b73f3b26640fdd1f98095d31f4814e3b1c213ea80a11  model/critique/contract_payees.csv
+c86f09901744fd9145911cd731dd5e643d6676ef1ecc17890c0df436cc4a6a77  data/raw/eth/contract_evidence.json.gz
+0e9cb2b14843a17da02965c6e285809e28c3d22f3aa2270b8ac03ec48c0bc839  data/raw/eth/payee_code.json.gz
+74a53d88d259a30f4e12d8cb0152066131523b02dc6e43ce415e8b72406d4d52  code/gonka_research/comp_variants.py
+f957851c22f61b8b16e7981b7e7e35145d9781935daa015fbe611a38d77ef4fc  tools/build_outputs.py

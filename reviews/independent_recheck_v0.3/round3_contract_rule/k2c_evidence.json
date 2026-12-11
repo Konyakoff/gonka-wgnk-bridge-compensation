@@ -1,0 +1,1322 @@
+{
+ "now_block": 26606311,
+ "node": "https://gateway.tenderly.co/public/mainnet",
+ "contracts": {
+  "0xd0162a989355b507f696feec3b835f073fe092d3": {
+   "decision": "pay_beneficiaries",
+   "reason": "pool_shares",
+   "code_bytes_snap": 1222,
+   "code_bytes_now": 1222,
+   "code_same": true,
+   "code_hash_now": "e3b889bc11084bf4",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": "0x6f16b065a2a004f3e614564d22c77cd91c0a43e3",
+    "beacon": "0xf6ef8febba67e70640d5f293c8fe3ea35906990a",
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": "0x5c0d819609eee2cdcf326f0e898a8447e06a45be",
+    "beacon": "0xf6ef8febba67e70640d5f293c8fe3ea35906990a",
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000972a7a92d92796a98801a8818bcf91f1648f2f68",
+   "implementation": "0x5c0d819609eee2cdcf326f0e898a8447e06a45be",
+   "sourcify": {
+    "match": "match",
+    "name": "PairBeaconProxy",
+    "fqn": "lib/core-v1/contracts/proxy/PairBeaconProxy.sol:PairBeaconProxy",
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "impls": [
+     "0x5C0d819609Eee2cdCf326f0e898A8447e06a45Be"
+    ]
+   },
+   "implementation_sourcify": {
+    "match": "match",
+    "name": "AmmalgamPair",
+    "fqn": "lib/core-v1/contracts/AmmalgamPair.sol:AmmalgamPair",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 24509,
+   "beacon_owner": "0x7cca80b20e103924eeaa9785109b51e8345027dd",
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 2892400789834,
+   "wgnk_now": 24369948040632,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": false,
+   "plain_eth_error": "{'code': 3, 'message': 'execution reverted', 'data': '0xd722af60'}"
+  },
+  "0xa1e16bc461142117207382f02f365407722bfca7": {
+   "decision": "pay_beneficiaries",
+   "reason": "single_depositor",
+   "code_bytes_snap": 5522,
+   "code_bytes_now": 5522,
+   "code_same": true,
+   "code_hash_now": "e9ef6cdf1f4a6101",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000004",
+   "implementation": null,
+   "sourcify": {
+    "match": "exact_match",
+    "name": "GonkaMarketV2",
+    "fqn": "GonkaMarketV2.sol:GonkaMarketV2",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 600000000000,
+   "wgnk_now": 0,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": false,
+   "plain_eth_error": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"
+  },
+  "0x3ee18b2214aff97000d974cf647e7c347e8fa585": {
+   "decision": "not_paid",
+   "reason": "other_network",
+   "code_bytes_snap": 680,
+   "code_bytes_now": 680,
+   "code_same": true,
+   "code_hash_now": "26aeb96c4320b04e",
+   "nonce_now": 1296,
+   "eip1967_snap": {
+    "implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x00000000000000000000000098f3c9e6e3face36baad05fe09d375ef1464288b",
+   "implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+   "sourcify": {
+    "match": "exact_match",
+    "name": "TokenBridge",
+    "fqn": "/home/hhofstadt/Dev/certus/wormhole/ethereum/contracts/bridge/TokenBridge.sol:TokenBridge",
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "impls": [
+     "0x381752f5458282d317d12C30D2Bd4D6E1FD8841e"
+    ]
+   },
+   "implementation_sourcify": {
+    "match": "match",
+    "name": "BridgeImplementation",
+    "fqn": "/contracts/bridge/BridgeImplementation.sol:BridgeImplementation",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 23716,
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 431159991680,
+   "wgnk_now": 2956515050280,
+   "eth_now_wei": 3297381771936290890,
+   "accepts_plain_eth": true
+  },
+  "0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 45,
+   "code_bytes_now": 45,
+   "code_same": true,
+   "code_hash_now": "52eb7a0070a32c20",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "minimal_proxy": true,
+   "slot0": "0x00000000000000000000bf3ce1d9c766af215f24b88be3f18c3c56ca812b0001",
+   "implementation": "0x167a871142494b86007761d12735017ceb227ed8",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": "exact_match",
+    "name": "Depositor",
+    "fqn": "contracts/primitives/Depositor.sol:Depositor",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 19620,
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 425322289120,
+   "wgnk_now": 425322289120,
+   "eth_now_wei": 135137064525363392,
+   "accepts_plain_eth": true
+  },
+  "0x6378457208561584c2e4d5b2dd90a4b0c20043ff": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 45,
+   "code_bytes_now": 45,
+   "code_same": true,
+   "code_hash_now": "52eb7a0070a32c20",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "minimal_proxy": true,
+   "slot0": "0x0000000000000000000007295c3597eb6cb11d83caaf707eb5c8d3243cac0001",
+   "implementation": "0x167a871142494b86007761d12735017ceb227ed8",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": "exact_match",
+    "name": "Depositor",
+    "fqn": "contracts/primitives/Depositor.sol:Depositor",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 19620,
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 14149828131,
+   "wgnk_now": 14149828131,
+   "eth_now_wei": 22946297552913421,
+   "accepts_plain_eth": true
+  },
+  "0xe6b738da243e8fa2a0ed5915645789add5de5152": {
+   "decision": "pay_contract",
+   "reason": "wallet",
+   "code_bytes_snap": 171,
+   "code_bytes_now": 171,
+   "code_same": true,
+   "code_hash_now": "b89c1b3bdf2cf882",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000d9db270c1b5e3bd161e8c8503c55ceabee709552",
+   "implementation": null,
+   "sourcify": {
+    "match": "match",
+    "name": "GnosisSafeProxy",
+    "fqn": "GnosisSafeProxy.sol:GnosisSafeProxy",
+    "isProxy": true,
+    "proxyType": "GnosisSafeProxy",
+    "impls": [
+     "0xd9Db270c1B5E3Bd161E8c8503c55cEABeE709552"
+    ]
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "safe": {
+    "owners": [
+     "0xa75739d08dae3c5ce18951776ac3642035bbe0a3",
+     "0x24fcb9ed2bfa9264526bd675aaf392526abe19c1",
+     "0xf8c1c8b85ecb964650f127755a7394f1520183b1",
+     "0x49013fc1c54589ff17579b6a929a61dbf38fe7e1",
+     "0xc7aa1b2cf8c7ab9ff354411320c4c4f3f9bf3550",
+     "0xcad56fae244546d0a53e8afe285acd37a49e2760"
+    ],
+    "threshold": 3,
+    "threshold_snap": 3,
+    "owners_same_at_snap": true,
+    "singleton": "0xd9db270c1b5e3bd161e8c8503c55ceabee709552",
+    "safe_nonce": 45,
+    "version": "1.3.0",
+    "owners_desc": {
+     "0xa75739d08dae3c5ce18951776ac3642035bbe0a3": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 52,
+      "head": "0x"
+     },
+     "0x24fcb9ed2bfa9264526bd675aaf392526abe19c1": {
+      "kind": "key7702",
+      "bytes": 23,
+      "nonce": 772,
+      "head": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b"
+     },
+     "0xf8c1c8b85ecb964650f127755a7394f1520183b1": {
+      "kind": "key7702",
+      "bytes": 23,
+      "nonce": 425,
+      "head": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b"
+     },
+     "0x49013fc1c54589ff17579b6a929a61dbf38fe7e1": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 21,
+      "head": "0x"
+     },
+     "0xc7aa1b2cf8c7ab9ff354411320c4c4f3f9bf3550": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 0,
+      "head": "0x"
+     },
+     "0xcad56fae244546d0a53e8afe285acd37a49e2760": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 94,
+      "head": "0x"
+     }
+    },
+    "singleton_sourcify": {
+     "match": "exact_match",
+     "name": "GnosisSafe",
+     "fqn": "contracts/GnosisSafe.sol:GnosisSafe",
+     "isProxy": false,
+     "proxyType": null,
+     "impls": []
+    }
+   },
+   "wgnk_snap": 178182496881,
+   "wgnk_now": 178182496881,
+   "eth_now_wei": 116240650636121989442,
+   "accepts_plain_eth": true
+  },
+  "0xbf2e4d86f5549af6539114e5b75fc8e7849e580c": {
+   "decision": "pay_contract",
+   "reason": "wallet",
+   "code_bytes_snap": 61,
+   "code_bytes_now": 61,
+   "code_same": true,
+   "code_hash_now": "aaa52c8cc8a0e3fd",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": "0x00000110dcdedc9581cb5ecb8467282f2926534d",
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": "0x00000110dcdedc9581cb5ecb8467282f2926534d",
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": "0x00000110dcdedc9581cb5ecb8467282f2926534d",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": "exact_match",
+    "name": "CoinbaseSmartWallet",
+    "fqn": "src/CoinbaseSmartWallet.sol:CoinbaseSmartWallet",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 17694,
+   "owner_snap": null,
+   "owner_now": null,
+   "entryPoint": "0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789",
+   "csw_ownerCount": 3,
+   "csw_nextOwnerIndex": 3,
+   "csw_owners": [
+    "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000200000000000000000000000006816acdeefeddbcf58ca75b037677befa33966f9",
+    "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000200000000000000000000000007cdc493f1d88c0f01165e7663af019c86319e268",
+    "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000020000000000000000000000000f85210b21cc50302f477ba56686d2019dc9b67ad"
+   ],
+   "wgnk_snap": 93357751173,
+   "wgnk_now": 93357751173,
+   "eth_now_wei": 114977695500621,
+   "accepts_plain_eth": true
+  },
+  "0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552": {
+   "decision": "pay_contract",
+   "reason": "wallet",
+   "code_bytes_snap": 61,
+   "code_bytes_now": 61,
+   "code_same": true,
+   "code_hash_now": "aaa52c8cc8a0e3fd",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": "match",
+    "name": "CoinbaseSmartWallet",
+    "fqn": "src/CoinbaseSmartWallet.sol:CoinbaseSmartWallet",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 18002,
+   "owner_snap": null,
+   "owner_now": null,
+   "entryPoint": "0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789",
+   "csw_ownerCount": 2,
+   "csw_nextOwnerIndex": 2,
+   "csw_owners": [
+    "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000407c2c600f6d213b17ffd75b18c8bee273fc512696a9b16bcd1ab2c9feb685ec3934a7183513502879d185950dcb00bda87dc48d0d680951ebd4e1f11adbca2ab1",
+    "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000020000000000000000000000000ce788926f8836799b832af6197824441eddc3bb6"
+   ],
+   "wgnk_snap": 15484931838,
+   "wgnk_now": 15484931838,
+   "eth_now_wei": 499389037422827,
+   "accepts_plain_eth": true
+  },
+  "0x8f0382db29d2467bb565c15138ae07ff1730eda8": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 761,
+   "code_bytes_now": 761,
+   "code_same": true,
+   "code_hash_now": "638ab0dac587fb62",
+   "nonce_now": 60,
+   "eip1967_snap": {
+    "implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+    "beacon": null,
+    "admin": "0x09ff1e36cb0b40743be9e8b344b8bdc63f77aceb"
+   },
+   "eip1967_now": {
+    "implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+    "beacon": null,
+    "admin": "0x09ff1e36cb0b40743be9e8b344b8bdc63f77aceb"
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_code_bytes": 23523,
+   "admin": {
+    "kind": "contract",
+    "bytes": 879,
+    "nonce": 1,
+    "head": "0x60806040526004361015610011575f80fd5b5f5f3560e01c",
+    "address": "0x09ff1e36cb0b40743be9e8b344b8bdc63f77aceb",
+    "owner": "0x754bbbca519d5fc955f6b7f5a3d9025726b13980",
+    "owner_desc": {
+     "kind": "contract",
+     "bytes": 5448,
+     "nonce": 1,
+     "head": "0x6080604052600436101561001a575b3615610018575f80fd"
+    }
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 21157139468,
+   "wgnk_now": 21157139468,
+   "eth_now_wei": 1731617894328320,
+   "accepts_plain_eth": true
+  },
+  "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 442,
+   "code_bytes_now": 442,
+   "code_same": true,
+   "code_hash_now": "8159bc7738e20f4b",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": "0xd25c6f0293d41758552b0b27d6f69353a1134d51",
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": "0xd25c6f0293d41758552b0b27d6f69353a1134d51",
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000a98f85f55f259ef41548251c93409f1d60e804e4",
+   "implementation": "0x544e62df13d6273e64b06ac1afd925c8dcbc6569",
+   "sourcify": {
+    "match": "exact_match",
+    "name": "BeaconProxy",
+    "fqn": "@openzeppelin/contracts/proxy/beacon/BeaconProxy.sol:BeaconProxy",
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "impls": [
+     "0x544E62df13d6273E64b06AC1afD925c8Dcbc6569"
+    ]
+   },
+   "implementation_sourcify": {
+    "match": "exact_match",
+    "name": "FeeCollector",
+    "fqn": "contracts/FeeCollector.sol:FeeCollector",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 7070,
+   "beacon_owner": "0x9f8102b1bb05785bad2874f2c7b1aaea4c6d976a",
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 15424602599,
+   "wgnk_now": 86336892526,
+   "eth_now_wei": 158379719141564985,
+   "accepts_plain_eth": true
+  },
+  "0x3e07be15370d8b12d80a159a7ef14b9e51869497": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 6628,
+   "code_bytes_now": 6628,
+   "code_same": true,
+   "code_hash_now": "2a3ca9a56f10208e",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000f767bca575404030d3df44664eedc57b91d8bef5",
+   "implementation": null,
+   "sourcify": {
+    "match": "exact_match",
+    "name": "FulfillHelper",
+    "fqn": "src/FulfillHelper.sol:FulfillHelper",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 9899325007,
+   "wgnk_now": 394601535048,
+   "eth_now_wei": 247179393783168563,
+   "accepts_plain_eth": true
+  },
+  "0x12a5c9eeca7424afccecd84ea030cb371a604892": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 16308,
+   "code_bytes_now": 16308,
+   "code_same": true,
+   "code_hash_now": "6658b7f2962fa3e9",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000617eb5daaabb433f97c741c5b09a9083b88ba0d7",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 6398490709,
+   "wgnk_now": 6398490709,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0x43de2d77bf8027e25dbd179b491e8d64f38398aa": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 2141,
+   "code_bytes_now": 2141,
+   "code_same": true,
+   "code_hash_now": "fc1ea81db44e2de9",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": "0x797161bcc625155d2302251404ccb93c2632658e",
+    "beacon": null,
+    "admin": "0xe4427af3555cd9303d728c491364fadfdd7494fe"
+   },
+   "eip1967_now": {
+    "implementation": "0x797161bcc625155d2302251404ccb93c2632658e",
+    "beacon": null,
+    "admin": "0xe4427af3555cd9303d728c491364fadfdd7494fe"
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000001",
+   "implementation": "0x797161bcc625155d2302251404ccb93c2632658e",
+   "sourcify": {
+    "match": "exact_match",
+    "name": "TransparentUpgradeableProxy",
+    "fqn": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol:TransparentUpgradeableProxy",
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "impls": [
+     "0x797161BCC625155D2302251404ccB93c2632658e"
+    ]
+   },
+   "implementation_sourcify": {
+    "match": "exact_match",
+    "name": "DeBridgeGate",
+    "fqn": "contracts/transfers/DeBridgeGate.sol:DeBridgeGate",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_code_bytes": 22109,
+   "admin": {
+    "kind": "contract",
+    "bytes": 1881,
+    "nonce": 1,
+    "head": "0x60806040526004361061007b5760003560e01c8063962360",
+    "address": "0xe4427af3555cd9303d728c491364fadfdd7494fe",
+    "owner": "0x6bec1faf33183e1bc316984202ecc09d46ac92d5",
+    "owner_desc": {
+     "kind": "contract",
+     "bytes": 171,
+     "nonce": 1,
+     "head": "0x608060405273ffffffffffffffffffffffffffffffffffff"
+    }
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 5927672490,
+   "wgnk_now": 5927672490,
+   "eth_now_wei": 1441001000000000000,
+   "accepts_plain_eth": true
+  },
+  "0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96": {
+   "decision": "pay_contract",
+   "reason": "owner_key",
+   "code_bytes_snap": 1088,
+   "code_bytes_now": 1088,
+   "code_same": true,
+   "code_hash_now": "9d0ac36e8d425af1",
+   "nonce_now": 2,
+   "eip1967_snap": {
+    "implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+    "beacon": null,
+    "admin": "0x88faf3c165f4f98f9d308b29dbe9d3560eae138a"
+   },
+   "eip1967_now": {
+    "implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+    "beacon": null,
+    "admin": "0x88faf3c165f4f98f9d308b29dbe9d3560eae138a"
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_code_bytes": 10188,
+   "admin": {
+    "kind": "contract",
+    "bytes": 1324,
+    "nonce": 1,
+    "head": "0x60806040526004361015610011575f80fd5b5f5f3560e01c",
+    "address": "0x88faf3c165f4f98f9d308b29dbe9d3560eae138a",
+    "owner": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550",
+    "owner_desc": {
+     "kind": "key",
+     "bytes": 0,
+     "nonce": 422,
+     "head": "0x"
+    }
+   },
+   "owner_snap": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550",
+   "owner_now": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 422,
+    "head": "0x"
+   },
+   "wgnk_snap": 5367231740,
+   "wgnk_now": 27128681993,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02": {
+   "decision": "pay_contract",
+   "reason": "owner_key",
+   "code_bytes_snap": 2650,
+   "code_bytes_now": 2650,
+   "code_same": true,
+   "code_hash_now": "0e77d4afcba70919",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000002bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": "0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e",
+   "owner_now": "0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e",
+   "owner_desc": {
+    "kind": "key7702",
+    "bytes": 23,
+    "nonce": 1,
+    "head": "0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b"
+   },
+   "wgnk_snap": 5306573288,
+   "wgnk_now": 5306573288,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0xfee5fee50000062bd986e86502c5acdf989067a0": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 2282,
+   "code_bytes_now": 2282,
+   "code_same": true,
+   "code_hash_now": "70cba2a8d704ab46",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000000000000000000000000000000000000000dead",
+   "implementation": null,
+   "sourcify": {
+    "match": "exact_match",
+    "name": "TokenJar",
+    "fqn": "src/TokenJar.sol:TokenJar",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "owner_snap": "0x000000000000000000000000000000000000dead",
+   "owner_now": "0x000000000000000000000000000000000000dead",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 0,
+    "head": "0x"
+   },
+   "wgnk_snap": 5225827221,
+   "wgnk_now": 5225827221,
+   "eth_now_wei": 12063164517537273,
+   "accepts_plain_eth": true
+  },
+  "0xad3b67bca8935cb510c8d18bd45f0b94f54a968f": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 1167,
+   "code_bytes_now": 1167,
+   "code_same": true,
+   "code_hash_now": "df1d0ff23dd9793d",
+   "nonce_now": 2,
+   "eip1967_snap": {
+    "implementation": "0x9acb6acfdebb4484da0f18eb14376d4f29c0dcdb",
+    "beacon": null,
+    "admin": "0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9"
+   },
+   "eip1967_now": {
+    "implementation": "0x1a228a23d25d05a517ae115f023c5b8c7a90c366",
+    "beacon": null,
+    "admin": "0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9"
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": "0x1a228a23d25d05a517ae115f023c5b8c7a90c366",
+   "sourcify": {
+    "match": "exact_match",
+    "name": "TransparentUpgradeableProxy",
+    "fqn": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol:TransparentUpgradeableProxy",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "implementation_sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_code_bytes": 16907,
+   "admin": {
+    "kind": "contract",
+    "bytes": 1456,
+    "nonce": 1,
+    "head": "0x604060808152600480361015610013575f80fd5b5f915f35",
+    "address": "0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9",
+    "owner": "0x9f8102b1bb05785bad2874f2c7b1aaea4c6d976a",
+    "owner_desc": {
+     "kind": "contract",
+     "bytes": 171,
+     "nonce": 1,
+     "head": "0x608060405273ffffffffffffffffffffffffffffffffffff"
+    }
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 5187614492,
+   "wgnk_now": 5187614492,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0x0d07033f478f3b585397b854df4a7163cbe8986f": {
+   "decision": "pay_contract",
+   "reason": "owner_key",
+   "code_bytes_snap": 1088,
+   "code_bytes_now": 1088,
+   "code_same": true,
+   "code_hash_now": "16b702f62b13f22d",
+   "nonce_now": 2,
+   "eip1967_snap": {
+    "implementation": "0x0009a92f5b355cbb75a57d8a97bb6e7718a02a44",
+    "beacon": null,
+    "admin": "0xe6a06ec912a1436b5a274051b8f38355bfe86e04"
+   },
+   "eip1967_now": {
+    "implementation": "0x0009a92f5b355cbb75a57d8a97bb6e7718a02a44",
+    "beacon": null,
+    "admin": "0xe6a06ec912a1436b5a274051b8f38355bfe86e04"
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": "0x0009a92f5b355cbb75a57d8a97bb6e7718a02a44",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_code_bytes": 10127,
+   "admin": {
+    "kind": "contract",
+    "bytes": 1324,
+    "nonce": 1,
+    "head": "0x60806040526004361015610011575f80fd5b5f5f3560e01c",
+    "address": "0xe6a06ec912a1436b5a274051b8f38355bfe86e04",
+    "owner": "0xa31922c36f63e823d45d723364c53985f814a032",
+    "owner_desc": {
+     "kind": "key",
+     "bytes": 0,
+     "nonce": 960,
+     "head": "0x"
+    }
+   },
+   "owner_snap": "0xa31922c36f63e823d45d723364c53985f814a032",
+   "owner_now": "0xa31922c36f63e823d45d723364c53985f814a032",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 960,
+    "head": "0x"
+   },
+   "wgnk_snap": 3697435673,
+   "wgnk_now": 3697435673,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 1868,
+   "code_bytes_now": 1868,
+   "code_same": true,
+   "code_hash_now": "66f6905a67cacbe6",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000c8e45f393a5fab555f918106fc990df5d5647a10",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": "0xc8e45f393a5fab555f918106fc990df5d5647a10",
+   "owner_now": "0xc8e45f393a5fab555f918106fc990df5d5647a10",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 45,
+    "head": "0x"
+   },
+   "wgnk_snap": 3605002249,
+   "wgnk_now": 3605002249,
+   "eth_now_wei": 1975226259981859,
+   "accepts_plain_eth": true
+  },
+  "0x00000688768803bbd44095770895ad27ad6b0d95": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 519,
+   "code_bytes_now": 519,
+   "code_same": true,
+   "code_hash_now": "9963620a8f2f2b57",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": "0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861",
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": "0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861",
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000e4912ea3af6724e79c424dcc0afb59fdb1465d06",
+   "implementation": "0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861",
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "implementation_code_bytes": 13546,
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 2655462648,
+   "wgnk_now": 2655462648,
+   "eth_now_wei": 835042859016477,
+   "accepts_plain_eth": true
+  },
+  "0x00700052c0608f670705380a4900e0a8080010cc": {
+   "decision": "not_paid",
+   "reason": "protocol_service",
+   "code_bytes_snap": 5012,
+   "code_bytes_now": 5012,
+   "code_same": true,
+   "code_hash_now": "ecfac9ccac70bc97",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000006000e0d20ea0086c00900700de0ed90dd006bb30",
+   "implementation": null,
+   "sourcify": {
+    "match": "match",
+    "name": "AugustusFeeVault",
+    "fqn": "src/fees/AugustusFeeVault.sol:AugustusFeeVault",
+    "isProxy": false,
+    "proxyType": null,
+    "impls": []
+   },
+   "owner_snap": "0x6000e0d20ea0086c00900700de0ed90dd006bb30",
+   "owner_now": "0x6000e0d20ea0086c00900700de0ed90dd006bb30",
+   "owner_desc": {
+    "kind": "contract",
+    "bytes": 11250,
+    "nonce": 1,
+    "head": "0x6040608081526004908136101561001f575b505036156100"
+   },
+   "wgnk_snap": 2011983079,
+   "wgnk_now": 41809591315,
+   "eth_now_wei": 4787152994400651147,
+   "accepts_plain_eth": true
+  },
+  "0x81463b0f960f247f704377661ec81c1fd65b5128": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 20273,
+   "code_bytes_now": 20273,
+   "code_same": true,
+   "code_hash_now": "acaf0665692d5da8",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "wgnk_snap": 1138286098,
+   "wgnk_now": 1138286098,
+   "eth_now_wei": 129053181380664599,
+   "accepts_plain_eth": false,
+   "plain_eth_error": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"
+  },
+  "0xbf7a7b6300efef494cfe81f6c06818673f7e09d0": {
+   "decision": "pay_contract",
+   "reason": "owner_key",
+   "code_bytes_snap": 8859,
+   "code_bytes_now": 8859,
+   "code_same": true,
+   "code_hash_now": "7999648952381a72",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000009c1197cf983f0bb2b3dcc19c9dd676beff59fb23",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": "0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23",
+   "owner_now": "0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 65,
+    "head": "0x"
+   },
+   "wgnk_snap": 853140106,
+   "wgnk_now": 853140106,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0xb36599414542f6630d411485d968f25592ca9091": {
+   "decision": "pay_contract",
+   "reason": "owner_key",
+   "code_bytes_snap": 24383,
+   "code_bytes_now": 24383,
+   "code_same": true,
+   "code_hash_now": "fd8f99600f5116c9",
+   "nonce_now": 2,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000ed1bc3acb986a57a4abcaf13d9c3174fbf5e941b",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b",
+   "owner_now": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 26,
+    "head": "0x"
+   },
+   "wgnk_snap": 816467991,
+   "wgnk_now": 132133491035,
+   "eth_now_wei": 6789269830179447,
+   "accepts_plain_eth": true
+  },
+  "0xead01808c8b8271f0a150cafee9a9e65dc79d4f1": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 10809,
+   "code_bytes_now": 10809,
+   "code_same": true,
+   "code_hash_now": "e13def2026d8f081",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+   "owner_now": "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+   "owner_desc": {
+    "kind": "key",
+    "bytes": 0,
+    "nonce": 254,
+    "head": "0x"
+   },
+   "wgnk_snap": 0,
+   "wgnk_now": 0,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0x0faeb60e1b406c2f84454f169a2512a5792e1aa8": {
+   "decision": "not_paid",
+   "reason": "not_confirmed",
+   "code_bytes_snap": 5067,
+   "code_bytes_now": 5067,
+   "code_same": true,
+   "code_hash_now": "b9a506234d1dd92e",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x000000000000000000000000ffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+   "implementation": null,
+   "sourcify": {
+    "match": null,
+    "name": null,
+    "http": 404
+   },
+   "owner_snap": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+   "owner_now": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+   "owner_desc": {
+    "kind": "contract",
+    "bytes": 171,
+    "nonce": 1,
+    "head": "0x608060405273ffffffffffffffffffffffffffffffffffff"
+   },
+   "owner_safe": {
+    "owners": [
+     "0x181fa4c518dd99b83e9d9508df7337e07820ed90",
+     "0xe5f481112b5e6cd2a59a3697369918e39d13a104",
+     "0x5b7b54c8bf4f5a4cc9b04bc45c76701fa73fe4d0",
+     "0xcf1af3e07a5e7d0d825a6669a107b850e0adcbf9",
+     "0x45dd9fe504445325dd3034b815007b6f7024413d"
+    ],
+    "threshold": 3,
+    "version": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000005312e342e31000000000000000000000000000000000000000000000000000000",
+    "sourcify": {
+     "match": "exact_match",
+     "name": "SafeProxy",
+     "fqn": "contracts/proxies/SafeProxy.sol:SafeProxy",
+     "isProxy": true,
+     "proxyType": "GnosisSafeProxy",
+     "impls": [
+      "0x41675C099F32341bf84BFc5382aF534df5C7461a"
+     ]
+    },
+    "singleton": "0x41675c099f32341bf84bfc5382af534df5c7461a"
+   },
+   "wgnk_snap": 0,
+   "wgnk_now": 11910743615602,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  },
+  "0x74eb970cb623634168904a92ca4c54d2d25a6e64": {
+   "decision": "pay_contract",
+   "reason": "wallet",
+   "code_bytes_snap": 171,
+   "code_bytes_now": 171,
+   "code_same": true,
+   "code_hash_now": "d7d408ebcd99b2b7",
+   "nonce_now": 1,
+   "eip1967_snap": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "eip1967_now": {
+    "implementation": null,
+    "beacon": null,
+    "admin": null
+   },
+   "slot0": "0x00000000000000000000000041675c099f32341bf84bfc5382af534df5c7461a",
+   "implementation": null,
+   "sourcify": {
+    "match": "exact_match",
+    "name": "SafeProxy",
+    "fqn": "contracts/proxies/SafeProxy.sol:SafeProxy",
+    "isProxy": true,
+    "proxyType": "GnosisSafeProxy",
+    "impls": [
+     "0x41675C099F32341bf84BFc5382aF534df5C7461a"
+    ]
+   },
+   "owner_snap": null,
+   "owner_now": null,
+   "safe": {
+    "owners": [
+     "0x72eb78f5cfe4dcb7d5d45bbb15dc6a0023498ab1",
+     "0x81461e9d97c52d837a54aa8153ac75a052338ebe",
+     "0x3a7528c98732d53064358fe92ace64b55d478417",
+     "0x033ac28073bccc6c1486c99d00d683f2f265dcdd",
+     "0x0531b68c07763b4a345054a07feae8540d1f7f82",
+     "0x7f2fc70cb27186e3b1b147f0055fcbd9ad81b4f8",
+     "0x2c634fd3ae410d7ba3b3c3cf51b0bed6646c3155"
+    ],
+    "threshold": 4,
+    "threshold_snap": 4,
+    "owners_same_at_snap": true,
+    "singleton": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "safe_nonce": 45,
+    "version": "1.4.1",
+    "owners_desc": {
+     "0x72eb78f5cfe4dcb7d5d45bbb15dc6a0023498ab1": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 79,
+      "head": "0x"
+     },
+     "0x81461e9d97c52d837a54aa8153ac75a052338ebe": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 1,
+      "head": "0x"
+     },
+     "0x3a7528c98732d53064358fe92ace64b55d478417": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 1,
+      "head": "0x"
+     },
+     "0x033ac28073bccc6c1486c99d00d683f2f265dcdd": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 3,
+      "head": "0x"
+     },
+     "0x0531b68c07763b4a345054a07feae8540d1f7f82": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 5,
+      "head": "0x"
+     },
+     "0x7f2fc70cb27186e3b1b147f0055fcbd9ad81b4f8": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 2,
+      "head": "0x"
+     },
+     "0x2c634fd3ae410d7ba3b3c3cf51b0bed6646c3155": {
+      "kind": "key",
+      "bytes": 0,
+      "nonce": 3,
+      "head": "0x"
+     }
+    },
+    "singleton_sourcify": {
+     "match": "exact_match",
+     "name": "Safe",
+     "fqn": "contracts/Safe.sol:Safe",
+     "isProxy": false,
+     "proxyType": null,
+     "impls": []
+    }
+   },
+   "wgnk_snap": 0,
+   "wgnk_now": 0,
+   "eth_now_wei": 0,
+   "accepts_plain_eth": true
+  }
+ }
+}

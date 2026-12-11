@@ -1,0 +1,108 @@
+
+0xd0162a989355b507f696feec3b835f073fe092d3 pay_beneficiaries/pool_shares
+   notes: share token 0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615 (tokens(0), DEPOSIT_L): 3 holders at block 26443612, 74578969977 units in all; see registers/contract_beneficiaries.csv and data/raw/eth/contract_evidence.json.gz
+   mine : in 114 (19 to the snapshot, 6348.72 WGNK from 7 addresses; all: 126442.17 from 18); out 132 (9 to the snapshot, 3456.32 WGNK) to 24 addresses (5 to the snapshot); owner() None ; Sourcify PairBeaconProxy -> AmmalgamPair
+
+0xa1e16bc461142117207382f02f365407722bfca7 pay_beneficiaries/single_depositor
+   notes: in: 600 WGNK from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a (blocks 26286433, 26286450); out: 600 WGNK to the same address (blocks 26465114, 26465118); no other WGNK transfer of the contract
+   mine : in 2 (2 to the snapshot, 600.00 WGNK from 1 addresses; all: 600.00 from 1); out 2 (0 to the snapshot, 0.00 WGNK) to 1 addresses (0 to the snapshot); owner() None ; Sourcify GonkaMarketV2 -> None
+
+0x3ee18b2214aff97000d974cf647e7c347e8fa585 not_paid/other_network
+   notes: before the snapshot: 470.81 WGNK in from 3 addresses, 39.65 out; after it: 21 transfers in, 19 out
+   mine : in 27 (6 to the snapshot, 470.81 WGNK from 3 addresses; all: 10758.07 from 7); out 20 (1 to the snapshot, 39.65 WGNK) to 4 addresses (1 to the snapshot); owner() None ; Sourcify TokenBridge -> BridgeImplementation
+
+0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7 not_paid/protocol_service
+   notes: 9 transfers in from 0x9cd6abd6… (the address that withdraws from the fee vault 0x00700052…), 1 out to another clone of the same type
+   mine : in 9 (9 to the snapshot, 1090.58 WGNK from 1 addresses; all: 1090.58 from 1); out 1 (1 to the snapshot, 665.26 WGNK) to 1 addresses (1 to the snapshot); owner() None ; Sourcify None -> Depositor
+
+0x6378457208561584c2e4d5b2dd90a4b0c20043ff not_paid/protocol_service
+   notes: 5 transfers in from one address, none out
+   mine : in 5 (5 to the snapshot, 14.15 WGNK from 1 addresses; all: 14.15 from 1); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() None ; Sourcify None -> Depositor
+
+0xe6b738da243e8fa2a0ed5915645789add5de5152 pay_contract/wallet
+   notes: getOwners(): 6 owners, getThreshold(): 3
+   mine : in 4 (4 to the snapshot, 178.18 WGNK from 1 addresses; all: 178.18 from 1); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() None ; Safe 6 owners threshold 3 v1.3.0; Sourcify GnosisSafeProxy -> None
+
+0xbf2e4d86f5549af6539114e5b75fc8e7849e580c pay_contract/wallet
+   notes: implementation read from the EIP-1967 slot
+   mine : in 1 (1 to the snapshot, 93.36 WGNK from 1 addresses; all: 93.36 from 1); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() None ; Sourcify None -> CoinbaseSmartWallet
+
+0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552 pay_contract/wallet
+   notes: implementation read from the EIP-1967 slot
+   mine : in 1 (1 to the snapshot, 15.48 WGNK from 1 addresses; all: 15.48 from 1); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() None ; Sourcify None -> CoinbaseSmartWallet
+
+0x8f0382db29d2467bb565c15138ae07ff1730eda8 not_paid/not_confirmed
+   notes: 4 transfers in from the swap aggregator 0x6a000f20…, 3 out to one address; no owner() answer
+   mine : in 4 (4 to the snapshot, 38.77 WGNK from 1 addresses; all: 38.77 from 1); out 3 (3 to the snapshot, 17.61 WGNK) to 1 addresses (1 to the snapshot); owner() None ; Sourcify None -> None
+
+0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5 not_paid/protocol_service
+   notes: 30 transfers in from 3 addresses, none out
+   mine : in 30 (23 to the snapshot, 15.42 WGNK from 3 addresses; all: 86.34 from 4); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() None ; Sourcify BeaconProxy -> FeeCollector
+
+0x3e07be15370d8b12d80a159a7ef14b9e51869497 not_paid/protocol_service
+   notes: 41 transfers in and 41 out before the snapshot, all out to one address
+   mine : in 75 (41 to the snapshot, 23400.16 WGNK from 6 addresses; all: 134172.46 from 7); out 75 (41 to the snapshot, 23390.26 WGNK) to 1 addresses (1 to the snapshot); owner() None ; Sourcify FulfillHelper -> None
+
+0x12a5c9eeca7424afccecd84ea030cb371a604892 not_paid/protocol_service
+   notes: 1 transfer in from a Uniswap pool (6585.35 WGNK), 1 out (6578.95 WGNK)
+   mine : in 1 (1 to the snapshot, 6585.35 WGNK from 1 addresses; all: 6585.35 from 1); out 1 (1 to the snapshot, 6578.95 WGNK) to 1 addresses (1 to the snapshot); owner() None ; Sourcify None -> None
+
+0x43de2d77bf8027e25dbd179b491e8d64f38398aa not_paid/protocol_service
+   notes: 2 transfers in (2094 WGNK) from one address, 2 out (2088.07 WGNK)
+   mine : in 2 (2 to the snapshot, 2094.00 WGNK from 1 addresses; all: 2094.00 from 1); out 2 (2 to the snapshot, 2088.07 WGNK) to 2 addresses (2 to the snapshot); owner() None ; Sourcify TransparentUpgradeableProxy -> DeBridgeGate
+
+0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96 pay_contract/owner_key
+   notes: owner() = 0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550 (a key address); 15 WGNK transfers out to 9 addresses
+   mine : in 13 (11 to the snapshot, 58858.80 WGNK from 4 addresses; all: 60159.34 from 5); out 15 (13 to the snapshot, 58853.43 WGNK) to 8 addresses (7 to the snapshot); owner() 0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550 key; Sourcify None -> None
+
+0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02 pay_contract/owner_key
+   notes: owner() = 0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e (a key address with an EIP-7702 delegation); 22 WGNK transfers out to 6 addresses
+   mine : in 43 (43 to the snapshot, 25811.90 WGNK from 3 addresses; all: 25811.90 from 3); out 22 (22 to the snapshot, 25806.60 WGNK) to 6 addresses (6 to the snapshot); owner() 0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e key7702; Sourcify None -> None
+
+0xfee5fee50000062bd986e86502c5acdf989067a0 not_paid/protocol_service
+   notes: 1 transfer in, none out
+   mine : in 1 (1 to the snapshot, 5.23 WGNK from 1 addresses; all: 5.23 from 1); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() 0x000000000000000000000000000000000000dead key; Sourcify TokenJar -> None
+
+0xad3b67bca8935cb510c8d18bd45f0b94f54a968f not_paid/not_confirmed
+   notes: no owner() answer; 11 WGNK transfers out to 9 addresses
+   mine : in 11 (9 to the snapshot, 7120.03 WGNK from 2 addresses; all: 8695.90 from 3); out 11 (9 to the snapshot, 7114.84 WGNK) to 8 addresses (7 to the snapshot); owner() None ; Sourcify TransparentUpgradeableProxy -> None
+
+0x0d07033f478f3b585397b854df4a7163cbe8986f pay_contract/owner_key
+   notes: owner() = 0xa31922c36f63e823d45d723364c53985f814a032 (a key address); 5 WGNK transfers out to 4 addresses
+   mine : in 5 (5 to the snapshot, 3731.26 WGNK from 3 addresses; all: 3731.26 from 3); out 5 (5 to the snapshot, 3727.56 WGNK) to 4 addresses (4 to the snapshot); owner() 0xa31922c36f63e823d45d723364c53985f814a032 key; Sourcify None -> None
+
+0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1 not_paid/not_confirmed
+   notes: owner() = 0xc8e45f393a5fab555f918106fc990df5d5647a10 (a key address); 1 transfer in from a Uniswap pool, none out
+   mine : in 1 (1 to the snapshot, 3.61 WGNK from 1 addresses; all: 3.61 from 1); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() 0xc8e45f393a5fab555f918106fc990df5d5647a10 key; Sourcify None -> None
+
+0x00000688768803bbd44095770895ad27ad6b0d95 not_paid/not_confirmed
+   notes: no owner() answer; 2 transfers in, 2 out to one address
+   mine : in 2 (2 to the snapshot, 153.25 WGNK from 2 addresses; all: 153.25 from 2); out 2 (2 to the snapshot, 150.59 WGNK) to 1 addresses (1 to the snapshot); owner() None ; Sourcify None -> None
+
+0x00700052c0608f670705380a4900e0a8080010cc not_paid/protocol_service
+   notes: 20 transfers in from the aggregator 0x6a000f20…, 9 out to one partner address
+   mine : in 22 (20 to the snapshot, 1092.60 WGNK from 1 addresses; all: 1132.39 from 1); out 9 (9 to the snapshot, 1090.58 WGNK) to 1 addresses (1 to the snapshot); owner() 0x6000e0d20ea0086c00900700de0ed90dd006bb30 contract; Sourcify AugustusFeeVault -> None
+
+0x81463b0f960f247f704377661ec81c1fd65b5128 not_paid/not_confirmed
+   notes: no owner() answer; 39 transfers in and 39 out before the snapshot
+   mine : in 41 (39 to the snapshot, 39375.90 WGNK from 4 addresses; all: 40447.71 from 5); out 41 (39 to the snapshot, 39374.76 WGNK) to 8 addresses (7 to the snapshot); owner() None ; Sourcify None -> None
+
+0xbf7a7b6300efef494cfe81f6c06818673f7e09d0 pay_contract/owner_key
+   notes: owner() = 0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23 (a key address); 2 WGNK transfers out to 2 addresses
+   mine : in 2 (2 to the snapshot, 427.99 WGNK from 2 addresses; all: 427.99 from 2); out 2 (2 to the snapshot, 427.14 WGNK) to 2 addresses (2 to the snapshot); owner() 0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23 key; Sourcify None -> None
+
+0xb36599414542f6630d411485d968f25592ca9091 pay_contract/owner_key
+   notes: owner() = 0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b (a key address); 21 WGNK transfers out to 7 addresses
+   mine : in 35 (6 to the snapshot, 1464.58 WGNK from 3 addresses; all: 52392.59 from 4); out 21 (6 to the snapshot, 1463.77 WGNK) to 7 addresses (5 to the snapshot); owner() 0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b key; Sourcify None -> None
+
+0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 not_paid/not_confirmed
+   notes: owner() = 0xa45a2e929c6d07419ac2b52fa656528f132fe613 (a key address); 1 WGNK transfer in and 1 out, both after the snapshot
+   mine : in 1 (0 to the snapshot, 0.00 WGNK from 0 addresses; all: 5268.24 from 1); out 1 (0 to the snapshot, 0.00 WGNK) to 1 addresses (0 to the snapshot); owner() 0xa45a2e929c6d07419ac2b52fa656528f132fe613 key; Sourcify None -> None
+
+0x0faeb60e1b406c2f84454f169a2512a5792e1aa8 not_paid/not_confirmed
+   notes: owner() = 0xffc41198cac84a5dc43aa5b641f9105ee98bf56c (a contract of the size of a Safe proxy); 23 transfers in after the warning, none out
+   mine : in 23 (0 to the snapshot, 0.00 WGNK from 0 addresses; all: 11910.74 from 2); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() 0xffc41198cac84a5dc43aa5b641f9105ee98bf56c contract; Sourcify None -> None
+
+0x74eb970cb623634168904a92ca4c54d2d25a6e64 pay_contract/wallet
+   notes: getOwners() and getThreshold() answer as a Safe does
+   mine : in 0 (0 to the snapshot, 0.00 WGNK from 0 addresses; all: 0.00 from 0); out 0 (0 to the snapshot, 0.00 WGNK) to 0 addresses (0 to the snapshot); owner() None ; Safe 7 owners threshold 4 v1.4.1; Sourcify SafeProxy -> None

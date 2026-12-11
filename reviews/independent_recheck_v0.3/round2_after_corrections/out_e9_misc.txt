@@ -1,0 +1,88 @@
+journal rows: 3152 -> 3152 | new columns: ['lp_via_service'] | removed rows: [('0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89', '0x3bdb21ea8793acbf0ce18954865b7572694d037f'), ('0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b', '0x3bdb21ea8793acbf0ce18954865b7572694d037f'), ('0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897', '0x3bdb21ea8793acbf0ce18954865b7572694d037f')] | added rows: [('0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af'), ('0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af'), ('0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af')] | common rows changed: 0 | rows of the 3 new transactions: 0 | lp_via_service filled: 3
+   removed: 0x017bc86e54 0x3bdb21ea8793acbf0ce18954865b7572694d037f d_wgnk 0.19983517299999676 d_usd 0.0 tokens {}
+   removed: 0x06df1c7442 0x3bdb21ea8793acbf0ce18954865b7572694d037f d_wgnk 8.000000661922968e-08 d_usd -0.021003000000000327 tokens {"USDT": -0.021003}
+   removed: 0xdfc8519c8c 0x3bdb21ea8793acbf0ce18954865b7572694d037f d_wgnk 8.620673915000005 d_usd 0.0 tokens {}
+   added:   0x017bc86e54 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af d_wgnk 0.0 d_usd -10.0 tokens {"USDT": -10.0} service 0x3bdb21ea8793acbf0ce18954865b7572694d037f
+   added:   0x06df1c7442 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af d_wgnk 0.0 d_usd -5.0 tokens {"USDT": -5.0} service 0x3bdb21ea8793acbf0ce18954865b7572694d037f
+   added:   0xdfc8519c8c 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af d_wgnk 0.0 d_usd -1.473511 tokens {"USDT": -1.473511} service 0x3bdb21ea8793acbf0ce18954865b7572694d037f
+swaps.parquet T0..T2: {'v3': 3279, 'v4': 1} | v3 swap txs: 2472 missing in the tx set: 0 | v3 lp events T0..T2: {'burn': 36, 'collect': 36, 'mint': 22} missing in the tx set: 0
+DB-tracked v4 pools: 2 | their swaps T0..T2 in swaps.parquet: 1 | in v4_swap_events for the same pools: 1 | swaps.parquet rows missing in the events file: 0 | events missing in swaps.parquet: 0
+WGNK transfer txs T0..T2: 3014 missing in the tx set: 0 | tx set: 3043 | txs of the set without any WGNK transfer: 29 | tx blocks range: 26443613 26474500
+== model/critique.json: leaves 529 -> 552 | added 23 | removed 0 | changed 66
+   changed by section: {'/generated_utc': 1, '/p0': 1, '/totals_v1/gnk': 1, '/totals_v1/value': 1, '/checks/one_address_principle': 18, '/checks/bridge_in_flight': 1, '/checks/profit_kept': 6, '/checks/concentration': 9, '/checks/cutoff': 10, '/checks/p0': 16, '/checks/recipients_quality': 1, '/checks/pending_burns': 1}
+   added by section: {'/checks/proceeds_returned': 9, '/checks/unattributed_money': 12, '/checks/p0': 2}
+   removed: []
+      /checks/bridge_in_flight/usd_at_p0 215.74387544437144 -> 215.5275111801569
+      /checks/concentration/lp/gnk 4800769.460389493 -> 4800769.446272028
+      /checks/concentration/lp/share_gnk 0.36819882737453014 -> 0.3682002328581278
+      /checks/concentration/median_value_usd 55.85710197843318 -> 55.791805634310734
+      /checks/concentration/top1/share_gnk 0.29805965162820874 -> 0.29806079025398835
+      /checks/concentration/top1/share_value 0.31601181022502545 -> 0.31602841413766175
+      /checks/concentration/top1/value_usd 681701.5553088086 -> 681144.6879924914
+      /checks/concentration/top10_share_value 0.5992468434744823 -> 0.5992429999038771
+      /checks/concentration/totals/gnk 13038524.578206146 -> 13038474.769574154
+      /checks/concentration/totals/value 2157202.779299239 -> 2155327.3614687864
+      /checks/cutoff/at_blockaid_18_28/delta_gnk 3856.91479177773 -> 3860.786680459976
+      /checks/cutoff/at_blockaid_18_28/gnk 8241622.89946206 -> 8241576.976836217
+      /checks/cutoff/at_hack_start/delta_gnk 3856.91479177773 -> 3860.786680459976
+      /checks/cutoff/at_hack_start/gnk 8241622.89946206 -> 8241576.976836217
+      /checks/cutoff/at_media_22_30/delta_gnk 882.3638224620372 -> 883.3299836106598
+      /checks/cutoff/at_media_22_30/gnk 8238648.348492744 -> 8238599.520139367
+      /checks/cutoff/at_warning/gnk 8237765.984670282 -> 8237716.190155757
+      /checks/cutoff/buys_first_5_min_after_warning/n 5 -> 4
+      /checks/cutoff/buys_first_5_min_after_warning/owners 5 -> 4
+      /checks/cutoff/buys_first_5_min_after_warning/usd 103.317712 -> 103.296709
+      /checks/one_address_principle/largest_v1[3]/change_usd 0.01428805236181846 -> 0.014273723223019242
+      /checks/one_address_principle/largest_v1[4]/change_usd -0.014288052361735026 -> -0.014273723222686385
+      /checks/one_address_principle/options/v1/less_usd -0.014288052361735026 -> -0.014273723222686385
+      /checks/one_address_principle/options/v1/more_usd 888.6945240523627 -> 888.694509723223
+      /checks/one_address_principle/options/v1/top_up_grouped_usd 157935.90137079047 -> 157931.74135949765
+      /checks/one_address_principle/options/v1/top_up_one_address_usd 158824.57789029623 -> 158820.41789333225
+      /checks/one_address_principle/options/v2/less_usd -0.014288052361735026 -> -0.014273723222686385
+      /checks/one_address_principle/options/v2/more_usd 860.0637681773629 -> 860.0637538482227
+      /checks/one_address_principle/options/v2/recipients_grouped 985 -> 984
+      /checks/one_address_principle/options/v2/recipients_one_address 986 -> 985
+      /checks/one_address_principle/options/v2/top_up_grouped_usd 161439.9397223194 -> 161435.75851746852
+      /checks/one_address_principle/options/v2/top_up_one_address_usd 162299.98548595002 -> 162295.80429542862
+      /checks/one_address_principle/options/v3/less_usd -9.971571454874706 -> -9.971557125735657
+      /checks/one_address_principle/options/v3/more_usd 679.4345813708351 -> 679.4345670416952
+      /checks/one_address_principle/options/v3/recipients_grouped 992 -> 991
+      /checks/one_address_principle/options/v3/recipients_one_address 994 -> 993
+      /checks/one_address_principle/options/v3/top_up_grouped_usd 175248.943709996 -> 175244.7521241452
+      /checks/one_address_principle/options/v3/top_up_one_address_usd 175918.41357497583 -> 175914.22200345382
+      /checks/p0/alternatives/last_trade/delta_gnk 93.30685316130257 -> 143.11548515113827
+      /checks/p0/alternatives/last_trade/gnk_value_of_payout_usd 1866461.2481041073 -> 1866454.118011981
+      /checks/p0/alternatives/vwap_1h/delta_gnk 90.55641489640402 -> 140.36504688623972
+      /checks/p0/alternatives/vwap_1h/gnk_value_of_payout_usd 1866357.5925785457 -> 1866350.4628823951
+      /checks/p0/alternatives/vwap_24h/delta_gnk 0.0 -> 49.8086319898357
+      /checks/p0/alternatives/vwap_24h/gnk_value_of_payout_usd 1862951.2189426636 -> 1862944.1022592438
+      /checks/p0/alternatives/vwap_30d/delta_gnk 7010.635193085916 -> 7060.443825075752
+      /checks/p0/alternatives/vwap_30d/gnk_value_of_payout_usd 2169496.411117474 -> 2169488.123396904
+      /checks/p0/alternatives/vwap_6h/delta_gnk -303.21320411863417 -> -253.40457212879846
+      /checks/p0/alternatives/vwap_6h/gnk_value_of_payout_usd 1851635.5087869808 -> 1851628.435330848
+      /checks/p0/alternatives/vwap_72h/delta_gnk 1486.3523605277296 -> 1536.1609925175653
+      /checks/p0/alternatives/vwap_72h/gnk_value_of_payout_usd 1920483.359121664 -> 1920476.0226589907
+      /checks/p0/alternatives/vwap_7d/delta_gnk 3271.7576910898497 -> 3321.5663230796927
+      /checks/p0/alternatives/vwap_7d/gnk_value_of_payout_usd 1994469.6983284408 -> 1994462.0792296212
+      /checks/p0/deducted_gnk_at_p0 56398.63036610417 -> 56448.438998094
+      /checks/p0/p0 0.1428805236181846 -> 0.1427372322301924
+      /checks/pending_burns/usd_at_p0 183021.69285447092 -> 182838.14486809963
+      /checks/profit_kept/holders_above_holdings/usd 3050.8457234495004 -> 3051.8172489286358
+      /checks/profit_kept/no_prehack_wgnk/usd 99419.74221194742 -> 99403.26870094742
+      /checks/profit_kept/share_of_top_up 0.6451809241147531 -> 0.6451002163883452
+      /checks/profit_kept/top10_share 0.7691596704311571 -> 0.7692785148091552
+      /checks/profit_kept/top_up_usd 158824.57789029623 -> 158820.41789333225
+      /checks/profit_kept/usd 102470.5879353969 -> 102455.08594987605
+      /checks/recipients_quality/by_kind/derived/gnk 12267728.396423696 -> 12267678.587791706
+      /generated_utc 2026-12-09T06:33:27.508828+00:00 -> 2026-12-11T07:33:55.957113+00:00
+      /p0 0.1428805236181846 -> 0.1427372322301924
+      /totals_v1/gnk 13038524.578206146 -> 13038474.769574154
+      /totals_v1/value 2157202.779299239 -> 2155327.3614687864
+== model/checks_reconciliation.json: leaves 54 -> 56 | added 2 | removed 0 | changed 0
+   changed by section: {}
+   added by section: {'/p0_all_pools': 1, '/p0_v3_part': 1}
+   removed: []
+== model/summary_three_options.json: leaves 740 -> 785 | added 45 | removed 0 | changed 229
+   changed by section: {'/p0': 1, '/k_pool/ladder': 1, '/k_pool/exp': 1, '/k_pool/ladder10': 1, '/k_pool/ladder0913': 1, '/windows/B_steps[1]': 1, '/variants/v1': 22, '/variants/v2': 28, '/variants/v3': 28, '/variants/v0_ignore_b': 22, '/variants/v2_exp': 28, '/variants/v2_ladder10': 28, '/variants/v2_ladder0913': 28, '/categories/v1': 10, '/categories/v2': 13, '/categories/v3': 13, '/counts/owners_paid_v3': 1, '/counts/payees': 1, '/counts/differs': 1}
+   added by section: {'/variants/v1': 4, '/variants/v3': 4, '/variants/v2_exp': 4, '/p0_detail/window_ts[0]': 1, '/p0_detail/v4': 6, '/variants/v0_ignore_b': 4, '/variants/v2_ladder10': 4, '/p0_detail/p0_v02': 1, '/p0_detail/wgnk': 1, '/p0_detail/v3': 4, '/variants/v2_ladder0913': 4, '/p0_detail/swaps': 1, '/p0_detail/window_ts[1]': 1, '/p0_detail/p0': 1, '/variants/v2': 4, '/p0_detail/usd': 1}
+   removed: []

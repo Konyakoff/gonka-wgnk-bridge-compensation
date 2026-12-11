@@ -1,0 +1,235 @@
+{
+ "scan_from_block": 24800000,
+ "freeze_block": 26475449,
+ "factories": {
+  "factories_v3": {
+   "uniswap_v3": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+   "sushi_v3": "0xbaceb8ec6b9355dfc0269c18bac9d6e2bdc29c4f",
+   "pancake_v3": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865"
+  },
+  "factories_v2": {
+   "uniswap_v2": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+   "sushi_v2": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+   "pancake_v2": "0x1097053fd2ea711dad45caccc45eff7548fcb362"
+  },
+  "tokens_paired_with_wgnk": [
+   "WETH",
+   "USDT",
+   "USDC",
+   "DAI",
+   "WBTC",
+   "AURS",
+   "UDS"
+  ],
+  "calls": 105,
+  "pools_found": [
+   {
+    "dex": "uniswap_v3",
+    "pair": "WGNK/WETH",
+    "fee": 3000,
+    "pool": "0xfaa8177f2041bef63bb6c4ec4dfd3e80394fd8c2",
+    "in_model": false
+   },
+   {
+    "dex": "uniswap_v3",
+    "pair": "WGNK/USDT",
+    "fee": 500,
+    "pool": "0xfeb94ae4574318315486a0d73d1c6cbd132b554b",
+    "in_model": false
+   },
+   {
+    "dex": "uniswap_v3",
+    "pair": "WGNK/USDT",
+    "fee": 3000,
+    "pool": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+    "in_model": true
+   },
+   {
+    "dex": "uniswap_v3",
+    "pair": "WGNK/USDT",
+    "fee": 10000,
+    "pool": "0xdbc0edbced03c87a7f287f9949e01c012511f117",
+    "in_model": true
+   }
+  ]
+ },
+ "unknown_pools": {
+  "0xfaa8177f2041bef63bb6c4ec4dfd3e80394fd8c2": {
+   "pair": "WGNK/WETH",
+   "fee": 3000,
+   "wgnk_at_freeze": 1.2609e-05,
+   "events_from_block": 26243607,
+   "events_to_block": 26475449,
+   "events": 0,
+   "events_in_windows": 0
+  },
+  "0xfeb94ae4574318315486a0d73d1c6cbd132b554b": {
+   "pair": "WGNK/USDT",
+   "fee": 500,
+   "wgnk_at_freeze": 1e-09,
+   "events_from_block": 26243607,
+   "events_to_block": 26475449,
+   "events": 0,
+   "events_in_windows": 0
+  }
+ },
+ "v4_initialize": {
+  "events": 25,
+  "pools": 25,
+  "in_model": 25,
+  "on_chain_not_in_model": [],
+  "in_model_not_found_on_chain": [],
+  "pools_list": [
+   {
+    "pool_id": "0xf71cedfca47f7e01990efc05d8d9c9d063bba77fb5c65a0b9697e4c85899cc5d",
+    "block": 25248811,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0xb5edb0df7bf91fc3344cb78eb9d58de7c53dbb699ddcf73a2b05620cda9102f2",
+    "block": 25248814,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0x977e4e95b35b8dcb245171761ec6c53168385391491e0a78906f29bfae1b8125",
+    "block": 25280242,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0xcf6014d6a054dc7014553e58fcf0cc8fe77de177d599095c3a9b3a1f5a6637e0",
+    "block": 25288784,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0xb0f4589c8e83891441e527efde02a10e7af5e69f266cd57201b1af0b49e813d6",
+    "block": 25481178,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0xfa6fed81683775fe31febc8e4eb4da12c2681c0e715ecf090aed6d916a59f07a",
+    "block": 26076040,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0x687f4422eccc375e38857f078517f392876f3ce735800ddfd09d0f4b11ab4b7a",
+    "block": 26443634,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0x1cca55a7bafb696baab99fd2368c67c5b7d2d1bb97c1ae41757b67e062fa3e98",
+    "block": 26443661,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x9a7bd12035be8d1de5e97290fb22962d74670bd2699685f9b3178229ec28e95a",
+    "block": 26443674,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x7dc0d522681ad3452c5484351476e46c2e1a21ee44f00d137b9658017226f8f3",
+    "block": 26443676,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0xe6d96e644df2a839191bf37c0449a3cca7d958d542a6c23f1025be66b407204c",
+    "block": 26443701,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x32b1f209db3bf9ed6f717439bcd7379f9443ea0f5bc39cdfa7ad99830fb481fe",
+    "block": 26443774,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+   },
+   {
+    "pool_id": "0xb442d00622e2893f958a7620eddebff0c4f9b5473c3986837a53721083dd577d",
+    "block": 26443800,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0xec267413445264361c12da92c37632929cbc8636001d549ff1f0e129c5a0d04a",
+    "block": 26443816,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0xb41f475d66bc18fdd4aaea3f4b680e955822a11573e50b3bf093e652a2352d4e",
+    "block": 26444161,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x140f2fc1655393da18a975955bd041f0e8d6f8ec052b363ba5433fc3f21db394",
+    "block": 26444718,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x95deb3467b67e2ed9f82166acae90d5b8ba8f5bc6549ed466d0542d178b0a78b",
+    "block": 26444893,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x836702c689cca75d2a920b67ecd66bd09e887c400f9bc4fb1073a5e2e524804e",
+    "block": 26456546,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0xcffb2f697a3f2618a500936ab8cddd002eaf8214368988c8ce9334383b6b5dd0",
+    "block": 26456552,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0xda9cd1c3b117018e81df67b0f13e724dfb4b80c07209f742a2220b34e2b69175",
+    "block": 26469584,
+    "currency0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+    "currency1": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+   },
+   {
+    "pool_id": "0x736aeb176dcee4dfcd126d28d5155b457b1d82b57f32431ef5a548b5d1c31d5c",
+    "block": 25367720,
+    "currency0": "0x2ac36d4dbe02660aa65cdd8f983c0e0495d2b165",
+    "currency1": "0x972a7a92d92796a98801a8818bcf91f1648f2f68"
+   },
+   {
+    "pool_id": "0xef057c1f31d32f7b920a69915e4d0834381251a5d9063b1757a0b8e60f00522d",
+    "block": 25407637,
+    "currency0": "0x2ac36d4dbe02660aa65cdd8f983c0e0495d2b165",
+    "currency1": "0x972a7a92d92796a98801a8818bcf91f1648f2f68"
+   },
+   {
+    "pool_id": "0x82b09ecdf632000a28b239a10a130499f87c52611e883dac5e98b78ba3d15a9b",
+    "block": 25672535,
+    "currency0": "0x0000000000000000000000000000000000000000",
+    "currency1": "0x972a7a92d92796a98801a8818bcf91f1648f2f68"
+   },
+   {
+    "pool_id": "0xa63503a3b695f972af26bab92f0aea22f29d29cd3851aedac19c91b65ad3c929",
+    "block": 26315891,
+    "currency0": "0x2162fdb116bc95d85b898bdae77e053ef0c36eaa",
+    "currency1": "0x972a7a92d92796a98801a8818bcf91f1648f2f68"
+   },
+   {
+    "pool_id": "0x21da33b7df4b734d75f72909ebd841fc29c92d5408e8010f38dba97d950785ef",
+    "block": 26406590,
+    "currency0": "0x0000000000000000000000000000000000000000",
+    "currency1": "0x972a7a92d92796a98801a8818bcf91f1648f2f68"
+   }
+  ]
+ }
+}

@@ -13,7 +13,8 @@ import pandas as pd
 
 from . import exploit_model as M
 from .lite import Paths, save_json
-from .exploit_const import HACKER_ETH, KEY_BLOCK, MONEY, SNAP_BLOCK, WARN_TS, WGNK, ZERO, ex_paths
+from .exploit_const import (HACKER_ETH, KEY_BLOCK, MONEY, NPM_V3, POSM_V4, SNAP_BLOCK, TOPIC_WETH_DEPOSIT, TOPIC_WETH_WITHDRAWAL, WARN_TS, WETH, WGNK, ZERO,
+                            ex_paths, _hex)
 
 TRANSFER_TOPIC = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 OTC_WINDOW = 48 * 3600          # встречный платёж ищем в пределах ±48 часов от перевода WGNK
@@ -32,7 +33,6 @@ def _load(paths: Paths) -> dict:
     d["comp3"] = json.loads((ex.model / "comp3.json").read_text())
     d["base"] = json.loads((ex.model / "ex_model.json").read_text())
     d["ret"] = json.loads((ex.raw / "return.json").read_text())
-    d["p0"] = d["meta"]["p0_vwap24h"]
     pools = d["pools"]
     d["pool_addrs"] = {p.lower() for p in pools.loc[pools["version"] == "v3", "pool_id"]} | {M.POOL_MANAGER}
     d["ent_of"] = {a: r.entity for r in d["v"].itertuples() for a in r.addresses.split(";")}
@@ -186,12 +186,12 @@ def one_address_principle(d: dict) -> dict:
     try:
         M.GROUP_BY_PLAIN_TRANSFERS = True
         M.build(alt)
-        alt_sum = CV.compute(alt)
+        alt_sum = CV.compute(alt, apply_contract_rule=False)       # v0.3: both sides of the comparison are taken before the contract rule (C-21)
     finally:
         M.GROUP_BY_PLAIN_TRANSFERS = flag
         M.CLUSTERS.clear()
         M.CLUSTERS.update(saved)
-    a = pd.read_parquet(ex.model / "parquet" / "payees.parquet").set_index("entity")           # v0.2: по адресам
+    a = pd.read_parquet(ex.model / "parquet" / "payees_before_contract_rule.parquet").set_index("entity")   # по адресам, до правила о контрактах
     b = pd.read_parquet(alt.model / "parquet" / "payees.parquet").set_index("entity")          # правило v0.1: группы
     s, p0 = d["comp3"], d["p0"]
     px = s["eth_usd_now"]
@@ -219,10 +219,11 @@ def one_address_principle(d: dict) -> dict:
         res["options"][v] = {"addresses_changed": len(ch), "get_more": int(sum(y > 0 for y in ch.values())), "more_usd": float(sum(y for y in ch.values() if y > 0)),
                              "get_less": int(sum(y < 0 for y in ch.values())), "less_usd": float(sum(y for y in ch.values() if y < 0)),
                              "net_usd": float(sum(ch.values())), "outside_groups": int(sum(1 for x in ch if x not in set(grouped))),
-                             "top_up_one_address_usd": float(s["variants"][v]["cost_usd"]), "top_up_grouped_usd": float(alt_sum["variants"][v]["cost_usd"]),
-                             "recipients_one_address": int(s["variants"][v]["recipients"]), "recipients_grouped": int(alt_sum["variants"][v]["recipients"])}
+                             "top_up_one_address_usd": float(s["before_contract_rule"][v]["cost_usd"]), "top_up_grouped_usd": float(alt_sum["variants"][v]["cost_usd"]),
+                             "recipients_one_address": int(s["before_contract_rule"][v]["recipients"]), "recipients_grouped": int(alt_sum["variants"][v]["recipients"])}
     top = sorted(((x, val(a, x, "v1") - val(b, x, "v1")) for x in grouped), key=lambda t: -abs(t[1]))[:5]
     res["largest_v1"] = [{"address": x, "change_usd": float(y)} for x, y in top if abs(y) > 0.005]
+    res["basis"] = "both sides before the contract rule of v0.3 (C-21)"
     return res
 
 
@@ -233,7 +234,7 @@ def supply(d: dict) -> dict:
     b0 = b0[b0.index != ZERO]
     v = d["v"]
     wallets = float(v["b0_wallet"].sum())
-    pools = {a: float(b0.get(a, 0.0)) for a in d["pool_addrs"]}
+    pools = {a: float(b0.get(a, 0.0)) for a in sorted(d["pool_addrs"])}        # sorted: the file must not depend on the order of a set
     infra = {a: float(b0.get(a, 0.0)) for a in M.INFRA if a not in d["pool_addrs"] and a != ZERO and abs(float(b0.get(a, 0.0))) > 1e-9}
     lp = float(v["lp_w_before"].sum())
     total = float(b0.sum())
@@ -427,7 +428,11 @@ def p0_sensitivity(d: dict) -> dict:
     v, p0 = d["v"], d["p0"]
     v = v[~v["is_hacker"]]
     alts = ((d["extra"] or {}).get("p0_alternatives") or {})
-    out = {"id": "p0", "p0": p0, "alternatives": {}}
+    # v0.3: p₀ считается по всем пулам; альтернативные окна ниже посчитаны, как в v0.2, по таблице сделок базы
+    # (четыре пула WGNK/USDT: два v3 и два v4; пула v4 WGNK/ETH в ней нет)
+    out = {"id": "p0", "p0": p0, "p0_two_v3_pools": d["p0_detail"]["v3"]["vwap"],
+           "alternatives_basis": "the four WGNK/USDT pools of the database table (two Uniswap v3, two v4), as in v0.2; the v4 WGNK/ETH pool is not in them",
+           "alternatives": {}}
     sellers = v[(v["v1_m_usd"] < -0.01) & (v["honest_wgnk"] > 0)]
     out["owners_affected"] = int(len(sellers))
     out["deducted_gnk_at_p0"] = float((-sellers["v1_m_usd"] / p0).clip(upper=sellers["honest_wgnk"]).sum())
@@ -486,6 +491,163 @@ def nft_transfers(d: dict) -> dict:
     return {"id": "nft_transfers", "v3_changed": ch, "v4_changed": ch4, "v3_positions": len(lx.get("owners") or {})}
 
 
+# ── 12а. Выручка вернулась покупателю (v0.3) ────────────────────────────────
+
+def proceeds_returned(d: dict) -> dict:
+    """Пары «отправитель WGNK → получатель», где получатель продал WGNK на бирже и вернул отправителю не больше вырученного
+    в той же валюте. Правило «один адрес — один человек» этот возврат не учитывает: расчёт берёт деньги только из транзакций,
+    где у самого адреса менялся WGNK. Таблица показывает цену правила по этим случаям; на выплаты она не влияет."""
+    dw, v = d["dw"], d["v"].set_index("entity")
+    sales = defaultdict(list)                                    # адрес → [(блок, валюта, сумма)] продаж WGNK за деньги
+    for r in dw.itertuples(index=False):
+        if r.d_wgnk < 0 and r.d_usd > 0.005:
+            for t, x in json.loads(r.tokens or "{}").items():
+                if x > 0:
+                    sales[r.address].append((int(r.block), t, float(x)))
+    sent = defaultdict(list)                                     # (отправитель, получатель) → [(блок, WGNK)]
+    for a, b, _h, w, blk in M.plain_edges(d, d["pool_addrs"]):
+        sent[(a, b)].append((blk, w))
+    rows = []
+    for (a, b), tr in sorted(sent.items()):
+        if a in HACKER_ETH or b in HACKER_ETH or not d["otc"]:
+            continue
+        first = min(blk for blk, _ in tr)
+        for m in sorted(_money_between(d, a, b), key=lambda m: (m["block"], m["tx"])):
+            if m["from"] != b or m["to"] != a or m["block"] < first:
+                continue
+            s_ = [x for blk, t, x in sales[b] if first <= blk <= m["block"] and t == m["token"]]
+            if not s_ or m["amount"] > sum(s_) + 1e-9:
+                continue
+            ent = d["ent_of"].get(a, a)
+            pay = {o: float(v.at[ent, f"{o}_pay_{m['token'].lower()}"]) if ent in v.index and f"{o}_pay_{m['token'].lower()}" in v.columns else 0.0
+                   for o in ("v1", "v2", "v3")}
+            rows.append({"wgnk_sender": a, "wgnk_receiver": b, "same_owner_in_model": d["ent_of"].get(a, a) == d["ent_of"].get(b, b),
+                         "wgnk_sent": float(sum(w for blk, w in tr if blk <= m["block"])), "first_transfer_block": first,
+                         "receiver_sold_for": float(sum(s_)), "token": m["token"], "returned": m["amount"], "return_tx": m["tx"], "return_block": m["block"],
+                         "return_equals_proceeds": bool(any(abs(x - m["amount"]) < 1e-9 for x in s_) or abs(sum(s_) - m["amount"]) < 1e-9),
+                         **{f"{o}_payout_of_sender_in_token": pay[o] for o in pay},
+                         **{f"{o}_payout_less_if_counted": min(pay[o], m["amount"]) for o in pay}})
+    cols = ["wgnk_sender", "wgnk_receiver", "same_owner_in_model", "wgnk_sent", "first_transfer_block", "receiver_sold_for", "token", "returned", "return_tx",
+            "return_block", "return_equals_proceeds"] + [f"{o}_{k}" for k in ("payout_of_sender_in_token", "payout_less_if_counted") for o in ("v1", "v2", "v3")]
+    df = pd.DataFrame(rows, columns=cols)
+    df.to_csv(d["ex"].model / "critique" / "proceeds_returned.csv", index=False)
+    hit = df[(df[[f"{o}_payout_less_if_counted" for o in ("v1", "v2", "v3")]].sum(axis=1) > 0)]
+    return {"id": "proceeds_returned", "payments": int(len(df)), "pairs": int(df[["wgnk_sender", "wgnk_receiver"]].drop_duplicates().shape[0]),
+            "exact_return_of_proceeds": int(df["return_equals_proceeds"].sum()) if len(df) else 0,
+            "pairs_with_a_payout": int(hit[["wgnk_sender", "wgnk_receiver"]].drop_duplicates().shape[0]),
+            "payout_less_if_counted": {o: float(hit[f"{o}_payout_less_if_counted"].sum()) for o in ("v1", "v2", "v3")},
+            "addresses_with_a_payout": sorted(set(hit["wgnk_sender"]))}
+
+
+# ── 12б. Деньги транзакции, не отнесённые ни на один адрес (v0.3) ───────────
+
+def unattributed_money(d: dict) -> dict:
+    """Контроль сохранения денег по транзакции. Изменения денег и WGNK по адресам считаются заново из чеков (независимо от
+    exploit_model.tx_deltas) и сравниваются с журналом: в список идёт адрес, у которого изменились деньги (≥ 0,01 USD), WGNK
+    не менялся, строки журнала нет и ни одно правило модели его не использовало. Строгое условие: в операции с ликвидностью
+    таких адресов среди отправителей транзакции и получателей NFT позиции быть не должно (v0.2: три случая — вход через сервис)."""
+    lp_tx = set(d["lp"].loc[(d["lp"]["block_number"] >= KEY_BLOCK) & (d["lp"]["pool_version"] == "v3"), "tx_hash"].str.lower())
+    if len(d["v4mods"]):
+        lp_tx |= set(d["v4mods"].loc[d["v4mods"]["block_number"] >= KEY_BLOCK, "tx_hash"])
+    rows_of, used_of = defaultdict(set), defaultdict(set)
+    for r in d["dw"].itertuples(index=False):
+        rows_of[r.tx_hash].add(r.address)
+        for col in ("via_third_party", "lp_via_service"):
+            x = getattr(r, col, None)
+            if isinstance(x, str) and x:
+                used_of[r.tx_hash].update(x.split(";"))
+        if isinstance(getattr(r, "via_detail", None), str) and r.via_detail:
+            vd = json.loads(r.via_detail)
+            for key in ("used", "opposite", "excluded"):
+                used_of[r.tx_hash].update(x[0] for x in vd.get(key) or [])
+    skip = set(M.INFRA) | d["pool_addrs"] | set(M.BUILDERS) | set(M.ROUTE_HOPS) | set(M.ENTRY_POINTS) | set((d.get("block_miner") or {}).values()) | {WETH, ZERO, WGNK}
+    nft = {NPM_V3: "v3", POSM_V4: "v4"}
+    t1_block = int(d["meta"]["t1_block"])
+    out = []
+    for h, rc in d["rcs"].items():
+        if rc.get("status") != "0x1":
+            continue
+        tx = d["txs"].get(h) or {}
+        block = _hex(tx.get("blockNumber"))
+        if block < KEY_BLOCK:
+            continue
+        px = M._eth_price(d, block)
+        dwg, dm, tok, other_tok, nft_to = defaultdict(float), defaultdict(float), defaultdict(lambda: defaultdict(float)), set(), {}
+        for lg in rc["logs"]:
+            a, tp = lg["address"], lg["topics"]
+            t0 = tp[0] if tp else None
+            if t0 == TRANSFER_TOPIC and len(tp) == 4 and a in nft:
+                nft_to[f"{nft[a]}:{int(tp[3], 16)}"] = "0x" + tp[2][-40:]
+            if t0 == TRANSFER_TOPIC and len(tp) == 3 and a != WGNK and a not in MONEY:
+                other_tok.update(("0x" + tp[1][-40:], "0x" + tp[2][-40:]))
+            if t0 == TRANSFER_TOPIC and len(tp) == 3 and (a == WGNK or a in MONEY):
+                f, to = "0x" + tp[1][-40:], "0x" + tp[2][-40:]
+                x = _hex(lg["data"]) if lg["data"] not in ("0x", "") else 0
+                if a == WGNK:
+                    dwg[f] -= x / 1e9
+                    dwg[to] += x / 1e9
+                else:
+                    sym, dec = MONEY[a]
+                    usd = x / 10 ** dec * (px if a == WETH else 1.0)
+                    dm[f] -= usd
+                    dm[to] += usd
+                    tok[f][sym] -= x / 10 ** dec
+                    tok[to][sym] += x / 10 ** dec
+            elif a == WETH and t0 in (TOPIC_WETH_DEPOSIT, TOPIC_WETH_WITHDRAWAL) and len(tp) == 2:
+                who = "0x" + tp[1][-40:]
+                x = _hex(lg["data"]) / 1e18
+                sgn = 1 if t0 == TOPIC_WETH_DEPOSIT else -1
+                dm[who] += sgn * x * px
+                tok[who]["WETH"] += sgn * x
+        val = _hex(tx.get("value")) / 1e18
+        f0, to0 = (tx.get("from") or "").lower(), (tx.get("to") or "").lower()
+        if val:
+            dm[f0] -= val * px
+            dm[to0] += val * px
+            tok[f0]["ETH"] -= val
+            tok[to0]["ETH"] += val
+        for it in d["ints"].get(h) or []:
+            if it.get("isError") not in (None, "0"):
+                continue
+            x = int(it["value"]) / 1e18
+            if x:
+                dm[it["from"]] -= x * px
+                dm[it["to"]] += x * px
+                tok[it["from"]]["ETH"] -= x
+                tok[it["to"]]["ETH"] += x
+        owners = set(nft_to.values())
+        for b in sorted(dm):
+            m = dm[b]
+            if abs(m) < 0.01 or abs(dwg.get(b, 0.0)) >= M.DUST_WGNK or b in skip or b in rows_of[h] or b in used_of[h]:
+                continue
+            vals = [x for x in tok[b].values() if abs(x) > 1e-9]
+            one = bool(vals) and (all(x > 0 for x in vals) or all(x < 0 for x in vals))
+            role = "tx_sender" if b == f0 else ("nft_recipient" if b in owners else "other")
+            if h in lp_tx and role != "other":
+                kind = "liquidity operation: sender or NFT recipient without a row"
+            elif b in other_tok:
+                kind = "moved tokens outside the currency list"
+            elif not one:
+                kind = "money in both directions"
+            elif m > 0:
+                kind = "only received money"
+            elif role == "tx_sender":
+                kind = "transaction sender, only paid"
+            else:
+                kind = "other payer"
+            out.append({"tx_hash": h, "block": block, "window": "A" if block <= t1_block else "B", "is_lp_tx": h in lp_tx, "address": b, "role": role,
+                        "kind": kind, "d_usd": round(m, 6), "tokens": json.dumps({k: round(x, 9) for k, x in sorted(tok[b].items()) if abs(x) > 1e-12})})
+    df = pd.DataFrame(out, columns=["tx_hash", "block", "window", "is_lp_tx", "address", "role", "kind", "d_usd", "tokens"]).sort_values(["block", "tx_hash", "address"])
+    df.to_csv(d["ex"].model / "critique" / "unattributed_money.csv", index=False)
+    paid = set(d["v"].loc[d["v"]["v1_paid"] | d["v"]["v2_paid"] | d["v"]["v3_paid"], "entity"])
+    known = set(d["ent_of"])
+    strict = df[df["kind"].str.startswith("liquidity operation")]
+    return {"id": "unattributed_money", "cases": int(len(df)), "txs": int(df["tx_hash"].nunique()), "addresses": int(df["address"].nunique()),
+            "by_kind": {k: int(n) for k, n in sorted(df["kind"].value_counts().items())},
+            "lp_sender_or_nft_recipient_without_row": int(len(strict)), "lp_cases": sorted(set(strict["tx_hash"])),
+            "addresses_in_register": int(len(set(df["address"]) & known)), "addresses_with_a_payout": int(len({d["ent_of"][a] for a in set(df["address"]) & known} & paid))}
+
+
 # ── 13. Заявки на вывод поддельных WGNK в GNK, которые висят в мосте ────────
 
 def pending_burns(d: dict) -> dict:
@@ -538,8 +700,13 @@ def fixes(d: dict) -> dict:
     return out
 
 
+def contract_payees(d: dict) -> dict:
+    """v0.3 (C-21): контракты среди получателей — сколько контрактов в каждом решении и какие суммы (по формуле, до правила)."""
+    return {"id": "contract_payees", **d["comp3"]["contract_rule"]}
+
+
 CHECKS = (clusters, one_address_principle, supply, bridge_in_flight, untracked_tokens, profit_kept, concentration, cutoff, after_freeze, p0_sensitivity,
-          recipients_quality, passive_after_warning, nft_transfers, pending_burns, fixes)
+          recipients_quality, passive_after_warning, nft_transfers, proceeds_returned, unattributed_money, contract_payees, pending_burns, fixes)
 
 
 def build(paths: Paths) -> dict:

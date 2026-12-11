@@ -1,0 +1,46 @@
+deployment tx: from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a block 26285915 contract created 0xa1e16bc461142117207382f02f365407722bfca7
+code before deployment block: 0x | wgnk() 0x972a7a92d92796a98801a8818bcf91f1648f2f68 usdc() 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48 usdt() 0xdac17f958d2ee523a2206206994597c13d831ec7
+
+snapshot (block 26443612): count() = 4; WGNK balance of the contract 600.0
+   offer 1: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=0 partial=1 status=0 price=0.16 remaining=300.0 filled=0.0 escrow=48000000 proceeds=0 revision=1 -> WGNK held for the maker 0.0
+   offer 2: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=1 partial=1 status=0 price=0.17 remaining=300.0 filled=0.0 escrow=300000000000 proceeds=0 revision=1 -> WGNK held for the maker 300.0
+   offer 3: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=0 partial=1 status=0 price=0.15 remaining=400.0 filled=0.0 escrow=60000000 proceeds=0 revision=1 -> WGNK held for the maker 0.0
+   offer 4: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=1 partial=1 status=0 price=0.18 remaining=300.0 filled=0.0 escrow=300000000000 proceeds=0 revision=1 -> WGNK held for the maker 300.0
+   WGNK held by maker: {'0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a': 600.0}
+
+freeze (block 26475449): count() = 4; WGNK balance of the contract 0.0
+   offer 1: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=0 partial=1 status=2 price=0.16 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   offer 2: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=1 partial=1 status=2 price=0.17 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   offer 3: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=0 partial=1 status=2 price=0.15 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   offer 4: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=1 partial=1 status=2 price=0.18 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   WGNK held by maker: {'0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a': 0.0}
+
+now (block 26606341): count() = 4; WGNK balance of the contract 0.0
+   offer 1: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=0 partial=1 status=2 price=0.16 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   offer 2: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=1 partial=1 status=2 price=0.17 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   offer 3: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=0 partial=1 status=2 price=0.15 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   offer 4: maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f sells=1 partial=1 status=2 price=0.18 remaining=0.0 filled=0.0 escrow=0 proceeds=0 revision=2 -> WGNK held for the maker 0.0
+   WGNK held by maker: {'0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a': 0.0}
+
+events of the contract, blocks 26285915..26606341: 8
+   block 26286429 tx 0xc614827f92bf60d8e8039716e0b1916f5f427ca3b8555ceb67592dc243393f34 Created id=1 maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f95… sells=0 price=0.16 quantity=300.0 allowPartial=1
+   block 26286433 tx 0x6e26cfcde3ffe83ead58e24938db12744063e3ae23ddc53c63f9fb781e9f1504 Created id=2 maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f95… sells=1 price=0.17 quantity=300.0 allowPartial=1
+   block 26286440 tx 0x40a6a79a18c1cdb181cbd8d171359dae8627ec51862357c30f07927d8e75ffc5 Created id=3 maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f95… sells=0 price=0.15 quantity=400.0 allowPartial=1
+   block 26286450 tx 0xb9e610c2bc1ea6b3a16fc084137839bd043a8e570ddf58bb685c66b8f1e40f33 Created id=4 maker 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a quote 0xdac17f95… sells=1 price=0.18 quantity=300.0 allowPartial=1
+   block 26465112 tx 0xa820be569c093f929349ded707c2a98ebe6dbe7a8a45290cb6644a9c108c23c6 Cancelled id=1 [2]
+   block 26465114 tx 0xdc2c70eb614d43ff48fd45a12ebc2ba4fb4cf017455200fc72ca09a8e8e1ebcd Cancelled id=2 [2]
+   block 26465118 tx 0xd11a037a971fec8d43822d8837b0038a02a0e1488309882f614d991b4d4fd9bd Cancelled id=4 [2]
+   block 26465120 tx 0xa744cea37d40ce934a6964e15f157dd8d9b065e935f0a2e4049814fdca5afe58 Cancelled id=3 [2]
+
+transactions with a WGNK transfer of the contract (package data), receipts from the node:
+   block 26286433 0x6e26cfcde3ffe83ead58e24938db12744063e3ae23ddc53c63f9fb781e9f1504 0xa4a80480 -> 0xa1e16bc4 300.0 WGNK | tx.from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a tx.to 0xa1e16bc461142117207382f02f365407722bfca7 selector 0x21b81f54 status 0x1 | logs [('0x8c5be1e5', '0x972a7a92'), ('Transfer', '0x972a7a92'), ('Created', '0xa1e16bc4')]
+   block 26286450 0xb9e610c2bc1ea6b3a16fc084137839bd043a8e570ddf58bb685c66b8f1e40f33 0xa4a80480 -> 0xa1e16bc4 300.0 WGNK | tx.from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a tx.to 0xa1e16bc461142117207382f02f365407722bfca7 selector 0x21b81f54 status 0x1 | logs [('0x8c5be1e5', '0x972a7a92'), ('Transfer', '0x972a7a92'), ('Created', '0xa1e16bc4')]
+   block 26465114 0xdc2c70eb614d43ff48fd45a12ebc2ba4fb4cf017455200fc72ca09a8e8e1ebcd 0xa1e16bc4 -> 0xa4a80480 300.0 WGNK | tx.from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a tx.to 0xa1e16bc461142117207382f02f365407722bfca7 selector 0x00efa895 status 0x1 | logs [('Transfer', '0x972a7a92'), ('Cancelled', '0xa1e16bc4')]
+   block 26465118 0xd11a037a971fec8d43822d8837b0038a02a0e1488309882f614d991b4d4fd9bd 0xa1e16bc4 -> 0xa4a80480 300.0 WGNK | tx.from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a tx.to 0xa1e16bc461142117207382f02f365407722bfca7 selector 0x00efa895 status 0x1 | logs [('Transfer', '0x972a7a92'), ('Cancelled', '0xa1e16bc4')]
+selectors: create 0x21b81f54 cancel 0x00efa895 fill 0x8b96c856 claim 0x379607f5 resize 0xd987b687
+
+WGNK Transfer logs with the contract as sender or receiver, blocks 26284915..26606341, from the node: 4
+   block 26286433 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a -> 0xa1e16bc461142117207382f02f365407722bfca7 300.0
+   block 26286450 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a -> 0xa1e16bc461142117207382f02f365407722bfca7 300.0
+   block 26465114 0xa1e16bc461142117207382f02f365407722bfca7 -> 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a 300.0
+   block 26465118 0xa1e16bc461142117207382f02f365407722bfca7 -> 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a 300.0

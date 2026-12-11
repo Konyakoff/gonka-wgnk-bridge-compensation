@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Every payout that differs between the published v0.1 register and this version, with the reason.
+"""Every payout that differs between a published version of the register and this version, with the reason.
 
-    python tools/payout_changes.py --baseline PATH_TO_v0.1_CHECKOUT [--out registers/changes_vs_v0.1.csv]
+    python tools/payout_changes.py --baseline PATH_TO_v0.2_CHECKOUT [--out registers/changes_vs_v0.2.csv]
 
-Reads `registers/register_detailed.csv` of both versions and `registers/change_reasons.csv` (address → thesis, corrections,
-reason; kept by hand). Fails if a changed payee has no reason or a listed payee did not change: no unexplained change.
+Reads `registers/register_detailed.csv` of both versions and a table of reasons kept by hand (address → thesis, corrections,
+reason). Fails if a changed payee has no reason or a listed payee did not change: no unexplained change.
+
+v0.3 is compared with the published v0.2: reasons in `registers/change_reasons_v0.3.csv`, result in
+`registers/changes_vs_v0.2.csv`. The comparison of v0.2 with v0.1 (`registers/change_reasons.csv` →
+`registers/changes_vs_v0.1.csv`) is kept in the repository exactly as published with v0.2; to reproduce it, check out tag
+`v0.2-draft` and run its own copy of this script against a checkout of `v0.1-draft`.
 """
 from __future__ import annotations
 
@@ -17,12 +22,14 @@ import pandas as pd
 REPO = Path(__file__).resolve().parents[1]
 PAY = ("gnk", "usdt", "usdc", "dai", "eth")
 OPTIONS = ("v1", "v2", "v3")
+OLD_LABEL, NEW_LABEL = "v0.2", "v0.3"
+REASONS = "change_reasons_v0.3.csv"
 
 
-def changes(baseline: Path, repo: Path = REPO) -> pd.DataFrame:
+def changes(baseline: Path, repo: Path = REPO, reasons: str = REASONS, old_label: str = OLD_LABEL, new_label: str = NEW_LABEL) -> pd.DataFrame:
     old = pd.read_csv(baseline / "registers" / "register_detailed.csv").set_index("payee_eth_address")
     new = pd.read_csv(repo / "registers" / "register_detailed.csv").set_index("payee_eth_address")
-    why = pd.read_csv(repo / "registers" / "change_reasons.csv").set_index("address")
+    why = pd.read_csv(repo / "registers" / reasons).set_index("address")
     rows = []
     for a in sorted(set(old.index) | set(new.index)):
         for v in OPTIONS:
@@ -30,12 +37,12 @@ def changes(baseline: Path, repo: Path = REPO) -> pd.DataFrame:
                 was = float(old.at[a, f"{v}_{k}"]) if a in old.index else 0.0
                 now = float(new.at[a, f"{v}_{k}"]) if a in new.index else 0.0
                 if abs(was - now) > 1e-9:
-                    rows.append({"payee_eth_address": a, "option": int(v[1]), "currency": k.upper(), "v0.1": was, "v0.2": now, "change": now - was})
-    d = pd.DataFrame(rows)
+                    rows.append({"payee_eth_address": a, "option": int(v[1]), "currency": k.upper(), old_label: was, new_label: now, "change": now - was})
+    d = pd.DataFrame(rows, columns=["payee_eth_address", "option", "currency", old_label, new_label, "change"])
     missing = sorted(set(d["payee_eth_address"]) - set(why.index))
     stale = sorted(set(why.index) - set(d["payee_eth_address"]))
     if missing or stale:
-        raise SystemExit(f"UNEXPLAINED changed payees: {missing}\nlisted in change_reasons.csv but unchanged: {stale}")
+        raise SystemExit(f"UNEXPLAINED changed payees: {missing}\nlisted in {reasons} but unchanged: {stale}")
     for c in ("thesis", "corrections", "reason"):
         d[c] = d["payee_eth_address"].map(why[c])
     return d.sort_values(["thesis", "payee_eth_address", "option", "currency"]).reset_index(drop=True)
@@ -43,8 +50,8 @@ def changes(baseline: Path, repo: Path = REPO) -> pd.DataFrame:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--baseline", required=True, help="checkout of the published v0.1 (tag v0.1-draft)")
-    ap.add_argument("--out", default=str(REPO / "registers" / "changes_vs_v0.1.csv"))
+    ap.add_argument("--baseline", required=True, help="checkout of the published v0.2 (tag v0.2-draft)")
+    ap.add_argument("--out", default=str(REPO / "registers" / "changes_vs_v0.2.csv"))
     args = ap.parse_args()
     d = changes(Path(args.baseline))
     d.to_csv(args.out, index=False)

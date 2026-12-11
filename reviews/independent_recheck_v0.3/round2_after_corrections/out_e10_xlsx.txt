@@ -1,0 +1,18 @@
+sheet 'Option 1' (946, 17) ['rank', 'payee_eth_address', 'payee_eth_address_checksum', 'payee_address_kind', 'category', 'wgnk_v2', 'usdt', 'usdc']
+sheet 'Option 2' (985, 17) ['rank', 'payee_eth_address', 'payee_eth_address_checksum', 'payee_address_kind', 'category', 'wgnk_v2', 'usdt', 'usdc']
+sheet 'Option 3' (993, 17) ['rank', 'payee_eth_address', 'payee_eth_address_checksum', 'payee_address_kind', 'category', 'wgnk_v2', 'usdt', 'usdc']
+sheet 'Payout form' (18, 6) ['option', 'form', 'paid_to', 'unit', 'recipients', 'total']
+sheet 'All options' (993, 27) ['payee_eth_address', 'gonka_address', 'gonka_address_status', 'category', 'option1_gnk', 'option1_usdt', 'option1_usdc', 'option1_dai']
+sheet 'All addresses (detailed)' (1350, 68) ['payee_eth_address', 'owner_group', 'group_size', 'all_addresses', 'gonka_address', 'gonka_address_status', 'gonka_key_already_signed', 'category']
+sheet 'Changes vs v0.2' (48, 9) ['payee_eth_address', 'option', 'currency', 'v0.2', 'v0.3', 'change', 'thesis', 'corrections']
+sheet 'v0.2 vs v0.1 (history)' (157, 9) ['payee_eth_address', 'option', 'currency', 'v0.1', 'v0.2', 'change', 'thesis', 'corrections']
+sheet 'Bridge requests in flight' (45, 10) ['gonka_sender', 'eth_destination', 'gnk', 'gonka_height', 'time_utc', 'gonka_tx', 'after_attack', 'request_id']
+sheet 'Bridge reserve (Gonka)' (18, 12) ['gonka_address', 'token', 'balance_before', 'balance_now', 'balance_before_units', 'balance_now_units', 'balance_units_at_7122700', 'balance_units_at_7122900']
+sheet 'Attacker addresses' (4, 3) ['chain', 'address', 'role']
+sheet 'Parameters and totals' (77, 2) ['parameter', 'value']
+sheet 'Option 1': rows 946, columns shared with register_detailed 4, cells compared 3784, differing 0
+sheet 'Option 2': rows 985, columns shared with register_detailed 4, cells compared 3940, differing 0
+sheet 'Option 3': rows 993, columns shared with register_detailed 4, cells compared 3972, differing 0
+sheet 'All options': rows 993, columns shared with register_detailed 5, cells compared 4965, differing 0
+sheet 'All addresses (detailed)': rows 1350, columns shared with register_detailed 67, cells compared 90450, differing 0
+p0 window: v4 swap txs 67 | also contain a v3 WGNK swap (arbitrage between the pools, both legs are trades): 56

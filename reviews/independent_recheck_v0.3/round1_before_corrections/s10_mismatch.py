@@ -1,0 +1,26 @@
+import pandas as pd
+R = "/v3/01_external_review/independent_review"
+o = pd.read_csv(R + "/s09_pool_vs_attributed.csv")
+pd.set_option("display.width", 300); pd.set_option("display.max_columns", 60)
+x = o[(~o.lp) & (o.rows > 0)].copy()
+# чистые покупки у пулов: WGNK у покупателей ≈ WGNK, отданным пулами (нетто)
+b = x[(x.pool_buy_w > 0) & (x.attr_buy_w > 0)].copy()
+b["w_ratio"] = b.attr_buy_w / (b.pool_buy_w - b.pool_sell_w).where((b.pool_buy_w - b.pool_sell_w) > 0)
+b["usd_ratio"] = b.attr_buy_usd / (b.pool_buy_usd - b.pool_sell_usd).where((b.pool_buy_usd - b.pool_sell_usd) > 0)
+pb = b[(b.w_ratio > 0.9) & (b.w_ratio < 1.02) & (b.attr_sell_w == 0)]
+print("pure pool buys:", len(pb), "pool usd", round((pb.pool_buy_usd - pb.pool_sell_usd).sum(), 2), "attr usd", round(pb.attr_buy_usd.sum(), 2))
+pb = pb.assign(diff=pb.attr_buy_usd - (pb.pool_buy_usd - pb.pool_sell_usd))
+print("  attributed < 80% of pool money:", len(pb[pb.usd_ratio < 0.8]), round(pb[pb.usd_ratio < 0.8]["diff"].sum(), 2))
+print(pb[pb.usd_ratio < 0.8].sort_values("diff")[["tx", "block", "win", "pool_buy_usd", "pool_sell_usd", "attr_buy_usd", "attr_buy_w", "pool_buy_w", "diff"]].head(25).to_string())
+print("  attributed > 125% of pool money:", len(pb[pb.usd_ratio > 1.25]), round(pb[pb.usd_ratio > 1.25]["diff"].sum(), 2))
+print(pb[pb.usd_ratio > 1.25].sort_values("diff")[["tx", "block", "win", "pool_buy_usd", "pool_sell_usd", "attr_buy_usd", "attr_buy_w", "pool_buy_w", "diff"]].tail(25).to_string())
+s = x[(x.pool_sell_w > 0) & (x.attr_sell_w > 0)].copy()
+s["w_ratio"] = s.attr_sell_w / (s.pool_sell_w - s.pool_buy_w).where((s.pool_sell_w - s.pool_buy_w) > 0)
+s["usd_ratio"] = s.attr_sell_usd / (s.pool_sell_usd - s.pool_buy_usd).where((s.pool_sell_usd - s.pool_buy_usd) > 0)
+ps = s[(s.w_ratio > 0.98) & (s.w_ratio < 1.1) & (s.attr_buy_w == 0)]
+ps = ps.assign(diff=ps.attr_sell_usd - (ps.pool_sell_usd - ps.pool_buy_usd))
+print("pure pool sells:", len(ps), "pool usd", round((ps.pool_sell_usd - ps.pool_buy_usd).sum(), 2), "attr usd", round(ps.attr_sell_usd.sum(), 2))
+print("  attributed < 80%:", len(ps[ps.usd_ratio < 0.8]), round(ps[ps.usd_ratio < 0.8]["diff"].sum(), 2))
+print(ps[ps.usd_ratio < 0.8].sort_values("diff")[["tx", "block", "win", "pool_sell_usd", "pool_buy_usd", "attr_sell_usd", "attr_sell_w", "pool_sell_w", "diff"]].head(25).to_string())
+print("  attributed > 125%:", len(ps[ps.usd_ratio > 1.25]), round(ps[ps.usd_ratio > 1.25]["diff"].sum(), 2))
+print(ps[ps.usd_ratio > 1.25].sort_values("diff")[["tx", "block", "win", "pool_sell_usd", "pool_buy_usd", "attr_sell_usd", "attr_sell_w", "pool_sell_w", "diff"]].tail(15).to_string())

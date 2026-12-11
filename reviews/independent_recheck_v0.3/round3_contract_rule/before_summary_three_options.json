@@ -1,0 +1,988 @@
+{
+ "p0": 0.1427372322301924,
+ "p0_detail": {
+  "p0": 0.1427372322301924,
+  "swaps": 185,
+  "usd": 56741.158774624346,
+  "wgnk": 397521.781024294,
+  "window_ts": [
+   1794938459,
+   1795024859
+  ],
+  "v3": {
+   "swaps": 118,
+   "usd": 36124.387922,
+   "wgnk": 252829.336057965,
+   "vwap": 0.1428805236181846
+  },
+  "v4": {
+   "swaps": 67,
+   "usd": 20616.770852624348,
+   "wgnk": 144692.444966329,
+   "pools_with_swaps": [
+    "0x21da33b7df4b734d75f72909ebd841fc29c92d5408e8010f38dba97d950785ef"
+   ],
+   "swaps_in_unpriced_pools": 0,
+   "vwap": 0.1424868510406471
+  },
+  "p0_v02": 0.1428805236181846
+ },
+ "eth_usd_now": 1729.1468,
+ "t0_block": 26443607,
+ "snap_block": 26443612,
+ "t1_block": 26445519,
+ "t1_ts": 1795047847,
+ "t2_block": 26475449,
+ "t2_ts": 1795408200,
+ "k_pool": {
+  "ladder": 0.21760238002783852,
+  "exp": 0.12581411262058909,
+  "ladder10": 0.2134660896788132,
+  "ladder0913": 0.1983948613730369
+ },
+ "ts_mismatch_rows": 0,
+ "entities_missing_in_base": [],
+ "gradient": [
+  {
+   "until_ts": 1795052141,
+   "k": 0.5
+  },
+  {
+   "until_ts": 1795089780,
+   "k": 0.25
+  },
+  {
+   "until_ts": 1795134247,
+   "k": 0.125
+  },
+  {
+   "until_ts": 1795408200,
+   "k": 0.0
+  }
+ ],
+ "windows": {
+  "A": {
+   "swaps": 2019,
+   "usd": 554429.357271,
+   "txs": 1564,
+   "entities": 357
+  },
+  "B": {
+   "swaps": 1261,
+   "usd": 15840.906339,
+   "txs": 1034,
+   "entities": 190
+  },
+  "B_steps": [
+   {
+    "from_ts": 1795047847,
+    "to_ts": 1795052141,
+    "k": 0.5,
+    "swaps": 151,
+    "usd": 2564.4007189999998,
+    "entities": 46
+   },
+   {
+    "from_ts": 1795052141,
+    "to_ts": 1795089780,
+    "k": 0.25,
+    "swaps": 592,
+    "usd": 7327.878529,
+    "entities": 105
+   },
+   {
+    "from_ts": 1795089780,
+    "to_ts": 1795134247,
+    "k": 0.125,
+    "swaps": 278,
+    "usd": 2976.993818,
+    "entities": 63
+   },
+   {
+    "from_ts": 1795134247,
+    "to_ts": 1795408200,
+    "k": 0.0,
+    "swaps": 240,
+    "usd": 2971.6332730000004,
+    "entities": 79
+   }
+  ]
+ },
+ "variants": {
+  "v1": {
+   "recipients": 946,
+   "recipients_gnk": 847,
+   "recipients_money": 162,
+   "recipients_ge_1usd": 830,
+   "totals": {
+    "gnk": 13038474.769574154,
+    "usdt": 213425.75950866254,
+    "usdc": 21879.208886070322,
+    "dai": 0.0,
+    "eth": 34.08998701662776
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 235304.96839473286,
+   "money_people_usd": 294251.56035657634,
+   "value_people_usd": 2155327.3614687864,
+   "n_eth": 68,
+   "n_token_transfers": 111,
+   "n_wgnk_v2_transfers": 845,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006073799302856,
+   "gas_usd": 10.502490628375684,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13039984.499574164,
+   "eth_usd": 1729.1468,
+   "eth_need": 681.8742482617466,
+   "eth_gap": 88.43922857831319,
+   "eth_surplus": 0.0,
+   "gnk_gap": 41306.7334328367,
+   "cost_usd": 158820.41789333225,
+   "cost_gnk_eq": 1112676.8777273367,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.00963185558998553,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 753.8496024223929,
+     "eth_gap": 160.41458273895944,
+     "eth_surplus": 0.0,
+     "gnk_gap": 41306.7334328367,
+     "cost_usd": 255538.33497743972,
+     "cost_gnk_eq": 1790271.052512304
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 622.9853221303088,
+     "eth_gap": 29.55030244687532,
+     "eth_surplus": 0.0,
+     "gnk_gap": 41306.7334328367,
+     "cost_usd": 62102.500809224766,
+     "cost_gnk_eq": 435082.70294236916
+    }
+   }
+  },
+  "v2": {
+   "recipients": 985,
+   "recipients_gnk": 847,
+   "recipients_money": 213,
+   "recipients_ge_1usd": 863,
+   "totals": {
+    "gnk": 13040899.244002398,
+    "usdt": 215668.54678799483,
+    "usdc": 22377.954235265337,
+    "dai": 0.0,
+    "eth": 34.31394277514466
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 238046.50102326018,
+   "money_people_usd": 297380.3453682847,
+   "value_people_usd": 2158802.209249995,
+   "n_eth": 85,
+   "n_token_transfers": 156,
+   "n_wgnk_v2_transfers": 845,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006385294479155001,
+   "gas_usd": 11.041111515688536,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13042408.974002408,
+   "eth_usd": 1729.1468,
+   "eth_need": 683.6839983839433,
+   "eth_gap": 90.24897870050984,
+   "eth_surplus": 0.0,
+   "gnk_gap": 43731.207861080635,
+   "cost_usd": 162295.80429542862,
+   "cost_gnk_eq": 1137025.0197488354,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.009842624585486308,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 755.8355173077565,
+     "eth_gap": 162.40049762432307,
+     "eth_surplus": 0.0,
+     "gnk_gap": 43731.207861080635,
+     "cost_usd": 258974.94227912914,
+     "cost_gnk_eq": 1814347.512788255
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 624.6509374462778,
+     "eth_gap": 31.215917762844356,
+     "eth_surplus": 0.0,
+     "gnk_gap": 43731.207861080635,
+     "cost_usd": 65616.66631172791,
+     "cost_gnk_eq": 459702.5267094144
+    }
+   }
+  },
+  "v3": {
+   "recipients": 993,
+   "recipients_gnk": 847,
+   "recipients_money": 230,
+   "recipients_ge_1usd": 873,
+   "totals": {
+    "gnk": 13042335.556254612,
+    "usdt": 225164.2986386618,
+    "usdc": 24306.583821399057,
+    "dai": 0.0,
+    "eth": 35.464144872913415
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 249470.88246006085,
+   "money_people_usd": 310793.5950817955,
+   "value_people_usd": 2172420.4741990054,
+   "n_eth": 92,
+   "n_token_transfers": 168,
+   "n_wgnk_v2_transfers": 845,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006473638057124,
+   "gas_usd": 11.193870530834182,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13043845.286254622,
+   "eth_usd": 1729.1468,
+   "eth_need": 691.4412359259067,
+   "eth_gap": 98.00621624247322,
+   "eth_surplus": 0.0,
+   "gnk_gap": 45167.52011329481,
+   "cost_usd": 175914.22200345382,
+   "cost_gnk_eq": 1232434.0275826342,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.010668529934859573,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 764.3268600831217,
+     "eth_gap": 170.89184039968825,
+     "eth_surplus": 0.0,
+     "gnk_gap": 45167.52011329481,
+     "cost_usd": 272394.4578835818,
+     "cost_gnk_eq": 1908363.0362419465
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 631.8075434336397,
+     "eth_gap": 38.372523750206255,
+     "eth_surplus": 0.0,
+     "gnk_gap": 45167.52011329481,
+     "cost_usd": 79433.98612332571,
+     "cost_gnk_eq": 556505.0189233212
+    }
+   }
+  },
+  "v0_ignore_b": {
+   "recipients": 954,
+   "recipients_gnk": 850,
+   "recipients_money": 168,
+   "recipients_ge_1usd": 837,
+   "totals": {
+    "gnk": 13038775.199191583,
+    "usdt": 214038.8617182439,
+    "usdc": 22139.409974070324,
+    "dai": 0.0,
+    "eth": 34.500160563367324
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 236178.2716923142,
+   "money_people_usd": 295834.113929947,
+   "value_people_usd": 2156952.797534229,
+   "n_eth": 72,
+   "n_token_transfers": 114,
+   "n_wgnk_v2_transfers": 848,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006119040996764001,
+   "gas_usd": 10.580720158623283,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13040284.929191593,
+   "eth_usd": 1729.1468,
+   "eth_need": 682.7895157236538,
+   "eth_gap": 89.3544960402204,
+   "eth_surplus": 0.0,
+   "gnk_gap": 41607.16305026585,
+   "cost_usd": 160445.93218830507,
+   "cost_gnk_eq": 1124065.0367211397,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.00973043686282383,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 754.8209864035749,
+     "eth_gap": 161.38596672014148,
+     "eth_surplus": 0.0,
+     "gnk_gap": 41607.16305026585,
+     "cost_usd": 257092.91642188054,
+     "cost_gnk_eq": 1801162.264427733
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 623.8546760764457,
+     "eth_gap": 30.419656393012247,
+     "eth_surplus": 0.0,
+     "gnk_gap": 41607.16305026585,
+     "cost_usd": 63798.947954729614,
+     "cost_gnk_eq": 446967.8090145465
+    }
+   }
+  },
+  "v2_exp": {
+   "recipients": 975,
+   "recipients_gnk": 847,
+   "recipients_money": 202,
+   "recipients_ge_1usd": 844,
+   "totals": {
+    "gnk": 13039351.357450064,
+    "usdt": 213991.77721167335,
+    "usdc": 22179.98797858791,
+    "dai": 0.0,
+    "eth": 34.14127232688684
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 236171.76519026127,
+   "money_people_usd": 295207.0369822263,
+   "value_people_usd": 2156407.9598216508,
+   "n_eth": 84,
+   "n_token_transfers": 145,
+   "n_wgnk_v2_transfers": 845,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006315903502688,
+   "gas_usd": 10.921124330781746,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13040861.087450074,
+   "eth_usd": 1729.1468,
+   "eth_need": 682.4270615100794,
+   "eth_gap": 88.99204182664596,
+   "eth_surplus": 0.0,
+   "gnk_gap": 42183.3213087468,
+   "cost_usd": 159901.43487989844,
+   "cost_gnk_eq": 1120250.3536149932,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.009697415167545135,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 754.4581140967116,
+     "eth_gap": 161.02309441327816,
+     "eth_surplus": 0.0,
+     "gnk_gap": 42183.3213087468,
+     "cost_usd": 256610.44211762346,
+     "cost_gnk_eq": 1797782.1070804263
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 623.4925639391985,
+     "eth_gap": 30.057544255765038,
+     "eth_surplus": 0.0,
+     "gnk_gap": 42183.3213087468,
+     "cost_usd": 63192.42764217336,
+     "cost_gnk_eq": 442718.60014955944
+    }
+   }
+  },
+  "v2_ladder10": {
+   "recipients": 985,
+   "recipients_gnk": 847,
+   "recipients_money": 213,
+   "recipients_ge_1usd": 863,
+   "totals": {
+    "gnk": 13040899.244002398,
+    "usdt": 215624.33070279812,
+    "usdc": 22368.984300507676,
+    "dai": 0.0,
+    "eth": 34.31080954675492
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 237993.3150033058,
+   "money_people_usd": 297321.74153648654,
+   "value_people_usd": 2158743.605418197,
+   "n_eth": 85,
+   "n_token_transfers": 156,
+   "n_wgnk_v2_transfers": 845,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006385294479155001,
+   "gas_usd": 11.041111515688536,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13042408.974002408,
+   "eth_usd": 1729.1468,
+   "eth_need": 683.6501066219492,
+   "eth_gap": 90.21508693851581,
+   "eth_surplus": 0.0,
+   "gnk_gap": 43731.207861080635,
+   "cost_usd": 162237.2004636303,
+   "cost_gnk_eq": 1136614.4483030906,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.009839070485500999,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 755.7982079309176,
+     "eth_gap": 162.36318824748412,
+     "eth_surplus": 0.0,
+     "gnk_gap": 43731.207861080635,
+     "cost_usd": 258916.8802285152,
+     "cost_gnk_eq": 1813940.736996776
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 624.6198419146115,
+     "eth_gap": 31.184822231178032,
+     "eth_surplus": 0.0,
+     "gnk_gap": 43731.207861080635,
+     "cost_usd": 65557.52069874528,
+     "cost_gnk_eq": 459288.15960940474
+    }
+   }
+  },
+  "v2_ladder0913": {
+   "recipients": 985,
+   "recipients_gnk": 847,
+   "recipients_money": 213,
+   "recipients_ge_1usd": 862,
+   "totals": {
+    "gnk": 13040899.244002398,
+    "usdt": 215090.88900279507,
+    "usdc": 22322.367873090174,
+    "dai": 0.0,
+    "eth": 34.2826234194548
+   },
+   "reserve": {
+    "usdt": 884150.874884,
+    "usdc": 647.736653
+   },
+   "stables_people_usd": 237413.25687588524,
+   "money_people_usd": 296692.94545724057,
+   "value_people_usd": 2158114.8093389506,
+   "n_eth": 85,
+   "n_token_transfers": 156,
+   "n_wgnk_v2_transfers": 845,
+   "n_native_gnk_transfers": 30,
+   "n_swaps": 2,
+   "gonka_fee_total_gnk": 0.03,
+   "gas_eth": 0.006385294479155001,
+   "gas_usd": 11.041111515688536,
+   "eth_returned": 593.4350196834334,
+   "gnk_returned": 12900401.003716951,
+   "gnk_in_escrow": 98276.762424376,
+   "gnk_in_flight": 1509.7000000100002,
+   "gnk_need": 13042408.974002408,
+   "eth_usd": 1729.1468,
+   "eth_need": 683.2864613379016,
+   "eth_gap": 89.8514416544682,
+   "eth_surplus": 0.0,
+   "gnk_gap": 43731.207861080635,
+   "cost_usd": 161608.40438438428,
+   "cost_gnk_eq": 1132209.1780773662,
+   "community_pool_now": 115520510.80211516,
+   "cost_share_pool": 0.009800936389701592,
+   "sensitivity_eth": {
+    "-10%": {
+     "eth_usd": 1556.2321200000001,
+     "eth_need": 755.3972894072314,
+     "eth_gap": 161.96226972379793,
+     "eth_surplus": 0.0,
+     "gnk_gap": 43731.207861080635,
+     "cost_usd": 258292.95794445177,
+     "cost_gnk_eq": 1809569.6119979585
+    },
+    "+10%": {
+     "eth_usd": 1902.06148,
+     "eth_need": 624.2866929175409,
+     "eth_gap": 30.851673234107466,
+     "eth_surplus": 0.0,
+     "gnk_gap": 43731.207861080635,
+     "cost_usd": 64923.850824316716,
+     "cost_gnk_eq": 454848.74415677326
+    }
+   }
+  }
+ },
+ "bridge_in_flight": {
+  "requests": 45,
+  "senders": 33,
+  "gnk_all": 1509.960000013,
+  "recipients": 27,
+  "gnk": 1509.7000000100002,
+  "after_attack_gnk": 33.9
+ },
+ "escrow_gnk_now": 98276.762424376,
+ "categories": {
+  "v1": {
+   "b_only": {
+    "owners": 55,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 1e-09,
+    "net_a_usd": 0.0,
+    "net_b_usd": 6612.638727553126
+   },
+   "buyer": {
+    "owners": 76,
+    "paid": 72,
+    "gnk": 0.0,
+    "usdt": 25899.505088852784,
+    "usdc": 18484.338145,
+    "dai": 0.0,
+    "eth": 10.588897587999998,
+    "value_usd": 62693.6016136707,
+    "honest_wgnk": 0.0,
+    "net_a_usd": 63868.491445149135,
+    "net_b_usd": -490.55445048135573
+   },
+   "hacker": {
+    "owners": 1,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 0.0,
+    "net_a_usd": -188343.16259148097,
+    "net_b_usd": 0.0
+   },
+   "holder": {
+    "owners": 858,
+    "paid": 772,
+    "gnk": 7320212.93155938,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 1044866.9331864491,
+    "honest_wgnk": 7320510.37372822,
+    "net_a_usd": -0.3020185487999999,
+    "net_b_usd": 7006.409908835057
+   },
+   "holder_sold": {
+    "owners": 6,
+    "paid": 4,
+    "gnk": 9286.537422097768,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 1325.5346486323415,
+    "honest_wgnk": 11641.037439464999,
+    "net_a_usd": -766.2638159017635,
+    "net_b_usd": 0.0
+   },
+   "holder_traded": {
+    "owners": 62,
+    "paid": 57,
+    "gnk": 908205.8543206471,
+    "usdt": 52281.99314408221,
+    "usdc": 2692.1445114776825,
+    "dai": 0.0,
+    "eth": 1.1121661466248687,
+    "value_usd": 186532.02613005115,
+    "honest_wgnk": 961984.979554995,
+    "net_a_usd": 36487.23609117552,
+    "net_b_usd": 2793.9686789030084
+   },
+   "lp": {
+    "owners": 34,
+    "paid": 19,
+    "gnk": 4800769.446272027,
+    "usdt": 134366.94454327968,
+    "usdc": 251.32427359264625,
+    "dai": 0.0,
+    "eth": 21.958082716183497,
+    "value_usd": 857835.5606158389,
+    "honest_wgnk": 4800797.684697333,
+    "net_a_usd": 165593.02123189616,
+    "net_b_usd": -1491.3549250487608
+   },
+   "trader_loss": {
+    "owners": 22,
+    "paid": 22,
+    "gnk": 0.0,
+    "usdt": 877.3167324478479,
+    "usdc": 451.40195600000004,
+    "dai": 0.0,
+    "eth": 0.43084056581939717,
+    "value_usd": 2073.7052741446482,
+    "honest_wgnk": 0.0,
+    "net_a_usd": 2712.647875787474,
+    "net_b_usd": -603.7208608679085
+   },
+   "trader_profit": {
+    "owners": 110,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 5.12e-07,
+    "net_a_usd": -68234.81798397479,
+    "net_b_usd": -11391.763766896214
+   },
+   "transfers": {
+    "owners": 126,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 4.946999999999999e-06,
+    "net_a_usd": -0.596131,
+    "net_b_usd": 0.0
+   }
+  },
+  "v2": {
+   "b_only": {
+    "owners": 55,
+    "paid": 39,
+    "gnk": 0.0,
+    "usdt": 629.9637610516362,
+    "usdc": 468.1131599798051,
+    "dai": 0.0,
+    "eth": 0.14364661039931353,
+    "value_usd": 1346.462997734261,
+    "honest_wgnk": 1e-09,
+    "net_a_usd": 0.0,
+    "net_b_usd": 6612.638727553126
+   },
+   "buyer": {
+    "owners": 76,
+    "paid": 72,
+    "gnk": 0.0,
+    "usdt": 25908.837093352784,
+    "usdc": 18509.338145,
+    "dai": 0.0,
+    "eth": 10.635165697249999,
+    "value_usd": 62807.937971222374,
+    "honest_wgnk": 0.0,
+    "net_a_usd": 63868.491445149135,
+    "net_b_usd": -490.55445048135573
+   },
+   "hacker": {
+    "owners": 1,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 0.0,
+    "net_a_usd": -188343.16259148097,
+    "net_b_usd": 0.0
+   },
+   "holder": {
+    "owners": 858,
+    "paid": 772,
+    "gnk": 7320212.93155938,
+    "usdt": 1196.0026626982033,
+    "usdc": 5.632189125,
+    "dai": 0.0,
+    "eth": 0.03351361813858561,
+    "value_usd": 1046126.518003833,
+    "honest_wgnk": 7320510.37372822,
+    "net_a_usd": -0.3020185487999999,
+    "net_b_usd": 7006.409908835057
+   },
+   "holder_sold": {
+    "owners": 6,
+    "paid": 4,
+    "gnk": 9286.537422097768,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 1325.5346486323415,
+    "honest_wgnk": 11641.037439464999,
+    "net_a_usd": -766.2638159017635,
+    "net_b_usd": 0.0
+   },
+   "holder_traded": {
+    "owners": 62,
+    "paid": 57,
+    "gnk": 910630.3287488881,
+    "usdt": 52663.52310566984,
+    "usdc": 2692.1445114776825,
+    "dai": 0.0,
+    "eth": 1.1126935673538667,
+    "value_usd": 187260.5308490046,
+    "honest_wgnk": 961984.979554995,
+    "net_a_usd": 36487.23609117552,
+    "net_b_usd": 2793.9686789030084
+   },
+   "lp": {
+    "owners": 34,
+    "paid": 19,
+    "gnk": 4800769.446272027,
+    "usdt": 134377.9034327745,
+    "usdc": 251.32427368285624,
+    "dai": 0.0,
+    "eth": 21.958082716183497,
+    "value_usd": 857846.5195054238,
+    "honest_wgnk": 4800797.684697333,
+    "net_a_usd": 165593.02123189616,
+    "net_b_usd": -1491.3549250487608
+   },
+   "trader_loss": {
+    "owners": 22,
+    "paid": 22,
+    "gnk": 0.0,
+    "usdt": 892.3167324478479,
+    "usdc": 451.40195600000004,
+    "dai": 0.0,
+    "eth": 0.43084056581939717,
+    "value_usd": 2088.7052741446482,
+    "honest_wgnk": 0.0,
+    "net_a_usd": 2712.647875787474,
+    "net_b_usd": -603.7208608679085
+   },
+   "trader_profit": {
+    "owners": 110,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 5.12e-07,
+    "net_a_usd": -68234.81798397479,
+    "net_b_usd": -11391.763766896214
+   },
+   "transfers": {
+    "owners": 126,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 4.946999999999999e-06,
+    "net_a_usd": -0.596131,
+    "net_b_usd": 0.0
+   }
+  },
+  "v3": {
+   "b_only": {
+    "owners": 55,
+    "paid": 46,
+    "gnk": 0.0,
+    "usdt": 2777.6861394298103,
+    "usdc": 2354.317421914172,
+    "dai": 0.0,
+    "eth": 0.8030123132856491,
+    "value_usd": 6520.52973322246,
+    "honest_wgnk": 1e-09,
+    "net_a_usd": 0.0,
+    "net_b_usd": 6612.638727553126
+   },
+   "buyer": {
+    "owners": 76,
+    "paid": 72,
+    "gnk": 0.0,
+    "usdt": 26023.803253852784,
+    "usdc": 18534.338145,
+    "dai": 0.0,
+    "eth": 10.773970024999999,
+    "value_usd": 63187.917190877444,
+    "honest_wgnk": 0.0,
+    "net_a_usd": 63868.491445149135,
+    "net_b_usd": -490.55445048135573
+   },
+   "hacker": {
+    "owners": 1,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 0.0,
+    "net_a_usd": -188343.16259148097,
+    "net_b_usd": 0.0
+   },
+   "holder": {
+    "owners": 858,
+    "paid": 772,
+    "gnk": 7320212.93155938,
+    "usdt": 6367.527078775999,
+    "usdc": 23.057513,
+    "dai": 0.0,
+    "eth": 0.384733534,
+    "value_usd": 1051922.7785373935,
+    "honest_wgnk": 7320510.37372822,
+    "net_a_usd": -0.3020185487999999,
+    "net_b_usd": 7006.409908835057
+   },
+   "holder_sold": {
+    "owners": 6,
+    "paid": 4,
+    "gnk": 9286.537422097768,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 1325.5346486323415,
+    "honest_wgnk": 11641.037439464999,
+    "net_a_usd": -766.2638159017635,
+    "net_b_usd": 0.0
+   },
+   "holder_traded": {
+    "owners": 62,
+    "paid": 57,
+    "gnk": 912066.6410011067,
+    "usdt": 54660.82953008221,
+    "usdc": 2692.1445114776825,
+    "dai": 0.0,
+    "eth": 1.1135057186248687,
+    "value_usd": 189464.2568376883,
+    "honest_wgnk": 961984.979554995,
+    "net_a_usd": 36487.23609117552,
+    "net_b_usd": 2793.9686789030084
+   },
+   "lp": {
+    "owners": 34,
+    "paid": 19,
+    "gnk": 4800769.446272027,
+    "usdt": 134417.30653607319,
+    "usdc": 251.32427400720968,
+    "dai": 0.0,
+    "eth": 21.958082716183497,
+    "value_usd": 857885.9226090469,
+    "honest_wgnk": 4800797.684697333,
+    "net_a_usd": 165593.02123189616,
+    "net_b_usd": -1491.3549250487608
+   },
+   "trader_loss": {
+    "owners": 22,
+    "paid": 22,
+    "gnk": 0.0,
+    "usdt": 907.3167324478479,
+    "usdc": 451.40195600000004,
+    "dai": 0.0,
+    "eth": 0.43084056581939717,
+    "value_usd": 2103.7052741446482,
+    "honest_wgnk": 0.0,
+    "net_a_usd": 2712.647875787474,
+    "net_b_usd": -603.7208608679085
+   },
+   "trader_profit": {
+    "owners": 110,
+    "paid": 1,
+    "gnk": 0.0,
+    "usdt": 9.829367999999988,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 9.829367999999988,
+    "honest_wgnk": 5.12e-07,
+    "net_a_usd": -68234.81798397479,
+    "net_b_usd": -11391.763766896214
+   },
+   "transfers": {
+    "owners": 126,
+    "paid": 0,
+    "gnk": 0.0,
+    "usdt": 0.0,
+    "usdc": 0.0,
+    "dai": 0.0,
+    "eth": 0.0,
+    "value_usd": 0.0,
+    "honest_wgnk": 4.946999999999999e-06,
+    "net_a_usd": -0.596131,
+    "net_b_usd": 0.0
+   }
+  }
+ },
+ "checks": {
+  "v1_gnk_formula_max_diff": 0.0,
+  "v1_money_only_when_m_positive": true,
+  "v2_gnk_formula_max_diff": 0.0,
+  "v2_money_only_when_m_positive": true,
+  "v3_gnk_formula_max_diff": 0.0,
+  "v3_money_only_when_m_positive": true,
+  "monotonic_v1_le_v2": 0,
+  "monotonic_v2_le_v3": 0,
+  "gnk_monotonic_violations": 0,
+  "payout_monotonic_violations": 0,
+  "phi_in_0_1": true,
+  "no_b_identical": 0,
+  "third_party_attributed": {
+   "owners": 64,
+   "window_a_net_usd": 4162.55774299669,
+   "window_b_net_usd": 2549.6503498179172
+  },
+  "hacker_paid": 0.0,
+  "honest_total_wgnk_incl_pending_burns": 13094934.075425474,
+  "pending_pre_hack_burns_wgnk": 6048.587858011,
+  "supply_snap_contract": 13090977.714566352,
+  "payee_split_max_diff": 7.105427357601002e-15,
+  "payee_rows": 1350
+ },
+ "counts": {
+  "owners": 1347,
+  "owners_paid_v3": 993,
+  "payees": 993,
+  "groups": 3,
+  "differs": 83,
+  "same": 910,
+  "has_b": 192
+ }
+}

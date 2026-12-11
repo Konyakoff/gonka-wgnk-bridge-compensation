@@ -1,0 +1,17 @@
+[1/5] raw data → <tmp-dir> (32 files)
+      WGNK mint events: 1451 in the complete list, 1449 in the database table
+      Uniswap v4 pools with WGNK: 25; swap events 445 in 375 transactions, all in the data set: True
+      raw data complete: internal ETH transfers 3043/3043, fee recipients 1483/1483 blocks, bridge request ids 1495/1495
+[2/5] model: balances, transactions, liquidity positions, owners …
+[3/5] three options …
+      pre-hack price p0 = 0.1427372322 from 185 swaps (118 in Uniswap v3 pools, 67 in Uniswap v4 pools)
+[4/5] compare with the published register and summary
+      1350 payee addresses, 3 options, 5 currencies; largest difference 1.46e-11
+      option 1: 946 recipients, 13,038,474.77 GNK, top-up 158,820 USD
+      option 2: 985 recipients, 13,040,899.24 GNK, top-up 162,296 USD
+      option 3: 993 recipients, 13,042,335.56 GNK, top-up 175,914 USD
+[5/5] self-audit figures (model/critique.json)
+      16 checks recomputed; not recomputed here: fixes
+
+OK — the published register, summary and self-audit figures are reproduced from data/raw: 0 differences.
+EXIT=0

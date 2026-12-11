@@ -1,0 +1,9 @@
+WORKDIR /data/v0.3_corrections/02_work_v0.3 C16 False | txs in data: 3043 | model rows 3152 my rows 3152 only model 3 only mine 3
+ only model ('0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af') ({'USDT': -10.0}, None, None, 0.0, True)
+ only model ('0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af') ({'USDT': -5.0}, None, None, 0.0, True)
+ only model ('0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af') ({'USDT': -1.473511}, None, None, 0.0, True)
+ only mine ('0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89', '0x3bdb21ea8793acbf0ce18954865b7572694d037f') {'d_wgnk': 0.19983517299999676, 'tok': {}, 'is_lp': True, 'svc': None}
+ only mine ('0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b', '0x3bdb21ea8793acbf0ce18954865b7572694d037f') {'d_wgnk': 8.000000661922968e-08, 'tok': {'USDT': -0.021003}, 'is_lp': True, 'svc': None}
+ only mine ('0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897', '0x3bdb21ea8793acbf0ce18954865b7572694d037f') {'d_wgnk': 8.620673915000005, 'tok': {}, 'is_lp': True, 'svc': None}
+rows compared 3149 | token mismatch > 1e-6: 0 | via differs: 0 | how differs: 0 | lp_via_service differs: 0 | d_wgnk/eth_usd/ts/is_lp differs: 0
+my rows by kind: {'own': 2831, 'via': 195, 'route_leg': 82, 'pool_leg': 43, 'counterparty': 1}

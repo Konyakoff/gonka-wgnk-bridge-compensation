@@ -1,0 +1,12 @@
+0x5ec2ea4e phi_option2 0.21760477270814974 -> 0.21760238002783855
+0x5ec2ea4e v2_usdc 0.8333336756475298 -> 0.8333336756465378
+0x5ec2ea4e v2_value_usd 0.8333336756475298 -> 0.8333336756465378
+columns differing as text: column -> (rows, rows outside the 19 addresses): {'net_b_usd': (2, 1), 'phi_option2': (5, 1), 'v1_gnk': (15, 0), 'v1_gnk_ngonka': (15, 0), 'v1_value_usd': (996, 980), 'v2_gnk': (15, 0), 'v2_usdt': (4, 0), 'v2_usdc': (1, 1), 'v2_gnk_ngonka': (15, 0), 'v2_usdt_units': (4, 0), 'v2_value_usd': (998, 981), 'v2_paid': (1, 0), 'v3_gnk': (13, 0), 'v3_usdt': (1, 0), 'v3_gnk_ngonka': (13, 0), 'v3_usdt_units': (1, 0), 'v3_value_usd': (997, 980), 'v3_paid': (1, 0), 'v1_gnk_native': (1, 0), 'v1_wgnk_v2': (15, 0), 'v1_gnk_native_ngonka': (1, 0), 'v1_wgnk_v2_units': (15, 0), 'v2_gnk_native': (1, 0), 'v2_wgnk_v2': (15, 0), 'v2_gnk_native_ngonka': (1, 0), 'v2_wgnk_v2_units': (15, 0), 'v3_gnk_native': (1, 0), 'v3_wgnk_v2': (13, 0), 'v3_gnk_native_ngonka': (1, 0), 'v3_wgnk_v2_units': (13, 0), 'payee_address_kind': (1, 0), 'payee_is_contract': (1, 0)}
+payout columns: rows outside the 19 that differ as text: {'v2_usdc': ['0x5ec2ea4ecfa01e864c3c115c96613e93d99adaa7']}
+unit columns: rows outside the 19 that differ: {}
+payee_address_kind [('0x3bdb21ea8793acbf0ce18954865b7572694d037f', 'contract: has an owner', '')]
+payee_is_contract [('0x3bdb21ea8793acbf0ce18954865b7572694d037f', 'True', '')]
+max |value_usd - (gnk*p0 + money)|: 1.4210854715202004e-14
+v1 {'usdc': True, 'eth': True, 'dai': True} exact sums equal (order-independent)
+v2 {'usdc': True, 'eth': True, 'dai': True} exact sums equal (order-independent)
+v3 {'usdc': True, 'eth': True, 'dai': True} exact sums equal (order-independent)

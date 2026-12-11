@@ -1,0 +1,34 @@
+addresses read: 995 | paid before the rule: 993 | recent block: 26606283 | snapshot block 26443612
+kind at the snapshot: {'key7702': 228, 'key': 740, 'contract': 27}
+kind at the recent block: {'key7702': 246, 'key': 722, 'contract': 27}
+snapshot code identical on Tenderly and Blast: 995 of 995 | recent code identical on both: 995
+contracts at the snapshot: 27 | at the recent block: 27 | contract at one block only: []
+contracts (either block) = addresses of the notes: True | in the notes but not a contract: [] | contract but not in the notes: []
+contracts among those paid before the rule: 26 | contract only as a beneficiary: ['0x74eb970cb623634168904a92ca4c54d2d25a6e64']
+addresses whose kind differs between the two blocks: 18 {('key', 'key7702'): 18}
+    0x0c6de4420d7d75f335b7367ec101a6887e9c1fc0 key -> key7702 | code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce 43
+    0x1d935df6d4d0a3c89a1abd9ffb4953d8bb4c01ed key -> key7702 | code now 0xef0100d2e28229f6f2c235e57de2ebc727025a1d0530fb | nonce 15
+    0x1ac54fd2749c920e8374a1937c5a83624a8c4b6e key -> key7702 | code now 0xef0100490aac77c960b0569c8e446ac7e12490bd44ca1d | nonce 1340
+    0xa50ae971b3fc347d1c7757b5dc505d04b4226135 key -> key7702 | code now 0xef0100000000005c84f8fd50b21cac312528a64437030e | nonce 1
+    0x8bc45babedd7f01ce89a3118b7440340c4c818e1 key -> key7702 | code now 0xef0100000000005c84f8fd50b21cac312528a64437030e | nonce 1
+    0xddf2163205e63c5b17c81647be1b73f918535d38 key -> key7702 | code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce 4929
+    0xa011c2ef6872d46a276a878d1077c9eacd96c000 key -> key7702 | code now 0xef0100490aac77c960b0569c8e446ac7e12490bd44ca1d | nonce 122
+    0xb96e251ece7e8eb0d4903d8b486027d2a28a94e1 key -> key7702 | code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce 20
+    0x2324a1c655d01ca31ee9fcef18f32f90566016f0 key -> key7702 | code now 0xef0100000000005c84f8fd50b21cac312528a64437030e | nonce 4
+    0x756452eb4e75884644f76609846b01f10af23c99 key -> key7702 | code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce 5
+    0xc99ec3fe6c3ddcefc49490462d12c7a674ca5c14 key -> key7702 | code now 0xef0100000000005c84f8fd50b21cac312528a64437030e | nonce 2
+    0x4c6c610f5aaac7b0dbc389744d73de279d8877e0 key -> key7702 | code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce 50
+    0x291d8463971a74ca5ab4e9f6b87896ad565b99e5 key -> key7702 | code now 0xef0100d2e28229f6f2c235e57de2ebc727025a1d0530fb | nonce 2
+    0x429710a5e8385f3ca544fe97725482faf49cef4e key -> key7702 | code now 0xef0100490aac77c960b0569c8e446ac7e12490bd44ca1d | nonce 95
+    0xe3d3c7edbabb9ec66bcadce0d391280c3bc0e8ab key -> key7702 | code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce 6
+    0x13ab71027cd567fc49292e52296852c58237b9d7 key -> key7702 | code now 0xef0100000000009b1d0af20d8c6d0a44e162d11f9b8f00 | nonce 1
+    0xeb53fe248bb42918fb2de9f39e1b0b5ad9cd0335 key -> key7702 | code now 0xef0100000000009b1d0af20d8c6d0a44e162d11f9b8f00 | nonce 1
+    0x9bb4ffa5c5c1f01f23165e02655a29614ecd7ac4 key -> key7702 | code now 0xef0100490aac77c960b0569c8e446ac7e12490bd44ca1d | nonce 145
+EIP-7702 delegated key addresses: at the snapshot 228 | at the recent block 246 | delegates: {'000000005c84f8fd50b21cac312528a64437030e': 98, '63c0c19a282a1b52b07dd5a65b58948a07dae32b': 68, 'd2e28229f6f2c235e57de2ebc727025a1d0530fb': 18, '000000009b1d0af20d8c6d0a44e162d11f9b8f00': 16, '490aac77c960b0569c8e446ac7e12490bd44ca1d': 13, '69007702764179f14f51cdce752f4f775d74e139': 11, '7702cb554e6bfb442cb743a7df23154544a7176c': 4, 'e40ccb2d94975c51bff0c004efdfd9b3a5796fa4': 3}
+plain key addresses: 722 | of them with no transaction sent (nonce 0): 79
+beneficiary 0x57fb054732068abc075e72b26b8ace60c1d28dcf key7702 -> key7702 nonce 756 code now 0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b
+beneficiary 0x74eb970cb623634168904a92ca4c54d2d25a6e64 contract -> contract nonce 1 code now 0x608060405273ffffff…
+beneficiary 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a key -> key nonce 126 code now 0x
+register payee_address_kind vs my read at the recent block: rows compared 995 | differences: 0 []
+author's payee_code.json.gz (block 26606265 ): addresses 995 | my addresses missing there: [] | code size differs from mine: []
+kinds among rows paid now: {'key address with EIP-7702 delegation': 246, 'key address': 722, 'contract: multisig wallet': 2, 'contract: smart account': 2, 'contract: has an owner': 5}

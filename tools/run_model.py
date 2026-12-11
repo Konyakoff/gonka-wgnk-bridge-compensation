@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Recompute the model from data/raw of this working copy and diff the payouts against the published v0.1 register.
+"""Recompute the model from data/raw of this working copy and diff the payouts against the previous published register (v0.2).
 
-    python tools/run_model.py --work DIR [--baseline ../00_baseline_v0.1] [--out diff.csv]
+    python tools/run_model.py --work DIR [--baseline ../00_baseline_v0.2] [--out diff.csv]
 
 No network. Writes DIR/model/... (as verify/run.py does) and prints every payee whose payout changed in any option/currency.
 """
@@ -40,13 +40,18 @@ def materialise(work: Path) -> int:
         else:
             shutil.copy2(src, dst)
         n += 1
+    # v0.3 (C-21): the decisions on contracts among the payees are kept by hand in registers/ and are an input of the calculation
+    for name in ("contract_payee_notes.csv", "contract_beneficiaries.csv"):
+        if (REPO / "registers" / name).exists():
+            (work / "raw" / "decisions").mkdir(parents=True, exist_ok=True)
+            shutil.copy2(REPO / "registers" / name, work / "raw" / "decisions" / name)
     return n
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True)
-    ap.add_argument("--baseline", default=str(REPO.parent / "00_baseline_v0.1"))
+    ap.add_argument("--baseline", default=str(REPO.parent / "00_baseline_v0.2"))
     ap.add_argument("--out", default="")
     args = ap.parse_args()
     work = Path(args.work)
@@ -67,11 +72,11 @@ def main() -> int:
                 now = float(mine.at[a, f"{v}_pay_{k}"]) if a in mine.index else 0.0
                 if abs(was - now) > 1e-9:
                     rows.append({"address": a, "option": v, "currency": k, "was": was, "now": now, "delta": now - was,
-                                 "in_v01": a in det.index, "in_new": a in mine.index})
-    d = pd.DataFrame(rows, columns=["address", "option", "currency", "was", "now", "delta", "in_v01", "in_new"])
+                                 "in_baseline": a in det.index, "in_new": a in mine.index})
+    d = pd.DataFrame(rows, columns=["address", "option", "currency", "was", "now", "delta", "in_baseline", "in_new"])
     if args.out:
         d.to_csv(args.out, index=False)
-    print(f"addresses: v0.1 {len(det)}, now {len(mine)}; changed payees: {d['address'].nunique()}; changed cells: {len(d)}")
+    print(f"addresses: baseline {len(det)}, now {len(mine)}; changed payees: {d['address'].nunique()}; changed cells: {len(d)}")
     for v in OPTIONS:
         x = summary["variants"][v]
         print(f"  option {v[1]}: {x['recipients']} recipients, GNK {x['totals']['gnk']:,.6f}, USDT {x['totals']['usdt']:,.6f}, USDC {x['totals']['usdc']:,.6f}, "

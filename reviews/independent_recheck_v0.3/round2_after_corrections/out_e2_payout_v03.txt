@@ -1,0 +1,17 @@
+P0: {"KEY_TS": 1795024859, "slot_check_blocks": 22, "slot_check_ok": true, "n_v3": 118, "usd_v3": 36124.387922, "wgnk_v3": 252829.336057965, "p0_v3": 0.1428805236181846, "n_v4": 67, "usd_v4": 20616.77085262435, "wgnk_v4": 144692.444966329, "p0_v4": 0.14248685104064712, "skipped_v4": 0, "p0": 0.1427372322301924, "v3_other_versions_in_window": 0}
+k_pool from receipts: 0.21760238002783888 (1546 priced legs) | from swaps.parquet v3 (1261) + v4_swap_events (285 priced): 0.21760238002783852 | diff 3.608e-16
+register addresses: 1350 | my active addresses: 1350 | only register: [] | only mine: []
+PAYOUT CELLS: 20250 match within 1e-6: 20250 mismatch: 0 max abs diff: 1.4551915228366852e-11
+  b0_wallet_wgnk: max diff 0.000e+00, cells > 1e-6: 0 []
+  b0_pending_burn_wgnk: max diff 0.000e+00, cells > 1e-6: 0 []
+  lp_wgnk_before: max diff 4.547e-13, cells > 1e-6: 0 []
+  honest_wgnk: max diff 4.547e-13, cells > 1e-6: 0 []
+  net_a_usd: max diff 1.455e-11, cells > 1e-6: 0 []
+  net_b_usd: max diff 2.274e-13, cells > 1e-6: 0 []
+  phi_option2: max diff 3.886e-16, cells > 1e-6: 0 []
+  category mismatches: []
+  traded_after_warning mismatches: 0
+  v1_paid mismatches: 0 | value_usd max diff: 1.4551915228366852e-11 | paid: 946 | totals mine: {'gnk': 13038474.769574, 'usdt': 213425.759509, 'usdc': 21879.208886, 'dai': 0.0, 'eth': 34.089987}
+  v2_paid mismatches: 0 | value_usd max diff: 1.4551915228366852e-11 | paid: 985 | totals mine: {'gnk': 13040899.244002, 'usdt': 215668.546788, 'usdc': 22377.954235, 'dai': 0.0, 'eth': 34.313943}
+  v3_paid mismatches: 0 | value_usd max diff: 1.4551915228366852e-11 | paid: 993 | totals mine: {'gnk': 13042335.556255, 'usdt': 225164.298639, 'usdc': 24306.583821, 'dai': 0.0, 'eth': 35.464145}
+  paid flags compared: 4050 mismatches: 0

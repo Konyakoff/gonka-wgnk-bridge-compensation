@@ -1,0 +1,163 @@
+{
+ "window_blocks": [
+  26443607,
+  26475449
+ ],
+ "t1_block": 26445519,
+ "raw_dataset_txs": 3040,
+ "v4_swap": {
+  "events": 445,
+  "txs": 375,
+  "txs_in_raw_dataset": 372,
+  "txs_missing": [
+   {
+    "block": 26443799,
+    "window": "A",
+    "tx": "0xabfee62711e1529dc37a53b2125d1070f686715b48153c3bc6631ff511cbd997"
+   },
+   {
+    "block": 26443801,
+    "window": "A",
+    "tx": "0x3f28c4a799e8d6ff86b0821f83d587250e6af3b90252e81b36d7d0fabfa1f868"
+   },
+   {
+    "block": 26473585,
+    "window": "B",
+    "tx": "0xbc4ac79f5078977119bf260e03abaabcd04fad2b7007c19534ce51841a001b1d"
+   }
+  ]
+ },
+ "v4_modify": {
+  "events": 162,
+  "txs": 162,
+  "txs_in_raw_dataset": 162,
+  "txs_missing": []
+ },
+ "v4_donate": {
+  "events": 0,
+  "txs": 0,
+  "txs_in_raw_dataset": 0,
+  "txs_missing": []
+ },
+ "erc6909_transfer_wgnk": {
+  "events": 1,
+  "txs": 1,
+  "txs_in_raw_dataset": 1,
+  "txs_missing": []
+ },
+ "v4_pools_with_wgnk": {
+  "in_model": 25,
+  "note": "полный поиск по событиям Initialize — t2_pool_lists.py → t2_pool_lists.json: 25 событий, 25 пулов, все известны модели"
+ },
+ "v3_pools_in_model": [
+  "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+  "0xdbc0edbced03c87a7f287f9949e01c012511f117"
+ ],
+ "v3_swap": {
+  "events": 3279,
+  "txs": 2472,
+  "txs_in_raw_dataset": 2472,
+  "txs_missing": []
+ },
+ "v3_mint": {
+  "events": 22,
+  "txs": 22,
+  "txs_in_raw_dataset": 22,
+  "txs_missing": []
+ },
+ "v3_burn": {
+  "events": 36,
+  "txs": 36,
+  "txs_in_raw_dataset": 36,
+  "txs_missing": []
+ },
+ "v3_collect": {
+  "events": 36,
+  "txs": 36,
+  "txs_in_raw_dataset": 36,
+  "txs_missing": []
+ },
+ "v3_collect_protocol": {
+  "events": 20,
+  "txs": 14,
+  "txs_in_raw_dataset": 0,
+  "amount0_wgnk": 0.0,
+  "amount1_usdt": 126.947947,
+  "txs_list": [
+   {
+    "block": 26445993,
+    "tx": "0x7a2908b3190c469de8f297a4a773cfa11d3cb1ad5823ff10d317856cc8adecf8"
+   },
+   {
+    "block": 26449234,
+    "tx": "0x4b612709fb18994f03bccfa0aa2657190440c11dd8dffa4a010e50a83bba657b"
+   },
+   {
+    "block": 26450611,
+    "tx": "0x7d99d82ae3592f154b3c03f9ee0790975c95a4dc1cd40467ca73e20f755c6587"
+   },
+   {
+    "block": 26451840,
+    "tx": "0x0e7ac11c4e67d8b058d6871d83e32c225efbaeaaaeb1abc7b6892cdfc837f14a"
+   },
+   {
+    "block": 26453197,
+    "tx": "0x8c7ff79d22de767ebb82ccdbc08058e60b3a7b2092bdf4e492421b2635874601"
+   },
+   {
+    "block": 26454833,
+    "tx": "0xfe2288f8ced20dc883c9b8df30cfe5a543edd947dd072f1b9ceac3f024e9e681"
+   },
+   {
+    "block": 26456950,
+    "tx": "0xc0545e40fb51e81a9a12cba079d1259a27d9f2093fd37671b657a7a03d447281"
+   },
+   {
+    "block": 26458329,
+    "tx": "0x19993a8819a0ef887866eea6a3ee4f77c24299eebc405629e50c7705f5f82fd0"
+   },
+   {
+    "block": 26459968,
+    "tx": "0x6a06009c6d7206584f3180ed7c493fcf11427f83ece86abc7eeb4a958099a136"
+   },
+   {
+    "block": 26462199,
+    "tx": "0xe5d7965691190f4737b45074efb6b48aebb9aefd655b9639d345572714a07e0e"
+   },
+   {
+    "block": 26463727,
+    "tx": "0x1732fa34f28eeda75552fdbacdb713bcd511fe210a8c953aa4da1ed7e35d35ae"
+   },
+   {
+    "block": 26465603,
+    "tx": "0xdbaf75e20c0691828c47eb307075f250a1886c86d918d35e0612f2f6b035d180"
+   },
+   {
+    "block": 26469393,
+    "tx": "0x0da4e2f242f1d1c5dd66028a4afb500d7bef66a4bf8c028ce9129a93182c4f58"
+   },
+   {
+    "block": 26474737,
+    "tx": "0xfc702fecb9011667da36caab57f399122997d5fbc59d7833e68d041197440395"
+   }
+  ]
+ },
+ "factories": {},
+ "missing_txs_all_kinds": [
+  {
+   "block": 26443799,
+   "window": "A",
+   "tx": "0xabfee62711e1529dc37a53b2125d1070f686715b48153c3bc6631ff511cbd997"
+  },
+  {
+   "block": 26443801,
+   "window": "A",
+   "tx": "0x3f28c4a799e8d6ff86b0821f83d587250e6af3b90252e81b36d7d0fabfa1f868"
+  },
+  {
+   "block": 26473585,
+   "window": "B",
+   "tx": "0xbc4ac79f5078977119bf260e03abaabcd04fad2b7007c19534ce51841a001b1d"
+  }
+ ]
+}

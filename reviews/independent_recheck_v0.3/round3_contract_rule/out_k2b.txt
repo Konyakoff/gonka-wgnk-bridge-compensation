@@ -1,0 +1,312 @@
+transfers in the package: 23359 | involving the 27 contracts / beneficiaries: 866 | with tx_from known locally: 419
+
+0xd0162a989355b507f696feec3b835f073fe092d3  pay_beneficiaries/pool_shares  | balance at the snapshot 2892.400789834 (register b0_wallet 2892.400789834) | balance after the last transfer in the data 19022.127899964
+   in : 114 transfers (19 to the snapshot, 95 after), 126442.174317 WGNK, 18 senders; blocks 26306546..26467233
+        from 0x8f10b468b06c6fd214b65f87778827f7d113f996: 23 transfers, 41325.310433 (0 to the snapshot)
+        from 0xe08d97e151473a848c3d9ca3f323cb720472d015: 14 transfers, 27364.149069 (1 to the snapshot)
+        from 0xe6eeda550918638529c6cf2ea14f9ea0572d6f88: 12 transfers, 21139.185743 (2 to the snapshot)
+        from 0xdbc0edbced03c87a7f287f9949e01c012511f117: 16 transfers, 10566.280417 (0 to the snapshot)
+        from 0x2819bac791627e5c5ae5048017145b226f51941d: 11 transfers, 6321.826209 (0 to the snapshot)
+        from 0x88a81ef7971ed987a5cf9a288393ca8c3d24fdfd: 4 transfers, 5713.184381 (4 to the snapshot)
+   out: 132 transfers (9 to the snapshot, 123 after), 107420.046417 WGNK, 24 receivers
+        to   0x8f10b468b06c6fd214b65f87778827f7d113f996: 12 transfers, 24270.987899 (0 to the snapshot)
+        to   0xe6eeda550918638529c6cf2ea14f9ea0572d6f88: 16 transfers, 20213.042985 (0 to the snapshot)
+        to   0xdbc0edbced03c87a7f287f9949e01c012511f117: 17 transfers, 13003.107256 (0 to the snapshot)
+        to   0xb125dbfcbe6a8adb9967a8d015ec8b188dbfd668: 8 transfers, 8500.587629 (0 to the snapshot)
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 20 transfers, 7486.430717 (3 to the snapshot)
+        to   0xe08d97e151473a848c3d9ca3f323cb720472d015: 5 transfers, 4684.664547 (0 to the snapshot)
+        to   0x00000f91109c4d0007e90000d9facad5298a0cac: 11 transfers, 4336.761136 (0 to the snapshot)
+        to   0xca65c8c7b7e9a734e7c8c4ea20af574cc07cbe4a: 1 transfers, 3728.805346 (0 to the snapshot)
+        to   0x57fb054732068abc075e72b26b8ace60c1d28dcf: 2 transfers, 3087.778686 (2 to the snapshot)
+        to   0x62c22fc556a8ca9159ffe8f8c68596693564f729: 6 transfers, 3001.148340 (0 to the snapshot)
+   tx senders of the outgoing transfers known in the package (123 of 132): {'0x55fb58d7c1b069fb78b26e8457dc10dae766171c': 22, '0x61289bc32f6371c10157c683269794caddd50262': 22, '0x5c096ef846447cb935c5d247e4ab2a867ecc33a9': 8, '0x754dcfb2861547015b221e963b4133a71dbdc024': 7, '0x382ff51b68797cb6c9d4d395571f15cda7cda907': 5, '0xc0ffeebabe5d496b2dde509f9fa189c25cf29671': 5, '0x681878dc5abaa70d182b3e1c4d6a3fd1e16922c0': 4, '0x0a45dcd332083d412c047f7a20ce804a3fc32c25': 4, '0x9c0f5b36191c248b1ac885d33fd7f2b0fa216ddf': 4, '0xc881676a551f9ba4e57d216b0e166e269d437d38': 3, '0x370a7e2d300c14d79d4a7ee07aaca46c4b3012cf': 2, '0x9df59ccf737746743b6a1789a954982926d7d0c1': 2, '0x58b4d9539fa599805d420e9e0f554b80924d4076': 2, '0x9235910f410478b89f86e06be0e4535335af6dea': 2, '0xf5cf9c5ee10c1d64806d1af4feb832475ff4f5ac': 2, '0xff1763413db14103832874def1f2c3676f312441': 2, '0x26cbd57af005e87dfcd415f0b33d5da455ba801e': 2, '0xa116bc1b6f1971876b7153a3edaf2acde93debb0': 1, '0x279d0b34593761ce385ddedbdae401153c9c34f2': 1, '0x01fe004d770b24ebfe771e37090addf75183b065': 1, '0x5ecc4609becfc3a4c799f7103b13870d66acf68d': 1, '0xb2763436536d212aeab784e753fdbc42b87d6373': 1, '0xb5e5ba15a5aa58df03d91549496d8cd67a15f858': 1, '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af': 1, '0x0a4b58f44434f7b3844fb843750f6120b570fb17': 1, '0x7f881d3ea884051dfa36dcf68fa879dc83a9fc85': 1, '0xfc7122ae3107ce85f0f3f5ccde30c1ab3f9173b1': 1, '0x3a5277314bb5fa8a8de188c67bfab3c93c65d21e': 1, '0x27d75cbd8b3fb3de6a643c5d1bf4a2f815a2fd79': 1, '0xabb2acd3be814a80e502575d6c1dc5f789e9cd10': 1, '0x4841af357bc785ce9782735071837ed86a3488a5': 1, '0xb96e251ece7e8eb0d4903d8b486027d2a28a94e1': 1, '0x94439d20cc95773012fe86c2d27a3773015a5491': 1, '0xb01caea8c6c47bbf4f4b4c5080ca642043359c2e': 1, '0x484c2625741bdaa14bce0c81fb5f0c05eacf38fa': 1, '0x5a72a62c0f7ebe714a44932c74c02b858a7143d1': 1, '0x419c6375e52741c18df533be7940586db9fcc93d': 1, '0x12ff7e2aea4162b63c6d1ed3b4f7e1f54a985c7b': 1, '0xcdef65be0296b5c5f5a32729a3254dd98b7e38b9': 1, '0x2c1b77cd2a0707538678b05ed13a0a05c64babbd': 1, '0xbe866376356ca42c4ae406291199c6e0feda73a0': 1, '0x5c3593481cba011737e36ded62f1797c9f6afce1': 1}
+   tx senders of the incoming transfers known in the package (95 of 114): {'0xc0ffeebabe5d496b2dde509f9fa189c25cf29671': 13, '0xbe866376356ca42c4ae406291199c6e0feda73a0': 11, '0x55fb58d7c1b069fb78b26e8457dc10dae766171c': 11, '0x10fd62494c77f129eb6720f994422fbe1cc4ee88': 8, '0x382ff51b68797cb6c9d4d395571f15cda7cda907': 5, '0xa116bc1b6f1971876b7153a3edaf2acde93debb0': 3, '0xe7e7ca0e19f023d09542bfebe4fe0b8ae8ea5d03': 3, '0xb2763436536d212aeab784e753fdbc42b87d6373': 3}
+
+0xa1e16bc461142117207382f02f365407722bfca7  pay_beneficiaries/single_depositor  | balance at the snapshot 600.000000000 (register b0_wallet 600.0) | balance after the last transfer in the data 0.000000000
+   in : 2 transfers (2 to the snapshot, 0 after), 600.000000 WGNK, 1 senders; blocks 26286433..26286450
+        from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a: 2 transfers, 600.000000 (2 to the snapshot)
+   out: 2 transfers (0 to the snapshot, 2 after), 600.000000 WGNK, 1 receivers
+        to   0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a: 2 transfers, 600.000000 (0 to the snapshot)
+   tx senders of the outgoing transfers known in the package (2 of 2): {'0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a': 2}
+   tx senders of the incoming transfers known in the package (0 of 2): {}
+
+0x3ee18b2214aff97000d974cf647e7c347e8fa585  not_paid/other_network  | balance at the snapshot 431.159991680 (register b0_wallet 431.15999168) | balance after the last transfer in the data 2000.250155330
+   in : 27 transfers (6 to the snapshot, 21 after), 10758.068122 WGNK, 7 senders; blocks 25985592..26447079
+        from 0xca0a2515effdb383a572eea1edbb52b2d11a862c: 13 transfers, 4302.779315 (1 to the snapshot)
+        from 0x655bb677eb340298232b309b90349d7d6331d97c: 1 transfers, 2463.310780 (0 to the snapshot)
+        from 0x63b2d3b0a26c1938bb0ae9779b96073946d4e4af: 4 transfers, 1400.260006 (1 to the snapshot)
+        from 0x0bb949d1ecce6c40ec378863159aae200033d10f: 2 transfers, 1112.473654 (0 to the snapshot)
+        from 0xa8969f3f8d97b3ed89d4e2ec19b6b0cfd504b212: 2 transfers, 767.054709 (0 to the snapshot)
+        from 0x824b8734da970f4746ee10248ee2a7b596881139: 4 transfers, 394.000000 (4 to the snapshot)
+   out: 20 transfers (1 to the snapshot, 19 after), 8757.817967 WGNK, 4 receivers
+        to   0xca0a2515effdb383a572eea1edbb52b2d11a862c: 13 transfers, 3402.757035 (0 to the snapshot)
+        to   0x655bb677eb340298232b309b90349d7d6331d97c: 1 transfers, 2463.310780 (0 to the snapshot)
+        to   0x3e0954d9b32f823aff2f66173ffed5f453dedd93: 5 transfers, 1779.276497 (1 to the snapshot)
+        to   0xa01f9b15081bf213beeb91d67cad13f9fd5d170b: 1 transfers, 1112.473654 (0 to the snapshot)
+   tx senders of the outgoing transfers known in the package (19 of 20): {'0x7556699aa8e6a7c9c69bcfaf9debd05f8192b063': 12, '0x8d7ada38bb4c0e38277cf0f2b75ccb70b0891cf7': 2, '0x34495dca57890d33999fd34d0b66b28c45cf2048': 1, '0x655bb677eb340298232b309b90349d7d6331d97c': 1, '0xa01f9b15081bf213beeb91d67cad13f9fd5d170b': 1, '0x0ab01bfd9c632553cf7de2d3f064152ea918504e': 1, '0xbc3d8111bdac14a78a9d87cfc98f29a12e4d7dcf': 1}
+   tx senders of the incoming transfers known in the package (21 of 27): {'0x7556699aa8e6a7c9c69bcfaf9debd05f8192b063': 12, '0x8d7ada38bb4c0e38277cf0f2b75ccb70b0891cf7': 2, '0xa01f9b15081bf213beeb91d67cad13f9fd5d170b': 2, '0x65a8f07bd9a8598e1b5b6c0a88f4779dbc077675': 1, '0x655bb677eb340298232b309b90349d7d6331d97c': 1, '0xfbc370c33fcb5227f00df579a812d5073ea24a8a': 1, '0x0ab01bfd9c632553cf7de2d3f064152ea918504e': 1, '0xa77ce92a601d504a6d64af843eb5a3994616969c': 1}
+
+0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7  not_paid/protocol_service  | balance at the snapshot 425.322289120 (register b0_wallet 425.32228912) | balance after the last transfer in the data 425.322289120
+   in : 9 transfers (9 to the snapshot, 0 after), 1090.583421 WGNK, 1 senders; blocks 26035872..26436053
+        from 0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8: 9 transfers, 1090.583421 (9 to the snapshot)
+   out: 1 transfers (1 to the snapshot, 0 after), 665.261132 WGNK, 1 receivers
+        to   0xa9298e4ab79e68d69069039cb149c2c2ff3d6f0a: 1 transfers, 665.261132 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 1): {}
+   tx senders of the incoming transfers known in the package (0 of 9): {}
+
+0x6378457208561584c2e4d5b2dd90a4b0c20043ff  not_paid/protocol_service  | balance at the snapshot 14.149828131 (register b0_wallet 14.149828131) | balance after the last transfer in the data 14.149828131
+   in : 5 transfers (5 to the snapshot, 0 after), 14.149828 WGNK, 1 senders; blocks 26234411..26246565
+        from 0x8feab81d36e7576107d5de0758c1b839be31b4f6: 5 transfers, 14.149828 (5 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (0 of 5): {}
+
+0xe6b738da243e8fa2a0ed5915645789add5de5152  pay_contract/wallet  | balance at the snapshot 178.182496881 (register b0_wallet 178.182496881) | balance after the last transfer in the data 178.182496881
+   in : 4 transfers (4 to the snapshot, 0 after), 178.182497 WGNK, 1 senders; blocks 26162368..26292149
+        from 0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16: 4 transfers, 178.182497 (4 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (0 of 4): {}
+
+0xbf2e4d86f5549af6539114e5b75fc8e7849e580c  pay_contract/wallet  | balance at the snapshot 93.357751173 (register b0_wallet 93.357751173) | balance after the last transfer in the data 93.357751173
+   in : 1 transfers (1 to the snapshot, 0 after), 93.357751 WGNK, 1 senders; blocks 25828746..25828746
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 93.357751 (1 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (0 of 1): {}
+
+0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552  pay_contract/wallet  | balance at the snapshot 15.484931838 (register b0_wallet 15.484931838) | balance after the last transfer in the data 15.484931838
+   in : 1 transfers (1 to the snapshot, 0 after), 15.484932 WGNK, 1 senders; blocks 25444716..25444716
+        from 0x7f54f05635d15cde17a49502fedb9d1803a3be8a: 1 transfers, 15.484932 (1 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (0 of 1): {}
+
+0x8f0382db29d2467bb565c15138ae07ff1730eda8  not_paid/not_confirmed  | balance at the snapshot 21.157139468 (register b0_wallet 21.157139468) | balance after the last transfer in the data 21.157139468
+   in : 4 transfers (4 to the snapshot, 0 after), 38.771691 WGNK, 1 senders; blocks 26074216..26161751
+        from 0x6a000f20005980200259b80c5102003040001068: 4 transfers, 38.771691 (4 to the snapshot)
+   out: 3 transfers (3 to the snapshot, 0 after), 17.614551 WGNK, 1 receivers
+        to   0x006d0e0d006109f0020f3050000a713780b7b000: 3 transfers, 17.614551 (3 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 3): {}
+   tx senders of the incoming transfers known in the package (0 of 4): {}
+
+0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5  not_paid/protocol_service  | balance at the snapshot 15.424602599 (register b0_wallet 15.424602599) | balance after the last transfer in the data 86.336892526
+   in : 30 transfers (23 to the snapshot, 7 after), 86.336893 WGNK, 4 senders; blocks 25587148..26456984
+        from 0xc0dfdb9e7a392c3dbbe7c6fbe8fbc1789c9fe05e: 4 transfers, 51.341970 (1 to the snapshot)
+        from 0x399740157391a9f1bf4e9921a8834f9bc8f2678e: 20 transfers, 33.983066 (17 to the snapshot)
+        from 0x111116053f09d34a7eae8102887004445176ca11: 5 transfers, 0.511856 (5 to the snapshot)
+        from 0x111116056ad60f0f4fb52d60852f9acd2fafca11: 1 transfers, 0.500000 (0 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (7 of 30): {'0x4aa351d68c8cf6686246c027e51b412ccbb54c4a': 1, '0xaee9a1e2dd120b4041eee91db60f253ab14f6b1e': 1, '0x9f318458ae4973a8eb189c482b0447a2d6ae6492': 1, '0x67f269ef9348b0cd140bf6aafcab6f5d89680e5d': 1, '0xf554adcbaf50849089a7788e256944ce2a2c6e4a': 1, '0xc57bf2ca2ed5f1db60a5d5be97af5aa13d651b9e': 1, '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af': 1}
+
+0x3e07be15370d8b12d80a159a7ef14b9e51869497  not_paid/protocol_service  | balance at the snapshot 9.899325007 (register b0_wallet 9.899325007) | balance after the last transfer in the data 394.601535048
+   in : 75 transfers (41 to the snapshot, 34 after), 134172.458387 WGNK, 7 senders; blocks 25675972..26458336
+        from 0xaddc26a3854feabfd20d6bf658254088d83a425a: 19 transfers, 49667.116841 (8 to the snapshot)
+        from 0xe6eeda550918638529c6cf2ea14f9ea0572d6f88: 13 transfers, 47903.812509 (0 to the snapshot)
+        from 0x8f10b468b06c6fd214b65f87778827f7d113f996: 14 transfers, 15537.151094 (4 to the snapshot)
+        from 0x0889e9327b98d7d1be3c301a4585ff3330502c9a: 7 transfers, 9600.205306 (7 to the snapshot)
+        from 0x666fedd4cdd4e890a5ad20e7b60975409435a64a: 17 transfers, 8460.051549 (17 to the snapshot)
+        from 0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02: 3 transfers, 2678.222094 (3 to the snapshot)
+   out: 75 transfers (41 to the snapshot, 34 after), 133777.856852 WGNK, 1 receivers
+        to   0xd78d199f8c402e7b5cc2abe278df0412400a3bae: 75 transfers, 133777.856852 (41 to the snapshot)
+   tx senders of the outgoing transfers known in the package (34 of 75): {'0x754dcfb2861547015b221e963b4133a71dbdc024': 34}
+   tx senders of the incoming transfers known in the package (34 of 75): {'0x754dcfb2861547015b221e963b4133a71dbdc024': 34}
+
+0x12a5c9eeca7424afccecd84ea030cb371a604892  not_paid/protocol_service  | balance at the snapshot 6.398490709 (register b0_wallet 6.398490709) | balance after the last transfer in the data 6.398490709
+   in : 1 transfers (1 to the snapshot, 0 after), 6585.345859 WGNK, 1 senders; blocks 26026069..26026069
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 6585.345859 (1 to the snapshot)
+   out: 1 transfers (1 to the snapshot, 0 after), 6578.947368 WGNK, 1 receivers
+        to   0x264143b0a72c5277cfeec2b85908c6f65e77183d: 1 transfers, 6578.947368 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 1): {}
+   tx senders of the incoming transfers known in the package (0 of 1): {}
+
+0x43de2d77bf8027e25dbd179b491e8d64f38398aa  not_paid/protocol_service  | balance at the snapshot 5.927672490 (register b0_wallet 5.92767249) | balance after the last transfer in the data 5.927672490
+   in : 2 transfers (2 to the snapshot, 0 after), 2094.000000 WGNK, 1 senders; blocks 26262931..26263260
+        from 0x64eb4bbcf7395232c7330801027cc7d53d72f1da: 2 transfers, 2094.000000 (2 to the snapshot)
+   out: 2 transfers (2 to the snapshot, 0 after), 2088.072328 WGNK, 2 receivers
+        to   0x64eb4bbcf7395232c7330801027cc7d53d72f1da: 1 transfers, 2087.705880 (1 to the snapshot)
+        to   0xde5ce22a56ed76bf7054121500b23a718399feb7: 1 transfers, 0.366448 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 2): {}
+   tx senders of the incoming transfers known in the package (0 of 2): {}
+
+0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96  pay_contract/owner_key  | balance at the snapshot 5.367231740 (register b0_wallet 5.36723174) | balance after the last transfer in the data 27.128681993
+   in : 13 transfers (11 to the snapshot, 2 after), 60159.343045 WGNK, 5 senders; blocks 26276743..26447080
+        from 0x427b64ce188e86819fe66087090c26c530a00a62: 3 transfers, 30771.500000 (3 to the snapshot)
+        from 0x809a9c36ccb5644908545875c444894f4bd0c457: 1 transfers, 25603.000000 (1 to the snapshot)
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 7 transfers, 2156.145765 (6 to the snapshot)
+        from 0xe6eeda550918638529c6cf2ea14f9ea0572d6f88: 1 transfers, 1026.363008 (0 to the snapshot)
+        from 0xaddc26a3854feabfd20d6bf658254088d83a425a: 1 transfers, 602.334272 (1 to the snapshot)
+   out: 15 transfers (13 to the snapshot, 2 after), 60132.214363 WGNK, 8 receivers
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 2 transfers, 31953.008000 (2 to the snapshot)
+        to   0xe6eeda550918638529c6cf2ea14f9ea0572d6f88: 2 transfers, 22588.500000 (2 to the snapshot)
+        to   0x000000000004444c5dc75cb358380d2e3de08a90: 1 transfers, 1783.894000 (1 to the snapshot)
+        to   0x399740157391a9f1bf4e9921a8834f9bc8f2678e: 6 transfers, 1604.455919 (5 to the snapshot)
+        to   0x111ac775b6a84b4bbbaf8d9fb69441f9192c0e7a: 1 transfers, 1015.550327 (0 to the snapshot)
+        to   0x09cda477fb291779bdae5b59703ab89a5e5439bf: 1 transfers, 822.030537 (1 to the snapshot)
+        to   0x79be845c594a783819f15ddee1c4ae9a987d944b: 1 transfers, 315.677580 (1 to the snapshot)
+        to   0xdbc0edbced03c87a7f287f9949e01c012511f117: 1 transfers, 49.098000 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (2 of 15): {'0x9f318458ae4973a8eb189c482b0447a2d6ae6492': 2}
+   tx senders of the incoming transfers known in the package (2 of 13): {'0x9f318458ae4973a8eb189c482b0447a2d6ae6492': 2}
+
+0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02  pay_contract/owner_key  | balance at the snapshot 5.306573288 (register b0_wallet 5.306573288) | balance after the last transfer in the data 5.306573288
+   in : 43 transfers (43 to the snapshot, 0 after), 25811.902531 WGNK, 3 senders; blocks 25424980..26082907
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 33 transfers, 23819.949264 (33 to the snapshot)
+        from 0x000000000004444c5dc75cb358380d2e3de08a90: 6 transfers, 1734.608380 (6 to the snapshot)
+        from 0xfaa8177f2041bef63bb6c4ec4dfd3e80394fd8c2: 4 transfers, 257.344887 (4 to the snapshot)
+   out: 22 transfers (22 to the snapshot, 0 after), 25806.595957 WGNK, 6 receivers
+        to   0x337685fdab40d39bd02028545a4ffa7d287cc3e2: 2 transfers, 8431.883650 (2 to the snapshot)
+        to   0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae: 13 transfers, 7139.456821 (13 to the snapshot)
+        to   0xbedfac7488dccaafdd66d1d7d56349780fe0477e: 2 transfers, 4736.484876 (2 to the snapshot)
+        to   0xdeadc0de0000e54725ad1bf220324717043e02bf: 1 transfers, 2792.311376 (1 to the snapshot)
+        to   0x3e07be15370d8b12d80a159a7ef14b9e51869497: 3 transfers, 2678.222094 (3 to the snapshot)
+        to   0x22ec88b9ff78c6f2458ab1a7aa8bb99d84bd4b86: 1 transfers, 28.237140 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 22): {}
+   tx senders of the incoming transfers known in the package (0 of 43): {}
+
+0xfee5fee50000062bd986e86502c5acdf989067a0  not_paid/protocol_service  | balance at the snapshot 5.225827221 (register b0_wallet 5.225827221) | balance after the last transfer in the data 5.225827221
+   in : 1 transfers (1 to the snapshot, 0 after), 5.225827 WGNK, 1 senders; blocks 26088593..26088593
+        from 0x4c82d1fbfe28c977cbb58d8c7ff8fcf9f70a2cca: 1 transfers, 5.225827 (1 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (0 of 1): {}
+
+0xad3b67bca8935cb510c8d18bd45f0b94f54a968f  not_paid/not_confirmed  | balance at the snapshot 5.187614492 (register b0_wallet 5.187614492) | balance after the last transfer in the data 5.187614492
+   in : 11 transfers (9 to the snapshot, 2 after), 8695.901569 WGNK, 3 senders; blocks 25643404..26457728
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 9 transfers, 6400.828302 (8 to the snapshot)
+        from 0xdbc0edbced03c87a7f287f9949e01c012511f117: 1 transfers, 1295.071808 (0 to the snapshot)
+        from 0xb66c4dd6bd116217c7737aae0710889fb8c939a5: 1 transfers, 1000.001459 (1 to the snapshot)
+   out: 11 transfers (9 to the snapshot, 2 after), 8690.713954 WGNK, 8 receivers
+        to   0x12009d92b0ed584a6dab21b1151c281bb774fc85: 1 transfers, 4244.773125 (1 to the snapshot)
+        to   0xed89972f494ba61e327d9b5dc86622f0acbb8d36: 1 transfers, 1295.071808 (0 to the snapshot)
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 997.905905 (1 to the snapshot)
+        to   0x09cda477fb291779bdae5b59703ab89a5e5439bf: 1 transfers, 771.136043 (1 to the snapshot)
+        to   0x9632e0f35202de2d1d71547f0c41f80ce84dbd9f: 1 transfers, 433.408102 (1 to the snapshot)
+        to   0x399740157391a9f1bf4e9921a8834f9bc8f2678e: 4 transfers, 415.965368 (3 to the snapshot)
+        to   0x456cdf7c03c3c27fc1fef7edba16b75a58fc0ded: 1 transfers, 405.692567 (1 to the snapshot)
+        to   0x17b39df1b0559ee1198981d826c38ebf68a1848a: 1 transfers, 126.761035 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (2 of 11): {'0xaee9a1e2dd120b4041eee91db60f253ab14f6b1e': 1, '0x63f6e86075e894ecf2351c2465fee33a375485af': 1}
+   tx senders of the incoming transfers known in the package (2 of 11): {'0xaee9a1e2dd120b4041eee91db60f253ab14f6b1e': 1, '0x63f6e86075e894ecf2351c2465fee33a375485af': 1}
+
+0x0d07033f478f3b585397b854df4a7163cbe8986f  pay_contract/owner_key  | balance at the snapshot 3.697435673 (register b0_wallet 3.697435673) | balance after the last transfer in the data 3.697435673
+   in : 5 transfers (5 to the snapshot, 0 after), 3731.262209 WGNK, 3 senders; blocks 25566249..25686584
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 2 transfers, 1996.677215 (2 to the snapshot)
+        from 0x456cdf7c03c3c27fc1fef7edba16b75a58fc0ded: 1 transfers, 1500.000000 (1 to the snapshot)
+        from 0x7f54f05635d15cde17a49502fedb9d1803a3be8a: 2 transfers, 234.584994 (2 to the snapshot)
+   out: 5 transfers (5 to the snapshot, 0 after), 3727.564773 WGNK, 4 receivers
+        to   0x456cdf7c03c3c27fc1fef7edba16b75a58fc0ded: 2 transfers, 1995.546475 (2 to the snapshot)
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 1500.000000 (1 to the snapshot)
+        to   0xdd6ba6ca291bc745671eee75bff3769de526e35d: 1 transfers, 152.571896 (1 to the snapshot)
+        to   0x399740157391a9f1bf4e9921a8834f9bc8f2678e: 1 transfers, 79.446403 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 5): {}
+   tx senders of the incoming transfers known in the package (0 of 5): {}
+
+0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1  not_paid/not_confirmed  | balance at the snapshot 3.605002249 (register b0_wallet 3.605002249) | balance after the last transfer in the data 3.605002249
+   in : 1 transfers (1 to the snapshot, 0 after), 3.605002 WGNK, 1 senders; blocks 25978780..25978780
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 3.605002 (1 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (0 of 1): {}
+
+0x00000688768803bbd44095770895ad27ad6b0d95  not_paid/not_confirmed  | balance at the snapshot 2.655462648 (register b0_wallet 2.655462648) | balance after the last transfer in the data 2.655462648
+   in : 2 transfers (2 to the snapshot, 0 after), 153.246462 WGNK, 2 senders; blocks 25593078..25703029
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 121.075161 (1 to the snapshot)
+        from 0x7f54f05635d15cde17a49502fedb9d1803a3be8a: 1 transfers, 32.171302 (1 to the snapshot)
+   out: 2 transfers (2 to the snapshot, 0 after), 150.591000 WGNK, 1 receivers
+        to   0x399740157391a9f1bf4e9921a8834f9bc8f2678e: 2 transfers, 150.591000 (2 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 2): {}
+   tx senders of the incoming transfers known in the package (0 of 2): {}
+
+0x00700052c0608f670705380a4900e0a8080010cc  not_paid/protocol_service  | balance at the snapshot 2.011983079 (register b0_wallet 2.011983079) | balance after the last transfer in the data 41.809591315
+   in : 22 transfers (20 to the snapshot, 2 after), 1132.393013 WGNK, 1 senders; blocks 25615811..26443783
+        from 0x6a000f20005980200259b80c5102003040001068: 22 transfers, 1132.393013 (20 to the snapshot)
+   out: 9 transfers (9 to the snapshot, 0 after), 1090.583421 WGNK, 1 receivers
+        to   0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8: 9 transfers, 1090.583421 (9 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 9): {}
+   tx senders of the incoming transfers known in the package (2 of 22): {'0x7b920cca113de96160459912d4a5df6e976554bf': 1, '0x98e97971306f837b65580944792532a6748a5cf9': 1}
+
+0x81463b0f960f247f704377661ec81c1fd65b5128  not_paid/not_confirmed  | balance at the snapshot 1.138286098 (register b0_wallet 1.138286098) | balance after the last transfer in the data 1.138286098
+   in : 41 transfers (39 to the snapshot, 2 after), 40447.713373 WGNK, 5 senders; blocks 25375907..26451820
+        from 0x479692b84395a7a0380962edbbf57249cc18eb73: 2 transfers, 30600.000000 (2 to the snapshot)
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 20 transfers, 6165.216046 (20 to the snapshot)
+        from 0x000000000004444c5dc75cb358380d2e3de08a90: 12 transfers, 2503.183849 (12 to the snapshot)
+        from 0xdbc0edbced03c87a7f287f9949e01c012511f117: 2 transfers, 1071.814970 (0 to the snapshot)
+        from 0xfaa8177f2041bef63bb6c4ec4dfd3e80394fd8c2: 5 transfers, 107.498508 (5 to the snapshot)
+   out: 41 transfers (39 to the snapshot, 2 after), 40446.575087 WGNK, 8 receivers
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 10 transfers, 32624.436180 (10 to the snapshot)
+        to   0x000000000004444c5dc75cb358380d2e3de08a90: 23 transfers, 3745.556349 (22 to the snapshot)
+        to   0x4588852d9e2603982ed8ca6e8259f2b7a1c1e2c1: 1 transfers, 2046.850274 (1 to the snapshot)
+        to   0xc0dfdb9e7a392c3dbbe7c6fbe8fbc1789c9fe05e: 1 transfers, 1134.098514 (1 to the snapshot)
+        to   0xfaa8177f2041bef63bb6c4ec4dfd3e80394fd8c2: 3 transfers, 467.327610 (3 to the snapshot)
+        to   0xeba0c31afa192c7921320598c8cc4506c0cfe6d1: 1 transfers, 342.803334 (0 to the snapshot)
+        to   0xf417e097e376a3e1a3477ff36912a706a2b5b3a5: 1 transfers, 74.082766 (1 to the snapshot)
+        to   0xdbc0edbced03c87a7f287f9949e01c012511f117: 1 transfers, 11.420060 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (2 of 41): {'0xfc9928f6590d853752824b0b403a6ae36785e535': 2}
+   tx senders of the incoming transfers known in the package (2 of 41): {'0xfc9928f6590d853752824b0b403a6ae36785e535': 2}
+
+0xbf7a7b6300efef494cfe81f6c06818673f7e09d0  pay_contract/owner_key  | balance at the snapshot 0.853140106 (register b0_wallet 0.853140106) | balance after the last transfer in the data 0.853140106
+   in : 2 transfers (2 to the snapshot, 0 after), 427.991202 WGNK, 2 senders; blocks 25868261..25988946
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 397.991202 (1 to the snapshot)
+        from 0x09cda477fb291779bdae5b59703ab89a5e5439bf: 1 transfers, 30.000000 (1 to the snapshot)
+   out: 2 transfers (2 to the snapshot, 0 after), 427.138062 WGNK, 2 receivers
+        to   0x399740157391a9f1bf4e9921a8834f9bc8f2678e: 1 transfers, 397.138062 (1 to the snapshot)
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 30.000000 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 2): {}
+   tx senders of the incoming transfers known in the package (0 of 2): {}
+
+0xb36599414542f6630d411485d968f25592ca9091  pay_contract/owner_key  | balance at the snapshot 0.816467991 (register b0_wallet 0.816467991) | balance after the last transfer in the data 132.133491035
+   in : 35 transfers (6 to the snapshot, 29 after), 52392.588639 WGNK, 4 senders; blocks 26383315..26452720
+        from 0xdbc0edbced03c87a7f287f9949e01c012511f117: 11 transfers, 28066.448439 (1 to the snapshot)
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 16 transfers, 12538.086505 (4 to the snapshot)
+        from 0x000000000004444c5dc75cb358380d2e3de08a90: 7 transfers, 11764.905316 (0 to the snapshot)
+        from 0x0ec003496fe8b4f7c9b427b6dffd78b1df89db1c: 1 transfers, 23.148380 (1 to the snapshot)
+   out: 21 transfers (6 to the snapshot, 15 after), 52260.455148 WGNK, 7 receivers
+        to   0x97fdf7f21ceab55c5e867e60cd8260e109e7acee: 4 transfers, 36873.261489 (0 to the snapshot)
+        to   0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae: 11 transfers, 15090.314647 (1 to the snapshot)
+        to   0x0ec003496fe8b4f7c9b427b6dffd78b1df89db1c: 2 transfers, 223.148380 (2 to the snapshot)
+        to   0x69460570c93f9de5e2edbc3052bf10125f0ca22d: 1 transfers, 40.139290 (1 to the snapshot)
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 23.148380 (1 to the snapshot)
+        to   0x8ead9a97976b8bc5c6f08adbf9eba87b8a75f9a9: 1 transfers, 10.438185 (1 to the snapshot)
+        to   0xd97c3d4e6f36d0aed73cf3bc83d38b9ce4ba91bc: 1 transfers, 0.004776 (0 to the snapshot)
+   tx senders of the outgoing transfers known in the package (15 of 21): {'0xa87eb9f2e6edc1297c0bf99393235503cb8b5023': 5, '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af': 5, '0x97fdf7f21ceab55c5e867e60cd8260e109e7acee': 4, '0x9111f2945220040d906719051f8fe94dc5304475': 1}
+   tx senders of the incoming transfers known in the package (29 of 35): {'0x97fdf7f21ceab55c5e867e60cd8260e109e7acee': 13, '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af': 9, '0xa87eb9f2e6edc1297c0bf99393235503cb8b5023': 6, '0x9111f2945220040d906719051f8fe94dc5304475': 1}
+
+0xead01808c8b8271f0a150cafee9a9e65dc79d4f1  not_paid/not_confirmed  | balance at the snapshot 0.000000000 (register b0_wallet 0.0) | balance after the last transfer in the data 0.000000000
+   in : 1 transfers (0 to the snapshot, 1 after), 5268.237403 WGNK, 1 senders; blocks 26443958..26443958
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 5268.237403 (0 to the snapshot)
+   out: 1 transfers (0 to the snapshot, 1 after), 5268.237403 WGNK, 1 receivers
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 1 transfers, 5268.237403 (0 to the snapshot)
+   tx senders of the outgoing transfers known in the package (1 of 1): {'0xa45a2e929c6d07419ac2b52fa656528f132fe613': 1}
+   tx senders of the incoming transfers known in the package (1 of 1): {'0xa45a2e929c6d07419ac2b52fa656528f132fe613': 1}
+
+0x0faeb60e1b406c2f84454f169a2512a5792e1aa8  not_paid/not_confirmed  | balance at the snapshot 0.000000000 (register b0_wallet 0.0) | balance after the last transfer in the data 11910.743615602
+   in : 23 transfers (0 to the snapshot, 23 after), 11910.743616 WGNK, 2 senders; blocks 26448853..26449208
+        from 0xdbc0edbced03c87a7f287f9949e01c012511f117: 22 transfers, 11343.062617 (0 to the snapshot)
+        from 0x000000000004444c5dc75cb358380d2e3de08a90: 1 transfers, 567.680998 (0 to the snapshot)
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+   tx senders of the incoming transfers known in the package (23 of 23): {'0x73331d2cf1967e7e0a60b1162a3339f83ab3a0bd': 8, '0x6ca438137e4a3d1995862a497750081fec672ac2': 4, '0x754e527194f5e9b862a9275cfba31ba2d844a960': 3, '0x7a43d24b360c18c3b8d8c8809679562620ce17e1': 3, '0x78a9c1e4fa1e0c01975ed91b2b34948cd069e464': 2, '0x6b1de6479044d094d44d25b191c23366469b075a': 1, '0x8f0cb42d5b6cd3540a335d5902219b81493af7ac': 1, '0x9d8cb6530d04a8a1b055bbb5bae8103e32348c53': 1}
+
+0x74eb970cb623634168904a92ca4c54d2d25a6e64  pay_contract/wallet  | balance at the snapshot 0.000000000 (register b0_wallet nan) | balance after the last transfer in the data 0.000000000
+   in : 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 senders; blocks -..-
+   out: 0 transfers (0 to the snapshot, 0 after), 0.000000 WGNK, 0 receivers
+
+0x57fb054732068abc075e72b26b8ace60c1d28dcf  beneficiary (key)/  | balance at the snapshot 0.000000003 (register b0_wallet 3e-09) | balance after the last transfer in the data 0.000000003
+   in : 5 transfers (5 to the snapshot, 0 after), 5813.184381 WGNK, 4 senders; blocks 26055434..26393763
+        from 0xd0162a989355b507f696feec3b835f073fe092d3: 2 transfers, 3087.778686 (2 to the snapshot)
+        from 0xe6eeda550918638529c6cf2ea14f9ea0572d6f88: 1 transfers, 1209.344844 (1 to the snapshot)
+        from 0xe6e49e792dc5727a1dd3450d9834c7058c6d72ce: 1 transfers, 1019.802471 (1 to the snapshot)
+        from 0x4563b9378b4ed1f35b3107d1d8e14c25a05898a4: 1 transfers, 496.258380 (1 to the snapshot)
+   out: 7 transfers (7 to the snapshot, 0 after), 5813.184381 WGNK, 3 receivers
+        to   0x88a81ef7971ed987a5cf9a288393ca8c3d24fdfd: 4 transfers, 5713.184381 (4 to the snapshot)
+        to   0x422d97d004715320ea334546eadcfbd5242f3b33: 1 transfers, 50.000000 (1 to the snapshot)
+        to   0xd0162a989355b507f696feec3b835f073fe092d3: 2 transfers, 50.000000 (2 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 7): {}
+   tx senders of the incoming transfers known in the package (0 of 5): {}
+
+0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a  beneficiary (key)/  | balance at the snapshot 3.812780380 (register b0_wallet 3.81278038) | balance after the last transfer in the data 661.683697592
+   in : 15 transfers (12 to the snapshot, 3 after), 2114.848692 WGNK, 5 senders; blocks 25941908..26465118
+        from 0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 9 transfers, 1436.495398 (8 to the snapshot)
+        from 0xa1e16bc461142117207382f02f365407722bfca7: 2 transfers, 600.000000 (0 to the snapshot)
+        from 0x000000000004444c5dc75cb358380d2e3de08a90: 1 transfers, 40.506466 (1 to the snapshot)
+        from 0x66a9893cc07d91d95644aedd05d03f95e1dba8af: 1 transfers, 22.846829 (1 to the snapshot)
+        from 0x0c80b4cd8f3fd299a08cb95ea825ac4ad6d562ab: 2 transfers, 15.000000 (2 to the snapshot)
+   out: 10 transfers (10 to the snapshot, 0 after), 1453.164995 WGNK, 4 receivers
+        to   0x203ee836d417cf944133bbdd2c62b4bc7388c55d: 4 transfers, 685.635811 (4 to the snapshot)
+        to   0xa1e16bc461142117207382f02f365407722bfca7: 2 transfers, 600.000000 (2 to the snapshot)
+        to   0xbdb91bb07fcbb5e712a30445da5b68384f10499e: 3 transfers, 151.529184 (3 to the snapshot)
+        to   0x0c80b4cd8f3fd299a08cb95ea825ac4ad6d562ab: 1 transfers, 16.000000 (1 to the snapshot)
+   tx senders of the outgoing transfers known in the package (0 of 10): {}
+   tx senders of the incoming transfers known in the package (3 of 15): {'0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a': 3}

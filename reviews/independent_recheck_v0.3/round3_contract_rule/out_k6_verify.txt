@@ -1,0 +1,23 @@
+/v3/02_work_v0.3/code/gonka_research/exploit_model.py:1099: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  out["unpriced_positions"] = int(pos.get("unpriced", pd.Series(dtype=bool)).fillna(False).sum())
+/v3/02_work_v0.3/code/gonka_research/comp_variants.py:161: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  vt = pd.concat([vt, pd.DataFrame(new_rows)], ignore_index=True)
+/v3/02_work_v0.3/code/gonka_research/exploit_model.py:1099: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  out["unpriced_positions"] = int(pos.get("unpriced", pd.Series(dtype=bool)).fillna(False).sum())
+[1/5] raw data → <tmp-dir> (33 files)
+      WGNK mint events: 1451 in the complete list, 1449 in the database table
+      Uniswap v4 pools with WGNK: 25; swap events 445 in 375 transactions, all in the data set: True
+      raw data complete: internal ETH transfers 3043/3043, fee recipients 1483/1483 blocks, bridge request ids 1495/1495
+[2/5] model: balances, transactions, liquidity positions, owners …
+[3/5] three options …
+      contracts among the payees: 26 with a decision — not_paid 16, pay_beneficiaries 2, pay_contract 8
+      pre-hack price p0 = 0.1427372322 from 185 swaps (118 in Uniswap v3 pools, 67 in Uniswap v4 pools)
+[4/5] compare with the published register and summary
+      1351 payee addresses, 3 options, 5 currencies; largest difference 1.46e-11
+      option 1: 931 recipients, 13,037,525.51 GNK, top-up 158,642 USD
+      option 2: 969 recipients, 13,039,949.98 GNK, top-up 162,075 USD
+      option 3: 977 recipients, 13,041,386.29 GNK, top-up 175,478 USD
+[5/5] self-audit figures (model/critique.json)
+      17 checks recomputed; not recomputed here: fixes
+
+OK — the published register, summary and self-audit figures are reproduced from data/raw: 0 differences.

@@ -9,6 +9,10 @@ No network access and no API keys are needed. Steps:
   2. run the model (code/gonka_research/exploit_model.py) and the three options (comp_variants.py);
   3. compare every payee address and every option with registers/register_detailed.csv and registers/register.csv,
      the totals with model/summary_three_options.json, and the self-audit figures with model/critique.json.
+Before step 2 the raw data is checked for completeness; since v0.3 this includes: every transaction with a Swap or
+ModifyLiquidity event of a Uniswap v4 pool that holds WGNK is in the data set (data/raw/eth/v4_swap_events.json.gz); the
+pre-hack price p0 is recomputed by the model from the raw trades and its Uniswap v3 part equals the value recorded when the
+data was collected; no liquidity operation leaves the money of its sender or of the receiver of the position unattributed.
 Exit code 0 means no differences beyond rounding (1e-6).
 """
 from __future__ import annotations
@@ -47,6 +51,11 @@ def materialise(work: Path) -> int:
         else:
             shutil.copy2(src, dst)
         n += 1
+    # v0.3 (C-21): the decisions on contracts among the payees are kept by hand in registers/ and are an input of the calculation
+    for name in ("contract_payee_notes.csv", "contract_beneficiaries.csv"):
+        if (REPO / "registers" / name).exists():
+            (work / "raw" / "decisions").mkdir(parents=True, exist_ok=True)
+            shutil.copy2(REPO / "registers" / name, work / "raw" / "decisions" / name)
     return n
 
 
@@ -109,12 +118,51 @@ def main() -> int:
     if not all_mints or db_mints - all_mints:
         problems.append("the complete list of WGNK mint events is missing or does not cover the mints of the database table")
     print(f"      WGNK mint events: {len(all_mints)} in the complete list, {len(db_mints)} in the database table")
+    # v0.3: the transaction set must contain every Uniswap v4 transaction that touches a pool with WGNK, whether WGNK moved or not
+    ev_p = raw_eth / "v4_swap_events.json"
+    if not ev_p.exists():
+        problems.append("the reference list of Uniswap v4 events (data/raw/eth/v4_swap_events.json.gz) is missing")
+    else:
+        ev = json.loads(ev_p.read_text())
+        pool_ids = {p["pool_id"] for p in ev["pools_initialize"]}
+        ref = {(r["tx_hash"], r["log_index"]) for r in ev["swap"]}
+        need = {h for h, _ in ref} | set(ev["modify_liquidity_txs"]) | {r["tx_hash"] for r in ev["donate"]}
+        mods = pd.read_parquet(raw_eth / "v4_modify.parquet")
+        need |= set(mods.loc[mods["block_number"] >= exploit_model.KEY_BLOCK, "tx_hash"].str.lower())
+        if need - set(rcs):
+            problems.append(f"{len(need - set(rcs))} transactions with a Uniswap v4 Swap or ModifyLiquidity event of a WGNK pool are missing from the data set")
+        got_sw = {(h, int(lg["logIndex"], 16)) for h, rc in rcs.items() for lg in rc["logs"]
+                  if lg["address"] == exploit_model.POOL_MANAGER and lg["topics"] and lg["topics"][0] == ev["topics"]["swap"] and lg["topics"][1] in pool_ids}
+        if got_sw != ref:
+            problems.append(f"Uniswap v4 swap events of WGNK pools: {len(ref - got_sw)} of the reference list are not in the receipts, {len(got_sw - ref)} in the receipts are not in the list")
+        if pool_ids != {p["pool_id"] for p in json.loads((raw_eth / "v4_extra.json").read_text())["pools"]}:
+            problems.append("the list of Uniswap v4 pools with WGNK differs between v4_swap_events and v4_extra")
+        print(f"      Uniswap v4 pools with WGNK: {len(pool_ids)}; swap events {len(ref)} in {len({h for h, _ in ref})} transactions, all in the data set: {not (need - set(rcs))}")
     print(f"      raw data complete: internal ETH transfers {len(ints)}/{len(rcs)}, fee recipients {len(blocks & set(miners))}/{len(blocks)} blocks, "
           f"bridge request ids {int(rq_['success'].sum()) - len(no_id)}/{int(rq_['success'].sum())}")
     print("[2/5] model: balances, transactions, liquidity positions, owners …")
     exploit_model.build(paths)
     print("[3/5] three options …")
     summary = comp_variants.compute(paths)
+    # v0.3 (C-21): contracts among the payees. The decisions are kept by hand (registers/contract_payee_notes.csv); here: the
+    # rule only moves or withholds amounts — what the formula gave the contracts equals what is paid on plus what is not paid
+    cr = summary.get("contract_rule") or {}
+    if not cr.get("contracts") or cr.get("conservation_max_diff", 1.0) > 1e-6:
+        problems.append(f"the contract rule does not conserve the amounts: {cr.get('conservation_max_diff')}")
+    else:
+        print(f"      contracts among the payees: {cr['contracts']} with a decision — " + ", ".join(f"{k} {v['contracts']}" for k, v in sorted(cr["by_decision"].items())))
+    # v0.3: the pre-hack price is computed by the model from the raw trades. Its Uniswap v3 part must equal the value recorded
+    # by the collector (the price of v0.1 and v0.2); every swap in an ETH pool must carry the ETH price of its block.
+    meta_, p0d = json.loads((work / "raw" / "meta.json").read_text()), summary["p0_detail"]
+    if abs(p0d["v3"]["vwap"] - meta_["p0_vwap24h"]) > 1e-12 or p0d["v3"]["swaps"] != meta_["p0_swaps"]:
+        problems.append(f"pre-hack price: the Uniswap v3 part {p0d['v3']['vwap']} ({p0d['v3']['swaps']} swaps) differs from meta.json {meta_['p0_vwap24h']} ({meta_['p0_swaps']})")
+    pre = json.loads((raw_eth / "v4_swaps_before_attack.json").read_text())
+    v4p = {p["pool_id"]: p for p in json.loads((raw_eth / "v4_extra.json").read_text())["pools"]}
+    eth_like = ("0x0000000000000000000000000000000000000000", "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2")
+    no_px = [r for r in pre["swaps"] if ({v4p[r["pool_id"]]["currency0"], v4p[r["pool_id"]]["currency1"]} & set(eth_like)) and not r.get("eth_usd")]
+    if no_px or pre["pools_queried"] != len(v4p):
+        problems.append(f"pre-hack price: {len(no_px)} Uniswap v4 swaps in ETH pools have no ETH price; pools queried {pre['pools_queried']} of {len(v4p)}")
+    print(f"      pre-hack price p0 = {summary['p0']:.10f} from {p0d['swaps']} swaps ({p0d['v3']['swaps']} in Uniswap v3 pools, {p0d['v4']['swaps']} in Uniswap v4 pools)")
 
     print("[4/5] compare with the published register and summary")
     mine = pd.read_parquet(work / "model" / "parquet" / "payees.parquet").set_index("entity")
@@ -154,9 +202,20 @@ def main() -> int:
     if set(paid.index) - set(code):
         problems.append(f"the kind of the address is missing for {len(set(paid.index) - set(code))} paid payees (data/raw/eth/payee_code.json.gz)")
     published = json.loads((REPO / "model" / "summary_three_options.json").read_text())
+    keys = ("recipients", "totals", "gnk_gap", "eth_gap", "cost_usd", "gas_eth", "n_eth", "n_token_transfers", "n_wgnk_v2_transfers", "n_native_gnk_transfers",
+            "n_swaps", "gonka_fee_total_gnk")
     for v in OPTIONS:
-        problems += numeric_diffs({k: summary["variants"][v][k] for k in ("recipients", "totals", "gnk_gap", "eth_gap", "cost_usd")},
-                                  {k: published["variants"][v][k] for k in ("recipients", "totals", "gnk_gap", "eth_gap", "cost_usd")}, f"summary/{v}")
+        problems += numeric_diffs({k: summary["variants"][v][k] for k in keys}, {k: published["variants"][v][k] for k in keys}, f"summary/{v}")
+    problems += numeric_diffs({"p0": summary["p0"], "k_pool": summary["k_pool"]}, {"p0": published["p0"], "k_pool": published["k_pool"]}, "summary")
+    pm = pd.read_csv(REPO / "registers" / "parameters_and_totals.csv").set_index("parameter")["value"]
+    if abs(float(pm["p0_usd_per_wgnk"]) - summary["p0"]) > 1e-12:
+        problems.append("registers/parameters_and_totals.csv: p0 differs from the recomputed value")
+    forms = pd.read_csv(REPO / "registers" / "payout_form_summary.csv")
+    for v, n in zip(OPTIONS, (1, 2, 3)):
+        f_ = forms[forms["option"] == n].set_index("form")["recipients"]
+        x = summary["variants"][v]
+        if int(f_["WGNK v2"]) != x["n_wgnk_v2_transfers"] or int(f_[f_.index.str.startswith("native GNK")].sum()) != x["n_native_gnk_transfers"]:
+            problems.append(f"{v}: the delivery operations of the budget differ from registers/payout_form_summary.csv")
     print(f"      {len(common)} payee addresses, 3 options, 5 currencies; largest difference {worst:.2e}")
     for v in OPTIONS:
         x = summary["variants"][v]
@@ -177,6 +236,8 @@ def main() -> int:
     for fn in critique.CHECKS:
         got = fn(d)
         name = got.get("id", fn.__name__)
+        if name == "unattributed_money" and got["lp_sender_or_nft_recipient_without_row"]:
+            problems.append(f"{got['lp_sender_or_nft_recipient_without_row']} liquidity operations leave the money of the sender or of the NFT recipient unattributed: {got['lp_cases'][:3]}")
         if name == "fixes" or name not in pub:      # compares with the pre-publication draft, which is not part of this repository
             skipped.append(name)
             continue

@@ -81,5 +81,7 @@
  "unknown_owner_positions": 0,
  "unpriced_positions": 4,
  "txs_scanned": 2598,
- "p0_check": 0.1428805236181846
+ "p0_check": 0.1428805236181846,
+ "p0_v3_part": 0.1428805236181846,
+ "p0_all_pools": 0.1427372322301924
 }

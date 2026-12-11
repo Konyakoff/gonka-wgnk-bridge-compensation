@@ -1,0 +1,12 @@
+WORKDIR /data/v0.3_corrections/00_baseline_v0.2 C16 True | txs in data: 3040 | model rows 3152 my rows 3152 only model 3 only mine 3
+ only model ('0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89', '0x3bdb21ea8793acbf0ce18954865b7572694d037f') ({}, None, None, 0.19983517299999676, True)
+ only model ('0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b', '0x3bdb21ea8793acbf0ce18954865b7572694d037f') ({'USDT': -0.021003}, None, None, 8.000000661922968e-08, True)
+ only model ('0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897', '0x3bdb21ea8793acbf0ce18954865b7572694d037f') ({}, None, None, 8.620673915000005, True)
+ only mine ('0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af') {'d_wgnk': 0.0, 'tok': {'USDT': -10.0}, 'is_lp': True, 'svc': '0x3bdb21ea8793acbf0ce18954865b7572694d037f'}
+ only mine ('0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af') {'d_wgnk': 0.0, 'tok': {'USDT': -5.0}, 'is_lp': True, 'svc': '0x3bdb21ea8793acbf0ce18954865b7572694d037f'}
+ only mine ('0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897', '0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af') {'d_wgnk': 0.0, 'tok': {'USDT': -1.473511}, 'is_lp': True, 'svc': '0x3bdb21ea8793acbf0ce18954865b7572694d037f'}
+rows compared 3149 | token mismatch > 1e-6: 0 | via differs: 0 | how differs: 0 | lp_via_service differs: 0 | d_wgnk/eth_usd/ts/is_lp differs: 0
+my rows by kind: {'own': 2828, 'via': 195, 'route_leg': 82, 'svc': 3, 'pool_leg': 43, 'counterparty': 1}
+  C-16 row: 0x017bc86e54c92f20216bcc3a6235c76abdf3b25c7f57631527d55f5bf3f2fd89 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af service: 0x3bdb21ea8793acbf0ce18954865b7572694d037f tok: {'USDT': -10.0} block 26445551
+  C-16 row: 0x06df1c7442e74ee1704fe5534bc6aed8ef3e3570c94d0df5cb6e0bf63bdfd82b 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af service: 0x3bdb21ea8793acbf0ce18954865b7572694d037f tok: {'USDT': -5.0} block 26445536
+  C-16 row: 0xdfc8519c8c71f3a06f04a21b86ecfb6bd6a93b619d18c5f59d89f5d9e0c3e897 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af service: 0x3bdb21ea8793acbf0ce18954865b7572694d037f tok: {'USDT': -1.473511} block 26446608

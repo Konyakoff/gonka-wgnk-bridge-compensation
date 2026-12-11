@@ -52,7 +52,14 @@ def main() -> int:
     args = ap.parse_args()
     with open(REPO / "registers" / "register_detailed.csv", newline="") as f:
         rows = list(csv.DictReader(f))
-    addrs = sorted(r["payee_eth_address"] for r in rows if "True" in (r["v1_paid"], r["v2_paid"], r["v3_paid"]))
+    addrs = {r["payee_eth_address"] for r in rows if "True" in (r["v1_paid"], r["v2_paid"], r["v3_paid"])}
+    # v0.3 (C-21): also every contract that has a decision (paid or not) and every beneficiary of a contract
+    for name, col in (("contract_payee_notes.csv", "payee_eth_address"), ("contract_beneficiaries.csv", "beneficiary_eth_address")):
+        p_ = REPO / "registers" / name
+        if p_.exists():
+            with open(p_, newline="") as f:
+                addrs |= {r[col] for r in csv.DictReader(f)}
+    addrs = sorted(addrs)
     blk = batch([{"method": "eth_getBlockByNumber", "params": ["latest", False]}])[0]
     tag = blk["number"]
     out = {}
@@ -72,7 +79,7 @@ def main() -> int:
         out[a]["probes"] = {name: r for name, r in zip(list(PROBES) + ["impl_slot"], res)}
     doc = {"read_at_block": int(tag, 16),
            "block_time_utc": datetime.datetime.fromtimestamp(int(blk["timestamp"], 16), datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
-           "method": "eth_getCode at the block for every payee paid in any option; for contracts — eth_call of getOwners, getThreshold, token0, "
+           "method": "eth_getCode at the block for every payee paid in any option, every contract with a decision and every beneficiary of a contract; for contracts — eth_call of getOwners, getThreshold, token0, "
                      "token1, entryPoint, owner and the EIP-1967 implementation slot. Public nodes, no keys.",
            "addresses": out}
     Path(args.out).write_bytes(gzip.compress(json.dumps(doc, indent=1).encode(), mtime=0))

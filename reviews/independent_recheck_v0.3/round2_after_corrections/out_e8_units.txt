@@ -1,0 +1,2 @@
+k_pool exact: 0.21760238002783852 | addresses: 1350 | unit cells: 20250 | non-zero: 3674 | equal to the exact floor: 3674 | exceptions: 0 {0: 3674}
+zero cells with non-zero units or vice versa: 0 | max |decimal column - exact|: 2.1e-10

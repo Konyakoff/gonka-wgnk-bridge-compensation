@@ -1,0 +1,343 @@
+
+0xd0162a989355b507f696feec3b835f073fe092d3 pay_beneficiaries/pool_shares | owner() None
+   OUT: 132 transfers in 129 transactions; counterparties 24; distinct tx senders 44; sent by owner(): -
+        tx.from 0x55fb58d7c1b069fb78b26e8457dc10dae766171c x23 key(n=1120); tx.to {'0x870721fe308f0833ed530b4cbcf3d1f6422c3b2c': 12, '0xfe32691a208ee010cad5bcbbe66e5aeff4f5b42b': 9, '0x21b67739f7333db808f05857367fe7f6a3c8e3c6': 2}
+        tx.from 0x61289bc32f6371c10157c683269794caddd50262 x22 key(n=8040); tx.to {'0x45a490cc2cbe0ba46b642b0f91f465c820ecba0e': 9, '0xb125dbfcbe6a8adb9967a8d015ec8b188dbfd668': 8, '0x3d78112f17f9e9e830440d2bfd289d5f75e3f8c1': 4}
+        tx.from 0x5c096ef846447cb935c5d247e4ab2a867ecc33a9 x8 key(n=62498); tx.to {'0x00000f91109c4d0007e90000d9facad5298a0cac': 8}
+        tx.from 0x754dcfb2861547015b221e963b4133a71dbdc024 x7 key(n=309144); tx.to {'0x3e07be15370d8b12d80a159a7ef14b9e51869497': 7}
+        tx.from 0x382ff51b68797cb6c9d4d395571f15cda7cda907 x6 key(n=341); tx.to {'0xfe32691a208ee010cad5bcbbe66e5aeff4f5b42b': 5, '0x3fbae5bba5eea1e577acf9a922b06377e594baf9': 1}
+        tx.from 0xc0ffeebabe5d496b2dde509f9fa189c25cf29671 x5 key(n=253336); tx.to {'0xe08d97e151473a848c3d9ca3f323cb720472d015': 5}
+        tx.from 0x1d042c727d3f0b228a7438378e531773d1d8e353 x4 key(n=18759); tx.to {'0x96cb0b6dd66cbd3201681b9f9588b7107084f9ea': 2, '0x2837f7f8d624b702f03627e183a6ad04a19d3ccf': 1, '0x0f516b448d1f2438db2fdd145f898823ddb603a1': 1}
+        tx.from 0x0a45dcd332083d412c047f7a20ce804a3fc32c25 x4 key(n=5154); tx.to {'0x62c22fc556a8ca9159ffe8f8c68596693564f729': 4}
+        counterparties: 0x203ee836d4… x20 contract(22142b); 0xdbc0edbced… x17 contract(22142b); 0xe6eeda5509… x16 contract(18084b); 0x8f10b468b0… x12 contract(13529b); 0x00000f9110… x11 contract(2018b); 0xb125dbfcbe… x8 contract(16696b); 0x62c22fc556… x6 contract(24538b); 0x45a490cc2c… x6 contract(16810b); 0x0000000000… x5 contract(24009b); 0xe08d97e151… x5 contract(6818b)
+        transfers where the counterparty is the tx sender itself: 11
+   IN : 114 transfers in 114 transactions; counterparties 18; distinct tx senders 39; sent by owner(): -
+        tx.from 0xc0ffeebabe5d496b2dde509f9fa189c25cf29671 x14 key(n=253336); tx.to {'0xe08d97e151473a848c3d9ca3f323cb720472d015': 14}
+        tx.from 0x55fb58d7c1b069fb78b26e8457dc10dae766171c x11 key(n=1120); tx.to {'0x870721fe308f0833ed530b4cbcf3d1f6422c3b2c': 6, '0xfe32691a208ee010cad5bcbbe66e5aeff4f5b42b': 3, '0xc21d8da60d12be4ab869770cbd96a6598f9d03cb': 1}
+        tx.from 0xbe866376356ca42c4ae406291199c6e0feda73a0 x11 key(n=9673); tx.to {'0x2819bac791627e5c5ae5048017145b226f51941d': 11}
+        tx.from 0x1d042c727d3f0b228a7438378e531773d1d8e353 x10 key(n=18759); tx.to {'0x0f516b448d1f2438db2fdd145f898823ddb603a1': 3, '0x96cb0b6dd66cbd3201681b9f9588b7107084f9ea': 2, '0x856054e2cf3cebab63981b57647fa56910add3c0': 2}
+        tx.from 0x10fd62494c77f129eb6720f994422fbe1cc4ee88 x8 key(n=1121); tx.to {'0x6131b5fae19ea4f9d964eac0408e4408b66337b5': 8}
+        tx.from 0x57fb054732068abc075e72b26b8ace60c1d28dcf x6 key7702(n=756); tx.to {'0x6566194141eefa99af43bb5aa71460ca2dc90245': 4, '0x4be3df5bd57ab5849b9da1941bac297ce5fa4bc2': 1, '0xad94e1772b31bed4f1d7257322a16dd5005ad31d': 1}
+        tx.from 0x382ff51b68797cb6c9d4d395571f15cda7cda907 x5 key(n=341); tx.to {'0xfe32691a208ee010cad5bcbbe66e5aeff4f5b42b': 5}
+        tx.from 0xb2763436536d212aeab784e753fdbc42b87d6373 x3 key(n=233); tx.to {'0xfe32691a208ee010cad5bcbbe66e5aeff4f5b42b': 3}
+        counterparties: 0x8f10b468b0… x23 contract(13529b); 0xdbc0edbced… x16 contract(22142b); 0xe08d97e151… x14 contract(6818b); 0xe6eeda5509… x12 contract(18084b); 0x2819bac791… x11 contract(3157b); 0x203ee836d4… x7 contract(22142b); 0x0000000000… x6 contract(24009b); 0x0000000000… x5 key7702(n=9264); 0x88a81ef797… x4 contract(3119b); 0xeba0c31afa… x4 contract(45b)
+        transfers where the counterparty is the tx sender itself: 3
+
+0xa1e16bc461142117207382f02f365407722bfca7 pay_beneficiaries/single_depositor | owner() None
+   OUT: 2 transfers in 2 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a x2 key(n=126); tx.to {'0xa1e16bc461142117207382f02f365407722bfca7': 2}
+        counterparties: 0xa4a80480bb… x2 key(n=126)
+        transfers where the counterparty is the tx sender itself: 2
+   IN : 2 transfers in 2 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a x2 key(n=126); tx.to {'0xa1e16bc461142117207382f02f365407722bfca7': 2}
+        counterparties: 0xa4a80480bb… x2 key(n=126)
+        transfers where the counterparty is the tx sender itself: 2
+
+0x3ee18b2214aff97000d974cf647e7c347e8fa585 not_paid/other_network | owner() None
+   OUT: 20 transfers in 20 transactions; counterparties 4; distinct tx senders 8; sent by owner(): -
+        tx.from 0x7556699aa8e6a7c9c69bcfaf9debd05f8192b063 x12 key(n=88101); tx.to {'0xca0a2515effdb383a572eea1edbb52b2d11a862c': 12}
+        tx.from 0x8d7ada38bb4c0e38277cf0f2b75ccb70b0891cf7 x2 key(n=1445); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 2}
+        tx.from 0x3e0954d9b32f823aff2f66173ffed5f453dedd93 x1 key7702(n=132833); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0x34495dca57890d33999fd34d0b66b28c45cf2048 x1 key(n=8581); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0xa01f9b15081bf213beeb91d67cad13f9fd5d170b x1 key(n=14310); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0x655bb677eb340298232b309b90349d7d6331d97c x1 key(n=28247); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0x0ab01bfd9c632553cf7de2d3f064152ea918504e x1 key(n=13364); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0xbc3d8111bdac14a78a9d87cfc98f29a12e4d7dcf x1 key(n=4023); tx.to {'0xca0a2515effdb383a572eea1edbb52b2d11a862c': 1}
+        counterparties: 0xca0a2515ef… x13 contract(14753b); 0x3e0954d9b3… x5 key7702(n=132833); 0xa01f9b1508… x1 key(n=14310); 0x655bb677eb… x1 key(n=28247)
+        transfers where the counterparty is the tx sender itself: 3
+   IN : 27 transfers in 27 transactions; counterparties 7; distinct tx senders 10; sent by owner(): -
+        tx.from 0x7556699aa8e6a7c9c69bcfaf9debd05f8192b063 x13 key(n=88101); tx.to {'0xca0a2515effdb383a572eea1edbb52b2d11a862c': 13}
+        tx.from 0x824b8734da970f4746ee10248ee2a7b596881139 x4 key(n=13); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 4}
+        tx.from 0x8d7ada38bb4c0e38277cf0f2b75ccb70b0891cf7 x2 key(n=1445); tx.to {'0x3e0954d9b32f823aff2f66173ffed5f453dedd93': 2}
+        tx.from 0xa01f9b15081bf213beeb91d67cad13f9fd5d170b x2 key(n=14310); tx.to {'0x0bb949d1ecce6c40ec378863159aae200033d10f': 2}
+        tx.from 0x34495dca57890d33999fd34d0b66b28c45cf2048 x1 key(n=8581); tx.to {'0x63b2d3b0a26c1938bb0ae9779b96073946d4e4af': 1}
+        tx.from 0x65a8f07bd9a8598e1b5b6c0a88f4779dbc077675 x1 key(n=433130); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0x655bb677eb340298232b309b90349d7d6331d97c x1 key(n=28247); tx.to {'0x3ee18b2214aff97000d974cf647e7c347e8fa585': 1}
+        tx.from 0xfbc370c33fcb5227f00df579a812d5073ea24a8a x1 key7702(n=1295); tx.to {'0xee05c2e6075e2c86d1f5db4716ff2a6c18889b20': 1}
+        counterparties: 0xca0a2515ef… x13 contract(14753b); 0x824b8734da… x4 key(n=13); 0x63b2d3b0a2… x4 contract(170b); 0x0bb949d1ec… x2 contract(4987b); 0xa8969f3f8d… x2 contract(7850b); 0x65a8f07bd9… x1 key(n=433130); 0x655bb677eb… x1 key(n=28247)
+        transfers where the counterparty is the tx sender itself: 6
+
+0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7 not_paid/protocol_service | owner() None
+   OUT: 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0xb3afb6db38a8e72905165c1fbb96772e63560790 x1 key(n=188855); tx.to {'0x9e0a538749a486bbf127f8848a6f2cf4e1e92dbd': 1}
+        counterparties: 0xa9298e4ab7… x1 contract(45b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 9 transfers in 9 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0xb3afb6db38a8e72905165c1fbb96772e63560790 x9 key(n=188855); tx.to {'0x9e0a538749a486bbf127f8848a6f2cf4e1e92dbd': 9}
+        counterparties: 0x9cd6abd679… x9 contract(45b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x6378457208561584c2e4d5b2dd90a4b0c20043ff not_paid/protocol_service | owner() None
+   OUT: no transfers
+   IN : 5 transfers in 5 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x3a7abf25d1f9c47fda1eb31e9ea77fa603c9b787 x5 key(n=87); tx.to {'0x8feab81d36e7576107d5de0758c1b839be31b4f6': 5}
+        counterparties: 0x8feab81d36… x5 contract(13322b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xe6b738da243e8fa2a0ed5915645789add5de5152 pay_contract/wallet | owner() None
+   OUT: no transfers
+   IN : 4 transfers in 4 transactions; counterparties 1; distinct tx senders 3; sent by owner(): -
+        tx.from 0x435ad1263fe6145339d6560ef5cd50e1a08c60aa x2 key(n=36); tx.to {'0x0439e60f02a8900a951603950d8d4527f400c3f1': 2}
+        tx.from 0x54a591ce0e5268f0c5fd24a9642243bb604bf8f1 x1 key(n=16); tx.to {'0x0439e60f02a8900a951603950d8d4527f400c3f1': 1}
+        tx.from 0xdd7366fedba9401628c4a2b7f52af7a813f1e677 x1 key(n=2360); tx.to {'0x0439e60f02a8900a951603950d8d4527f400c3f1': 1}
+        counterparties: 0x9a47f32897… x4 contract(1245b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xbf2e4d86f5549af6539114e5b75fc8e7849e580c pay_contract/wallet | owner() None
+   OUT: no transfers
+   IN : 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0xb00439e6f77af558c79005ee9d158df547490e88 x1 key(n=39862); tx.to {'0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789': 1}
+        counterparties: 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552 pay_contract/wallet | owner() None
+   OUT: no transfers
+   IN : 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0xee9af6f7f0dc04b1c97cd9cc95763836d02f63e4 x1 key(n=117886); tx.to {'0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789': 1}
+        counterparties: 0x7f54f05635… x1 contract(23948b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x8f0382db29d2467bb565c15138ae07ff1730eda8 not_paid/not_confirmed | owner() None
+   OUT: 3 transfers in 3 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x09e2ed299377c5a0552ce5d9b2863b4690aede5e x3 key(n=147); tx.to {'0x8f0382db29d2467bb565c15138ae07ff1730eda8': 3}
+        counterparties: 0x006d0e0d00… x3 contract(4814b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 4 transfers in 4 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x09e2ed299377c5a0552ce5d9b2863b4690aede5e x4 key(n=147); tx.to {'0x8f0382db29d2467bb565c15138ae07ff1730eda8': 4}
+        counterparties: 0x6a000f2000… x4 contract(24562b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5 not_paid/protocol_service | owner() None
+   OUT: no transfers
+   IN : 30 transfers in 30 transactions; counterparties 4; distinct tx senders 20; sent by owner(): -
+        tx.from 0xcc17289fe87f3becc33866d8861ff62551b452f4 x4 key(n=3620); tx.to {'0x111111125421ca6dc452d289314280a0f8842a65': 4}
+        tx.from 0x9f318458ae4973a8eb189c482b0447a2d6ae6492 x4 key(n=5961); tx.to {'0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96': 4}
+        tx.from 0x8e90675e889fcf027d47b04d859aa537f7052626 x2 key(n=119547); tx.to {'0x00000688768803bbd44095770895ad27ad6b0d95': 2}
+        tx.from 0xe99bd1c2dd70cd58e5efd47887991700e7318ce2 x2 key(n=30356); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 2}
+        tx.from 0xd3ff34fbe635e294eb29810a9edbef0bbae52a63 x2 key(n=60826); tx.to {'0xa5d87aab3b1818ba74875db0e69ae91588de004f': 2}
+        tx.from 0x862304f5d061828b8bbfa293a686ae57a9e7597b x2 key(n=6155); tx.to {'0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96': 2}
+        tx.from 0x0389221acbe47f87e6eeadd42fdb70764d4c693d x1 key(n=10695); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 1}
+        tx.from 0xf279dfcdd57e1571c95e2c5b7e2ee453cbcdf77f x1 key(n=61066); tx.to {'0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789': 1}
+        counterparties: 0x3997401573… x20 contract(7648b); 0x111116053f… x5 contract(21567b); 0xc0dfdb9e7a… x4 contract(5567b); 0x111116056a… x1 contract(22545b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x3e07be15370d8b12d80a159a7ef14b9e51869497 not_paid/protocol_service | owner() None
+   OUT: 75 transfers in 75 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x754dcfb2861547015b221e963b4133a71dbdc024 x75 key(n=309144); tx.to {'0x3e07be15370d8b12d80a159a7ef14b9e51869497': 75}
+        counterparties: 0xd78d199f8c… x75 contract(18148b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 75 transfers in 75 transactions; counterparties 7; distinct tx senders 1; sent by owner(): -
+        tx.from 0x754dcfb2861547015b221e963b4133a71dbdc024 x75 key(n=309144); tx.to {'0x3e07be15370d8b12d80a159a7ef14b9e51869497': 75}
+        counterparties: 0xaddc26a385… x19 contract(23470b); 0x666fedd4cd… x17 contract(23154b); 0x8f10b468b0… x14 contract(13529b); 0xe6eeda5509… x13 contract(18084b); 0x0889e9327b… x7 contract(23619b); 0x28bf6006d8… x3 contract(2650b); 0x0cef320d0c… x2 contract(21478b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x12a5c9eeca7424afccecd84ea030cb371a604892 not_paid/protocol_service | owner() None
+   OUT: 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x90b1c35ac4ccf24a7596c8f80da0078f46be195b x1 key(n=11532); tx.to {'0x12a5c9eeca7424afccecd84ea030cb371a604892': 1}
+        counterparties: 0x264143b0a7… x1 key(n=17)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x90b1c35ac4ccf24a7596c8f80da0078f46be195b x1 key(n=11532); tx.to {'0x12a5c9eeca7424afccecd84ea030cb371a604892': 1}
+        counterparties: 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x43de2d77bf8027e25dbd179b491e8d64f38398aa not_paid/protocol_service | owner() None
+   OUT: 2 transfers in 1 transactions; counterparties 2; distinct tx senders 1; sent by owner(): -
+        tx.from 0xde5ce22a56ed76bf7054121500b23a718399feb7 x2 key(n=111463); tx.to {'0x43de2d77bf8027e25dbd179b491e8d64f38398aa': 2}
+        counterparties: 0xde5ce22a56… x1 key(n=111463); 0x64eb4bbcf7… x1 key7702(n=86)
+        transfers where the counterparty is the tx sender itself: 1
+   IN : 2 transfers in 2 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x64eb4bbcf7395232c7330801027cc7d53d72f1da x2 key7702(n=86); tx.to {'0x43de2d77bf8027e25dbd179b491e8d64f38398aa': 2}
+        counterparties: 0x64eb4bbcf7… x2 key7702(n=86)
+        transfers where the counterparty is the tx sender itself: 2
+
+0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96 pay_contract/owner_key | owner() 0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550
+   OUT: 15 transfers in 13 transactions; counterparties 8; distinct tx senders 2; sent by owner(): 0
+        tx.from 0x862304f5d061828b8bbfa293a686ae57a9e7597b x8 key(n=6155); tx.to {'0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96': 8}
+        tx.from 0x9f318458ae4973a8eb189c482b0447a2d6ae6492 x7 key(n=5961); tx.to {'0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96': 7}
+        counterparties: 0x3997401573… x6 contract(7648b); 0x203ee836d4… x2 contract(22142b); 0xe6eeda5509… x2 contract(18084b); 0x09cda477fb… x1 key(n=6); 0x79be845c59… x1 key(n=24); 0xdbc0edbced… x1 contract(22142b); 0x0000000000… x1 contract(24009b); 0x111ac775b6… x1 key7702(n=51)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 13 transfers in 13 transactions; counterparties 5; distinct tx senders 2; sent by owner(): 0
+        tx.from 0x9f318458ae4973a8eb189c482b0447a2d6ae6492 x7 key(n=5961); tx.to {'0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96': 7}
+        tx.from 0x862304f5d061828b8bbfa293a686ae57a9e7597b x6 key(n=6155); tx.to {'0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96': 6}
+        counterparties: 0x203ee836d4… x7 contract(22142b); 0x427b64ce18… x3 key(n=30); 0x809a9c36cc… x1 key(n=2); 0xaddc26a385… x1 contract(23470b); 0xe6eeda5509… x1 contract(18084b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02 pay_contract/owner_key | owner() 0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e
+   OUT: 22 transfers in 22 transactions; counterparties 6; distinct tx senders 13; sent by owner(): 0
+        tx.from 0xa87eb9f2e6edc1297c0bf99393235503cb8b5023 x6 key(n=50553); tx.to {'0x2786ed4ce17214579e359064827715ad2acb1477': 6}
+        tx.from 0x754dcfb2861547015b221e963b4133a71dbdc024 x3 key(n=309144); tx.to {'0x3e07be15370d8b12d80a159a7ef14b9e51869497': 3}
+        tx.from 0xb0391f935209b0072af82ad6fb0ff17663898179 x2 key(n=4468); tx.to {'0x61230b10cf353774ba086c126064efa813b5fd6f': 2}
+        tx.from 0xa6f8e6d4aa059491298a315be564de242da793d7 x2 key(n=229); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 2}
+        tx.from 0x64ddc0430eec16dbf928e985177b5a93f4cb3d27 x1 key(n=21486); tx.to {'0xdeadc0de0000e54725ad1bf220324717043e02bf': 1}
+        tx.from 0x00cd26e7c3f67921e3195278e589897bd34e9d42 x1 key(n=24); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 1}
+        tx.from 0x222e4a8ca66036e9ffef5eaf61ea5e0c0983bbb6 x1 key7702(n=50); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 1}
+        tx.from 0xaeb469c630f161981e995d4656ded9eafdeb6373 x1 key(n=142); tx.to {'0x881d40237659c251811cec9c364ef91dc08d300c': 1}
+        counterparties: 0x1231deb6f5… x13 contract(5176b); 0x3e07be1537… x3 contract(6628b); 0xbedfac7488… x2 contract(2416b); 0x337685fdab… x2 contract(8840b); 0xdeadc0de00… x1 contract(87b); 0x22ec88b9ff… x1 contract(14140b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 43 transfers in 22 transactions; counterparties 3; distinct tx senders 13; sent by owner(): 0
+        tx.from 0xb0391f935209b0072af82ad6fb0ff17663898179 x17 key(n=4468); tx.to {'0x61230b10cf353774ba086c126064efa813b5fd6f': 17}
+        tx.from 0x64ddc0430eec16dbf928e985177b5a93f4cb3d27 x7 key(n=21486); tx.to {'0xdeadc0de0000e54725ad1bf220324717043e02bf': 7}
+        tx.from 0xa87eb9f2e6edc1297c0bf99393235503cb8b5023 x6 key(n=50553); tx.to {'0x2786ed4ce17214579e359064827715ad2acb1477': 6}
+        tx.from 0x754dcfb2861547015b221e963b4133a71dbdc024 x3 key(n=309144); tx.to {'0x3e07be15370d8b12d80a159a7ef14b9e51869497': 3}
+        tx.from 0xa6f8e6d4aa059491298a315be564de242da793d7 x2 key(n=229); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 2}
+        tx.from 0x00cd26e7c3f67921e3195278e589897bd34e9d42 x1 key(n=24); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 1}
+        tx.from 0x222e4a8ca66036e9ffef5eaf61ea5e0c0983bbb6 x1 key7702(n=50); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 1}
+        tx.from 0xaeb469c630f161981e995d4656ded9eafdeb6373 x1 key(n=142); tx.to {'0x881d40237659c251811cec9c364ef91dc08d300c': 1}
+        counterparties: 0x203ee836d4… x33 contract(22142b); 0x0000000000… x6 contract(24009b); 0xfaa8177f20… x4 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xfee5fee50000062bd986e86502c5acdf989067a0 not_paid/protocol_service | owner() 0x000000000000000000000000000000000000dead
+   OUT: no transfers
+   IN : 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): 0
+        tx.from 0x2fbf4c11589b8a96a6da17a9c19cc51460aaec65 x1 key(n=47108); tx.to {'0x0000000071727de22e5e9d8baf0edac6f37da032': 1}
+        counterparties: 0x4c82d1fbfe… x1 contract(24546b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xad3b67bca8935cb510c8d18bd45f0b94f54a968f not_paid/not_confirmed | owner() None
+   OUT: 11 transfers in 11 transactions; counterparties 8; distinct tx senders 6; sent by owner(): -
+        tx.from 0xe99bd1c2dd70cd58e5efd47887991700e7318ce2 x3 key(n=30356); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 3}
+        tx.from 0x70e59f9c304e4d5096bd408b571e2dcd99c3120b x3 key(n=30733); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 3}
+        tx.from 0x7b49bc3ebbdf7322f31c6449320382bbec3be1b6 x2 key(n=30976); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 2}
+        tx.from 0x1e9585392a631f74238035478f71479bff3929dc x1 key(n=283); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 1}
+        tx.from 0xaee9a1e2dd120b4041eee91db60f253ab14f6b1e x1 key(n=1791); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 1}
+        tx.from 0x63f6e86075e894ecf2351c2465fee33a375485af x1 key(n=1708); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 1}
+        counterparties: 0x3997401573… x4 contract(7648b); 0x9632e0f352… x1 key(n=70); 0x09cda477fb… x1 key(n=6); 0x17b39df1b0… x1 key(n=22); 0x456cdf7c03… x1 key(n=40); 0x12009d92b0… x1 key7702(n=219); 0x203ee836d4… x1 contract(22142b); 0xed89972f49… x1 key7702(n=33)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 11 transfers in 11 transactions; counterparties 3; distinct tx senders 6; sent by owner(): -
+        tx.from 0xe99bd1c2dd70cd58e5efd47887991700e7318ce2 x3 key(n=30356); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 3}
+        tx.from 0x70e59f9c304e4d5096bd408b571e2dcd99c3120b x3 key(n=30733); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 3}
+        tx.from 0x7b49bc3ebbdf7322f31c6449320382bbec3be1b6 x2 key(n=30976); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 2}
+        tx.from 0x1e9585392a631f74238035478f71479bff3929dc x1 key(n=283); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 1}
+        tx.from 0xaee9a1e2dd120b4041eee91db60f253ab14f6b1e x1 key(n=1791); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 1}
+        tx.from 0x63f6e86075e894ecf2351c2465fee33a375485af x1 key(n=1708); tx.to {'0xad3b67bca8935cb510c8d18bd45f0b94f54a968f': 1}
+        counterparties: 0x203ee836d4… x9 contract(22142b); 0xb66c4dd6bd… x1 key(n=40); 0xdbc0edbced… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x0d07033f478f3b585397b854df4a7163cbe8986f pay_contract/owner_key | owner() 0xa31922c36f63e823d45d723364c53985f814a032
+   OUT: 5 transfers in 5 transactions; counterparties 4; distinct tx senders 3; sent by owner(): 0
+        tx.from 0x4679170bdabd52fcf2ed2c89991f1317b08e7aba x3 key(n=10612); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 3}
+        tx.from 0x0389221acbe47f87e6eeadd42fdb70764d4c693d x1 key(n=10695); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 1}
+        tx.from 0xc41d490048d0287cc08085db0bb241a560ee5b49 x1 key(n=10580); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 1}
+        counterparties: 0x456cdf7c03… x2 key(n=40); 0xdd6ba6ca29… x1 key7702(n=212); 0x3997401573… x1 contract(7648b); 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 5 transfers in 5 transactions; counterparties 3; distinct tx senders 3; sent by owner(): 0
+        tx.from 0x4679170bdabd52fcf2ed2c89991f1317b08e7aba x3 key(n=10612); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 3}
+        tx.from 0x0389221acbe47f87e6eeadd42fdb70764d4c693d x1 key(n=10695); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 1}
+        tx.from 0xc41d490048d0287cc08085db0bb241a560ee5b49 x1 key(n=10580); tx.to {'0x0d07033f478f3b585397b854df4a7163cbe8986f': 1}
+        counterparties: 0x7f54f05635… x2 contract(23948b); 0x203ee836d4… x2 contract(22142b); 0x456cdf7c03… x1 key(n=40)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1 not_paid/not_confirmed | owner() 0xc8e45f393a5fab555f918106fc990df5d5647a10
+   OUT: no transfers
+   IN : 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): 0
+        tx.from 0x882687da90ec7ec736e35cfabba92411e9e3ca2c x1 key(n=169); tx.to {'0x000000003d55f1535a0116376858e6008de1435a': 1}
+        counterparties: 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x00000688768803bbd44095770895ad27ad6b0d95 not_paid/not_confirmed | owner() None
+   OUT: 2 transfers in 2 transactions; counterparties 1; distinct tx senders 1; sent by owner(): -
+        tx.from 0x8e90675e889fcf027d47b04d859aa537f7052626 x2 key(n=119547); tx.to {'0x00000688768803bbd44095770895ad27ad6b0d95': 2}
+        counterparties: 0x3997401573… x2 contract(7648b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 2 transfers in 2 transactions; counterparties 2; distinct tx senders 1; sent by owner(): -
+        tx.from 0x8e90675e889fcf027d47b04d859aa537f7052626 x2 key(n=119547); tx.to {'0x00000688768803bbd44095770895ad27ad6b0d95': 2}
+        counterparties: 0x7f54f05635… x1 contract(23948b); 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x00700052c0608f670705380a4900e0a8080010cc not_paid/protocol_service | owner() 0x6000e0d20ea0086c00900700de0ed90dd006bb30
+   OUT: 9 transfers in 9 transactions; counterparties 1; distinct tx senders 1; sent by owner(): 0
+        tx.from 0xb3afb6db38a8e72905165c1fbb96772e63560790 x9 key(n=188855); tx.to {'0x9e0a538749a486bbf127f8848a6f2cf4e1e92dbd': 9}
+        counterparties: 0x9cd6abd679… x9 contract(45b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 22 transfers in 22 transactions; counterparties 1; distinct tx senders 11; sent by owner(): 0
+        tx.from 0x427b64ce188e86819fe66087090c26c530a00a62 x8 key(n=30); tx.to {'0x6a000f20005980200259b80c5102003040001068': 8}
+        tx.from 0xe7f86529ffb1ad1ba8c1a0cc73aecf0a0d7ac8a4 x4 key(n=36); tx.to {'0x6a000f20005980200259b80c5102003040001068': 4}
+        tx.from 0xd865044a8c5db90abbee0332efbe570bcb28b7bb x2 key(n=9); tx.to {'0x6a000f20005980200259b80c5102003040001068': 2}
+        tx.from 0xcd7a011517f5c038995afaf5a84f4959e0f07c1d x1 key(n=1383); tx.to {'0x6a000f20005980200259b80c5102003040001068': 1}
+        tx.from 0x1747e5d6cc91e6d0bb492ad576f750befbf81bc0 x1 key(n=5); tx.to {'0x6a000f20005980200259b80c5102003040001068': 1}
+        tx.from 0x2f6dbc0790829eb863a5e2fc92af72491092dafb x1 key(n=69); tx.to {'0x6a000f20005980200259b80c5102003040001068': 1}
+        tx.from 0xddf9ec00416db08788adc0e5e2e2dc7459abf872 x1 key(n=7); tx.to {'0x6a000f20005980200259b80c5102003040001068': 1}
+        tx.from 0x280581bb67464db7fba8e01f5378221e4ff6ab77 x1 key(n=8); tx.to {'0x6a000f20005980200259b80c5102003040001068': 1}
+        counterparties: 0x6a000f2000… x22 contract(24562b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x81463b0f960f247f704377661ec81c1fd65b5128 not_paid/not_confirmed | owner() None
+   OUT: 41 transfers in 36 transactions; counterparties 8; distinct tx senders 4; sent by owner(): -
+        tx.from 0xe75ed6f453c602bd696ce27af11565edc9b46b0d x17 key(n=510256); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 17}
+        tx.from 0x0bde59981fdeac219ce9e618d27f193438bff786 x12 key(n=246098); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 12}
+        tx.from 0xfc9928f6590d853752824b0b403a6ae36785e535 x9 key(n=682401); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 9}
+        tx.from 0x7d344a2d90efb4544df07b5c510fee99b81915d4 x3 key(n=37326); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 3}
+        counterparties: 0x0000000000… x23 contract(24009b); 0x203ee836d4… x10 contract(22142b); 0xfaa8177f20… x3 contract(22142b); 0xdbc0edbced… x1 contract(22142b); 0xf417e097e3… x1 key7702(n=390); 0xc0dfdb9e7a… x1 contract(5567b); 0x4588852d9e… x1 key7702(n=18); 0xeba0c31afa… x1 contract(45b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 41 transfers in 36 transactions; counterparties 5; distinct tx senders 4; sent by owner(): -
+        tx.from 0xe75ed6f453c602bd696ce27af11565edc9b46b0d x17 key(n=510256); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 17}
+        tx.from 0x0bde59981fdeac219ce9e618d27f193438bff786 x12 key(n=246098); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 12}
+        tx.from 0xfc9928f6590d853752824b0b403a6ae36785e535 x9 key(n=682401); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 9}
+        tx.from 0x7d344a2d90efb4544df07b5c510fee99b81915d4 x3 key(n=37326); tx.to {'0x81463b0f960f247f704377661ec81c1fd65b5128': 3}
+        counterparties: 0x203ee836d4… x20 contract(22142b); 0x0000000000… x12 contract(24009b); 0xfaa8177f20… x5 contract(22142b); 0x479692b843… x2 key(n=23); 0xdbc0edbced… x2 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xbf7a7b6300efef494cfe81f6c06818673f7e09d0 pay_contract/owner_key | owner() 0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23
+   OUT: 2 transfers in 2 transactions; counterparties 2; distinct tx senders 2; sent by owner(): 0
+        tx.from 0x08b2cbf90d29e567a57b943eeb2a3479ffcc5d94 x1 key(n=1857); tx.to {'0xbf7a7b6300efef494cfe81f6c06818673f7e09d0': 1}
+        tx.from 0x25e230d3a350feee5829f4c5aff8ec9eb05fda06 x1 key(n=1817); tx.to {'0xbf7a7b6300efef494cfe81f6c06818673f7e09d0': 1}
+        counterparties: 0x3997401573… x1 contract(7648b); 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 2 transfers in 2 transactions; counterparties 2; distinct tx senders 2; sent by owner(): 0
+        tx.from 0x08b2cbf90d29e567a57b943eeb2a3479ffcc5d94 x1 key(n=1857); tx.to {'0xbf7a7b6300efef494cfe81f6c06818673f7e09d0': 1}
+        tx.from 0x25e230d3a350feee5829f4c5aff8ec9eb05fda06 x1 key(n=1817); tx.to {'0xbf7a7b6300efef494cfe81f6c06818673f7e09d0': 1}
+        counterparties: 0x203ee836d4… x1 contract(22142b); 0x09cda477fb… x1 key(n=6)
+        transfers where the counterparty is the tx sender itself: 0
+
+0xb36599414542f6630d411485d968f25592ca9091 pay_contract/owner_key | owner() 0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b
+   OUT: 21 transfers in 20 transactions; counterparties 7; distinct tx senders 8; sent by owner(): 0
+        tx.from 0xa87eb9f2e6edc1297c0bf99393235503cb8b5023 x5 key(n=50553); tx.to {'0x2786ed4ce17214579e359064827715ad2acb1477': 5}
+        tx.from 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af x5 key(n=2170); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 5}
+        tx.from 0x97fdf7f21ceab55c5e867e60cd8260e109e7acee x4 key(n=98); tx.to {'0xac4c6e212a361c968f1725b4d055b47e63f80b75': 4}
+        tx.from 0x0ec003496fe8b4f7c9b427b6dffd78b1df89db1c x3 key(n=660); tx.to {'0xac4c6e212a361c968f1725b4d055b47e63f80b75': 3}
+        tx.from 0x9828d622368911bbae5533a5b67587951d454fa9 x1 key(n=6692); tx.to {'0x9671910766634945ff70763024a7cc06e7e40b22': 1}
+        tx.from 0x8ead9a97976b8bc5c6f08adbf9eba87b8a75f9a9 x1 key(n=7); tx.to {'0xac4c6e212a361c968f1725b4d055b47e63f80b75': 1}
+        tx.from 0xd8bbeea973569abd2e8af5c9f8d5b0469a3651b3 x1 key(n=8); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 1}
+        tx.from 0x9111f2945220040d906719051f8fe94dc5304475 x1 key7702(n=203); tx.to {'0xb300000b72deaeb607a12d5f54773d1c19c7028d': 1}
+        counterparties: 0x1231deb6f5… x11 contract(5176b); 0x97fdf7f21c… x4 key(n=98); 0x0ec003496f… x2 key(n=660); 0x203ee836d4… x1 contract(22142b); 0x69460570c9… x1 contract(5208b); 0x8ead9a9797… x1 key(n=7); 0xd97c3d4e6f… x1 key(n=1857)
+        transfers where the counterparty is the tx sender itself: 7
+   IN : 35 transfers in 20 transactions; counterparties 4; distinct tx senders 8; sent by owner(): 0
+        tx.from 0x97fdf7f21ceab55c5e867e60cd8260e109e7acee x13 key(n=98); tx.to {'0xac4c6e212a361c968f1725b4d055b47e63f80b75': 13}
+        tx.from 0xa9dc7d2ea9387b9bdfc1852c298a6e35a61089af x9 key(n=2170); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 9}
+        tx.from 0xa87eb9f2e6edc1297c0bf99393235503cb8b5023 x6 key(n=50553); tx.to {'0x2786ed4ce17214579e359064827715ad2acb1477': 6}
+        tx.from 0x0ec003496fe8b4f7c9b427b6dffd78b1df89db1c x3 key(n=660); tx.to {'0xac4c6e212a361c968f1725b4d055b47e63f80b75': 3}
+        tx.from 0x9828d622368911bbae5533a5b67587951d454fa9 x1 key(n=6692); tx.to {'0x9671910766634945ff70763024a7cc06e7e40b22': 1}
+        tx.from 0x8ead9a97976b8bc5c6f08adbf9eba87b8a75f9a9 x1 key(n=7); tx.to {'0xac4c6e212a361c968f1725b4d055b47e63f80b75': 1}
+        tx.from 0xd8bbeea973569abd2e8af5c9f8d5b0469a3651b3 x1 key(n=8); tx.to {'0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae': 1}
+        tx.from 0x9111f2945220040d906719051f8fe94dc5304475 x1 key7702(n=203); tx.to {'0xb300000b72deaeb607a12d5f54773d1c19c7028d': 1}
+        counterparties: 0x203ee836d4… x16 contract(22142b); 0xdbc0edbced… x11 contract(22142b); 0x0000000000… x7 contract(24009b); 0x0ec003496f… x1 key(n=660)
+        transfers where the counterparty is the tx sender itself: 1
+
+0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 not_paid/not_confirmed | owner() 0xa45a2e929c6d07419ac2b52fa656528f132fe613
+   OUT: 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): 1
+        tx.from 0xa45a2e929c6d07419ac2b52fa656528f132fe613 x1 key(n=254)  <- owner(); tx.to {'0xead01808c8b8271f0a150cafee9a9e65dc79d4f1': 1}
+        counterparties: 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+   IN : 1 transfers in 1 transactions; counterparties 1; distinct tx senders 1; sent by owner(): 1
+        tx.from 0xa45a2e929c6d07419ac2b52fa656528f132fe613 x1 key(n=254)  <- owner(); tx.to {'0xead01808c8b8271f0a150cafee9a9e65dc79d4f1': 1}
+        counterparties: 0x203ee836d4… x1 contract(22142b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x0faeb60e1b406c2f84454f169a2512a5792e1aa8 not_paid/not_confirmed | owner() 0xffc41198cac84a5dc43aa5b641f9105ee98bf56c
+   OUT: no transfers
+   IN : 23 transfers in 23 transactions; counterparties 2; distinct tx senders 8; sent by owner(): 0
+        tx.from 0x73331d2cf1967e7e0a60b1162a3339f83ab3a0bd x8 key(n=1399); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 8}
+        tx.from 0x6ca438137e4a3d1995862a497750081fec672ac2 x4 key(n=1024); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 4}
+        tx.from 0x754e527194f5e9b862a9275cfba31ba2d844a960 x3 key(n=966); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 3}
+        tx.from 0x7a43d24b360c18c3b8d8c8809679562620ce17e1 x3 key(n=1396); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 3}
+        tx.from 0x78a9c1e4fa1e0c01975ed91b2b34948cd069e464 x2 key(n=818); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 2}
+        tx.from 0x6b1de6479044d094d44d25b191c23366469b075a x1 key(n=842); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 1}
+        tx.from 0x8f0cb42d5b6cd3540a335d5902219b81493af7ac x1 key(n=889); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 1}
+        tx.from 0x9d8cb6530d04a8a1b055bbb5bae8103e32348c53 x1 key(n=697); tx.to {'0xad2eae16157002a97e11b4201d111e6cd4c977ca': 1}
+        counterparties: 0xdbc0edbced… x22 contract(22142b); 0x0000000000… x1 contract(24009b)
+        transfers where the counterparty is the tx sender itself: 0
+
+0x74eb970cb623634168904a92ca4c54d2d25a6e64 pay_contract/wallet | owner() None
+   OUT: no transfers
+   IN : no transfers

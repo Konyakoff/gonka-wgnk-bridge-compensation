@@ -1,0 +1,37 @@
+0xad2eae16157002a97e11b4201d111e6cd4c977ca [contract that paid USDT for the WGNK delivered to 0x0faeb60e]: contract 5067 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl None  | owner() 0xffc41198cac84a5dc43aa5b641f9105ee98bf56c (contract, 171 bytes, nonce 1)
+0xffc41198cac84a5dc43aa5b641f9105ee98bf56c [owner() of 0x0faeb60e]: contract 171 bytes, nonce 1 | Sourcify: exact_match SafeProxy | impl None  | owner() None | Safe: 5 owners, threshold 3
+0x8feab81d36e7576107d5de0758c1b839be31b4f6 [only sender of WGNK to the Mimic clone 0x6378…]: contract 13322 bytes, nonce 1 | Sourcify: match DexRouter | impl None  | owner() 0xace2b3e7c752d5debca72210141d464371b3b9b1 (key, 0 bytes, nonce 183)
+0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8 [only sender of WGNK to the Mimic clone 0xcd65…]: contract 45 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl 0xd23ae48269ca7c2b9d486b814b683eeb0a615ec8 exact_match SmartVault | owner() None
+0xa9298e4ab79e68d69069039cb149c2c2ff3d6f0a [receiver of the one transfer out of 0xcd65…]: contract 45 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl 0xd23ae48269ca7c2b9d486b814b683eeb0a615ec8 exact_match SmartVault | owner() None
+0x4c82d1fbfe28c977cbb58d8c7ff8fcf9f70a2cca [only sender of WGNK to the TokenJar]: contract 24546 bytes, nonce 1 | Sourcify: match UniversalRouter | impl None  | owner() None
+0x88a81ef7971ed987a5cf9a288393ca8c3d24fdfd [sender of 4 transfers into the Ammalgam pair (WGNK of 0x57fb…)]: contract 3119 bytes, nonce 1 | Sourcify: exact_match MintAdapter | impl None  | owner() None
+0x1a411b0fd1f368d2f413a8cbb6aad425c923015b [third holder of the Ammalgam share token (1000 units)]: contract 8120 bytes, nonce 71 | Sourcify: match AmmalgamFactory | impl None  | owner() None
+0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16 [only sender of WGNK to the Safe 0xe6b7…]: contract 1245 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl None  | owner() None
+0x0bb949d1ecce6c40ec378863159aae200033d10f [router that sent WGNK bought by 0xa01f9b15 to the bridge]: contract 4987 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl None  | owner() None
+0x006d0e0d006109f0020f3050000a713780b7b000 [receiver of the 3 transfers out of 0x8f0382db…]: contract 4814 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl None  | owner() None
+0x2786ed4ce17214579e359064827715ad2acb1477 [tx.to of solver 0xa87eb9… when 0x28bf… and 0xb365… moved WGNK]: key7702 23 bytes, nonce 1467 | delegate 0xef01000000fb7702036ff9f76044a501ac1aa74cbab16b
+0xac4c6e212a361c968f1725b4d055b47e63f80b75 [tx.to of users whose WGNK passed through 0xb365…]: contract 4978 bytes, nonce 2 | Sourcify: exact_match RedSnwapper | impl None  | owner() None
+0x61230b10cf353774ba086c126064efa813b5fd6f [tx.to of 0xb0391f93… when 0x28bf… received WGNK]: contract 4741 bytes, nonce 1 | Sourcify: not on Sourcify (HTTP 404) | impl None  | owner() 0xacabf06c4dc7af3bfc9ca253c55eec1ce5c44228 (key, 0 bytes, nonce 1810)
+0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae [receiver of 13 / 11 transfers out of 0x28bf… / 0xb365…]: contract 5176 bytes, nonce 1 | Sourcify: exact_match LiFiDiamond | impl None  | owner() 0x55117eccc867db72aeb25f728ccf57c3c3b4faee (contract, 10254 bytes, nonce 1)
+0x09cda477fb291779bdae5b59703ab89a5e5439bf [key counterparty shared by 0xa243…, 0xad3b…, 0xbf7a…]: key 0 bytes, nonce 6
+0x456cdf7c03c3c27fc1fef7edba16b75a58fc0ded [key counterparty shared by 0x0d07…, 0xad3b…]: key 0 bytes, nonce 40
+0x9f8102b1bb05785bad2874f2c7b1aaea4c6d976a [owner of the ProxyAdmin of 0xad3b…]: contract 171 bytes, nonce 1 | Sourcify: match GnosisSafeProxy | impl None  | owner() None | Safe: 4 owners, threshold 3
+0x399740157391a9f1bf4e9921a8834f9bc8f2678e [router that forwards WGNK from the wallets to the FeeCollector 0x90cbe…]: contract 7648 bytes, nonce 1 | Sourcify: exact_match SimpleSettlement | impl None  | owner() 0x9f8102b1bb05785bad2874f2c7b1aaea4c6d976a (contract, 171 bytes, nonce 1)
+pair factory() None
+pair feeTo() None
+robot tx 0x116aea4427cb0822907759d009e9f3aed22a97d6ff4243ef749300af527022d1 block 26443964: from 0xa45a2e929c6d07419ac2b52fa656528f132fe613 to 0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 value 0.0 ETH selector 0x67fc65f2 | owner balance 0.005735983 -> 0.005462193 (change -0.000273790, gas fee 0.000273790) | robot balance 0.000000000 -> 0.000000000
+robot tx 0x2873249d3ac8c9ad192d3e2698c983f1db2f9088759ad765f29a0d732deac87c block 26443958: from 0xa45a2e929c6d07419ac2b52fa656528f132fe613 to 0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 value 0.0 ETH selector 0xace99ea6 | owner balance 0.006132230 -> 0.005735983 (change -0.000396247, gas fee 0.000396247) | robot balance 0.000000000 -> 0.000000000
+plain ETH transfer of 0.001 ETH to the robot from 0xd8dA6BF2 on gateway.tenderly.co: eth_call succeeds, returns 0x; estimateGas 21227
+plain ETH transfer of 0.001 ETH to the robot from 0xa45a2e92 on gateway.tenderly.co: eth_call succeeds, returns 0x; estimateGas 21227
+plain ETH transfer of 0.001 ETH to the robot from 0xd8dA6BF2 on eth-mainnet.public.blastapi.io: eth_call succeeds, returns 0x; estimateGas 21227
+plain ETH transfer of 0.001 ETH to the robot from 0xa45a2e92 on eth-mainnet.public.blastapi.io: eth_call succeeds, returns 0x; estimateGas 21227
+plain ETH transfer of 0.001 ETH to the robot from 0xd8dA6BF2 on rpc.mevblocker.io: eth_call succeeds, returns 0x; estimateGas 21227
+plain ETH transfer of 0.001 ETH to the robot from 0xa45a2e92 on rpc.mevblocker.io: eth_call succeeds, returns 0x; estimateGas 21227
+robot ETH balance now: 0.0 | nonce of owner 254
+0xead01808c8b8271f0a150cafee9a9e65dc79d4f1: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'rescue(address)', 'withdraw(uint256)']
+0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'renounceOwnership()', 'transferOwnership(address)']
+0x0faeb60e1b406c2f84454f169a2512a5792e1aa8: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'renounceOwnership()', 'transferOwnership(address)']
+0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'renounceOwnership()', 'transferOwnership(address)', 'withdraw(uint256)']
+0xb36599414542f6630d411485d968f25592ca9091: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'renounceOwnership()', 'transferOwnership(address)', 'withdraw(uint256)']
+0xbf7a7b6300efef494cfe81f6c06818673f7e09d0: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'renounceOwnership()', 'rescueETH()', 'transferOwnership(address)']
+0xad2eae16157002a97e11b4201d111e6cd4c977ca: known selectors found in the bytecode (PUSH4 scan): ['owner()', 'renounceOwnership()', 'transferOwnership(address)']

@@ -1,0 +1,6 @@
+contract_eth_address,beneficiary_eth_address,share_numerator,share_denominator,basis
+0xd0162a989355b507f696feec3b835f073fe092d3,0x57fb054732068abc075e72b26b8ace60c1d28dcf,74557932898,74578969977,balance of the pool's liquidity-share token 0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615 at block 26443612 / its total supply
+0xd0162a989355b507f696feec3b835f073fe092d3,0x74eb970cb623634168904a92ca4c54d2d25a6e64,21036079,74578969977,balance of the pool's liquidity-share token 0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615 at block 26443612 / its total supply
+0xa1e16bc461142117207382f02f365407722bfca7,0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a,1,1,the only address that ever sent WGNK to the contract or received WGNK from it
+0x0faeb60e1b406c2f84454f169a2512a5792e1aa8,0xffc41198cac84a5dc43aa5b641f9105ee98bf56c,1,1,"owner() of the contract that received the WGNK and of the contract 0xad2eae16157002a97e11b4201d111e6cd4c977ca that paid for them (the same code, the same owner)"
+0xead01808c8b8271f0a150cafee9a9e65dc79d4f1,0xa45a2e929c6d07419ac2b52fa656528f132fe613,1,1,"owner() of the contract; the same key sent both transactions, paid the WETH of the purchase and received the proceeds of the sale"

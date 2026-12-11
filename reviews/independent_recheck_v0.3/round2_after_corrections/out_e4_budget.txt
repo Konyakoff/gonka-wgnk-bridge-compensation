@@ -1,0 +1,12 @@
+inputs: gas price 0.101895707 gwei, ETH 1729.1468 USD, Gonka fee 0.001 GNK, ETH returned 593.4350196834334, GNK returned 12900401.003716951, escrow 98276.762424376, reserve {'usdt': 884150.874884, 'usdc': 647.736653, 'dai': 0.0}, in-flight: 45 requests, 33 senders, 27 paid senders, 1509.7000000100002 GNK, p0 0.1427372322301924
+  eth_tx value 593.4350196834333 (admin after-before 593.4350196834334, diff -1.137e-13)
+v1: ops ETH 68 | stable 111 | WGNK v2 845 | native GNK 3+27=30 | reserve 2 | swaps 2 || gas 0.006073799302856 ETH = $10.502491 | Gonka fee 0.03 GNK | ETH gap 88.439228578313 | GNK gap 41306.733432837 | top-up $158820.417893 || by units>0: ETH 68, stable 111, WGNK v2 845; forms listed: []
+    components: WGNK v2 transfers 0.0051661123449 ETH = $8.932967; swaps 0.1233 USD; Gonka fee $0.004282; old formula (v0.2: n_eth, n_tok+2, 3 swaps) $1.631191
+v2: ops ETH 85 | stable 156 | WGNK v2 845 | native GNK 3+27=30 | reserve 2 | swaps 2 || gas 0.006385294479155 ETH = $11.041112 | Gonka fee 0.03 GNK | ETH gap 90.248978700510 | GNK gap 43731.207861081 | top-up $162295.804295 || by units>0: ETH 85, stable 156, WGNK v2 845; forms listed: []
+    components: WGNK v2 transfers 0.0051661123449 ETH = $8.932967; swaps 0.1233 USD; Gonka fee $0.004282; old formula (v0.2: n_eth, n_tok+2, 3 swaps) $2.169812
+v3: ops ETH 92 | stable 168 | WGNK v2 845 | native GNK 3+27=30 | reserve 2 | swaps 2 || gas 0.006473638057124 ETH = $11.193871 | Gonka fee 0.03 GNK | ETH gap 98.006216242473 | GNK gap 45167.520113295 | top-up $175914.222003 || by units>0: ETH 92, stable 168, WGNK v2 845; forms listed: []
+    components: WGNK v2 transfers 0.0051661123449 ETH = $8.932967; swaps 0.1233 USD; Gonka fee $0.004282; old formula (v0.2: n_eth, n_tok+2, 3 swaps) $2.322571
+in_flight param: True | summary in_flight recipients/gnk: 27 1509.7000000100002 | escrow: True
+p0 params: True 185 True True | summary p0 == mine exactly: True | k_pool summary 0.21760238002783852 mine (events) 0.21760238002783852 mine (receipts) 0.21760238002783888
+values compared: 156 | mismatches: 0
+top-up v0.2 -> v0.3: {'v1': (158824.58, 158820.42), 'v2': (162299.99, 162295.8), 'v3': (175918.41, 175914.22)} | gas usd v0.2: {'v1': 1.6312, 'v2': 2.1804, 'v3': 2.3331}

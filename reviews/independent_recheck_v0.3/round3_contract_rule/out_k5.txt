@@ -1,0 +1,16 @@
+OK   v1 before: ETH transfers 68 (summary 68), stablecoin transfers 111 (111), WGNK v2 transfers 845 (845), native 30 (30), swaps 2 (2), gas price 0.101896 gwei, cost 158820.417893 (summary 158820.417893), gnk_gap 41306.733433 (41306.733433), eth_gap 88.439228578 (88.439228578)
+OK   v1 now: ETH transfers 66 (summary 66), stablecoin transfers 111 (111), WGNK v2 transfers 831 (831), native 30 (30), swaps 2 (2), gas price 0.101896 gwei, cost 158641.654685 (summary 158641.654685), gnk_gap 40357.469879 (40357.469879), eth_gap 88.414205859 (88.414205859)
+     v1: cost change -178.763208 USD = gnk x p0 -135.495252 + stablecoins -40.000002 + eth x price -3.112552 + gas -0.155402 = -178.763208; counts change: ETH -2, stablecoin +0, WGNK v2 -14
+     v1: summary cost before 158820.417893 (before_contract_rule 158820.417893) -> now 158641.654685: -178.763208
+OK   v1: parameters_and_totals.csv delivery counts and top-up = recomputed
+OK   v2 before: ETH transfers 85 (summary 85), stablecoin transfers 156 (156), WGNK v2 transfers 845 (845), native 30 (30), swaps 2 (2), gas price 0.101896 gwei, cost 162295.804295 (summary 162295.804295), gnk_gap 43731.207861 (43731.207861), eth_gap 90.248978701 (90.248978701)
+OK   v2 now: ETH transfers 83 (summary 83), stablecoin transfers 155 (155), WGNK v2 transfers 831 (831), native 30 (30), swaps 2 (2), gas price 0.101896 gwei, cost 162074.965878 (summary 162074.965878), gnk_gap 42781.944307 (42781.944307), eth_gap 90.199623050 (90.199623050)
+     v2: cost change -220.838418 USD = gnk x p0 -135.495252 + stablecoins -81.152652 + eth x price -4.024540 + gas -0.165973 = -220.838418; counts change: ETH -2, stablecoin -1, WGNK v2 -14
+     v2: summary cost before 162295.804295 (before_contract_rule 162295.804295) -> now 162074.965878: -220.838418
+OK   v2: parameters_and_totals.csv delivery counts and top-up = recomputed
+OK   v3 before: ETH transfers 92 (summary 92), stablecoin transfers 168 (168), WGNK v2 transfers 845 (845), native 30 (30), swaps 2 (2), gas price 0.101896 gwei, cost 175914.222003 (summary 175914.222003), gnk_gap 45167.520113 (45167.520113), eth_gap 98.006216242 (98.006216242)
+OK   v3 now: ETH transfers 90 (summary 90), stablecoin transfers 167 (167), WGNK v2 transfers 831 (831), native 30 (30), swaps 2 (2), gas price 0.101896 gwei, cost 175478.218606 (summary 175478.218606), gnk_gap 44218.256560 (44218.256560), eth_gap 97.832426403 (97.832426403)
+     v3: cost change -436.003397 USD = gnk x p0 -135.495252 + stablecoins -294.913302 + eth x price -5.428869 + gas -0.165973 = -436.003397; counts change: ETH -2, stablecoin -1, WGNK v2 -14
+     v3: summary cost before 175914.222003 (before_contract_rule 175914.222003) -> now 175478.218606: -436.003397
+OK   v3: parameters_and_totals.csv delivery counts and top-up = recomputed
+FAILED: none

@@ -4,6 +4,89 @@ Published content is never rewritten: every change is a new commit and a new tag
 Each published version is identified by its commit hash and by the SHA-256 of its release archive; both are quoted in the
 discussion thread at the time of publication.
 
+## v0.3-draft — 11 Dec 2026
+
+Corrections after the second community review (of v0.2) and our own re-check. The three options, the dividing line, the
+formula, the rule “one address is one person” and the form of payout are unchanged. 45 addresses change
+(139 amounts); each changed amount is listed with its reason in `registers/changes_vs_v0.2.csv` (a difference below
+0.000000001 is not listed: one more cell differs in the twelfth decimal, and its amount in base units is the same). Recipients:
+946 → 929 / 986 → 968 / 994 → 976 (options 1 / 2 / 3); protocol top-up at the ETH price of the data freeze:
+158,825 → 158,643 / 162,300 → 162,118 / 175,918 → 175,735 USD; pre-hack price p0: 0.142881 → 0.142737 USD per WGNK.
+
+| | Addresses | Change in payouts, USD (options 1 / 2 / 3) |
+|---|---:|---|
+| C-21, contracts among the payees (21 contracts and the 5 addresses paid instead) | 26 | −176.89 / −177.80 / −179.20 |
+| C-20, the pre-hack price over all pools | 15 | −7.11 / −6.76 / −6.56 |
+| C-15, Uniswap v4 swaps that moved no WGNK | 3 | 0 / −0.000121 / 0 |
+| C-16, liquidity added through a service | 1 | 0 / −0.0105 / −0.0210 |
+| All | 45 | −184.00 / −184.57 / −185.78 |
+
+**The remarks of the review** (four, and a fifth sent later)
+
+| Remark | Result | Correction |
+|---|---|---|
+| 2.1 An address is paid 1 USDC although the proceeds of its WGNK came back to it from a second address | facts confirmed, payout not changed: the rule “one address is one person” has no exceptions | C-18 (texts and self-audit) |
+| 2.2 Uniswap v4 swaps missing from the calculation | confirmed, the reviewer's figures match | C-15 |
+| 2.3 A user's payments for liquidity added through a service are not counted | confirmed, the reviewer's figures match; his payout stays zero | C-16 |
+| 2.4 The cost of sending the payouts is not fully counted | confirmed for the network fees, the reviewer's figures match; the cost of converting ETH is left open | C-17 |
+| 2.5 Contracts among the payees: a pool of another protocol and six more contracts are paid at an address where the token may not reach the people it is owed to | confirmed for the pool and for a fee vault; the other five have no published code | C-21 |
+
+**Corrections** (numbering continues v0.2)
+
+| Id | What was wrong in v0.2 | Rule now |
+|---|---|---|
+| C-15 | The transaction set was collected from WGNK transfers and liquidity events. A Uniswap v4 swap that buys WGNK in one pool and sells it in another is settled inside the PoolManager and moves no WGNK, so three of the 375 transactions with a v4 swap in a WGNK pool were missing | every transaction with a `Swap`, `ModifyLiquidity` or `Donate` event of a Uniswap v4 pool with WGNK belongs to the set (3,043 transactions); the reference list of events is `data/raw/eth/v4_swap_events.json.gz`, and `verify/run.py` fails if a transaction is missing. Effect: the market weight K of option 2, 0.2176048 → 0.2176024 |
+| C-16 | In a liquidity transaction a party was an address whose WGNK changed or which settled with the pool itself. A user who paid a service that bought WGNK, added the liquidity and handed over the position NFT had no row: his payment was recorded to nobody, and the service's own top-up of a few cents was recorded as the service's loss | the sender of a liquidity transaction whose money only went out, whose WGNK did not change and who received the position NFT in the transaction is a party; the address that first received his money is not (journal column `lp_via_service`). The mirror rule for an exit through a service is in the code; the data has no such case |
+| C-17 | The cost of sending the payouts, a part of the protocol top-up, did not know the form of payout adopted in v0.2: transfers of WGNK v2 were not counted, and three ETH → stablecoin swaps were counted although nothing is paid in DAI | counted: a token transfer to each of the 828 recipients of WGNK v2, the Gonka fee of 30 native GNK transfers (0.03 GNK), 2 swaps. Network fees: 1.63 → 10.32 / 2.18 → 10.86 / 2.33 → 11.01 USD. The form of payout is now computed by one function for the register and for the budget |
+| C-21 | A payee was any address whose WGNK balance the formula honours, a smart contract included; 26 payees were contracts (4,744.73 WGNK v2); each stood in the register as a payee at its own address with a note on whether a token sent there can be moved, set from a few read-only probes, and who receives the amount was left to the community. For a pool of another protocol and for a fee vault the note said “yes” and was wrong: a token sent there is credited to nobody | one rule for every contract, three outcomes, the decision kept with its evidence in `registers/contract_payee_notes.csv`: a wallet is paid at its address (5 contracts, 296.09 WGNK v2); where the chain shows whose tokens or money the amount stands for, those addresses are paid by their shares (4 contracts, 3,492.40 WGNK v2 and 113.81 / 163.34 / 416.22 USDT to 5 addresses, `registers/contract_beneficiaries.csv`); otherwise nothing is paid and the amount is not in the totals (17 contracts, 956.24 WGNK v2 and 40.00 USDT; listed with the reason in `model/critique/contract_payees.csv`). The amounts are computed as before. Recipients before the rule: 946 / 985 / 993 |
+| C-20 | The pre-hack price p0 was taken from 118 swaps of two Uniswap v3 pools. In the same 24 hours the Uniswap v4 WGNK/ETH pool had 67 swaps (144,692.44 WGNK for 20,616.77 USD, 36% of the volume), and they were not in it | p0 is computed by the model from the raw swaps of every WGNK pool whose other currency has a price (185 swaps, 56,741.16 USD / 397,521.78 WGNK); ETH at the Chainlink price in the block of the swap. 0.1428805236181846 → 0.1427372322301924 (−0.10%) |
+
+Not calculation changes: **C-18** — the case of remark 2.1 is named in `CRITIQUE.md` section 3.5, and the self-audit
+has a new table of such pairs, `model/critique/proceeds_returned.csv` (2 pairs, one of them with a payout);
+**C-19** — every comparison is now made against the published v0.2.
+
+**Found by our own re-check and by the independent reviewer** (D-13 … D-18)
+
+- D-13. The service of remark 2.3 stood in the register itself (one cent in option 2, two cents in option 3). Corrected by C-16; it leaves the register.
+- D-14. Nothing checked that every money movement of a transaction is attributed to somebody. New self-audit table
+  `model/critique/unattributed_money.csv` (3,585 cases: fees of swap services, profit of robots, hops of a
+  route) and a strict condition in `verify/run.py`: no sender of a liquidity transaction and no recipient of a position
+  NFT is left without a row (0 cases).
+- D-15. Three ETH → stablecoin swaps in the budget with two currencies to buy. Corrected by C-17.
+- D-16. Two more Uniswap v3 pools with WGNK exist (WGNK/WETH 0.3% and WGNK/USDT 0.05%). They had no event in the
+  200,000 blocks before the attack or in the two windows and hold dust; nothing changes.
+- D-17. The pre-hack price without the Uniswap v4 WGNK/ETH pool. Corrected by C-20.
+- D-18. Uniswap collected its protocol fee from the v3 pools in 14 transactions of the two windows (20 events,
+  126.95 USDT, no WGNK). They are not in the transaction set and do not affect a payout (positions are valued by their own
+  state); the events are listed in `data/raw/eth/v4_swap_events.json.gz` for reference.
+- D-19. The rule of C-21 applied to the contracts the remark did not name: the token bridge of another network, task
+  contracts of an automation system, fee collectors, a bridge gate, a swap router, helper and exchange contracts of
+  protocols, two contracts with an owner key and no proof of control, a market escrow whose only depositor is paid
+  instead of it, two contracts whose owner paid for their trades.
+
+**New files:** `registers/changes_vs_v0.2.csv`, `change_reasons_v0.3.csv`, `contract_beneficiaries.csv`;
+`model/critique/proceeds_returned.csv`, `unattributed_money.csv`; `data/raw/eth/v4_swap_events.json.gz`,
+`v4_swaps_before_attack.json.gz`, `contract_evidence.json.gz`; `tools/collect_v4_swaps.py`, `collect_p0_v4_swaps.py`,
+`collect_internal.py`, `audit_unattributed_money.py`, `collect_contract_evidence.py`;
+`reviews/community_review_2026-12b/`, `reviews/independent_recheck_v0.3/`. Three transactions were added to
+`data/raw/eth/post_txs.json.gz`, `post_receipts.json.gz` and `post_internal.json.gz`. `registers/changes_vs_v0.1.csv`
+and `change_reasons.csv` are kept exactly as published with v0.2. `registers/contract_payee_notes.csv` now holds the decision for every contract with its evidence
+(the column `tokens_can_be_moved` is gone) and is an input of the calculation; `model/critique/contract_payees.csv` lists
+every contract with its amount and where the amount goes; `registers/register_detailed.csv` (and `model/payees.csv`, `model/variants.csv`) has two new
+columns, `contract_decision` and `via_contract_wgnk`. The kind of every payee address was re-read from the chain on
+11 Dec 2026. The slide decks and the PDF register were rebuilt for v0.3; the last page of the PDF register of v0.2 said
+“all 2 mints are matched to requests” where the number is 1,450 — a counting error of the PDF generator only, corrected.
+
+**Not changed and still open:** who bears the fall of the ETH price while the returned ETH stays unconverted, and now
+also what the conversion itself will cost — pool fee and slippage are not in the top-up (`CRITIQUE.md` section 3.6);
+the contracts that are not paid unless someone shows that the amount is theirs, and a contract whose amount is paid to its owner although several senders started its purchases (section 3.8); pools
+with a token that has no price (section 3.7); the choice of the option; the order and timing of the payouts.
+
+**Credit:** the remarks of this section were made by a member of the Gonka community, [Sqwero](https://github.com/Sqwero), who also commented on v0.1; thanks also to the community members who checked their addresses and questioned the method.
+
+Fingerprints of `v0.3-draft` (commit, release archive, Software Heritage) are quoted in the release notes and in the
+discussion thread at publication and are added here by the next commit, which changes nothing else.
+
 ## v0.2-draft — 9 Dec 2026
 
 Corrections after a community review of v0.1, and two changes of rule. The three options, the dividing line, the pre-hack

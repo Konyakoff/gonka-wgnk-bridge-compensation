@@ -1,0 +1,40 @@
+== A. v4_swap_events.json.gz
+swap events: 445 | transactions: 375 | blocks claimed: [26443607, 26475449] | event blocks: 26443627 26473585 | unique (tx, log_index): 445
+pools_initialize: 25 | same 25 pools and currencies as v4_extra: True | every pool has WGNK: True | swap pools all among the 25: True | donate: 0
+swap transactions missing in post_receipts: 0 | missing in post_txs: 0 | missing in post_internal: 0
+transactions whose Swap events differ between the file and the receipts: 0 | events compared: 445
+Swap events of WGNK pools in receipts (block >= T0) that are NOT in the file: 0 []
+modify_liquidity_txs: 162 | equal to v4_modify.parquet txs from T0: True 162 | events: 162 | all in receipts: True
+v3_collect_protocol: 20 events, 14 txs | in tx set: 0 | USDT sum: 126.947947 | WGNK sum: 0
+  cross-check with author's evidence t2_v4_swaps.csv: 445 events in T0..T2 | only there: 0 | only in the package file: 0
+  cross-check with v0.2->v0.3 reviewer's s13_v4_swaps_chain.csv: 445 events in T0..T2 | only there: 0 | only in the package file: 0
+== B. the three added transactions
+post_txs: 3040 -> 3043 | new: 3 | new == the three of TZ-15: True | removed: 0
+at the end of post_txs: True | at the end of post_receipts: True | receipts new set same: True | in post_internal: [True, True, True] | internal new keys: True internal lens: [0, 1, 4]
+old entries unchanged: txs True | receipts True | internal True | key order of old entries kept: True True
+block_ts: 1482 -> 1483 new: ['26473585'] old unchanged: True | block_miner: 1482 -> 1483 new: ['26473585'] old unchanged: True
+  0xabfee62711 block 26443799 window A from/to/status/receipt fields/tx fields/log order ok (True, True, True, True, True, True) | block_ts 1795027163 miner yes | WGNK token logs: 0 | in wgnk_transfers: False | logs 4 | from 0x8a321218956ee460eaff36171d85d1d0baae5575
+       sells 17.266322419 WGNK -> 0.658223 USDT (pool 0x32b1f209)
+       buys 17.266322419 WGNK for 0.585010 USDC (pool 0xe6d96e64)
+  0x3f28c4a799 block 26443801 window A from/to/status/receipt fields/tx fields/log order ok (True, True, True, True, True, True) | block_ts 1795027187 miner yes | WGNK token logs: 0 | in wgnk_transfers: False | logs 5 | from 0x32de18c6c24ac595b328eaf5e97bad5de89a3ceb
+       sells 11.528981042 WGNK -> 0.439110 USDT (pool 0x32b1f209)
+       buys 11.528981042 WGNK for 0.376074 USDT (pool 0x687f4422)
+  0xbc4ac79f50 block 26473585 window B from/to/status/receipt fields/tx fields/log order ok (True, True, True, True, True, True) | block_ts 1795385735 miner yes | WGNK token logs: 0 | in wgnk_transfers: False | logs 17 | from 0x951ec6e27c8337cf1e800e9d864b6a2dedef43c7
+       buys 17.928537958 WGNK for 15.288153 AURS (pool 0xef057c1f)
+       sells 17.928537958 WGNK -> 0.231282 USDT (pool 0x32b1f209)
+every block of the tx set has ts and miner: True | txs == receipts keys: True | internal keys cover txs: 0
+== C. v4_swaps_before_attack.json.gz
+swaps: 67 | pools: Counter({'0x21da33b7df4b734d75f72909ebd841fc29c92d5408e8010f38dba97d950785ef': 67}) | window_ts in file: [1794938459, 1795024859] == [T0-86400, T0]: True | blocks_scanned: [26436207, 26443606] | pools_queried: 25
+pool currencies: ETH / WGNK created in block 26406590 fee 3000
+ts inside [T0-86400, T0): True 1488 276 | blocks inside scanned range and < T0: True | ts on the 12-second slot grid: True | slots >= blocks to T0: True | missed slots range: (0, 15) | block order == ts order: True | same block same ts: True
+unique (tx, log_index): 67 | every swap has eth_usd > 0: True | eth_usd range: 1735.63 1827.40354312 | same block same price: True | amounts of opposite sign: True
+price per swap USD/WGNK: min 0.139897 max 0.146165 | WGNK 144692.444966329 | ETH 11.535647774865799
+scan starts 7400 blocks before T0 (24 h = 7200 slots at most) -> window start covered: True | scan ends at 26443606 (T0-1 = 26443606 )
+  cross-check with author's evidence p0_v4_swaps_24h_before_attack.csv: rows 67 | identical (tx, block, ts, ETH amount): True | identical eth_usd: True
+  cross-check with reviewer's s33_p0_v4_swaps.csv: rows 67 | identical (tx, block, ts, ETH amount): True | max |usd - mine|: 0.0
+  cross-check ETH/USD with reviewer's s30_ethusd_pre.json: blocks in both 66 of 66 | differing prices: 0
+  reviewer's chain list before T0: 71 events | in the file: 67 | only in reviewer's list: 4 blocks [np.int64(26436248), np.int64(26436335)] | only in the file: 0
+     ts of those blocks (window starts at 1794938459): {26436248: (1794936371, True), 26436335: (1794937415, True)}
+p0 (exact rational arithmetic -> float): 0.1427372322301924 == 0.1427372322301924: True | v3 part: 0.1428805236181846 == meta p0_vwap24h: True | v3 swaps 118 pools 2 usd 36124.387922 wgnk 252829.336057965 | v4 usd 20616.77085262435 wgnk 144692.444966329 vwap 0.14248685104064712 | v4 share of usd: 0.3633477232023773
+v3 swaps by block boundary: first ts - window start = 168 | last before T0: 228 | v3 swaps in [T0-86400-600, T0-86400): 1 | swaps with block < T0 but ts >= T0: 0 | amount_wgnk <= 0 in window: 0 | tx_status != 1: 0
+meta.json identical to baseline: True | return.json identical: True | extra.json identical: True

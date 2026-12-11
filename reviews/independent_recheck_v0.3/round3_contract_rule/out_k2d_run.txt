@@ -1,0 +1,9 @@
+transfers: 866 transactions without tx_from in the package: 261
+0
+40
+80
+120
+160
+200
+240
+done 261

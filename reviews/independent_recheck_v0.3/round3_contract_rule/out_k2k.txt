@@ -1,0 +1,7 @@
+getDebridgeId(1, WGNK) = 0x0ce1b9ac01c510835f7579a8b61aa1113905dae4a49ad997aa19736cc9c2df9c
+snapshot: WGNK balance of the gate 5927672490; getDebridge -> [1, 115792089237316195423570985008687907853269984665640564039457584007913129639935, 3833672490, 0, 863004915361495329994157360851049837357748399976, 10000, 1]; getDebridgeFeeInfo (collectedFees, withdrawnFees, …) -> [2094000000, 0]
+latest: WGNK balance of the gate 5927672490; getDebridge -> [1, 115792089237316195423570985008687907853269984665640564039457584007913129639935, 3833672490, 0, 863004915361495329994157360851049837357748399976, 10000, 1]; getDebridgeFeeInfo (collectedFees, withdrawnFees, …) -> [2094000000, 0]
+Ammalgam pair, implementation slot at the snapshot 0x6f16b065a2a004f3e614564d22c77cd91c0a43e3: 23398 bytes; skim(address) True; sync() True; code at the snapshot block: 23398 bytes
+Ammalgam pair, implementation slot now 0x5c0d819609eee2cdcf326f0e898a8447e06a45be: 24509 bytes; skim(address) True; sync() True; code at the snapshot block: 24509 bytes
+beacon.implementation() at the snapshot: 0x6f16b065a2a004f3e614564d22c77cd91c0a43e3 | now: 0x5c0d819609eee2cdcf326f0e898a8447e06a45be
+AmmalgamFactory.feeTo() at the snapshot: 0x74eb970cb623634168904a92ca4c54d2d25a6e64 | getPair(WGNK, USDT): 0xd0162a989355b507f696feec3b835f073fe092d3

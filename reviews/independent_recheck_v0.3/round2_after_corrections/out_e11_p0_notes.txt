@@ -1,0 +1,5 @@
+v3: 118 swaps in 116 txs, $36124.39; v4: 67 swaps in 67 txs, $20616.77
+transactions with a swap in both a v3 pool and the v4 pool: 56 | their v4 legs: 56 swaps $19489.47 (94.5% of v4 volume), 136773.177 WGNK | their v3 legs: 56 swaps $25685.17 (71.1% of v3 volume), 180132.861 WGNK
+p0 all pools 0.1427372322 | v3 only 0.1428805236 | without the v4 legs of two-pool transactions 0.1428643751 | without both legs of two-pool transactions 0.1434771817
+v3 swaps in the hour before the window start: 8 | p0 with a 25-hour window (v3 part only extended): 0.14282019441265398
+two-pool transactions by (v3 direction, v4 direction): {('buy', 'sell'): 14, ('sell', 'sell'): 11, ('buy', 'buy'): 15, ('sell', 'buy'): 16}

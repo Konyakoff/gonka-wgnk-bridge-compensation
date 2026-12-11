@@ -1,0 +1,53 @@
+pair has code from block 26303936
+token0 None token1 None | underlyingTokens() 0x000000000000000000000000972a7a92d92796a98801a8818bcf91f1648f2f68000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7
+snapshot 26443612: WGNK balance 2892.400789834, USDT balance 414.534632, getReserves [2892400789834, 414534632, 1795000331]
+    externalLiquidity: 1300000000000
+freeze 26475449: WGNK balance 19022.127899964, USDT balance 253.228696, getReserves [19022127899964, 253228696, 1795309319]
+    externalLiquidity: 1300000000000
+now 26606320: WGNK balance 24369.948040632, USDT balance 221.392284, getReserves [24369948040632, 221392284, 1796852999]
+    externalLiquidity: 0
+
+tokens(0) DEPOSIT_L: 0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615 name='Ammalgam Liquidity WGNK-USDT' symbol='AMG-WGNK-USDT' decimals=18 asset()=None totalAssets(snap)=None
+   totalSupply: snapshot 74578969977, freeze 74579248646, now 74580543102
+   Transfer events: 16 to the snapshot, 38 between the snapshot and the freeze; first at block 26306546
+   holders at the snapshot: 3, sum 74578969977 (totalSupply 74578969977; equal: True)
+        0x57fb054732068abc075e72b26b8ace60c1d28dcf: 74557932898 (99.971792 %) | balanceOf at the block: 74557932898 | key7702 (23 bytes), nonce now 756
+        0x74eb970cb623634168904a92ca4c54d2d25a6e64: 21036079 (0.028206 %) | balanceOf at the block: 21036079 | contract (171 bytes), nonce now 1
+        0x1a411b0fd1f368d2f413a8cbb6aad425c923015b: 1000 (0.000001 %) | balanceOf at the block: 1000 | contract (8120 bytes), nonce now 71
+   holders at the freeze: 3, sum 74579248646 (totalSupply 74579248646; equal: True)
+        0x57fb054732068abc075e72b26b8ace60c1d28dcf: 74557932898 (99.971419 %) | balanceOf at the block: 74557932898 | key7702 (23 bytes), nonce now 756
+        0x74eb970cb623634168904a92ca4c54d2d25a6e64: 21314748 (0.028580 %) | balanceOf at the block: 21314748 | contract (171 bytes), nonce now 1
+        0x1a411b0fd1f368d2f413a8cbb6aad425c923015b: 1000 (0.000001 %) | balanceOf at the block: 1000 | contract (8120 bytes), nonce now 71
+   contract_beneficiaries.csv: numerators and denominator equal to my rebuild: True; holders not listed as beneficiaries: [('0x1a411b0fd1f368d2f413a8cbb6aad425c923015b', 1000)]
+
+tokens(1) DEPOSIT_X: 0xe7df68687fa91cb10a4a9c6bcf60f997632c6e32 name='Ammalgam Deposited WGNK' symbol='AMG-WGNK' decimals=9 asset()=0x972a7a92d92796a98801a8818bcf91f1648f2f68 totalAssets(snap)=0
+   totalSupply: snapshot 0, freeze 0, now 0
+   Transfer events: 0 to the snapshot, 0 between the snapshot and the freeze; first at block None
+   holders at the snapshot: 0, sum 0 (totalSupply 0; equal: True)
+   holders at the freeze: 0, sum 0 (totalSupply 0; equal: True)
+
+tokens(2) DEPOSIT_Y: 0xfb70abecb814cf50bf99138a1cb1c0cf0b2dd8fe name='Ammalgam Deposited USDT' symbol='AMG-USDT' decimals=6 asset()=0xdac17f958d2ee523a2206206994597c13d831ec7 totalAssets(snap)=0
+   totalSupply: snapshot 0, freeze 0, now 0
+   Transfer events: 0 to the snapshot, 0 between the snapshot and the freeze; first at block None
+   holders at the snapshot: 0, sum 0 (totalSupply 0; equal: True)
+   holders at the freeze: 0, sum 0 (totalSupply 0; equal: True)
+
+tokens(3) BORROW_L: 0x2febe4c2093b2a00be222671cbfabed233fbf649 name='Ammalgam Borrowed Liquidity WGNK-USDT' symbol='AMGB-WGNK-USDT' decimals=18 asset()=None totalAssets(snap)=None
+   totalSupply: snapshot 40019998639, freeze 40019998639, now 40019998639
+   Transfer events: 2 to the snapshot, 0 between the snapshot and the freeze; first at block 26393747
+   holders at the snapshot: 1, sum 40019998639 (totalSupply 40019998639; equal: True)
+        0x57fb054732068abc075e72b26b8ace60c1d28dcf: 40019998639 (100.000000 %) | balanceOf at the block: 40019998639 | key7702 (23 bytes), nonce now 756
+   holders at the freeze: 1, sum 40019998639 (totalSupply 40019998639; equal: True)
+        0x57fb054732068abc075e72b26b8ace60c1d28dcf: 40019998639 (100.000000 %) | balanceOf at the block: 40019998639 | key7702 (23 bytes), nonce now 756
+
+tokens(4) BORROW_X: 0x7d5a0f99698d56dad7b04ee8ff541a70df8cba97 name='Ammalgam Borrowed WGNK' symbol='AMGB-WGNK' decimals=9 asset()=0x972a7a92d92796a98801a8818bcf91f1648f2f68 totalAssets(snap)=0
+   totalSupply: snapshot 0, freeze 0, now 0
+   Transfer events: 0 to the snapshot, 0 between the snapshot and the freeze; first at block None
+   holders at the snapshot: 0, sum 0 (totalSupply 0; equal: True)
+   holders at the freeze: 0, sum 0 (totalSupply 0; equal: True)
+
+tokens(5) BORROW_Y: 0x647b66f0262b1c100602a6f7a9cf0111e65147b1 name='Ammalgam Borrowed USDT' symbol='AMGB-USDT' decimals=6 asset()=0xdac17f958d2ee523a2206206994597c13d831ec7 totalAssets(snap)=0
+   totalSupply: snapshot 0, freeze 0, now 0
+   Transfer events: 0 to the snapshot, 0 between the snapshot and the freeze; first at block None
+   holders at the snapshot: 0, sum 0 (totalSupply 0; equal: True)
+   holders at the freeze: 0, sum 0 (totalSupply 0; equal: True)

@@ -1,0 +1,30 @@
+OK   0xd0162a989355b507f696feec3b835f073fe092d3 code bytes at snapshot 1222 owner None impl 0x5c0d819609eee2cdcf326f0e898a8447e06a45be admin None WGNK at snapshot 2892400789834
+OK   0xa1e16bc461142117207382f02f365407722bfca7 code bytes at snapshot 5522 owner None impl None admin None WGNK at snapshot 600000000000
+OK   0x3ee18b2214aff97000d974cf647e7c347e8fa585 code bytes at snapshot 680 owner None impl 0x381752f5458282d317d12c30d2bd4d6e1fd8841e admin None WGNK at snapshot 431159991680
+OK   0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7 code bytes at snapshot 45 owner None impl None admin None WGNK at snapshot 425322289120
+OK   0x6378457208561584c2e4d5b2dd90a4b0c20043ff code bytes at snapshot 45 owner None impl None admin None WGNK at snapshot 14149828131
+OK   0xe6b738da243e8fa2a0ed5915645789add5de5152 code bytes at snapshot 171 owner None impl None admin None WGNK at snapshot 178182496881
+OK   0xbf2e4d86f5549af6539114e5b75fc8e7849e580c code bytes at snapshot 61 owner None impl 0x00000110dcdedc9581cb5ecb8467282f2926534d admin None WGNK at snapshot 93357751173
+OK   0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552 code bytes at snapshot 61 owner None impl 0x000100abaad02f1cfc8bbe32bd5a564817339e72 admin None WGNK at snapshot 15484931838
+OK   0x8f0382db29d2467bb565c15138ae07ff1730eda8 code bytes at snapshot 761 owner None impl 0x8b966891837dd655744dcfeb5474ec1495359b7b admin 0x09ff1e36cb0b40743be9e8b344b8bdc63f77aceb WGNK at snapshot 21157139468
+OK   0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5 code bytes at snapshot 442 owner None impl None admin None WGNK at snapshot 15424602599
+OK   0x3e07be15370d8b12d80a159a7ef14b9e51869497 code bytes at snapshot 6628 owner None impl None admin None WGNK at snapshot 9899325007
+OK   0x12a5c9eeca7424afccecd84ea030cb371a604892 code bytes at snapshot 16308 owner None impl None admin None WGNK at snapshot 6398490709
+OK   0x43de2d77bf8027e25dbd179b491e8d64f38398aa code bytes at snapshot 2141 owner None impl 0x797161bcc625155d2302251404ccb93c2632658e admin 0xe4427af3555cd9303d728c491364fadfdd7494fe WGNK at snapshot 5927672490
+OK   0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96 code bytes at snapshot 1088 owner 0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550 impl 0xa9c07157c6bf557e86f291d26aba568d27996af4 admin 0x88faf3c165f4f98f9d308b29dbe9d3560eae138a WGNK at snapshot 5367231740
+OK   0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02 code bytes at snapshot 2650 owner 0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e impl None admin None WGNK at snapshot 5306573288
+OK   0xfee5fee50000062bd986e86502c5acdf989067a0 code bytes at snapshot 2282 owner 0x000000000000000000000000000000000000dead impl None admin None WGNK at snapshot 5225827221
+OK   0xad3b67bca8935cb510c8d18bd45f0b94f54a968f code bytes at snapshot 1167 owner None impl 0x1a228a23d25d05a517ae115f023c5b8c7a90c366 admin 0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9 WGNK at snapshot 5187614492
+OK   0x0d07033f478f3b585397b854df4a7163cbe8986f code bytes at snapshot 1088 owner 0xa31922c36f63e823d45d723364c53985f814a032 impl 0x0009a92f5b355cbb75a57d8a97bb6e7718a02a44 admin 0xe6a06ec912a1436b5a274051b8f38355bfe86e04 WGNK at snapshot 3697435673
+OK   0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1 code bytes at snapshot 1868 owner 0xc8e45f393a5fab555f918106fc990df5d5647a10 impl None admin None WGNK at snapshot 3605002249
+OK   0x00000688768803bbd44095770895ad27ad6b0d95 code bytes at snapshot 519 owner None impl 0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861 admin None WGNK at snapshot 2655462648
+OK   0x00700052c0608f670705380a4900e0a8080010cc code bytes at snapshot 5012 owner 0x6000e0d20ea0086c00900700de0ed90dd006bb30 impl None admin None WGNK at snapshot 2011983079
+OK   0x81463b0f960f247f704377661ec81c1fd65b5128 code bytes at snapshot 20273 owner None impl None admin None WGNK at snapshot 1138286098
+OK   0xbf7a7b6300efef494cfe81f6c06818673f7e09d0 code bytes at snapshot 8859 owner 0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23 impl None admin None WGNK at snapshot 853140106
+OK   0xb36599414542f6630d411485d968f25592ca9091 code bytes at snapshot 24383 owner 0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b impl None admin None WGNK at snapshot 816467991
+OK   0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 code bytes at snapshot 10809 owner 0xa45a2e929c6d07419ac2b52fa656528f132fe613 impl None admin None WGNK at snapshot 0
+OK   0x0faeb60e1b406c2f84454f169a2512a5792e1aa8 code bytes at snapshot 5067 owner 0xffc41198cac84a5dc43aa5b641f9105ee98bf56c impl None admin None WGNK at snapshot 0
+OK   0x74eb970cb623634168904a92ca4c54d2d25a6e64 code bytes at snapshot 171 owner None impl None admin None WGNK at snapshot 0
+differences between Tenderly and Blast: 0
+OK   https://eth-mainnet.public.blastapi.io {'supply': 74578969977, '0x1a411b0fd1f368d2f413a8cbb6aad425c923015b': 1000, '0x57fb054732068abc075e72b26b8ace60c1d28dcf': 74557932898, '0x74eb970cb623634168904a92ca4c54d2d25a6e64': 21036079, 'borrow_supply': 40019998639}
+node https://eth.drpc.org did not answer: https://eth.drpc.org eth_call failed: HTTP Error 429: Too Many Requests

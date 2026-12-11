@@ -1,0 +1,4 @@
+register_detailed sorted by v3_value_usd descending: True | duplicate addresses: 0
+option 1: rank is 1..N: True | sorted by value_usd descending: True | duplicates: 0 | rows with all units zero: 0
+option 2: rank is 1..N: True | sorted by value_usd descending: True | duplicates: 0 | rows with all units zero: 0
+option 3: rank is 1..N: True | sorted by value_usd descending: True | duplicates: 0 | rows with all units zero: 0

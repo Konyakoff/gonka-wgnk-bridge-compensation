@@ -1,0 +1,16 @@
+DEPOSIT_L total 74578969977 BORROW_L total 40019998639 borrowed share of deposits 53.661238% | net (D - B) 34558971338 | sqrt(reserves) = sqrt(2892400789834*414534632) = 34626583675
+
+holder                                      | DEPOSIT_L share | share net of own BORROW_L
+0x1a411b0fd1f368d2f413a8cbb6aad425c923015b | 0.000001341% | 0.000002894%
+0x57fb054732068abc075e72b26b8ace60c1d28dcf | 99.971792210% | 99.939127010%
+0x74eb970cb623634168904a92ca4c54d2d25a6e64 | 0.028206449% | 0.060870096%
+
+per option: amount of the Safe (0.03 % holder) by DEPOSIT_L shares (as in the register) vs net of the borrowed liquidity
+  v1: pair amount 2892.400789834 WGNK + 113.810904 USDT | register: 0.815843549 WGNK + 0.032102 USDT | net of borrow: 1.760607135 WGNK + 0.069277 USDT | difference +0.944763586 WGNK (+0.1349 USD) +0.037175 USDT; total +0.1720 USD (the same amount with the opposite sign for 0x57fb0547…)
+  v2: pair amount 2892.400789834 WGNK + 122.192341 USDT | register: 0.815843549 WGNK + 0.034466 USDT | net of borrow: 1.760607135 WGNK + 0.074379 USDT | difference +0.944763586 WGNK (+0.1349 USD) +0.039912 USDT; total +0.1748 USD (the same amount with the opposite sign for 0x57fb0547…)
+  v3: pair amount 2892.400789834 WGNK + 161.305936 USDT | register: 0.815843549 WGNK + 0.045499 USDT | net of borrow: 1.760607135 WGNK + 0.098187 USDT | difference +0.944763586 WGNK (+0.1349 USD) +0.052688 USDT; total +0.1875 USD (the same amount with the opposite sign for 0x57fb0547…)
+
+shares at the data freeze: {'0x1a411b0f': '0.000001341%', '0x57fb0547': '99.971418661%', '0x74eb970c': '0.028579998%'} | change of the Safe's share: +0.000373549%
+  v2: part of the pair's USDT amount that comes from window B = 8.381437; with freeze shares instead of snapshot shares the Safe would get +0.000031 USDT
+  v3: part of the pair's USDT amount that comes from window B = 47.495032; with freeze shares instead of snapshot shares the Safe would get +0.000177 USDT
+  window A part (113.810904 USDT): shares during window A lie between the two; upper bound of the shift +0.000425 USDT

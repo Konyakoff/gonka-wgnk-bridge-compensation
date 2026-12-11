@@ -1,0 +1,35 @@
+other payer 30 rows, 15 addresses, total -857580.24
+                                            n            usd                                                                 txs  in_register paid_v3
+address                                                                                                                                              
+0x1f2f10d1c40777ae1da742455c65828ff36df387  7 -691483.403243  0x1d68e6da2633812867d5b33ed75747d7291f90615e6a0a3de0230f0c74d269e4         True   False
+0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8  3  -59558.220079  0xa7f7e27b5d94adc3dd0d7d09e22ded0bb460948efc37303c4ae247fc52c32eef        False    None
+0x45e9b04942176a513b22acc1ced75c34d2fd9215  2  -58406.394603  0x8c13dbd959a16d4b89c8e46602dc8c5596ade2d6d2ad0989beccffa9e220a36c        False    None
+0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c  1  -43787.283895  0x30f7ff7c811b1dfc21df0be4b2334f14e9b6d84177c63a470f048d2f0182612a        False    None
+0x23878914efe38d27c4d67ab83ed1b93a74d4086a  3   -4162.544999  0x8c13dbd959a16d4b89c8e46602dc8c5596ade2d6d2ad0989beccffa9e220a36c        False    None
+0x0e06c3d6857e63f76d6796992d43d97a075a6b8f  1     -73.730851  0xead8266a402fa4ead20f70ba534eaf4a38a2461aa2b2927a4795620f6f82e631        False    None
+0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7  1     -69.065130  0x46c423dc8a29a654c35d873d329f239bb42c83157ae06b706f99d4d79bab2395        False    None
+0xb1aece33888dda636b3fad38c21d18f162ada1c6  4     -20.083157  0x9e023b2facda0091f8b4de5e65cdf0133c02cfee31c6198ee362eec73a8efc23        False    None
+transaction sender, only paid 31 rows, 12 addresses, total -992.81
+                                             n         usd                                                                 txs  in_register paid_v3
+address                                                                                                                                            
+0x5d1c00b0c10d2a4cf4c0ecaf091ee6d4f4f70c4a   4 -952.026028  0x3c8aec0f34ca34eb3bae439d308f5b8525bcfb7608ddbafc9d30dc0aaa88131f        False    None
+0x1d042c727d3f0b228a7438378e531773d1d8e353  10  -18.191851  0x546c19f2305e8f420ed2c339b3c3797dfb0667ae48059953fec89003cffc0ae7        False    None
+0x5c3593481cba011737e36ded62f1797c9f6afce1   3   -9.429133  0x76f6c92fcbcfe87f5a35842bec2f28b92110db1c97f9d7a34ab12f21ad3cafc0        False    None
+0x595caa1ce7d8cb5df54c017d07d86ed0e24a3b2c   2   -7.421375  0x01c40c32adbcca807fe40ebf94fc6ac4b4c85a57399d320a5128d880b5ec4f02        False    None
+0x1d74bc8ff103b771dbba3028f50bd0927bca0969   2   -4.285967  0x0f89068a135aec6be0e842e0383e32547253ae89d72a1fa27353b7f6c022503b        False    None
+0xc6bdec6402e712348b0215f4df85ab25e8eb04df   2   -0.762568  0x53ec3c7f9450d2618a60719359d59731f53d353a32313c198c65fecc6b5ee5e7        False    None
+0x9f318458ae4973a8eb189c482b0447a2d6ae6492   2   -0.459177  0x332530fc021f53f068c6c7588066ee59d88a849f8392917420dd08272f9f6aca        False    None
+0x812a3bef79ac1c31f589db9fd19feee436b8eaf3   1   -0.073415  0xe4e91e31641c6b458c4b0f583fb2f4e488b259a1b3b412dc4a01ca644b5f486a         True    True
+rows 'only paid' in transactions with no journal row at all: 34 sum usd: -856294.95
+[('0x2cfe9f6a9705a9c2efdf2d14f8a0f7b36730dfba5d6ee94e4ae832014388d554', '0x1f2f10d1c40777ae1da742455c65828ff36df387', -691418.502651), ('0x30f7ff7c811b1dfc21df0be4b2334f14e9b6d84177c63a470f048d2f0182612a', '0x45e9b04942176a513b22acc1ced75c34d2fd9215', -56836.421661), ('0x9186378e683747933065f79d316cbb6583fda982f90b0fdd5652e157f080c5f4', '0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8', -56836.421661), ('0x30f7ff7c811b1dfc21df0be4b2334f14e9b6d84177c63a470f048d2f0182612a', '0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c', -43787.283895), ('0x30f7ff7c811b1dfc21df0be4b2334f14e9b6d84177c63a470f048d2f0182612a', '0x23878914efe38d27c4d67ab83ed1b93a74d4086a', -1964.676279), ('0x8c13dbd959a16d4b89c8e46602dc8c5596ade2d6d2ad0989beccffa9e220a36c', '0x45e9b04942176a513b22acc1ced75c34d2fd9215', -1569.972942), ('0xa7f7e27b5d94adc3dd0d7d09e22ded0bb460948efc37303c4ae247fc52c32eef', '0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8', -1569.972942), ('0x8c13dbd959a16d4b89c8e46602dc8c5596ade2d6d2ad0989beccffa9e220a36c', '0x23878914efe38d27c4d67ab83ed1b93a74d4086a', -1263.985364)]
+only-paid addresses that are in the register: 8
+                                            n            usd  v3_value_usd  v3_paid   category
+address                                                                                       
+0x1f2f10d1c40777ae1da742455c65828ff36df387  7 -691483.403243  0.000000e+00    False         lp
+0xfe32691a208ee010cad5bcbbe66e5aeff4f5b42b  1      -0.169956  1.431408e-02    False     holder
+0x812a3bef79ac1c31f589db9fd19feee436b8eaf3  1      -0.073415  1.281040e-01     True     holder
+0x003baa012aa04d61f5af86115819d31ce6163854  2      -0.066098  0.000000e+00    False  transfers
+0xd5fd6d3eeb669dcdd3d8bf78c2745fc920de39ba  1      -0.058400  0.000000e+00    False  transfers
+0x00000f91109c4d0007e90000d9facad5298a0cac  1      -0.033993  0.000000e+00    False     b_only
+0xaddc26a3854feabfd20d6bf658254088d83a425a  1      -0.027664  1.427372e-10    False  transfers
+0x8a321218956ee460eaff36171d85d1d0baae5575  1      -0.022774  0.000000e+00    False     holder
