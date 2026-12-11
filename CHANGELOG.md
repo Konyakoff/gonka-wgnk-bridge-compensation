@@ -84,8 +84,17 @@ with a token that has no price (section 3.7); the choice of the option; the orde
 
 **Credit:** the remarks of this section were made by a member of the Gonka community, [Sqwero](https://github.com/Sqwero), who also commented on v0.1; thanks also to the community members who checked their addresses and questioned the method.
 
-Fingerprints of `v0.3-draft` (commit, release archive, Software Heritage) are quoted in the release notes and in the
-discussion thread at publication and are added here by the next commit, which changes nothing else.
+Fingerprints of `v0.3-draft`:
+
+- commit `362642dea506557eda3bd8d2ad6e54767196f676`
+- release archive `gonka-wgnk-bridge-compensation-v0.3-draft.zip`, SHA-256 `9f8237c39ad7106db2d637d29c2c54b8b8802eaecc133a939f7f645545062bc8`; the release is immutable (GitHub locks its tag and archive)
+- Software Heritage: `swh:1:rev:362642dea506557eda3bd8d2ad6e54767196f676` — https://archive.softwareheritage.org/swh:1:rev:362642dea506557eda3bd8d2ad6e54767196f676;origin=https://github.com/Konyakoff/gonka-wgnk-bridge-compensation
+- discussion thread, where the same fingerprints are quoted: https://github.com/gonka-ai/gonka/discussions/2306
+
+### 11 Dec 2026 — fingerprints added (no new tag)
+
+`README.md`, `README.ru.md` and this file now list the fingerprints above. No data, register, method or code file was
+changed; `SHA256SUMS` was regenerated because the three text files changed.
 
 ## v0.2-draft — 9 Dec 2026
 
