@@ -239,8 +239,17 @@ option 3 adds (section 3.3); the risks of the change of the delivery address (se
 
 **Credit:** the remark of this section was made by a member of the Gonka community, [Sqwero](https://github.com/Sqwero); thanks also to the community members who checked their addresses and questioned the method.
 
-Fingerprints of `v0.4-draft` (commit, release archive, Software Heritage) are quoted in the release notes and in the
-discussion thread at publication and are added here by the next commit, which changes nothing else.
+Fingerprints of `v0.4-draft`:
+
+- commit `feafe3ea3790143c3db15a1cecaf140cd4ec33d2`
+- release archive `gonka-wgnk-bridge-compensation-v0.4-draft.zip`, SHA-256 `9450358acb3173d2781a9a3cfe7a4e3b511357cbffc96e37f7d4c8171146ca81`; the release is immutable (GitHub locks its tag and archive)
+- Software Heritage: `swh:1:rev:feafe3ea3790143c3db15a1cecaf140cd4ec33d2` — https://archive.softwareheritage.org/swh:1:rev:feafe3ea3790143c3db15a1cecaf140cd4ec33d2;origin=https://github.com/Konyakoff/gonka-wgnk-bridge-compensation
+- discussion thread, where the same fingerprints are quoted: https://github.com/gonka-ai/gonka/discussions/2306
+
+### 18 Dec 2026 — fingerprints added (no new tag)
+
+`README.md`, `README.ru.md` and this file now list the fingerprints above. No data, register, method or code file was
+changed; `SHA256SUMS` was regenerated because the three text files changed.
 
 ## v0.3-draft — 11 Dec 2026
 
