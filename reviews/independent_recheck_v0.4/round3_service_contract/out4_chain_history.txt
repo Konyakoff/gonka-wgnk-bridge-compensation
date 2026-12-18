@@ -1,0 +1,77 @@
+settle selector (own keccak): 0x13d79a0b | Trade topic: 0xa07a543ab8a018198e99ca0184c93fe9050a79400a0a723441f84de1d972cc17
+
+== Transfer events of WGNK with the contract as sender or receiver, blocks 25190000..26443612
+on chain: in 66 out 66 | package log: in 66 out 66
+events on chain but not in the package log: 0 | in the package log but not on chain: 0 | same key, different content: 0
+balance from the chain's events: 706.899066161 -> PASS
+logs flagged removed: 0
+
+== Approval events of WGNK with the contract as owner up to the snapshot: 25 | distinct spenders: 12
+   spender 0x00000000001d3007b2f2fc37dbc43b3004cf043e | allowance at snapshot: 0 | code bytes: 4271
+   spender 0x1644d2477f809cc2c71bccfd6dc9497e3f83210d | allowance at snapshot: 0 | code bytes: 22390
+   spender 0x179dc3fb0f2230094894317f307241a52cdb38aa | allowance at snapshot: 0 | code bytes: 6030
+   spender 0x5ef75536b47d7286590396666068a8057f0215b9 | allowance at snapshot: unlimited (>= 2^255) | code bytes: 1069
+   spender 0x5fa4517f66f91be556360998a12a613c58d69e29 | allowance at snapshot: 0 | code bytes: 7232
+   spender 0x6131b5fae19ea4f9d964eac0408e4408b66337b5 | allowance at snapshot: unlimited (>= 2^255) | code bytes: 18652
+   spender 0x6260b926949e0760673ae0ae73e59bac97239bcc | allowance at snapshot: 0 | code bytes: 7260
+   spender 0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45 | allowance at snapshot: unlimited (>= 2^255) | code bytes: 24497
+   spender 0x80b4a27276d0c9cce34bf984877c5c9ed5982a9f | allowance at snapshot: 0 | code bytes: 5460
+   spender 0x856b0ddd7277b4b121f19202406183d23ae63aed | allowance at snapshot: 0 | code bytes: 16194
+   spender 0xa929c559e5e6537359680f39cb4e3708e1a14dd1 | allowance at snapshot: 0 | code bytes: 1305
+   spender 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973 | allowance at snapshot: 0 | code bytes: 22123
+
+== transactions: pre-snapshot 66 | post-snapshot with a net outflow 3
+pre-snapshot: tx.to == the contract: 44 of 66 | selectors: {'0x13d79a0b': 49, '0xef4d7b75': 10, '0x6d7b7040': 5, '0x9008d19f': 2} | distinct tx senders: 28
+   other targets: {'0xb222da0f9c22ad2addcb0b0d6b150f398e44157a': 10, '0x1921e0ff550c09066edd4df05d304151c45e77de': 4, '0xa9d635ef85bc37eb9ff9d6165481ea230ed32392': 1, '0xbee162fa5ae892be74f3f3e01c23da89adbccccc': 5, '0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab': 2}
+   tx sender 0x0dc6672a7edcc724310e5707c2094d70a6993eaf: 1 tx | isSolver at its first tx (block 26377985): False | at the snapshot: False | now: True
+   tx sender 0x388a501588f2f1d6c6f61d99a7375409b130068b: 1 tx | isSolver at its first tx (block 25949800): False | at the snapshot: False | now: False
+   tx sender 0x38e59dcce64ea3ddece4d98f77e70990fc8f430c: 2 tx | isSolver at its first tx (block 26305797): True | at the snapshot: True | now: True
+   tx sender 0x3980daa7eaad0b7e0c53cfc5c2760037270da54d: 3 tx | isSolver at its first tx (block 25467639): True | at the snapshot: True | now: True
+   tx sender 0x48317c8a6565a865b3d6063becb110536a89cf2c: 1 tx | isSolver at its first tx (block 25883831): False | at the snapshot: False | now: False
+   tx sender 0x4c5213672f972ae8e3d39d7e3e83d47d39e2f739: 4 tx | isSolver at its first tx (block 25587455): True | at the snapshot: True | now: True
+   tx sender 0x5c3593481cba011737e36ded62f1797c9f6afce1: 3 tx | isSolver at its first tx (block 26164311): True | at the snapshot: True | now: True
+   tx sender 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab: 20 tx | isSolver at its first tx (block 25949678): True | at the snapshot: True | now: True
+   tx sender 0x664eeb033d68e13d2ad6933a496a62ce9a3060be: 2 tx | isSolver at its first tx (block 26126059): True | at the snapshot: True | now: True
+   tx sender 0x67c9cc4af1bd9ec25d004d5c94d360009fab163c: 1 tx | isSolver at its first tx (block 25899147): False | at the snapshot: False | now: False
+   tx sender 0x79725f00e373a467009cc745a4f20bf4ae29706e: 2 tx | isSolver at its first tx (block 26050920): False | at the snapshot: False | now: False
+   tx sender 0x7abfe03949efa657e717f16d7eddc44ee94d702e: 2 tx | isSolver at its first tx (block 25604473): False | at the snapshot: False | now: False
+   tx sender 0x7c52a2836bb70d54779db14a3c78672b7cb877fc: 1 tx | isSolver at its first tx (block 25899066): False | at the snapshot: False | now: False
+   tx sender 0x7cd2e1f1872852d24514736c4af65dd058bb182b: 1 tx | isSolver at its first tx (block 25649481): False | at the snapshot: False | now: False
+   tx sender 0x8a73a9c2e5090613cc5206d454252e5011ad15aa: 1 tx | isSolver at its first tx (block 26177737): False | at the snapshot: False | now: False
+   tx sender 0x95480d3f27658e73b2785d30beb0c847d78294c7: 5 tx | isSolver at its first tx (block 26034323): True | at the snapshot: True | now: True
+   tx sender 0x9b2b3f464baf2d3c512d87ba52efc77dff897b16: 1 tx | isSolver at its first tx (block 26001965): False | at the snapshot: False | now: False
+   tx sender 0xa127edc40fea07cdff89f8d812931f612ec13fa6: 1 tx | isSolver at its first tx (block 25974303): False | at the snapshot: False | now: False
+   tx sender 0xa60ded4c899e7560dc4ca56b57fbab25c90addeb: 3 tx | isSolver at its first tx (block 26204778): True | at the snapshot: True | now: True
+   tx sender 0xa7842153fde380a864726d0e91f14f6ffab7d46c: 1 tx | isSolver at its first tx (block 26330234): True | at the snapshot: True | now: True
+   tx sender 0xb222da0febc4777ee2fc10e3160c90760658f082: 1 tx | isSolver at its first tx (block 26082533): False | at the snapshot: False | now: False
+   tx sender 0xb9332b6301e5983272c30dd5b48a4e3b1664511b: 4 tx | isSolver at its first tx (block 25342885): True | at the snapshot: True | now: True
+   tx sender 0xbee242d3a94420551c65f5b16d9a1c918910cccd: 2 tx | isSolver at its first tx (block 26381980): False | at the snapshot: False | now: False
+   tx sender 0xbee44aba13855ad98d57190906803b09c175cccb: 2 tx | isSolver at its first tx (block 26397273): False | at the snapshot: False | now: False
+   tx sender 0xbee7c5fd94c72067d1dd447a4b7f4bc7bbf7ccce: 1 tx | isSolver at its first tx (block 25949791): False | at the snapshot: False | now: False
+   tx sender 0xe0db2625dfd4ea87793d70db6720a6e2c15da776: 1 tx | isSolver at its first tx (block 26301951): False | at the snapshot: False | now: False
+   tx sender 0xe7526e6e7ea513e8416788dc0891d11d88d5e11e: 1 tx | isSolver at its first tx (block 26027637): False | at the snapshot: False | now: False
+   tx sender 0xe8e80b3f3f4a78c555c8bae80cb44d92eb9fcb3c: 1 tx | isSolver at its first tx (block 25949790): False | at the snapshot: False | now: False
+all transaction senders were allow-listed solvers at the time of their first transaction: False
+control: isSolver(0x…dead) at snapshot: False
+
+== Trade events (GPv2Settlement) in the 66 pre-snapshot transactions
+    46  buy WGNK: out from the contract == Trade.buyAmount
+    20  sell WGNK: in from the owner == Trade.sellAmount
+   remainder by direction: {'buy WGNK': '628.592651582', 'sell WGNK': '78.306414579'}
+   all 66 succeeded and carry exactly one Settlement event: True
+   sum of Trade.feeAmount in WGNK (signed fee field) over the WGNK-sell trades: 0.000000000
+   distinct trade owners (traders) in the 66 transactions: 30
+   post-snapshot transactions that drew from the balance:
+      0x366a60e4927beb17a726ab02d2d61e16b6419d6ef95215ae53ee9a668cc6fec9 block 26444251 net -0.080751446 | sender 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab | to == contract: True | selector 0x13d79a0b | buy WGNK: out from the contract == Trade.buyAmount
+      0xf1c5854186c55162c5385d6652444e1b1b72a7e5d6718bbee151f1baac847b00 block 26445279 net -8.519121142 | sender 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab | to == contract: True | selector 0x13d79a0b | buy WGNK: out from the contract == Trade.buyAmount
+      0x3d83e8ef18bc534a5325fe8e3d5b8b7157b41d1a351e8be7aed0562d5e4d0bb5 block 26448416 net -404.346308574 | sender 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab | to == contract: True | selector 0x13d79a0b | buy WGNK: out from the contract == Trade.buyAmount
+
+== addresses behind the gates (state at the snapshot)
+authenticator 0x2c4c28ddbdac9c5e7055b4c863b72ea0149d8afe | manager(): 0xa03be496e67ec29bc62f01a428683d7f9c204930 | manager code bytes: 171
+   manager.getThreshold(): 4
+   manager.getOwners(): count 12
+v3 pool 0x203ee836d417cf944133bbdd2c62b4bc7388c55d | factory(): 0x1f98431c8ad98523631ae4a59f267346ea31f984 | factory.owner() (the only caller of collectProtocol): 0xf2371551fe3937db7c750f4dfabe5c2fffdcbf5a
+v3 pool 0xdbc0edbced03c87a7f287f9949e01c012511f117 | factory(): 0x1f98431c8ad98523631ae4a59f267346ea31f984 | factory.owner() (the only caller of collectProtocol): 0xf2371551fe3937db7c750f4dfabe5c2fffdcbf5a
+v4 PoolManager | protocolFeeController(): 0x89a5d5bf00a27d55c02951e49078a5c5771051db | owner(): 0x1a9c8182c09f50c8318d769245bea52c32be35bc
+selectors used: {'authenticator()': '0x2335c76b', 'manager()': '0x481c6a75', 'isSolver(address)': '0x02cc250d', 'factory()': '0xc45a0155', 'owner()': '0x8da5cb5b', 'protocolFeeController()': '0xf02de3b2', 'allowance(address,address)': '0xdd62ed3e'}
+exit 0

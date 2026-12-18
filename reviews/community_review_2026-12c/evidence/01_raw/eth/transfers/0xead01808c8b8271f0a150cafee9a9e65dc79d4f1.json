@@ -1,0 +1,62 @@
+{
+ "address": "0xead01808c8b8271f0a150cafee9a9e65dc79d4f1",
+ "balance_units": {
+  "data_freeze_from_transfers": "0",
+  "snapshot_from_transfers": "0"
+ },
+ "data_through_block": 26475449,
+ "first_block": 26443958,
+ "in": {
+  "before_snapshot": 0,
+  "senders": [
+   {
+    "address": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+    "before_snapshot": 0,
+    "transfers": 1,
+    "units": "5268237402756"
+   }
+  ],
+  "transfers": 1
+ },
+ "in_transfers": [
+  {
+   "before_snapshot": false,
+   "block": 26443958,
+   "from": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+   "tx": "0x2873249d3ac8c9ad192d3e2698c983f1db2f9088759ad765f29a0d732deac87c",
+   "units": "5268237402756"
+  }
+ ],
+ "model_wgnk_v2_option1": "0.0",
+ "out": {
+  "before_snapshot": 0,
+  "recipients": [
+   {
+    "address": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+    "before_snapshot": 0,
+    "transfers": 1,
+    "units": "5268237402756"
+   }
+  ],
+  "transfers": 1
+ },
+ "out_transfers": [
+  {
+   "before_snapshot": false,
+   "block": 26443964,
+   "to": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+   "tx": "0x116aea4427cb0822907759d009e9f3aed22a97d6ff4243ef749300af527022d1",
+   "units": "5268237402756"
+  }
+ ],
+ "transactions_with_net_change": [
+  {
+   "net_units": "5268237402756",
+   "tx": "0x2873249d3ac8c9ad192d3e2698c983f1db2f9088759ad765f29a0d732deac87c"
+  },
+  {
+   "net_units": "-5268237402756",
+   "tx": "0x116aea4427cb0822907759d009e9f3aed22a97d6ff4243ef749300af527022d1"
+  }
+ ]
+}

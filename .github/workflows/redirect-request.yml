@@ -1,0 +1,50 @@
+# The robot of the "change of payout address" form (redirect_form/README.md).
+#
+# An issue is DATA written by a stranger. Nothing from `github.event.issue.*` is ever placed into a `run:` script:
+# the script reads the issue as JSON (GitHub API and $GITHUB_EVENT_PATH) inside Python. The only expressions used
+# below are in `if:` (evaluated by GitHub, not by a shell) and the token passed through `env:`.
+name: Redirect request
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "23 * * * *"        # hourly: decides requests left open when the Ethereum nodes did not answer
+  workflow_dispatch: {}
+
+permissions:
+  contents: write               # append to redirects/requests.csv and requests.jsonl, rewrite redirects/status.csv
+  issues: write                 # reply, label, close
+
+# One run at a time. GitHub keeps only ONE waiting run per group and cancels older waiting ones, so every run
+# processes ALL open request issues in the order of their numbers (redirect_form/tools/process_issues.py).
+concurrency:
+  group: redirect-requests
+  cancel-in-progress: false
+
+jobs:
+  process:
+    # Only in this repository (never in a fork or a copy), and for an issue only if it is a request:
+    # the label of the request template or the fixed beginning of its title. Other issues do not start the robot.
+    if: >-
+      github.repository == 'Konyakoff/gonka-wgnk-bridge-compensation' && (
+        github.event_name != 'issues' ||
+        contains(github.event.issue.labels.*.name, 'redirect-request') ||
+        startsWith(github.event.issue.title, 'Redirect request: ')
+      )
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1          # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0      # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install pinned dependencies (every file checked against its hash)
+        run: python -m pip install --require-hashes --no-deps -r redirect_form/requirements.txt
+      - name: Decide the open requests
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python redirect_form/tools/process_issues.py

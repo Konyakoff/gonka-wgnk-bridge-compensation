@@ -1,0 +1,101 @@
+=== B. units conservation
+not issued rows 11 sum units 197302660264 = 197.302660264 WGNK; wgnk column == units column: True
+0xd0162a989355b507f696feec3b835f073fe092d3 units 2892400789834 | beneficiaries 2 floor-sum 2892400706138 (exact 2892400706139.356445) | not issued rows 1 sum 83695 | remainder 1 | sum of shares 0.999999971064 denominators {'34558971338'}
+     0x57fb054732068abc075e72b26b8ace60c1d28dcf floor 2890640099004 exact 2890640099004.3950 via_contract_wgnk(register) 2890.6400990043953 register units v1 2890640099007 paid ['True', 'True', 'True']
+     0x74eb970cb623634168904a92ca4c54d2d25a6e64 floor 1760607134 exact 1760607134.9614 via_contract_wgnk(register) 1.7606071349614318 register units v1 1760607134 paid ['True', 'True', 'True']
+0xa1e16bc461142117207382f02f365407722bfca7 units 600000000000 | beneficiaries 1 floor-sum 600000000000 (exact 600000000000.000000) | not issued rows 0 sum 0 | remainder 0 | sum of shares 1.000000000000 denominators {'1'}
+     0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a floor 600000000000 exact 600000000000.0000 via_contract_wgnk(register) 600.0 register units v1 603813161235 paid ['True', 'True', 'True']
+0x3ee18b2214aff97000d974cf647e7c347e8fa585 units 431159991680 | beneficiaries 1 floor-sum 238129269496 (exact 238129269496.000000) | not issued rows 3 sum 193030722184 | remainder 0 | sum of shares 0.552299086397 denominators {'431159991680'}
+     0x824b8734da970f4746ee10248ee2a7b596881139 floor 238129269496 exact 238129269496.0000 via_contract_wgnk(register) 238.129269496 register units v1 337585940359 paid ['True', 'True', 'True']
+0x43de2d77bf8027e25dbd179b491e8d64f38398aa units 5927672490 | beneficiaries 5 floor-sum 1655973857 (exact 1655973857.000000) | not issued rows 6 sum 4271698633 | remainder 0 | sum of shares 0.279363250887 denominators {'5927672490'}
+     0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 floor 1631794404 exact 1631794404.0000 via_contract_wgnk(register) 1.6317944039999999 register units v1 1631794404 paid ['True', 'True', 'True']
+     0xde5ce22a56ed76bf7054121500b23a718399feb7 floor 23853000 exact 23853000.0000 via_contract_wgnk(register) 0.023853000000000003 register units v1 390301000 paid ['False', 'False', 'False']
+     0x05008c08a20579ca5b9511f4a7b446479863e5e1 floor 261015 exact 261015.0000 via_contract_wgnk(register) 0.00026101499999999997 register units v1 261015 paid ['False', 'False', 'False']
+     0x3692dea4346c95eb3957d8022c40373ab2a21369 floor 65253 exact 65253.0000 via_contract_wgnk(register) 6.525300000000001e-05 register units v1 65253 paid ['False', 'False', 'False']
+     0x64eb4bbcf7395232c7330801027cc7d53d72f1da floor 185 exact 185.0000 via_contract_wgnk(register) 1.85e-07 register units v1 9995879695 paid ['True', 'True', 'True']
+0x00700052c0608f670705380a4900e0a8080010cc units 2011983079 | beneficiaries 1 floor-sum 2011827327 (exact 2011827327.000000) | not issued rows 1 sum 155752 | remainder 0 | sum of shares 0.999922587818 denominators {'2011983079'}
+     0x45a6e007c874ffc6321d6fb90eac272dd6864bfa floor 2011827327 exact 2011827327.0000 via_contract_wgnk(register) 2.011827327 register units v1 2011827327 paid ['True', 'True', 'True']
+0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 units 0 | beneficiaries 1 floor-sum 0 (exact 0.000000) | not issued rows 0 sum 0 | remainder 0 | sum of shares 1.000000000000 denominators {'1'}
+     0xa45a2e929c6d07419ac2b52fa656528f132fe613 floor 0 exact 0.0000 via_contract_wgnk(register) 0.0 register units v1 0 paid ['True', 'True', 'True']
+0x0faeb60e1b406c2f84454f169a2512a5792e1aa8 units 0 | beneficiaries 1 floor-sum 0 (exact 0.000000) | not issued rows 0 sum 0 | remainder 0 | sum of shares 1.000000000000 denominators {'1'}
+     0xad2eae16157002a97e11b4201d111e6cd4c977ca floor 0 exact 0.0000 via_contract_wgnk(register) 0.0 register units v1 0 paid ['False', 'True', 'True']
+all pay_beneficiaries contracts: assigned (floor) units 3734197776818 of which to rows flagged paid in option 1: 3734173597550 assigned to rows below the threshold: 24179268
+WGNK units of the 17 contracts unpaid in v0.3: 956239696376
+money of pay_beneficiaries rows with scope=wgnk that is NOT routed (v1/v2/v3 usdt, eth):
+    0x43de2d77bf8027e25dbd179b491e8d64f38398aa [('0.0', '0.0', '0.0'), ('0.0', '0.0', '0.0'), ('0.0', '0.0', '0.0')]
+    0x3ee18b2214aff97000d974cf647e7c347e8fa585 [('40.0', '0.0', '0.00022960700000000016'), ('40.0', '0.0', '0.0007570277289979521'), ('40.0', '0.0', '0.0015691789999999998')]
+
+=== C. shares vs raw data
+ pool share {'0x1a411b0fd1f368d2f413a8cbb6aad425c923015b': 1000, '0x57fb054732068abc075e72b26b8ace60c1d28dcf': 74557932898, '0x74eb970cb623634168904a92ca4c54d2d25a6e64': 21036079} debt {'0x57fb054732068abc075e72b26b8ace60c1d28dcf': 40019998639} net {'0x57fb054732068abc075e72b26b8ace60c1d28dcf': 34537934259, '0x74eb970cb623634168904a92ca4c54d2d25a6e64': 21036079, '0x1a411b0fd1f368d2f413a8cbb6aad425c923015b': 1000} net sum 34558971338
+PASS pool: share supply == sum holders 
+PASS pool: debt supply == sum holders 
+PASS pool: other accounting tokens zero supply {'BORROW_X': '0', 'BORROW_Y': '0', 'DEPOSIT_X': '0', 'DEPOSIT_Y': '0'}
+PASS pool: denominators == net sum 
+PASS pool: numerators == net positions 
+   pool: holders in raw not among beneficiaries: {'0x1a411b0fd1f368d2f413a8cbb6aad425c923015b': 1000} ; negative nets: {}
+PASS market: escrow of sell offers == WGNK balance 600000000000 vs 600000000000
+PASS market: makers of sell offers == beneficiaries {'0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a'}
+PASS market: offers listed == count count 4
+   market: buy offers ignored by the tables (quote-token escrow, not WGNK): {'1': ('0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a', '48000000', '0xdac17f958d2ee523a2206206994597c13d831ec7'), '3': ('0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a', '60000000', '0xdac17f958d2ee523a2206206994597c13d831ec7')} statuses {'1': 0, '2': 0, '3': 0, '4': 0}
+PASS vault: sum accounts == allocatedFees == balance 2011983079 2011983079 2011983079
+PASS vault: beneficiary numerator == its account, denominator == balance 
+   vault: accounts not among beneficiaries: {'0x08a3c2a819e3de7aca384c798269b3ce1cd0e437': 155752}
+PASS wormhole: outstandingBridged x10 == WGNK balance 43115999168*10 vs 431159991680
+PASS wormhole: Arbitrum supply + Solana supply == balance 238159991680+193000000000=431159991680
+PASS arbitrum: sum of holders == supply 
+PASS arbitrum: one v4 pool, one position 
+PASS arbitrum: PoolManager balance - protocol fees + owner direct == numerator 238159988319-30722183+3360=238129269496 vs 238129269496
+PASS wormhole: denominator == bridge balance 
+PASS arbitrum: PoolManager holder entry == uniswap token balance 
+   arbitrum holders not paid: {'0x360e68faccca8ca495c1b759fd9eee466db9fb32': 238159988319, '0x3e0954d9b32f823aff2f66173ffed5f453dedd93': 1} position 205821 liquidity 2855844467 events 1 owner kind arb/eth: key address with EIP-7702 delegation / key address
+   solana accounts: [('BtLPb8MDCi8JoDNpEuV39GxMfNfMcJKmNqEB3UUCwQsk', '19299999999', '11111111111111111111111111111111', 0), ('FqXNz3QcVQUTg3KN1H3RYbJz31hcr7g46HuAqVCdpujj', '1', 'whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc', 0), ('CKv9RBvngwCdaahWZNcN1ar3a2PxkAcNES4HV9UskkEi', '0', None, 0)] NB: present state, not state at the snapshot
+PASS solana: sum accounts == supply 
+PASS debridge: locked == HyperEVM supply 3833672490 vs 3833672490
+PASS debridge: locked + collected fees == gate balance 3833672490+2094000000-0 vs 5927672490
+PASS hyperevm: sum of holders == supply 
+PASS debridge: beneficiaries == exactly the key-address holders on HyperEVM 5 vs 5
+PASS debridge: numerators == balances, denominators == gate balance 
+   hyperevm holders:
+      0x43de2d77bf8027e25dbd179b491e8d64f38398aa 2090162490 | hyper: contract | eth now: contract | eth nonce 1 | not issued
+      0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 1631794404 | hyper: key address | eth now: key address | eth nonce 0 | beneficiary
+      0x6d7a3177f3500bea64914642a49d0b5c0a7dae6d 85420000 | hyper: contract | eth now: contract | eth nonce 1 | not issued
+      0xde5ce22a56ed76bf7054121500b23a718399feb7 23853000 | hyper: key address | eth now: key address | eth nonce 111519 | beneficiary
+      0x6ca6b2c4eaebdc41bfa7e1c03af9af84f6f66050 2116141 | hyper: contract | eth now: key address | eth nonce 0 | not issued
+      0x05008c08a20579ca5b9511f4a7b446479863e5e1 261015 | hyper: key address | eth now: key address | eth nonce 0 | beneficiary
+      0x3692dea4346c95eb3957d8022c40373ab2a21369 65253 | hyper: key address | eth now: key address | eth nonce 5226 | beneficiary
+      0x64eb4bbcf7395232c7330801027cc7d53d72f1da 185 | hyper: key address | eth now: key address with EIP-7702 delegation | eth nonce 86 | beneficiary
+      0x5dc93e34e5d172911c4ad5ba4f117a15bbbfc06a 1 | hyper: contract | eth now: key address | eth nonce 0 | not issued
+      0x8f10b468b06c6fd214b65f87778827f7d113f996 1 | hyper: contract | eth now: contract | eth nonce 1 | not issued
+PASS debridge: not-issued rows == non-key holders + collected fees 
+PASS wormhole: not-issued rows == Solana + protocol fees + other Arbitrum holders [1, 30722183, 193000000000]
+   beneficiaries section of contract_evidence (code bytes at snapshot/now, nonce):
+      0x05008c08a20579ca5b9511f4a7b446479863e5e1 0 0 0  register kind: 
+      0x1a411b0fd1f368d2f413a8cbb6aad425c923015b 8120 8120 71 <- NOT in contract_beneficiaries.csv (no register row)
+      0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 0 0 0  register kind: key address
+      0x3692dea4346c95eb3957d8022c40373ab2a21369 0 0 5226  register kind: 
+      0x45a6e007c874ffc6321d6fb90eac272dd6864bfa 45 45 1  register kind: contract: other
+      0x57fb054732068abc075e72b26b8ace60c1d28dcf 23 23 756  register kind: key address with EIP-7702 delegation
+      0x64eb4bbcf7395232c7330801027cc7d53d72f1da 23 23 86  register kind: key address with EIP-7702 delegation
+      0x74eb970cb623634168904a92ca4c54d2d25a6e64 171 171 1  register kind: contract: multisig wallet
+      0x824b8734da970f4746ee10248ee2a7b596881139 0 0 13  register kind: key address
+      0xa45a2e929c6d07419ac2b52fa656528f132fe613 0 0 271  register kind: key address
+      0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a 0 0 126  register kind: key address
+      0xad2eae16157002a97e11b4201d111e6cd4c977ca 5067 5067 1  register kind: contract: has an owner
+      0xde5ce22a56ed76bf7054121500b23a718399feb7 0 0 111519  register kind: 
+   beneficiaries missing from evidence: set()
+   contracts in evidence but not in notes: set() | in notes but not in evidence: set()
+   CHANGED since snapshot: 0xad3b67bca8935cb510c8d18bd45f0b94f54a968f snapshot: {'admin': '0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9', 'beacon': None, 'implementation': '0x9acb6acfdebb4484da0f18eb14376d4f29c0dcdb'} None 1167 now: {'admin': '0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9', 'beacon': None, 'implementation': '0x1a228a23d25d05a517ae115f023c5b8c7a90c366'} None 1167 | decision pay_contract | impl source {'match': None, 'name': None, 'status': 'not published (HTTP 404)'}
+   CHANGED since snapshot: 0xd0162a989355b507f696feec3b835f073fe092d3 snapshot: {'admin': None, 'beacon': '0xf6ef8febba67e70640d5f293c8fe3ea35906990a', 'implementation': '0x6f16b065a2a004f3e614564d22c77cd91c0a43e3'} None 1222 now: {'admin': None, 'beacon': '0xf6ef8febba67e70640d5f293c8fe3ea35906990a', 'implementation': '0x5c0d819609eee2cdcf326f0e898a8447e06a45be'} None 1222 | decision pay_beneficiaries | impl source {'match': 'match', 'name': 'AmmalgamPair'}
+   categories of beneficiaries in the register (v0.4):
+      0x05008c08a20579ca5b9511f4a7b446479863e5e1 holder honest 0.0 net_a 0.0 net_b 0.0 kind 
+      0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 holder honest 0.0 net_a 0.0 net_b 0.0 kind key address
+      0x3692dea4346c95eb3957d8022c40373ab2a21369 holder honest 0.0 net_a 0.0 net_b 0.0 kind 
+      0x45a6e007c874ffc6321d6fb90eac272dd6864bfa holder honest 0.0 net_a 0.0 net_b 0.0 kind contract: other
+      0x57fb054732068abc075e72b26b8ace60c1d28dcf lp honest 3e-09 net_a 0.0 net_b 0.0 kind key address with EIP-7702 delegation
+      0x64eb4bbcf7395232c7330801027cc7d53d72f1da holder honest 9.99587951 net_a 0.0 net_b 0.0 kind key address with EIP-7702 delegation
+      0x74eb970cb623634168904a92ca4c54d2d25a6e64 lp honest 0.0 net_a 0.0 net_b 0.0 kind contract: multisig wallet
+      0x824b8734da970f4746ee10248ee2a7b596881139 holder honest 99.456670863 net_a 0.0 net_b 0.0 kind key address
+      0xa45a2e929c6d07419ac2b52fa656528f132fe613 trader_loss honest 0.0 net_a 0.0 net_b 0.0 kind key address
+      0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a lp honest 3.813161235 net_a 6.999999998298283 net_b 0.0 kind key address
+      0xad2eae16157002a97e11b4201d111e6cd4c977ca b_only honest 0.0 net_a 0.0 net_b 0.0 kind contract: has an owner
+      0xde5ce22a56ed76bf7054121500b23a718399feb7 holder honest 0.366448 net_a 0.0 net_b 0.0 kind 

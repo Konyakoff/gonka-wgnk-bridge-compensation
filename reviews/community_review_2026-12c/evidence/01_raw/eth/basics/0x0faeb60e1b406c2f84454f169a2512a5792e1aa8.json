@@ -1,0 +1,62 @@
+{
+ "address": "0x0faeb60e1b406c2f84454f169a2512a5792e1aa8",
+ "code_bytes": {
+  "now": 5067,
+  "now_second_source": 5067,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 5067
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": false,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "pay_beneficiaries",
+  "published_code": "not published",
+  "reason": "contract_owner",
+  "what_it_is": "contract owned by a multisig wallet"
+ },
+ "views": {
+  "operator()": {
+   "now": "0x6c67502ff4293b25b9b31e6375a5064ea7e7b26b",
+   "snapshot": "0x6c67502ff4293b25b9b31e6375a5064ea7e7b26b"
+  },
+  "owner()": {
+   "now": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+   "snapshot": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c"
+  },
+  "pendingOwner()": {
+   "now": "0",
+   "snapshot": "0"
+  },
+  "vault()": {
+   "now": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+   "snapshot": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "11910743615602",
+  "snapshot": "0",
+  "snapshot_second_source": "0"
+ }
+}

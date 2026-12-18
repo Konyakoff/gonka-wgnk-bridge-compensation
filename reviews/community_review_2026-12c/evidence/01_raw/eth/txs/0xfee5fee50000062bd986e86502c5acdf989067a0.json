@@ -1,0 +1,24 @@
+{
+ "in_before_snapshot": [
+  {
+   "block": 26088593,
+   "calls_into_contract": [],
+   "from": "0x2fbf4c11589b8a96a6da17a9c19cc51460aaec65",
+   "path_to_first_call": null,
+   "selector": "0x765e827f",
+   "to": "0x0000000071727de22e5e9d8baf0edac6f37da032",
+   "tx": "0x1eeabe683b2e8479d7ecfc2ee3c5849f1c644422ff16739484fcfdeaef7d45bb",
+   "wgnk_out_calls": []
+  }
+ ],
+ "out_after_snapshot": [],
+ "out_before_snapshot": [],
+ "summary": {
+  "callers_of_contract": [],
+  "out_txs_before_snapshot_total": 0,
+  "out_txs_read": 0,
+  "selectors_on_contract": [],
+  "tx_senders": [],
+  "wgnk_out_call_kinds": []
+ }
+}

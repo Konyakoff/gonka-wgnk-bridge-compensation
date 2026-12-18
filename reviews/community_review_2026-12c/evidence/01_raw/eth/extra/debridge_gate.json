@@ -1,0 +1,17 @@
+{
+ "debridge_id": "0x0ce1b9ac01c510835f7579a8b61aa1113905dae4a49ad997aa19736cc9c2df9c",
+ "getDebridge(bytes32)": [
+  "1",
+  "0xffffffffffffffffffffffffffffffffffffffff",
+  "3833672490",
+  "0",
+  "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+  "10000",
+  "1"
+ ],
+ "getDebridgeFeeInfo(bytes32)": [
+  "2094000000",
+  "0"
+ ],
+ "wgnk_balance_at_snapshot": "5927672490"
+}

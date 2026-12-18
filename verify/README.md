@@ -41,19 +41,24 @@ After computing, it compares:
 - since v0.3, the delivery operations of the budget (WGNK v2 transfers, native GNK transfers) with the numbers of
   recipients in `registers/payout_form_summary.csv`;
 - the internal checks of the model (formula of option 1, split by address, option 1 ≤ option 2 ≤ option 3);
-- since v0.3, contracts among the payees: the rule only moves or withholds amounts, so for every option and currency
-  what the formula gave before the rule must equal what is paid after it plus what is not paid (difference at most
-  1e-6); the script fails if this does not hold or if no contract has a decision, and otherwise prints the number of
-  contracts per decision:
+- since v0.3, contracts among the payees: the rule only moves amounts or leaves a part of them unissued, so for every
+  option and currency what the formula gave before the rule must equal what is paid after it plus what goes to nobody
+  (difference at most 1e-6); the script fails if this does not hold or if no contract has a decision, and otherwise
+  prints the number of contracts per decision. In v0.4 no contract has the decision `not_paid`, and the line is:
 
   ```
-        contracts among the payees: N with a decision — not_paid N, pay_beneficiaries N, pay_contract N
+        contracts among the payees: 33 with a decision — pay_beneficiaries 5, pay_contract 28
   ```
 
-  The numbers of contracts and the amounts per decision are compared with the published ones as the self-audit check
-  `contract_payees` of `model/critique.json` (last item of this list). The decisions themselves are made by hand and
-  are not something a recomputation can confirm: check them against `data/raw/eth/contract_evidence.json.gz` and the
-  WGNK transfer history. Their consistency with the register is checked by `tools/check_payee_addresses.py`;
+  The numbers of contracts and the amounts per decision and per reason are compared with the published ones as the
+  self-audit check `contract_payees` of `model/critique.json` (last item of this list). The decisions themselves and
+  the shares of `registers/contract_beneficiaries.csv` are made by hand and are not something a recomputation can
+  confirm. `python tools/check_payee_addresses.py` (no network) checks their consistency with the register and, since
+  v0.4, every share against the raw data — the net positions of the pool, the offers of the market and the accounts of
+  the fee vault in `data/raw/eth/contract_evidence.json.gz`, the key-address holders of the wrapped tokens in
+  `data/raw/bridges/bridged_wgnk.json.gz` — and that the parts listed in `registers/contract_amounts_not_issued.csv`
+  equal what the shares leave over. What a contract's code does with a token is read by hand: check it against the
+  published source code and the WGNK transfer history;
 - the self-audit figures with `model/critique.json`; since v0.3 with the strict condition that no liquidity operation
   leaves the money of its sender or of the receiver of the position NFT attributed to nobody.
 

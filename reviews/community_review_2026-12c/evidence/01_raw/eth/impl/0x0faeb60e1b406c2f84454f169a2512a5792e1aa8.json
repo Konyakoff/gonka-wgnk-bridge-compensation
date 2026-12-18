@@ -1,0 +1,8 @@
+{
+ "address": "0x0faeb60e1b406c2f84454f169a2512a5792e1aa8",
+ "delegatecall_targets": {},
+ "transactions_traced": [
+  "0x708c8b12d59000cbe48860dc3bce6b72d45a5faa81ef1201aa717b99ae45bc0f",
+  "0xdab4c394a3857f126688707e08e97efaedd58e7f2f7cc039d3c6e2fbd0c5cba4"
+ ]
+}

@@ -5,9 +5,9 @@
   "diff": -1.862645149230957e-09
  },
  "supply_end": {
-  "logs": 20810034.90041014,
+  "logs": 20810034.900410138,
   "contract": 20810034.90041014,
-  "diff": 0.0
+  "diff": -3.725290298461914e-09
  },
  "lp_vs_pool_snap": {
   "0x203ee836d417cf944133bbdd2c62b4bc7388c55d": {
@@ -24,7 +24,7 @@
   "pool_manager_balance": 335893.498803274
  },
  "honest_vs_supply": {
-  "b0_wallets_plus_lp": 13088885.487567462,
+  "b0_wallets_plus_lp": 13089592.386633623,
   "supply_snap": 13090977.714566352
  },
  "lp_vs_pool_all_states": {
@@ -69,18 +69,18 @@
    "diff_usdt": 0.3317305512535782
   },
   "end:0xdbc0edbc": {
-   "positions_wgnk": 31044.47545826163,
-   "pool_wgnk": 32886.374874308,
-   "diff_wgnk": 1841.8994160463699,
-   "positions_usdt": 398.44125491486216,
-   "pool_usdt": 398.447554,
-   "diff_usdt": 0.0062990851378685875
+   "positions_wgnk": 31308.304477897633,
+   "pool_wgnk": 33150.644343058,
+   "diff_wgnk": 1842.3398651603638,
+   "positions_usdt": 395.1253803510791,
+   "pool_usdt": 395.13168,
+   "diff_usdt": 0.006299648920901291
   }
  },
  "lp_liquidity_mismatch": [],
  "unknown_owner_positions": 0,
  "unpriced_positions": 4,
- "txs_scanned": 2598,
+ "txs_scanned": 2600,
  "p0_check": 0.1428805236181846,
  "p0_v3_part": 0.1428805236181846,
  "p0_all_pools": 0.1427372322301924

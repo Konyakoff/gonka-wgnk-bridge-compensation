@@ -1,0 +1,170 @@
+{
+ "accepted": {
+  "en": "Accepted. The request is recorded in redirects/requests.csv, row {row}.",
+  "ru": "Принято. Заявка записана в redirects/requests.csv, строка {row}."
+ },
+ "duplicate": {
+  "en": "This exact request (same address 1 and address 2) is already recorded, row {row}. Nothing changed.",
+  "ru": "Точно такая заявка (те же адрес 1 и адрес 2) уже записана, строка {row}. Ничего не изменилось."
+ },
+ "state_redirect": {
+  "en": "The payout of address 1 will go to address 2 — unless another valid request for the same address 1 names a different address. In that case the payout is not issued to anyone and stays listed.",
+  "ru": "Выплата адреса 1 пойдёт на адрес 2 — если не появится другая годная заявка для того же адреса 1 с другим адресом. В таком случае выплата не выпускается, никому не уходит и остаётся в списке."
+ },
+ "state_not_issued": {
+  "en": "There are now two different requests for this address 1, so its payout is not issued and stays listed. The right to it is kept; what happens to it can only be decided by a vote of the network's governance. The reason for the rule: whoever holds the key of address 1 gains nothing by filing a second request — the payout is then not issued, not sent to them.",
+  "ru": "Теперь для этого адреса 1 есть две разные заявки, поэтому его выплата не выпускается и остаётся в списке. Право на неё сохраняется; что с ней будет, может решить только голосование управления сети. Смысл правила: тому, у кого есть ключ адреса 1, вторая заявка ничего не даёт — выплата тогда не выпускается, а не уходит ему."
+ },
+ "notice_other_request": {
+  "en": "Another valid request for the same address 1 has been accepted (row {row}); it names a different address 2.",
+  "ru": "Принята другая годная заявка для того же адреса 1 (строка {row}); в ней назван другой адрес 2."
+ },
+ "no_request_block": {
+  "en": "The issue must contain exactly one fenced ```json block with the request, as the form produces it.",
+  "ru": "В обращении должен быть ровно один блок ```json с заявкой — в том виде, в каком его выдаёт форма."
+ },
+ "too_long": {
+  "en": "The request is longer than the form can produce.",
+  "ru": "Заявка длиннее, чем выдаёт форма."
+ },
+ "not_ascii": {
+  "en": "The request contains characters outside plain ASCII. The form produces ASCII only — letters that merely look like Latin ones are not accepted.",
+  "ru": "В заявке есть символы вне простого ASCII. Форма выдаёт только ASCII; буквы, лишь похожие на латинские, не принимаются."
+ },
+ "not_json": {
+  "en": "The request is not a valid JSON object.",
+  "ru": "Заявка — не корректный объект JSON."
+ },
+ "bad_keys": {
+  "en": "The request must have exactly these fields, once each: v, address_1, address_2, block_number, block_hash, signature_1, signature_2, evidence_tx, contact_enc.",
+  "ru": "В заявке должны быть ровно эти поля, каждое один раз: v, address_1, address_2, block_number, block_hash, signature_1, signature_2, evidence_tx, contact_enc."
+ },
+ "old_format": {
+  "en": "This request format is not accepted: a request must carry two signatures — both addresses sign it (v 2). Open the form again and follow its steps.",
+  "ru": "Такой формат заявки не принимается: в заявке должны быть две подписи — её подписывают оба адреса (v 2). Откройте форму заново и пройдите её шаги."
+ },
+ "not_plain_json": {
+  "en": "The JSON must be written plainly, as the form produces it: every field once, no escape sequences, whole numbers as digits.",
+  "ru": "JSON должен быть записан просто, как его выдаёт форма: каждое поле один раз, без escape-последовательностей, целые числа цифрами."
+ },
+ "bad_version": {
+  "en": "Field v must be the number 2.",
+  "ru": "Поле v должно быть числом 2."
+ },
+ "bad_address_1": {
+  "en": "Address 1 is not an Ethereum address (0x and 40 hex characters).",
+  "ru": "Адрес 1 — не адрес Ethereum (0x и 40 шестнадцатеричных знаков)."
+ },
+ "bad_address_2": {
+  "en": "Address 2 is not an Ethereum address (0x and 40 hex characters).",
+  "ru": "Адрес 2 — не адрес Ethereum (0x и 40 шестнадцатеричных знаков)."
+ },
+ "bad_checksum_1": {
+  "en": "Address 1 must be written in the mixed-case form (EIP-55) and its checksum must match. A mismatch usually means a mistyped character.",
+  "ru": "Адрес 1 должен быть записан в смешанном регистре (EIP-55), и контрольная сумма должна сходиться. Несовпадение обычно означает опечатку."
+ },
+ "bad_checksum_2": {
+  "en": "Address 2 must be written in the mixed-case form (EIP-55) and its checksum must match. A mismatch usually means a mistyped character.",
+  "ru": "Адрес 2 должен быть записан в смешанном регистре (EIP-55), и контрольная сумма должна сходиться. Несовпадение обычно означает опечатку."
+ },
+ "bad_block_number": {
+  "en": "block_number must be a positive whole number.",
+  "ru": "block_number должно быть положительным целым числом."
+ },
+ "bad_block_hash": {
+  "en": "block_hash must be 0x and 64 lower-case hex characters.",
+  "ru": "block_hash — это 0x и 64 шестнадцатеричных знака в нижнем регистре."
+ },
+ "bad_evidence_tx": {
+  "en": "evidence_tx must be 0x and 64 lower-case hex characters.",
+  "ru": "evidence_tx — это 0x и 64 шестнадцатеричных знака в нижнем регистре."
+ },
+ "bad_signature_1": {
+  "en": "Signature 1 (of address 1) must be 0x and 130 hex characters (65 bytes: r, s, v) with v equal to 0, 1, 27 or 28. This is what personal_sign returns.",
+  "ru": "Подпись 1 (адреса 1) — это 0x и 130 шестнадцатеричных знаков (65 байт: r, s, v), v равно 0, 1, 27 или 28. Именно это возвращает personal_sign."
+ },
+ "bad_signature_2": {
+  "en": "Signature 2 (of address 2) must be 0x and 130 hex characters (65 bytes: r, s, v) with v equal to 0, 1, 27 or 28. This is what personal_sign returns.",
+  "ru": "Подпись 2 (адреса 2) — это 0x и 130 шестнадцатеричных знаков (65 байт: r, s, v), v равно 0, 1, 27 или 28. Именно это возвращает personal_sign."
+ },
+ "bad_contact": {
+  "en": "contact_enc must be empty or the encrypted contact exactly as the form produces it.",
+  "ru": "contact_enc должно быть пустым или зашифрованным контактом в том виде, в каком его выдаёт форма."
+ },
+ "a1_not_in_register": {
+  "en": "Address 1 is not a payee of the register, so there is nothing to redirect. If you think the register is wrong about your address, open an issue with the template \"My address is missing or my amount is wrong\".",
+  "ru": "Адрес 1 не входит в реестр получателей, поэтому перенаправлять нечего. Если вы считаете, что реестр ошибся насчёт вашего адреса, откройте обращение по шаблону «Моего адреса нет или сумма неверна»."
+ },
+ "same_address": {
+  "en": "Address 2 is the same as address 1.",
+  "ru": "Адрес 2 совпадает с адресом 1."
+ },
+ "pair_not_eligible": {
+  "en": "Address 2 is not an address this address 1 may name. A signature made with the key of address 1 cannot tell the owner from someone who stole the key — both hold it. Only something done before the theft and recorded on chain can. That is why address 2 must be an address to which address 1 itself sent WGNK by a direct transfer not later than Ethereum block 26,476,573 (23 Nov 2026 08:15:11 UTC). Pools, routers, the bridge contract, other contracts and the attacker's addresses do not count.",
+  "ru": "Этот адрес 1 не может назвать такой адрес 2. Подпись ключом адреса 1 не отличает владельца от того, кто украл ключ: ключ есть у обоих. Отличить может только то, что сделано до кражи и записано в блокчейне. Поэтому адрес 2 — это адрес, на который адрес 1 сам отправил WGNK прямым переводом не позже блока Ethereum 26 476 573 (23.11.2026 08:15:11 UTC). Пулы, роутеры, контракт моста, другие контракты и адреса атакующего не считаются."
+ },
+ "evidence_mismatch": {
+  "en": "evidence_tx is not the evidence transfer listed for this pair of addresses.",
+  "ru": "evidence_tx — не тот перевод-доказательство, что указан в списке для этой пары адресов."
+ },
+ "signatures_swapped": {
+  "en": "The two signatures are in each other's places: signature_1 was made by address 2 and signature_2 by address 1. Put each into its own field.",
+  "ru": "Две подписи стоят на местах друг друга: signature_1 сделана адресом 2, а signature_2 — адресом 1. Поставьте каждую в своё поле."
+ },
+ "signature_1_other_key": {
+  "en": "Signature 1 was not made by the key of address 1 over the expected text. Either another key signed, or the signed text differs by a character — most often an extra space or a line break at the end.",
+  "ru": "Подпись 1 сделана не ключом адреса 1 под ожидаемым текстом. Либо подписал другой ключ, либо подписанный текст отличается на знак — чаще всего это лишний пробел или перевод строки в конце."
+ },
+ "signature_2_other_key": {
+  "en": "Signature 2 was not made by the key of address 2 over the expected text. Address 2 signs the very same line as address 1: its signature shows that whoever files the request controls the address that will receive the payout. Either another key signed, or the signed text differs by a character — most often an extra space or a line break at the end.",
+  "ru": "Подпись 2 сделана не ключом адреса 2 под ожидаемым текстом. Адрес 2 подписывает ту же самую строку, что и адрес 1: его подпись показывает, что подающий заявку управляет адресом, который получит выплату. Либо подписал другой ключ, либо подписанный текст отличается на знак — чаще всего это лишний пробел или перевод строки в конце."
+ },
+ "evidence_not_found": {
+  "en": "The evidence transaction was not found on Ethereum mainnet. This points to a problem in our list, not in your request — please open an ordinary issue.",
+  "ru": "Транзакция-доказательство не найдена в основной сети Ethereum. Это похоже на ошибку в нашем списке, а не в вашей заявке — откройте, пожалуйста, обычное обращение."
+ },
+ "evidence_failed_tx": {
+  "en": "The evidence transaction failed on chain, so nothing was sent by it.",
+  "ru": "Транзакция-доказательство завершилась ошибкой, то есть ничего не отправила."
+ },
+ "evidence_after_boundary": {
+  "en": "The evidence transfer is later than the boundary — Ethereum block 26,476,573 (23 Nov 2026 08:15:11 UTC, the first publication of the compensation rules). A signature made with the key of address 1 cannot tell the owner from someone who stole the key — both hold it. Only something done before the theft and recorded on chain can. That is why address 2 must be an address to which address 1 itself sent WGNK by a direct transfer not later than Ethereum block 26,476,573 (23 Nov 2026 08:15:11 UTC).",
+  "ru": "Перевод-доказательство позже границы — блока Ethereum 26 476 573 (23.11.2026 08:15:11 UTC, первая публикация правил компенсации). Подпись ключом адреса 1 не отличает владельца от того, кто украл ключ: ключ есть у обоих. Отличить может только то, что сделано до кражи и записано в блокчейне. Поэтому адрес 2 — это адрес, на который адрес 1 сам отправил WGNK прямым переводом не позже блока Ethereum 26 476 573 (23.11.2026 08:15:11 UTC)."
+ },
+ "evidence_not_sent_by_a1": {
+  "en": "The evidence transaction was not sent by address 1 itself: someone else moved the tokens (for example a router or another contract acting on an approval). A signature made with the key of address 1 cannot tell the owner from someone who stole the key — both hold it. Only something done before the theft and recorded on chain can. That is why address 2 must be an address to which address 1 itself sent WGNK by a direct transfer not later than Ethereum block 26,476,573 (23 Nov 2026 08:15:11 UTC).",
+  "ru": "Транзакцию-доказательство отправил не сам адрес 1: токены переместил кто-то другой (например, роутер или другой контракт по ранее выданному разрешению). Подпись ключом адреса 1 не отличает владельца от того, кто украл ключ: ключ есть у обоих. Отличить может только то, что сделано до кражи и записано в блокчейне. Поэтому адрес 2 — это адрес, на который адрес 1 сам отправил WGNK прямым переводом не позже блока Ethereum 26 476 573 (23.11.2026 08:15:11 UTC)."
+ },
+ "evidence_not_direct": {
+  "en": "The evidence transaction is not a direct transfer: address 1 called some other contract, not the WGNK token's transfer to address 2. A signature made with the key of address 1 cannot tell the owner from someone who stole the key — both hold it. Only something done before the theft and recorded on chain can. That is why address 2 must be an address to which address 1 itself sent WGNK by a direct transfer not later than Ethereum block 26,476,573 (23 Nov 2026 08:15:11 UTC).",
+  "ru": "Транзакция-доказательство — не прямой перевод: адрес 1 вызывал другой контракт, а не перевод токена WGNK на адрес 2. Подпись ключом адреса 1 не отличает владельца от того, кто украл ключ: ключ есть у обоих. Отличить может только то, что сделано до кражи и записано в блокчейне. Поэтому адрес 2 — это адрес, на который адрес 1 сам отправил WGNK прямым переводом не позже блока Ethereum 26 476 573 (23.11.2026 08:15:11 UTC)."
+ },
+ "evidence_no_transfer": {
+  "en": "The evidence transaction has no WGNK transfer of at least 1 WGNK from address 1 to address 2.",
+  "ru": "В транзакции-доказательстве нет перевода WGNK от адреса 1 на адрес 2 на сумму от 1 WGNK."
+ },
+ "a2_is_contract": {
+  "en": "Address 2 is a smart contract. Only an address controlled by a key can be named: a token sent to a contract that does not expect it can be lost.",
+  "ru": "Адрес 2 — смарт-контракт. Назвать можно только адрес, которым управляет ключ: токен, отправленный на контракт, который его не ждёт, может быть потерян."
+ },
+ "block_not_found": {
+  "en": "The Ethereum block named in the signed text does not exist on mainnet.",
+  "ru": "Блока Ethereum, названного в подписанном тексте, нет в основной сети."
+ },
+ "block_hash_mismatch": {
+  "en": "The hash in the signed text is not the hash of that block on Ethereum mainnet. Open the form again: it takes a fresh block by itself; then sign the new text.",
+  "ru": "Хеш в подписанном тексте не совпадает с хешем этого блока в основной сети Ethereum. Откройте форму заново: она сама возьмёт свежий блок; затем подпишите новый текст."
+ },
+ "block_too_old": {
+  "en": "The block named in the signed text is more than {hours} hours older than the request. The block is what shows that the signature is recent, so an old one is not accepted. Open the form again and sign the new text.",
+  "ru": "Блок, названный в подписанном тексте, старше заявки больше чем на {hours} ч. Блок показывает, что подпись свежая, поэтому старый не принимается. Откройте форму заново и подпишите новый текст."
+ },
+ "block_after_request": {
+  "en": "The block named in the signed text is later than the request itself.",
+  "ru": "Блок, названный в подписанном тексте, позже самой заявки."
+ },
+ "chain_unavailable": {
+  "en": "Nothing is decided yet: the Ethereum nodes did not answer or did not agree with each other. The request stays open and will be checked again automatically.",
+  "ru": "Решение пока не принято: узлы Ethereum не ответили или не согласились между собой. Заявка остаётся открытой и будет проверена снова автоматически."
+ }
+}

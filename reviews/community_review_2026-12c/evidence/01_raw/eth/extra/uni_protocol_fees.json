@@ -1,0 +1,32 @@
+{
+ "block": 26443612,
+ "total_protocol_fees_wgnk": 1125.421785625,
+ "v3": {
+  "0x203ee836d417cf944133bbdd2c62b4bc7388c55d": {
+   "factory": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+   "factory_owner": "0xf2371551fe3937db7c750f4dfabe5c2fffdcbf5a",
+   "pool_wgnk_balance": 3639174.077344346,
+   "protocol_fees_other_token_units": 88121,
+   "protocol_fees_wgnk": 892.889501174,
+   "slot0_feeProtocol": 102,
+   "token0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+   "token1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  },
+  "0xdbc0edbced03c87a7f287f9949e01c012511f117": {
+   "factory": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+   "factory_owner": "0xf2371551fe3937db7c750f4dfabe5c2fffdcbf5a",
+   "pool_wgnk_balance": 8887.924895822,
+   "protocol_fees_other_token_units": 1,
+   "protocol_fees_wgnk": 4.200729171,
+   "slot0_feeProtocol": 102,
+   "token0": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+   "token1": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+  }
+ },
+ "v4_pool_manager": {
+  "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+  "protocol_fee_controller": "0x89a5d5bf00a27d55c02951e49078a5c5771051db",
+  "protocol_fees_accrued_wgnk": 228.33155528,
+  "wgnk_balance": 335893.498803274
+ }
+}

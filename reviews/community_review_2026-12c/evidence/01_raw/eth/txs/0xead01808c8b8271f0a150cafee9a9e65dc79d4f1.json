@@ -1,0 +1,102 @@
+{
+ "in_before_snapshot": [],
+ "out_after_snapshot": [
+  {
+   "block": 26443964,
+   "calls_into_contract": [
+    {
+     "caller": "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+     "depth": 0,
+     "selector": "0x67fc65f2",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x000000000004444c5dc75cb358380d2e3de08a90",
+     "depth": 2,
+     "selector": "0x91dd7346",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+     "depth": 4,
+     "selector": "0xfa461e33",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+     "depth": 4,
+     "selector": "0xfa461e33",
+     "type": "CALL"
+    }
+   ],
+   "from": "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+   "path_to_first_call": [
+    {
+     "from": "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+     "sel": "0x67fc65f2",
+     "to": "0xead01808c8b8271f0a150cafee9a9e65dc79d4f1",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x67fc65f2",
+   "to": "0xead01808c8b8271f0a150cafee9a9e65dc79d4f1",
+   "tx": "0x116aea4427cb0822907759d009e9f3aed22a97d6ff4243ef749300af527022d1",
+   "wgnk_out_calls": [
+    {
+     "call": "transfer",
+     "caller": "0xead01808c8b8271f0a150cafee9a9e65dc79d4f1",
+     "to": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d"
+    }
+   ]
+  }
+ ],
+ "out_before_snapshot": [],
+ "summary": {
+  "callers_of_contract": [
+   [
+    "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+    1
+   ],
+   [
+    "0x000000000004444c5dc75cb358380d2e3de08a90",
+    1
+   ],
+   [
+    "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+    1
+   ],
+   [
+    "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+    1
+   ]
+  ],
+  "out_txs_before_snapshot_total": 0,
+  "out_txs_read": 1,
+  "selectors_on_contract": [
+   [
+    "0xfa461e33",
+    2
+   ],
+   [
+    "0x67fc65f2",
+    1
+   ],
+   [
+    "0x91dd7346",
+    1
+   ]
+  ],
+  "tx_senders": [
+   [
+    "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+    1
+   ]
+  ],
+  "wgnk_out_call_kinds": [
+   [
+    "transfer by contract itself",
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "0x45a6e007c874ffc6321d6fb90eac272dd6864bfa": {
+  "distinct_tx_to_proposed": 0,
+  "incoming_from": [
+   [
+    "0xef13101c5bbd737cfb2bf00bbd38c626ad6952f7",
+    1460
+   ],
+   [
+    "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+    1392
+   ],
+   [
+    "0x4d5401b9e9dcd7c9097e1df036c3afafc35d604f",
+    1326
+   ],
+   [
+    "0xd5b927956057075377263aab7f8afc12f85100db",
+    486
+   ],
+   [
+    "0x00700052c0608f670705380a4900e0a8080010cc",
+    485
+   ],
+   [
+    "0x0000000000bbf5c5fd284e657f01bd000933c96d",
+    349
+   ]
+  ],
+  "outgoing": 2934,
+  "outgoing_to_proposed": 0,
+  "proposed_by_reviewer": "",
+  "recipients": [
+   [
+    "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+    1392
+   ],
+   [
+    "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+    60
+   ],
+   [
+    "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    53
+   ],
+   [
+    "0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+    46
+   ],
+   [
+    "0x397ff1542f962076d0bfe58ea045ffa2d347aca0",
+    37
+   ],
+   [
+    "0x17c1ae82d99379240059940093762c5e4539aba5",
+    34
+   ],
+   [
+    "0x52c77b0cb827afbad022e6d6caf2c44452edbc39",
+    32
+   ],
+   [
+    "0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+    30
+   ],
+   [
+    "0x38699d04656ff537ef8671b6b595402ebdbdf6f4",
+    28
+   ],
+   [
+    "0x2e8135be71230c6b1b4045696d41c09db0414226",
+    27
+   ],
+   [
+    "0x4ab6702b3ed3877e9b1f203f90cbef13d663b0e8",
+    26
+   ],
+   [
+    "0xdfc14d2af169b0d36c4eff567ada9b2e0cae044f",
+    26
+   ]
+  ],
+  "token_transfers_read": 10000
+ },
+ "0x764d8c21fd57db1101bbe274c0534cac63d2f5ef": {
+  "distinct_tx_to_proposed": 35,
+  "incoming_from": [
+   [
+    "0x6378457208561584c2e4d5b2dd90a4b0c20043ff",
+    212
+   ],
+   [
+    "0x1111111254eeb25477b68fb85ed929f73a960582",
+    160
+   ],
+   [
+    "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+    17
+   ],
+   [
+    "0x6a000f20005980200259b80c5102003040001068",
+    13
+   ],
+   [
+    "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+    5
+   ],
+   [
+    "0xee8aaa362a75fbf8e0a38a50ddc27f38551e16ea",
+    4
+   ]
+  ],
+  "outgoing": 291,
+  "outgoing_to_proposed": 35,
+  "proposed_by_reviewer": "0x3b9edf9bc6f3479b4d9e296a3cd349207fc04a55",
+  "recipients": [
+   [
+    "0x111116058b9828cdcdd810c502b925c14f34ca11",
+    64
+   ],
+   [
+    "0x990636ecb3ff04d33d92e970d3d588bf5cd8d086",
+    46
+   ],
+   [
+    "0xc340ab5b3b32a8dbaac2e5a640eaa4005b900bc8",
+    35
+   ],
+   [
+    "0x3b9edf9bc6f3479b4d9e296a3cd349207fc04a55",
+    35
+   ],
+   [
+    "0x111116053f09d34a7eae8102887004445176ca11",
+    18
+   ],
+   [
+    "0x4c3ccc98c01103be72bcfd29e1d2454c98d1a6e3",
+    11
+   ],
+   [
+    "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+    9
+   ],
+   [
+    "0x006d0e0d006109f0020f3050000a713780b7b000",
+    9
+   ],
+   [
+    "0x111116056ad60f0f4fb52d60852f9acd2fafca11",
+    7
+   ],
+   [
+    "0x38699d04656ff537ef8671b6b595402ebdbdf6f4",
+    6
+   ],
+   [
+    "0x7f51c134230eb9e5aba42bc364d3d3eba26d9712",
+    6
+   ],
+   [
+    "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+    5
+   ]
+  ],
+  "token_transfers_read": 724
+ },
+ "0xa9298e4ab79e68d69069039cb149c2c2ff3d6f0a": {
+  "distinct_tx_to_proposed": 72,
+  "incoming_from": [
+   [
+    "0x1111111254eeb25477b68fb85ed929f73a960582",
+    1162
+   ],
+   [
+    "0xef13101c5bbd737cfb2bf00bbd38c626ad6952f7",
+    1150
+   ],
+   [
+    "0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7",
+    1091
+   ],
+   [
+    "0x6a000f20005980200259b80c5102003040001068",
+    333
+   ],
+   [
+    "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+    283
+   ],
+   [
+    "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+    177
+   ]
+  ],
+  "outgoing": 2492,
+  "outgoing_to_proposed": 72,
+  "proposed_by_reviewer": "0x463cf0d06fe64940555dde15f384a193743e588d",
+  "recipients": [
+   [
+    "0x111116058b9828cdcdd810c502b925c14f34ca11",
+    296
+   ],
+   [
+    "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+    283
+   ],
+   [
+    "0x111116053f09d34a7eae8102887004445176ca11",
+    259
+   ],
+   [
+    "0x5141b82f5ffda4c6fe1e372978f1c5427640a190",
+    158
+   ],
+   [
+    "0x000010036c0190e009a000d0fc3541100a07380a",
+    157
+   ],
+   [
+    "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+    120
+   ],
+   [
+    "0x111116056ad60f0f4fb52d60852f9acd2fafca11",
+    111
+   ],
+   [
+    "0x8c864d0c8e476bf9eb9d620c10e1296fb0e2f940",
+    77
+   ],
+   [
+    "0xc340ab5b3b32a8dbaac2e5a640eaa4005b900bc8",
+    72
+   ],
+   [
+    "0x463cf0d06fe64940555dde15f384a193743e588d",
+    72
+   ],
+   [
+    "0x990636ecb3ff04d33d92e970d3d588bf5cd8d086",
+    67
+   ],
+   [
+    "0x00c600b30fb0400701010f4b080409018b9006e0",
+    56
+   ]
+  ],
+  "token_transfers_read": 7054
+ }
+}

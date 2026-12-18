@@ -1,0 +1,43 @@
+{
+ "address": "0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552",
+ "balance_units": {
+  "data_freeze_from_transfers": "15484931838",
+  "snapshot_from_transfers": "15484931838"
+ },
+ "data_through_block": 26475449,
+ "first_block": 25444716,
+ "in": {
+  "before_snapshot": 1,
+  "senders": [
+   {
+    "address": "0x7f54f05635d15cde17a49502fedb9d1803a3be8a",
+    "before_snapshot": 1,
+    "transfers": 1,
+    "units": "15484931838"
+   }
+  ],
+  "transfers": 1
+ },
+ "in_transfers": [
+  {
+   "before_snapshot": true,
+   "block": 25444716,
+   "from": "0x7f54f05635d15cde17a49502fedb9d1803a3be8a",
+   "tx": "0x5606a5c6a1f34eedabba76aae12615ecc30cb9b52aec7404334bfb3c7360a2e2",
+   "units": "15484931838"
+  }
+ ],
+ "model_wgnk_v2_option1": "15.484931838",
+ "out": {
+  "before_snapshot": 0,
+  "recipients": [],
+  "transfers": 0
+ },
+ "out_transfers": [],
+ "transactions_with_net_change": [
+  {
+   "net_units": "15484931838",
+   "tx": "0x5606a5c6a1f34eedabba76aae12615ecc30cb9b52aec7404334bfb3c7360a2e2"
+  }
+ ]
+}

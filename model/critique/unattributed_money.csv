@@ -3584,3 +3584,4 @@ tx_hash,block,window,is_lp_tx,address,role,kind,d_usd,tokens
 0xbc4ac79f5078977119bf260e03abaabcd04fad2b7007c19534ce51841a001b1d,26473585,B,False,0x951ec6e27c8337cf1e800e9d864b6a2dedef43c7,tx_sender,only received money,0.080677,"{""ETH"": 4.7108e-05}"
 0x1fd97b8b2808542c2c0d865cfb9e75798673058ee04fc7f11379cf805feed846,26474090,B,False,0x1111115af63bfbcc151e5753e2ea1a29c79d2f01,other,only received money,0.022133,"{""USDC"": 0.022133}"
 0xa9bba1d14d14d8542bf40cb3769268356fe7510f3fd6b6c5b6aa06614ab135d4,26474090,B,False,0x7797c4a7f786f77dbce13d71d2c710310cb92aa3,other,only received money,0.035198,"{""ETH"": 2.044e-05}"
+0x4fb63027dbf45379208d58c3e9bbd6cda13db5d03f37a4b4b5a9b48b90438e17,26476227,B,False,0x3950c53ea9e8ae9f3e6eb7b89de4e0dbea9472b0,other,only received money,0.016535,"{""ETH"": 9.613e-06}"

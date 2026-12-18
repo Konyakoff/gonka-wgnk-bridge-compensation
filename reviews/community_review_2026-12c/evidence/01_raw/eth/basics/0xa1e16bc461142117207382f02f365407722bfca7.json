@@ -1,0 +1,45 @@
+{
+ "address": "0xa1e16bc461142117207382f02f365407722bfca7",
+ "code_bytes": {
+  "now": 5522,
+  "now_second_source": 5522,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 5522
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": false,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "pay_beneficiaries",
+  "published_code": "GonkaMarketV2",
+  "reason": "single_depositor",
+  "what_it_is": "escrow of an order-book market (GonkaMarketV2)"
+ },
+ "views": {},
+ "wgnk_balance_units": {
+  "now": "0",
+  "snapshot": "600000000000",
+  "snapshot_second_source": "600000000000"
+ }
+}

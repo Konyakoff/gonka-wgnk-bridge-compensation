@@ -1,0 +1,58 @@
+{
+ "address": "0x3e07be15370d8b12d80a159a7ef14b9e51869497",
+ "code_bytes": {
+  "now": 6628,
+  "now_second_source": 6628,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 6628
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": true,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": "FulfillHelper",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "FulfillHelper",
+  "reason": "protocol_service",
+  "what_it_is": "helper contract of a cross-chain swap service"
+ },
+ "views": {
+  "guardian()": {
+   "now": "0xf767bca575404030d3df44664eedc57b91d8bef5",
+   "snapshot": "0xf767bca575404030d3df44664eedc57b91d8bef5"
+  },
+  "nextGuardian()": {
+   "now": "0x0000000000000000000000000000000000000000",
+   "snapshot": "0x0000000000000000000000000000000000000000"
+  },
+  "solver()": {
+   "now": "0x754dcfb2861547015b221e963b4133a71dbdc024",
+   "snapshot": "0x754dcfb2861547015b221e963b4133a71dbdc024"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "394601535048",
+  "snapshot": "9899325007",
+  "snapshot_second_source": "9899325007"
+ }
+}

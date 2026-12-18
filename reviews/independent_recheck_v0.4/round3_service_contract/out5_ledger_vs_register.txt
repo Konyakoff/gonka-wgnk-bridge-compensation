@@ -1,0 +1,10 @@
+supply at snapshot: 13090977.714566352 | addresses with a balance: 1013 | register_detailed rows: 1358 | addresses listed in all_addresses: 1358 | listed twice: 6
+balances of the snapshot whose address is NOT in any row of register_detailed (all_addresses): 4 sum 3984215.001043442
+    0x203ee836d417cf944133bbdd2c62b4bc7388c55d 3639174.077344346
+    0x000000000004444c5dc75cb358380d2e3de08a90 335893.498803274
+    0xdbc0edbced03c87a7f287f9949e01c012511f117 8887.924895822
+    0x972a7a92d92796a98801a8818bcf91f1648f2f68 259.500000000
+sum of ledger balances of addresses inside the register: 9106762.713522910 | sum of b0_wallet_wgnk in the register: 9106762.713522910 | difference: 0.000000000
+rows whose b0_wallet_wgnk differs from the ledger by more than 1 base unit: 0
+sum of lp_wgnk_before in the register: 3982829.673110712
+supply - b0_wallet - lp_before - outside-the-register balances that are not pools:

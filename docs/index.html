@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The browser itself enforces "no outside requests": only this site and the two Ethereum nodes of config.json.
+     If rpc_endpoints in config.json change, change connect-src here too. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://ethereum-rpc.publicnode.com https://mainnet.gateway.tenderly.co; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Change of payout address — Gonka WGNK bridge compensation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" id="lang-en" class="on">English</button>
+    <button type="button" id="lang-ru">Русский</button>
+  </div>
+  <h1 data-i18n="title"></h1>
+  <p class="lead" data-i18n="lead"></p>
+  <p id="local-test" class="banner warn" hidden data-i18n="local_test"></p>
+</header>
+
+<main>
+<section class="card rule">
+  <h2 data-i18n="rule_title"></h2>
+  <ol>
+    <li data-i18n="rule_1"></li>
+    <li data-i18n="rule_2"></li>
+    <li data-i18n="rule_3"></li>
+  </ol>
+  <p class="public" data-i18n="rule_two"></p>
+  <p data-i18n="rule_two_why"></p>
+  <h3 data-i18n="safety_title"></h3>
+  <ul class="safety">
+    <li data-i18n="safety_1"></li>
+    <li data-i18n="safety_2"></li>
+    <li data-i18n="safety_3"></li>
+    <li data-i18n="safety_4"></li>
+    <li data-i18n="safety_5"></li>
+  </ul>
+  <p class="public" data-i18n="public_note"></p>
+</section>
+
+<section class="card step" id="step1">
+  <h2><span class="num">1</span> <span data-i18n="s1_title"></span></h2>
+  <p class="do" data-i18n="s1_do"></p>
+  <p class="why" data-i18n="s1_why"></p>
+  <label for="a1" data-i18n="s1_label"></label>
+  <input id="a1" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" maxlength="60" placeholder="0x…">
+  <p id="a1-msg" class="msg" role="status"></p>
+  <div id="payouts" hidden>
+    <p data-i18n="s1_owed"></p>
+    <div class="scroll"><table id="payouts-table"></table></div>
+    <p class="small" data-i18n="s1_owed_note"></p>
+  </div>
+</section>
+
+<section class="card step" id="step2">
+  <h2><span class="num">2</span> <span data-i18n="s2_title"></span></h2>
+  <p class="do" data-i18n="s2_do"></p>
+  <p class="why" data-i18n="s2_why"></p>
+  <fieldset>
+    <label for="a2" data-i18n="s2_label"></label>
+    <input id="a2" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" maxlength="60" placeholder="0x…">
+    <p id="a2-msg" class="msg" role="status"></p>
+    <div id="evidence" class="box ok" hidden></div>
+    <details id="eligible">
+      <summary id="eligible-summary"></summary>
+      <p class="small" data-i18n="s2_list_note"></p>
+      <ul id="eligible-list"></ul>
+    </details>
+  </fieldset>
+</section>
+
+<section class="card step" id="step3">
+  <h2><span class="num">3</span> <span data-i18n="s3_title"></span></h2>
+  <p class="do" data-i18n="s3_do"></p>
+  <p class="why" data-i18n="s3_why"></p>
+  <fieldset>
+    <p id="block-line" class="msg" role="status"></p>
+    <p><button type="button" id="block-refresh" class="secondary" data-i18n="s3_refresh"></button></p>
+    <details id="manual-block">
+      <summary data-i18n="s3_manual"></summary>
+      <p class="small" data-i18n="s3_manual_note"></p>
+      <label for="block-number" data-i18n="s3_manual_number"></label>
+      <input id="block-number" type="text" inputmode="numeric" spellcheck="false" autocomplete="off" maxlength="12">
+      <label for="block-hash" data-i18n="s3_manual_hash"></label>
+      <input id="block-hash" type="text" spellcheck="false" autocomplete="off" maxlength="70" placeholder="0x…">
+      <p><button type="button" id="block-apply" class="secondary" data-i18n="s3_manual_apply"></button></p>
+    </details>
+
+    <label for="text" data-i18n="s3_text_label"></label>
+    <textarea id="text" readonly rows="5" spellcheck="false"></textarea>
+    <p><button type="button" id="copy-text" class="secondary" data-i18n="copy_text"></button> <span id="copy-text-done" class="small"></span></p>
+
+    <div class="part" id="part1">
+      <h3><span class="num">3a</span> <span data-i18n="s3a_title"></span></h3>
+      <p class="why" data-i18n="s3a_why"></p>
+      <p id="signer-1" class="mono signer"></p>
+      <div class="ways">
+        <div class="way">
+          <h4 data-i18n="s3_way_a"></h4>
+          <p class="small" data-i18n="s3_way_a_note"></p>
+          <p><button type="button" id="sign-wallet-1" data-i18n="s3_sign_wallet"></button></p>
+          <p id="wallet-msg-1" class="msg" role="status"></p>
+        </div>
+        <div class="way">
+          <h4 data-i18n="s3_way_b"></h4>
+          <p class="small" data-i18n="s3_way_b_note"></p>
+          <label for="sig-1" data-i18n="s3_sig_label"></label>
+          <textarea id="sig-1" rows="3" spellcheck="false" autocomplete="off" maxlength="400" placeholder="0x…"></textarea>
+          <p><button type="button" id="sig-check-1" class="secondary" data-i18n="s3_sig_check"></button></p>
+        </div>
+      </div>
+      <p id="sig-msg-1" class="msg" role="status"></p>
+    </div>
+    <div class="part" id="part2">
+      <h3><span class="num">3b</span> <span data-i18n="s3b_title"></span></h3>
+      <p class="why" data-i18n="s3b_why"></p>
+      <p id="signer-2" class="mono signer"></p>
+      <div class="ways">
+        <div class="way">
+          <h4 data-i18n="s3_way_a"></h4>
+          <p class="small" data-i18n="s3_way_a_note"></p>
+          <p><button type="button" id="sign-wallet-2" data-i18n="s3_sign_wallet"></button></p>
+          <p id="wallet-msg-2" class="msg" role="status"></p>
+        </div>
+        <div class="way">
+          <h4 data-i18n="s3_way_b"></h4>
+          <p class="small" data-i18n="s3_way_b_note"></p>
+          <label for="sig-2" data-i18n="s3_sig_label"></label>
+          <textarea id="sig-2" rows="3" spellcheck="false" autocomplete="off" maxlength="400" placeholder="0x…"></textarea>
+          <p><button type="button" id="sig-check-2" class="secondary" data-i18n="s3_sig_check"></button></p>
+        </div>
+      </div>
+      <p id="sig-msg-2" class="msg" role="status"></p>
+    </div>
+
+    <details>
+      <summary data-i18n="howto_title"></summary>
+      <ol class="howto">
+        <li data-i18n="howto_1"></li>
+        <li data-i18n="howto_2"></li>
+        <li data-i18n="howto_3"></li>
+      </ol>
+      <p class="small" data-i18n="howto_pitfalls"></p>
+    </details>
+    <ul class="safety">
+      <li data-i18n="safety_1"></li>
+      <li data-i18n="safety_2"></li>
+      <li data-i18n="safety_3"></li>
+      <li data-i18n="safety_4"></li>
+    <li data-i18n="safety_5"></li>
+    </ul>
+  </fieldset>
+</section>
+
+<section class="card step" id="step4">
+  <h2><span class="num">4</span> <span data-i18n="s4_title"></span></h2>
+  <p class="do" data-i18n="s4_do"></p>
+  <p class="why" data-i18n="s4_why"></p>
+  <fieldset>
+    <label for="contact" data-i18n="s4_label"></label>
+    <textarea id="contact" rows="3" maxlength="300"></textarea>
+    <p id="contact-msg" class="msg small" role="status"></p>
+  </fieldset>
+</section>
+
+<section class="card step" id="step5">
+  <h2><span class="num">5</span> <span data-i18n="s5_title"></span></h2>
+  <p class="do" data-i18n="s5_do"></p>
+  <p class="why" data-i18n="s5_why"></p>
+  <fieldset>
+    <p><button type="button" id="prepare" data-i18n="s5_prepare"></button></p>
+    <p id="prepare-msg" class="msg" role="status"></p>
+    <div id="submit" hidden>
+      <p class="box warn" data-i18n="s5_final_warning"></p>
+      <p><a id="issue-link" class="button" target="_blank" rel="noopener noreferrer" data-i18n="s5_open_issue"></a></p>
+      <p class="small" data-i18n="s5_account_note"></p>
+      <label for="request-json" data-i18n="s5_json_label"></label>
+      <textarea id="request-json" readonly rows="11" spellcheck="false"></textarea>
+      <p><button type="button" id="copy-json" class="secondary" data-i18n="copy_json"></button> <span id="copy-json-done" class="small"></span></p>
+      <h3 data-i18n="s5_robot_title"></h3>
+      <ol>
+        <li data-i18n="s5_robot_1"></li>
+        <li data-i18n="s5_robot_2"></li>
+        <li data-i18n="s5_robot_3"></li>
+      </ol>
+    </div>
+  </fieldset>
+</section>
+
+<section class="card" id="checker">
+  <h2 data-i18n="check_title"></h2>
+  <p class="do" data-i18n="check_do"></p>
+  <p class="why" data-i18n="check_why"></p>
+  <label for="check-json" data-i18n="check_label"></label>
+  <textarea id="check-json" rows="6" spellcheck="false" autocomplete="off" maxlength="5000"></textarea>
+  <p><button type="button" id="check-run" class="secondary" data-i18n="check_run"></button></p>
+  <p id="check-msg" class="msg" role="status"></p>
+  <textarea id="check-text" readonly rows="4" hidden></textarea>
+</section>
+</main>
+
+<footer>
+  <p class="small" data-i18n="footer"></p>
+  <p class="small"><a id="link-docs" target="_blank" rel="noopener noreferrer" data-i18n="footer_docs"></a> · <a id="link-requests" target="_blank" rel="noopener noreferrer" data-i18n="footer_requests"></a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

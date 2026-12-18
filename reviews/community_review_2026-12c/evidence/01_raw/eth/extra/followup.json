@@ -1,0 +1,253 @@
+{
+ "0x4ff1d40f": {
+  "callers": [
+   [
+    "0xc8e45f393a5fab555f918106fc990df5d5647a10",
+    15
+   ],
+   [
+    "0x592a58bfc371d4641e3642eafe9d81004b84c37e",
+    3
+   ],
+   [
+    "0xc1dc7c283c4203f68afacec030dd2b761b1f6e46",
+    2
+   ],
+   [
+    "0x71f3d851e526827a228a26c5780c44715fda40b6",
+    1
+   ]
+  ],
+  "calls_before_snapshot": 18,
+  "erc20_out": 333,
+  "erc20_out_before_snapshot": 333,
+  "erc20_out_tokens": [
+   [
+    "RATO",
+    108
+   ],
+   [
+    "REMUS",
+    81
+   ],
+   [
+    "PROMPT",
+    29
+   ],
+   [
+    "DOLO",
+    21
+   ],
+   [
+    "MIPRAMI",
+    20
+   ],
+   [
+    "OBOL",
+    15
+   ]
+  ],
+  "erc20_transfers_read": 1000,
+  "last_block": 26477684,
+  "normal_transactions": 21
+ },
+ "ammalgam": {
+  "holders_read_from_chain": {
+   "0x1a411b0fd1f368d2f413a8cbb6aad425c923015b": {
+    "BORROW_L": "0",
+    "DEPOSIT_L": "1000",
+    "kind": "контракт (фабрика пула); остаток взят из данных пакета v0.3 (contract_evidence.json.gz), с сети не перечитан"
+   },
+   "0x57fb054732068abc075e72b26b8ace60c1d28dcf": {
+    "BORROW_L": "40019998639",
+    "DEPOSIT_L": "74557932898",
+    "kind": "адрес с ключом и делегированием EIP-7702"
+   },
+   "0x74eb970cb623634168904a92ca4c54d2d25a6e64": {
+    "BORROW_L": "0",
+    "DEPOSIT_L": "21036079",
+    "kind": "контракт (171 байт)"
+   }
+  },
+  "net_position_note": "Чистая позиция = DEPOSIT_L − BORROW_L: 34537934259 / 21036079 / 1000, всего 34558971338.",
+  "totals": {
+   "BORROW_L": "40019998639",
+   "BORROW_X": "0",
+   "BORROW_Y": "0",
+   "DEPOSIT_L": "74578969977",
+   "DEPOSIT_X": "0",
+   "DEPOSIT_Y": "0"
+  }
+ },
+ "augustus": {
+  "0x45a6e007c874ffc6321d6fb90eac272dd6864bfa": {
+   "authorizer()": "0xbbf4362611804c9f7856574889e3a5de6673b08b",
+   "clone_of": {
+    "address": "0xd23ae48269ca7c2b9d486b814b683eeb0a615ec8",
+    "name": "SmartVault"
+   },
+   "fees_wgnk": {
+    "26300000": "2011827327",
+    "26382000": "2011827327",
+    "now": "8079733121",
+    "snapshot": "2011827327"
+   },
+   "kind": "контракт (45 байт)",
+   "published": true,
+   "source_name": "SmartVault"
+  },
+  "0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8": {
+   "authorizer()": "0xc9173eb234da3a659dd6aae2272533f9fa94d317",
+   "clone_of": {
+    "address": "0xd23ae48269ca7c2b9d486b814b683eeb0a615ec8",
+    "name": "SmartVault"
+   },
+   "fees_wgnk": {
+    "26300000": "3612609323",
+    "26382000": "231198790074",
+    "now": "0",
+    "snapshot": "0"
+   },
+   "kind": "контракт (45 байт)",
+   "published": true,
+   "source_name": "SmartVault"
+  },
+  "last_withdrawal": {
+   "call_path_to_vault": [
+    {
+     "from": "0xb3afb6db38a8e72905165c1fbb96772e63560790",
+     "sel": "0xd05c2c94",
+     "to": "0x9e0a538749a486bbf127f8848a6f2cf4e1e92dbd",
+     "type": "CALL"
+    },
+    {
+     "from": "0x9e0a538749a486bbf127f8848a6f2cf4e1e92dbd",
+     "sel": "0x3bd9ef28",
+     "to": "0x9f8160a7083f8fbb89be32f741561bae1b65dd9f",
+     "type": "CALL"
+    },
+    {
+     "from": "0x9f8160a7083f8fbb89be32f741561bae1b65dd9f",
+     "sel": "0x3bd9ef28",
+     "to": "0x706cbea4df0a36dc48f73c0c290d9781b9a2493f",
+     "type": "DELEGATECALL"
+    },
+    {
+     "from": "0x9f8160a7083f8fbb89be32f741561bae1b65dd9f",
+     "sel": "0x4ae00041",
+     "to": "0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8",
+     "type": "CALL"
+    },
+    {
+     "from": "0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8",
+     "sel": "0x4ae00041",
+     "to": "0xd23ae48269ca7c2b9d486b814b683eeb0a615ec8",
+     "type": "DELEGATECALL"
+    },
+    {
+     "from": "0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8",
+     "sel": "0x8f79528c",
+     "to": "0x00700052c0608f670705380a4900e0a8080010cc",
+     "type": "CALL"
+    }
+   ],
+   "tx": "0x2c1402455977818ecb2b435883aa6ee3727406b1a981e62ecaaee6a5065760db",
+   "wgnk_to": "0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8"
+  },
+  "selectors": {
+   "batchWithdrawAllERC20(address[],address)": "0xbbedcc40",
+   "batchWithdrawSomeERC20(address[],uint256[],address)": "0xffcc41ee",
+   "withdrawAllERC20(address,address)": "0xae11c7f8",
+   "withdrawSomeERC20(address,uint256,address)": "0x8f79528c"
+  }
+ },
+ "gonka_market": {
+  "count_at_snapshot": 4,
+  "offers": {
+   "1": {
+    "escrow": "48000000",
+    "maker": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+    "proceeds": "0",
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "remaining": "300000000000",
+    "sells": false,
+    "status": 0
+   },
+   "2": {
+    "escrow": "300000000000",
+    "maker": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+    "proceeds": "0",
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "remaining": "300000000000",
+    "sells": true,
+    "status": 0
+   },
+   "3": {
+    "escrow": "60000000",
+    "maker": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+    "proceeds": "0",
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "remaining": "400000000000",
+    "sells": false,
+    "status": 0
+   },
+   "4": {
+    "escrow": "300000000000",
+    "maker": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+    "proceeds": "0",
+    "quote": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "remaining": "300000000000",
+    "sells": true,
+    "status": 0
+   }
+  },
+  "wgnk_balance_at_snapshot": "600000000000"
+ },
+ "payer_0xad2eae16": {
+  "in_register_note": "см. candidates",
+  "kind": "контракт (5067 байт)",
+  "name": null,
+  "published": false,
+  "usdt_balance_now": "219128887041",
+  "usdt_in": 358,
+  "usdt_in_senders": [
+   [
+    "0x111111125421ca6dc452d289314280a0f8842a65",
+    322
+   ],
+   [
+    "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+    16
+   ],
+   [
+    "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+    8
+   ],
+   [
+    "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+    2
+   ],
+   [
+    "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+    2
+   ]
+  ],
+  "usdt_out": 642,
+  "usdt_out_recipients": [
+   [
+    "0x3dcb0612f4b7400aea46f4699b264aff245e1b8c",
+    528
+   ],
+   [
+    "0x2b8364073d7312c4ee49881b7338913b725393b1",
+    114
+   ]
+  ],
+  "usdt_transfers_read": 1000,
+  "views": {
+   "operator()": "0x6c67502ff4293b25b9b31e6375a5064ea7e7b26b",
+   "owner()": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+   "vault()": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771"
+  }
+ }
+}

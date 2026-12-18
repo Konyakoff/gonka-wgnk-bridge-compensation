@@ -1,0 +1,87 @@
+{
+ "address": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+ "code_bytes": {
+  "now": 171,
+  "now_second_source": 171,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 171
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "Safe",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+  "name": "SafeProxy",
+  "proxy_flag": "1",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "pay_contract",
+  "published_code": "SafeProxy",
+  "reason": "wallet",
+  "what_it_is": "multisig wallet (Safe 1.4.1, 3 of 5 owners)"
+ },
+ "views": {
+  "VERSION()": {
+   "now": "1.4.1",
+   "snapshot": "1.4.1"
+  },
+  "domainSeparator()": {
+   "now": "0xd0514bf5018d2d0ac91c34e880aa3bba87f541587eec66b9030491cf8b884a52",
+   "snapshot": "0xd0514bf5018d2d0ac91c34e880aa3bba87f541587eec66b9030491cf8b884a52"
+  },
+  "getChainId()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "getOwners()": {
+   "now": [
+    "0x181fa4c518dd99b83e9d9508df7337e07820ed90",
+    "0xe5f481112b5e6cd2a59a3697369918e39d13a104",
+    "0x5b7b54c8bf4f5a4cc9b04bc45c76701fa73fe4d0",
+    "0xcf1af3e07a5e7d0d825a6669a107b850e0adcbf9",
+    "0x45dd9fe504445325dd3034b815007b6f7024413d"
+   ],
+   "snapshot": [
+    "0x181fa4c518dd99b83e9d9508df7337e07820ed90",
+    "0xe5f481112b5e6cd2a59a3697369918e39d13a104",
+    "0x5b7b54c8bf4f5a4cc9b04bc45c76701fa73fe4d0",
+    "0xcf1af3e07a5e7d0d825a6669a107b850e0adcbf9",
+    "0x45dd9fe504445325dd3034b815007b6f7024413d"
+   ]
+  },
+  "getThreshold()": {
+   "now": "3",
+   "snapshot": "3"
+  },
+  "nonce()": {
+   "now": "27",
+   "snapshot": "27"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "0",
+  "snapshot": "0",
+  "snapshot_second_source": "0"
+ }
+}

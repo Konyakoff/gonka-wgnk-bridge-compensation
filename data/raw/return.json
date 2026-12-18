@@ -35,10 +35,11 @@
   }
  ],
  "gradient_blocks": [
-  26445818,
-  26448155,
+  26445876,
+  26449000,
   26452697
  ],
+ "gradient_blocks_note": "corrected in v0.4: the last block not later than each boundary of the ladder of option 2 (19 Nov 2026 01:35:41, 19 Nov 2026 12:03:00 and 20 Nov 2026 00:24:07 UTC). The value written at the first collection, [26445818, 26448155, 26452697], was computed for the alternative ladder (1 hour / 09:13:37 / 24 hours) and was not used by the calculation, which works with the times of the blocks.",
  "eth_tx_internal": [],
  "eth_tx": {
   "from": "0xb916f815dd02aea48957f3679a7534dbd2238060",
@@ -165,6 +166,798 @@
     }
    ],
    "events_summary": {}
+  },
+  "DEA7FAEA22EB0B0885899A1953D02C55A085CF4D7FF23539B55BC311F0E68CA5": {
+   "tx_hash": "DEA7FAEA22EB0B0885899A1953D02C55A085CF4D7FF23539B55BC311F0E68CA5",
+   "height": 7201504,
+   "tx_index": 0,
+   "timestamp": "2026-11-23T15:00:35.668Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka168rtjfkszuhcggg4dfyse4yh7xn9zwfglnkns2",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102753,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka168rtjfkszuhcggg4dfyse4yh7xn9zwfglnkns2",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "571DE5007F7D136B9232F56A0ECB86A67C26C0A24A9F4949270CFB4A84703B35": {
+   "tx_hash": "571DE5007F7D136B9232F56A0ECB86A67C26C0A24A9F4949270CFB4A84703B35",
+   "height": 7201509,
+   "tx_index": 0,
+   "timestamp": "2026-11-23T15:01:03.722Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1mt7v0d024eejvjfskaaau7xla37eg8vn97gg3s",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102675,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1mt7v0d024eejvjfskaaau7xla37eg8vn97gg3s",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "1989DDA175ACCB54FBBC29C5A1E563A78F04028611A058EF2BD8B82E6A6CF7EF": {
+   "tx_hash": "1989DDA175ACCB54FBBC29C5A1E563A78F04028611A058EF2BD8B82E6A6CF7EF",
+   "height": 7207238,
+   "tx_index": 0,
+   "timestamp": "2026-11-23T23:55:54.463Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka133xdfvcyj2ccv38jrl0qjp970u9lz5plptfwuh",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102739,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka133xdfvcyj2ccv38jrl0qjp970u9lz5plptfwuh",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "41C45D3DABDC2EE2B1BAB05AD07333D1056364377DBC1980ED8012EE2AD275C2": {
+   "tx_hash": "41C45D3DABDC2EE2B1BAB05AD07333D1056364377DBC1980ED8012EE2AD275C2",
+   "height": 7207346,
+   "tx_index": 0,
+   "timestamp": "2026-11-24T00:05:59.323Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1awyggfq4e32d4y66ttq3hyud7dyrr0ajf8af0w",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102817,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "8000000000000ngonka",
+      "depositor": "gonka1awyggfq4e32d4y66ttq3hyud7dyrr0ajf8af0w",
+      "payouts": [
+       {
+        "amount": 8000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "8039A43F521ABAE3D71969D11C40FFD03CF09767E19F1BF1E8301563AFC1A3B7": {
+   "tx_hash": "8039A43F521ABAE3D71969D11C40FFD03CF09767E19F1BF1E8301563AFC1A3B7",
+   "height": 7210348,
+   "tx_index": 0,
+   "timestamp": "2026-11-24T04:46:05.037Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1ejkupq3cy6p8xd64ew2wlzveml86ckpzn9dl56",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102667,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "20000000000000ngonka",
+      "depositor": "gonka1ejkupq3cy6p8xd64ew2wlzveml86ckpzn9dl56",
+      "payouts": [
+       {
+        "amount": 20000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "B2553A200FA7CB7438F493F8524EE3B5AD226BDECE018407691C0A7B8980A360": {
+   "tx_hash": "B2553A200FA7CB7438F493F8524EE3B5AD226BDECE018407691C0A7B8980A360",
+   "height": 7211589,
+   "tx_index": 0,
+   "timestamp": "2026-11-24T06:41:51.700Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1j3f2xkapx8cmczpjqcsrh7cc3peyj3ngkjv4p8",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102667,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "20000000000000ngonka",
+      "depositor": "gonka1j3f2xkapx8cmczpjqcsrh7cc3peyj3ngkjv4p8",
+      "payouts": [
+       {
+        "amount": 20000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "C2FADB94DBDA791B67E629ACA087575DFF7AFD430938634D60A0E596003F25C1": {
+   "tx_hash": "C2FADB94DBDA791B67E629ACA087575DFF7AFD430938634D60A0E596003F25C1",
+   "height": 7213336,
+   "tx_index": 0,
+   "timestamp": "2026-11-24T09:24:54.534Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1vnupswg7qz2w5k5ax6zrp02mxmln6arnvjc87h",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102661,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "10000000000000ngonka",
+      "depositor": "gonka1vnupswg7qz2w5k5ax6zrp02mxmln6arnvjc87h",
+      "payouts": [
+       {
+        "amount": 10000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "D8AEA6EB6202567850F963EF33F9BF24DB22759A54AA0EEC0A3178CEFACC85B4": {
+   "tx_hash": "D8AEA6EB6202567850F963EF33F9BF24DB22759A54AA0EEC0A3178CEFACC85B4",
+   "height": 7214837,
+   "tx_index": 0,
+   "timestamp": "2026-11-24T11:44:44.425Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1ewlw9wtf0fzpct7hzdmgxc7qkvvv2tj4vh7v62",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102615,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1ewlw9wtf0fzpct7hzdmgxc7qkvvv2tj4vh7v62",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "B1CFC01874323389035C22B687AE108D43B5DAA3355C5E5B2FE243135EC07595": {
+   "tx_hash": "B1CFC01874323389035C22B687AE108D43B5DAA3355C5E5B2FE243135EC07595",
+   "height": 7214869,
+   "tx_index": 1,
+   "timestamp": "2026-11-24T11:47:34.872Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1g9gs3k6e3kstnu487wsycpyrd23typnnzdl2kv",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102645,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1g9gs3k6e3kstnu487wsycpyrd23typnnzdl2kv",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "9B09C747AC8C84E63097DB3A8DBB8C7191DB054B888639FAFC2D475691B7F0E0": {
+   "tx_hash": "9B09C747AC8C84E63097DB3A8DBB8C7191DB054B888639FAFC2D475691B7F0E0",
+   "height": 7220392,
+   "tx_index": 0,
+   "timestamp": "2026-11-24T20:00:05.152Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1j3f2xkapx8cmczpjqcsrh7cc3peyj3ngkjv4p8",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102667,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "20000000000000ngonka",
+      "depositor": "gonka1j3f2xkapx8cmczpjqcsrh7cc3peyj3ngkjv4p8",
+      "payouts": [
+       {
+        "amount": 20000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "FF5D6A92BA4A02659E7C4505DBA1CD27B0C029DA3D3D0D09BBB6D8526C50385E": {
+   "tx_hash": "FF5D6A92BA4A02659E7C4505DBA1CD27B0C029DA3D3D0D09BBB6D8526C50385E",
+   "height": 7231170,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T11:59:44.261Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102819,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "5000000000000ngonka",
+      "depositor": "gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p",
+      "payouts": [
+       {
+        "amount": 5000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "B85350EF670365F095926A9D5200E51A3A77D995E4A7495B664A3A03236A9D0D": {
+   "tx_hash": "B85350EF670365F095926A9D5200E51A3A77D995E4A7495B664A3A03236A9D0D",
+   "height": 7231185,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T12:01:04.846Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1ls8wqecwj369du8s2t9a223xu9sgvmzlw2ye9c",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102679,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1599000000000ngonka",
+      "depositor": "gonka1ls8wqecwj369du8s2t9a223xu9sgvmzlw2ye9c",
+      "payouts": [
+       {
+        "amount": 1599000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "29014F371359BA66D3D7342C16ECE612E0AAAD2D6B04741B61B157396A4A630F": {
+   "tx_hash": "29014F371359BA66D3D7342C16ECE612E0AAAD2D6B04741B61B157396A4A630F",
+   "height": 7231197,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T12:02:08.817Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka147qfckm9hpdzd9dgfvfj2r5rsv0eeunj4gpvz8",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102807,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka147qfckm9hpdzd9dgfvfj2r5rsv0eeunj4gpvz8",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "2DBBDECF5A7EF82226CA330B97869226992F79B7071092541B2E3723DF1B83CC": {
+   "tx_hash": "2DBBDECF5A7EF82226CA330B97869226992F79B7071092541B2E3723DF1B83CC",
+   "height": 7231205,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T12:02:50.365Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102807,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "512F70D3EE909588598F3D26BF873022F55515920B6FA6215A022E8D354EE201": {
+   "tx_hash": "512F70D3EE909588598F3D26BF873022F55515920B6FA6215A022E8D354EE201",
+   "height": 7232263,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T13:36:41.291Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1w63xj0j6wxn5w4yuquuckqwmmdyf930pwdy5wh",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102645,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "5000000000000ngonka",
+      "depositor": "gonka1w63xj0j6wxn5w4yuquuckqwmmdyf930pwdy5wh",
+      "payouts": [
+       {
+        "amount": 5000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "B7B5D835B21F624668AC5F04A00681E2E28A5C68432D65B69EDA84A850F8877C": {
+   "tx_hash": "B7B5D835B21F624668AC5F04A00681E2E28A5C68432D65B69EDA84A850F8877C",
+   "height": 7232286,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T13:38:43.697Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1u7s3mpw4654l30vwzlzsxkhfrmscl6p4p80asy",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102741,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1u7s3mpw4654l30vwzlzsxkhfrmscl6p4p80asy",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "F87873E117712F4884E3A96F64C015F71AB57AE1D469F387D8E7ED391D6143A1": {
+   "tx_hash": "F87873E117712F4884E3A96F64C015F71AB57AE1D469F387D8E7ED391D6143A1",
+   "height": 7232293,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T13:39:23.060Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1sk6fh7mm74w6hn5wq0667zca00lt3cpr7pfvyv",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102741,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1sk6fh7mm74w6hn5wq0667zca00lt3cpr7pfvyv",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
+  },
+  "601A5D322AE8063C303DFA403668EF2028977857C3A606C5CD5082F380947B62": {
+   "tx_hash": "601A5D322AE8063C303DFA403668EF2028977857C3A606C5CD5082F380947B62",
+   "height": 7232297,
+   "tx_index": 0,
+   "timestamp": "2026-11-25T13:39:42.300Z",
+   "success": true,
+   "primary_msg_type": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+   "signer_address": "gonka1g0guvdkl08x58lv0xemjeejfakc89ttwex0gz9",
+   "fee_ngonka": 1000000,
+   "summary": "MsgFundCommunityPool",
+   "to_address": null,
+   "amount_ngonka": null,
+   "amount_denom": "",
+   "inner_types": null,
+   "msg_types": [
+    "/cosmos.distribution.v1beta1.MsgFundCommunityPool"
+   ],
+   "address_role": null,
+   "code": 0,
+   "gas_used": 102741,
+   "gas_wanted": 200000,
+   "memo": null,
+   "raw_log": null,
+   "messages": [
+    {
+     "kind": "fund_community_pool",
+     "type_url": "/cosmos.distribution.v1beta1.MsgFundCommunityPool",
+     "fields": {
+      "amount": "1000000000000ngonka",
+      "depositor": "gonka1g0guvdkl08x58lv0xemjeejfakc89ttwex0gz9",
+      "payouts": [
+       {
+        "amount": 1000000000000,
+        "denom": "ngonka",
+        "to": "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa"
+       }
+      ]
+     },
+     "raw": {},
+     "nested": null
+    }
+   ],
+   "events_summary": {}
   }
  },
  "community_pool": {
@@ -175,9 +968,15 @@
    "note": "value read on 2026-11-20 (historical state at this height has since been pruned by the node)"
   },
   "now": {
-   "height": null,
-   "gnk": 115520510.80211516,
-   "error": null
+   "height": 7566072,
+   "gnk": 115620109.80211516,
+   "error": null,
+   "read_at_utc": "2026-12-16T09:11:31Z",
+   "at_first_collection_2026_11_23": {
+    "height": null,
+    "gnk": 115520510.80211516,
+    "error": null
+   }
   }
  },
  "distribution_balance": {
@@ -187,12 +986,67 @@
    "note": "value read on 2026-11-20 (historical state at this height has since been pruned by the node)"
   },
   "now": {
-   "height": null,
-   "gnk": 118156430.5254468
+   "height": 7566072,
+   "gnk": 118256029.5254468,
+   "read_at_utc": "2026-12-16T09:11:31Z",
+   "at_first_collection_2026_11_23": {
+    "height": null,
+    "gnk": 118156430.5254468
+   }
   }
  },
  "hacker_gnk_now": {
   "gonka1gk48e8tz9y85j9fpeyh6gww3rks98ht2d6s26v": 0.0,
   "gonka1qekvfdempdq5vvqz26sts79zh6zv85su34p6u3": 0.0
+ },
+ "gnk_return_recollection": {
+  "read_at_utc": "2026-12-16T09:11:31Z",
+  "gonka_height": 7566072,
+  "gonka_block_time": "2026-12-16T09:11:24.801286207Z",
+  "sources": {
+   "transactions": "https://gonka.vip/api/v1/explorer/address/gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa/txs and /tx/<hash>",
+   "second_source_of_transactions": "https://node1.gonka.ai:8443/chain-api (cosmos/tx/v1beta1/txs/<hash>)",
+   "balances": "https://node2.gonka.ai:8443/chain-api (distribution/community_pool, bank/balances, blocks/latest)"
+  },
+  "community_pool_gnk_on_second_node": 115620109.80211516,
+  "script": "tools/collect_gnk_return.py",
+  "recipients_of_attacker_gnk": 18,
+  "sent_to_them_gnk": 99599.0,
+  "added_tx_hashes": [
+   "DEA7FAEA22EB0B0885899A1953D02C55A085CF4D7FF23539B55BC311F0E68CA5",
+   "571DE5007F7D136B9232F56A0ECB86A67C26C0A24A9F4949270CFB4A84703B35",
+   "1989DDA175ACCB54FBBC29C5A1E563A78F04028611A058EF2BD8B82E6A6CF7EF",
+   "41C45D3DABDC2EE2B1BAB05AD07333D1056364377DBC1980ED8012EE2AD275C2",
+   "8039A43F521ABAE3D71969D11C40FFD03CF09767E19F1BF1E8301563AFC1A3B7",
+   "B2553A200FA7CB7438F493F8524EE3B5AD226BDECE018407691C0A7B8980A360",
+   "C2FADB94DBDA791B67E629ACA087575DFF7AFD430938634D60A0E596003F25C1",
+   "D8AEA6EB6202567850F963EF33F9BF24DB22759A54AA0EEC0A3178CEFACC85B4",
+   "B1CFC01874323389035C22B687AE108D43B5DAA3355C5E5B2FE243135EC07595",
+   "9B09C747AC8C84E63097DB3A8DBB8C7191DB054B888639FAFC2D475691B7F0E0",
+   "FF5D6A92BA4A02659E7C4505DBA1CD27B0C029DA3D3D0D09BBB6D8526C50385E",
+   "B85350EF670365F095926A9D5200E51A3A77D995E4A7495B664A3A03236A9D0D",
+   "29014F371359BA66D3D7342C16ECE612E0AAAD2D6B04741B61B157396A4A630F",
+   "2DBBDECF5A7EF82226CA330B97869226992F79B7071092541B2E3723DF1B83CC",
+   "512F70D3EE909588598F3D26BF873022F55515920B6FA6215A022E8D354EE201",
+   "B7B5D835B21F624668AC5F04A00681E2E28A5C68432D65B69EDA84A850F8877C",
+   "F87873E117712F4884E3A96F64C015F71AB57AE1D469F387D8E7ED391D6143A1",
+   "601A5D322AE8063C303DFA403668EF2028977857C3A606C5CD5082F380947B62"
+  ],
+  "added_gnk": 99599.0,
+  "fund_txs_of_other_signers_not_added": [
+   {
+    "tx_hash": "F9D1F4A0380C2E354DA6DBE83ED502DFFD94E1452F8EA1B6E68F2C91186439BE",
+    "height": 3824132,
+    "time": "2026-04-29T14:46:49.487Z"
+   },
+   {
+    "tx_hash": "00B5862D9BF55C8374CEDCF1076A54850E2DD24CD43FED7F8EB834B44B3B9EEF",
+    "height": 3824290,
+    "time": "2026-04-29T15:00:51.094Z"
+   }
+  ],
+  "returned_total_gnk": 13000000.003716951,
+  "taken_from_escrow_gnk": 13000000,
+  "note": "records of gnk_txs collected on 23 Nov 2026 are unchanged; eth_usd_now, gas_price_gwei and the Ethereum side are as collected on 23 Nov 2026"
  }
 }

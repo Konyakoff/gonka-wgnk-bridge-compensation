@@ -1,0 +1,22 @@
+{
+ "block_now": 26622642,
+ "latest_epoch_id": 462,
+ "latest_key_submission_timestamp": 1795024859,
+ "owner": "0x1d806d0e3c7df74c14a49d58de98c189614e1768",
+ "owner_code_bytes": 171,
+ "owner_kind": "contract",
+ "seconds_since_last_key": 2155752,
+ "snapshot": {
+  "block": 26443612,
+  "total_supply": 13090977.714566352,
+  "wgnk_on_cow_settlement": 706.899066161,
+  "wgnk_on_token_contract": 259.5
+ },
+ "state_now (0 admin control, 1 normal operation)": 1,
+ "time_now": 1797180611,
+ "timeout_at": 1797616859,
+ "timeout_reached": 0,
+ "total_supply_now": 20810034.90041014,
+ "wgnk_on_cow_settlement_now": 8386.803309308,
+ "wgnk_on_token_contract_now": 259.5
+}

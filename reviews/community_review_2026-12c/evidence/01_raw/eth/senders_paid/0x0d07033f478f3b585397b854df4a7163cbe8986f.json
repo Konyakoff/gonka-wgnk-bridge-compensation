@@ -1,0 +1,20 @@
+{
+ "address": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+ "direct_calls_before_snapshot": 5,
+ "out_transactions": 5,
+ "out_transactions_before_snapshot": 5,
+ "senders_before_snapshot": [
+  [
+   "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+   3
+  ],
+  [
+   "0x0389221acbe47f87e6eeadd42fdb70764d4c693d",
+   1
+  ],
+  [
+   "0xc41d490048d0287cc08085db0bb241a560ee5b49",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "what": "Numbers of the research of 13-16 Dec 2026 that the package does not compute itself: readings of the networks made for the critique and figures of an internal review of an earlier, unpublished build of v0.4. Each value is copied by a script from the research note named in `source`; nothing is typed in.",
+ "prepared_at_utc": "2026-12-16T11:55:55Z",
+ "script": "make_facts_sources_v04.py of the build (not part of the package)",
+ "copied_files": {
+  "redirect_tx_facts.json": "sender, target and call data of transactions with WGNK transfers that the package's own data does not hold (read from the chain on 16 Dec 2026 for the address-change form); used by tools/build_facts.py to tell a direct transfer",
+  "time_anchors.csv": "the blocks the rules name, with time and hash; the block times agree in three sources (two nodes and the slot arithmetic of the chain)"
+ },
+ "facts": {
+  "protocol_money_read_date": {
+   "value": "2026-12-16",
+   "source": "research note of 16 Dec 2026 on the money the protocol holds: reads of the Gonka chain (module accounts, contracts) and of Ethereum",
+   "key": "gonka_read_at",
+   "network_read_at": "2026-12-16T07:15:27Z"
+  },
+  "protocol_money_gonka_height": {
+   "value": 7564763,
+   "source": "research note of 16 Dec 2026 on the money the protocol holds: reads of the Gonka chain (module accounts, contracts) and of Ethereum",
+   "key": "gonka_height",
+   "network_read_at": "2026-12-16T07:15:27Z"
+  },
+  "protocol_money_eth_block": {
+   "value": 26641343,
+   "source": "research note of 16 Dec 2026 on the money the protocol holds: reads of the Gonka chain (module accounts, contracts) and of Ethereum",
+   "key": "eth_block",
+   "network_read_at": "2026-12-16T07:19:07Z"
+  },
+  "protocol_usdt_from_kava": {
+   "value": 1425.003337,
+   "source": "research note of 16 Dec 2026 on the money the protocol holds: reads of the Gonka chain (module accounts, contracts) and of Ethereum",
+   "key": "sale_kava_usdt",
+   "network_read_at": "2026-12-16T07:15:27Z"
+  },
+  "protocol_module_accounts_read": {
+   "value": 19,
+   "source": "research note of 16 Dec 2026 on the money the protocol holds: reads of the Gonka chain (module accounts, contracts) and of Ethereum",
+   "key": "number of keys module_*",
+   "network_read_at": "2026-12-16T07:15:27Z"
+  },
+  "protocol_contracts_read": {
+   "value": 168,
+   "source": "research note of 16 Dec 2026 on the money the protocol holds: reads of the Gonka chain (module accounts, contracts) and of Ethereum",
+   "key": "contracts_scanned",
+   "network_read_at": "2026-12-16T07:15:27Z"
+  },
+  "after_collection_read_date": {
+   "value": "2026-12-15",
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "network_read.head_read_at_utc",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_read_block": {
+   "value": 26636350,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "network_read.last_block",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_wgnk_transfers": {
+   "value": 1478,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "periods[AFTER].wgnk_transfers",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_pool_swaps": {
+   "value": 1395,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "periods[AFTER].swaps_total",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_buyers": {
+   "value": 46,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "periods[AFTER].buyers",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_buyers_not_in_register": {
+   "value": 18,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "periods[AFTER].buyers_not_in_register",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_money_in_pools_usd": {
+   "value": 933.7010835439329,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "periods[AFTER].end_money_in_pools_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_paid_usd": {
+   "value": 2194.558145373756,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "variant3_without_end_date.gross_purchases.paid_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_net_loss_usd": {
+   "value": 1429.7649208423043,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "variant3_without_end_date.positive_saldo_all.saldo_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_net_loss_addresses": {
+   "value": 31,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "variant3_without_end_date.positive_saldo_all.addresses",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_turnover_read_exactly_pct": {
+   "value": 42.64087967866152,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "variant3_without_end_date.exactness.exact_share x 100",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_option3_without_end_usd": {
+   "value": 769.814583558734,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "variant3_without_end_date.formula_effect.net_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_paid_week1_usd": {
+   "value": 1449.449151,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "period W1 (2026-11-23 04:30:11 to 2026-11-29 23:59:59 UTC), buyers_paid_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_paid_week2_usd": {
+   "value": 296.456702,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "period W2 (2026-11-30 00:00:11 to 2026-12-06 23:59:59 UTC), buyers_paid_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "after_collection_paid_week3_usd": {
+   "value": 448.682216,
+   "source": "research note of 15 Dec 2026 on the trades after the first data collection: reads of WGNK transfers and pool swaps on Ethereum up to the block named",
+   "key": "period W3 (2026-12-07 00:00:11 to 2026-12-13 23:59:59 UTC), buyers_paid_usd",
+   "network_read_at": "2026-12-15T14:38:09Z"
+  },
+  "delegated_extra_gas_min": {
+   "value": 15,
+   "source": "research note of 16 Dec 2026 on payee addresses with stolen keys and with EIP-7702 delegations: reads of Ethereum and simulated calls",
+   "key": "extra.simulation_existing_delegations_from_contract: min inner_gas_used_50000 of the delegation targets that work with 2,300 gas",
+   "network_read_at": "2026-12-16T07:20:52Z",
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "delegated_extra_gas_max": {
+   "value": 118,
+   "source": "research note of 16 Dec 2026 on payee addresses with stolen keys and with EIP-7702 delegations: reads of Ethereum and simulated calls",
+   "key": "…: max inner_gas_used_50000 of the same targets",
+   "network_read_at": "2026-12-16T07:20:52Z",
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "delegated_extra_gas_one_kind": {
+   "value": 4900,
+   "source": "research note of 16 Dec 2026 on payee addresses with stolen keys and with EIP-7702 delegations: reads of Ethereum and simulated calls",
+   "key": "…: inner_gas_used_50000 of the one target that fails with 2,300 gas, rounded to hundreds",
+   "network_read_at": "2026-12-16T07:20:52Z",
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "delegated_fail_with_2300_stipend": {
+   "value": 4,
+   "source": "research note of 16 Dec 2026 on payee addresses with stolen keys and with EIP-7702 delegations: reads of Ethereum and simulated calls",
+   "key": "…: payees of the register behind the targets that fail with 2,300 gas",
+   "network_read_at": "2026-12-16T07:20:52Z",
+   "computed_on": "the register of an earlier, unpublished build of v0.4 (993 payees); the 39 payees added by the single threshold (C-32) were not simulated"
+  },
+  "stolen_keys_payee_addresses": {
+   "value": 7,
+   "source": "research note of 16 Dec 2026 on payee addresses with stolen keys and with EIP-7702 delegations: reads of Ethereum and simulated calls",
+   "key": "rows with in_register = True",
+   "network_read_at": "2026-12-16T07:20:52Z",
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "stolen_keys_helped_by_rule": {
+   "value": 1,
+   "source": "research note of 16 Dec 2026 on payee addresses with stolen keys and with EIP-7702 delegations: reads of Ethereum and simulated calls",
+   "key": "rows with an eligible_address_2",
+   "network_read_at": "2026-12-16T07:20:52Z",
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "links_search_addresses": {
+   "value": 132,
+   "source": "research note of 16 Dec 2026 on links between addresses: reads of the transfers of the addresses named",
+   "key": "addresses_read",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "window_a_purchases_usd": {
+   "value": 211333.78,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "window_A_purchases.usd",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "window_a_buyers": {
+   "value": 279,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "window_A_purchases.addresses",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "window_a_purchases_below_half_p0_pct": {
+   "value": 99.71783971308325,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "window_A_purchases.bands: (below_minus75 + minus50_to_75) / usd x 100",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "first_hour_after_warning_buyers": {
+   "value": 27,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "window_B_purchases_after_warning.within_60_min[2]",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "first_hour_after_warning_purchases_usd": {
+   "value": 1507.39,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "window_B_purchases_after_warning.within_60_min[1]",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "prehack_links_addresses": {
+   "value": 3,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the rule 'one address, one payee': pairs of addresses linked by transfers before the hack, number of new pairs",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "prehack_links_wgnk_v2": {
+   "value": 19004,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the same pairs: their WGNK v2",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "prehack_links_usd": {
+   "value": 2712.6,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the same pairs: their payout in USD",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "windows_netted_alternative_v1_usd": {
+   "value": 551.08,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the two windows netted against each other: the alternative payout, option 1",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; the two addresses concerned are not touched by C-28 ... C-32"
+  },
+  "windows_netted_alternative_v2_usd": {
+   "value": 205.02,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the same, option 2",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; the two addresses concerned are not touched by C-28 ... C-32"
+  },
+  "settlement_contract_txs_after_snapshot": {
+   "value": 49,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the settlement contract: transactions after the snapshot, number",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "settlement_contract_fees_kept_lo_usd": {
+   "value": 17.27,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the settlement contract: fees kept after the snapshot, lower estimate",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "settlement_contract_fees_kept_hi_usd": {
+   "value": 49.13,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the settlement contract: fees kept after the snapshot, upper estimate",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "arbitrum_pool_net_outflow_usdc": {
+   "value": 25.79,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the WGNK pool on Arbitrum: net outflow of USDC after the hack",
+   "network_read_at": "2026-12-13",
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "arbitrum_pool_read_date": {
+   "value": "2026-12-13",
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the same: the date of the reading",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "untracked_token_purchases_usd": {
+   "value": 1359.57,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "purchases of WGNK paid in tokens outside the list of currencies, USD",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  },
+  "untracked_token_buyers": {
+   "value": 15,
+   "source": "internal review of an earlier, unpublished build of v0.4 (13-15 Dec 2026), computed from the data set of the package",
+   "key": "the same purchases: number of buyers",
+   "network_read_at": null,
+   "computed_on": "an earlier, unpublished build of v0.4; not affected by the corrections C-28 ... C-32"
+  }
+ }
+}

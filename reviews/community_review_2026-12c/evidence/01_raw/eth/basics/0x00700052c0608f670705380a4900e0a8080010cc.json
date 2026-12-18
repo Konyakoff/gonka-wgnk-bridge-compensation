@@ -1,0 +1,54 @@
+{
+ "address": "0x00700052c0608f670705380a4900e0a8080010cc",
+ "code_bytes": {
+  "now": 5012,
+  "now_second_source": 5012,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 5012
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": true,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": "AugustusFeeVault",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "AugustusFeeVault",
+  "reason": "protocol_service",
+  "what_it_is": "fee vault of a swap aggregator"
+ },
+ "views": {
+  "owner()": {
+   "now": "0x6000e0d20ea0086c00900700de0ed90dd006bb30",
+   "snapshot": "0x6000e0d20ea0086c00900700de0ed90dd006bb30"
+  },
+  "paused()": {
+   "now": false,
+   "snapshot": false
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "41809591315",
+  "snapshot": "2011983079",
+  "snapshot_second_source": "2011983079"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "address": "0x12a5c9eeca7424afccecd84ea030cb371a604892",
+ "code_bytes": {
+  "now": 16308,
+  "now_second_source": 16308,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 16308
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": false,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "not published",
+  "reason": "protocol_service",
+  "what_it_is": "swap router"
+ },
+ "views": {},
+ "wgnk_balance_units": {
+  "now": "6398490709",
+  "snapshot": "6398490709",
+  "snapshot_second_source": "6398490709"
+ }
+}

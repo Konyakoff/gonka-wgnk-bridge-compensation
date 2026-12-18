@@ -1,0 +1,55 @@
+{
+ "address": "0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96",
+ "code_bytes": {
+  "now": 1088,
+  "now_second_source": 1088,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 1088
+ },
+ "eip1967": {
+  "now": {
+   "admin": "0x88faf3c165f4f98f9d308b29dbe9d3560eae138a",
+   "beacon": null,
+   "implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4"
+  },
+  "snapshot": {
+   "admin": "0x88faf3c165f4f98f9d308b29dbe9d3560eae138a",
+   "beacon": null,
+   "implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4"
+  }
+ },
+ "has_abi": false,
+ "implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+  "name": null,
+  "proxy_flag": "1",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "pay_contract",
+  "published_code": "not published",
+  "reason": "owner_key",
+  "what_it_is": "contract wallet of one key"
+ },
+ "views": {
+  "owner()": {
+   "now": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550",
+   "snapshot": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "45403937137",
+  "snapshot": "5367231740",
+  "snapshot_second_source": "5367231740"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "address": "0xfee5fee50000062bd986e86502c5acdf989067a0",
+ "code_bytes": {
+  "now": 2282,
+  "now_second_source": 2282,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 2282
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": true,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": "TokenJar",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "TokenJar",
+  "reason": "protocol_service",
+  "what_it_is": "fee jar of a protocol"
+ },
+ "views": {
+  "owner()": {
+   "now": "0x000000000000000000000000000000000000dead",
+   "snapshot": "0x000000000000000000000000000000000000dead"
+  },
+  "releaser()": {
+   "now": "0x4e5da24a82c6d14a54ff941750b75c711a3d68a3",
+   "snapshot": "0x4e5da24a82c6d14a54ff941750b75c711a3d68a3"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "5225827221",
+  "snapshot": "5225827221",
+  "snapshot_second_source": "5225827221"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "address": "0xe6b738da243e8fa2a0ed5915645789add5de5152",
+ "balance_units": {
+  "data_freeze_from_transfers": "178182496881",
+  "snapshot_from_transfers": "178182496881"
+ },
+ "data_through_block": 26475449,
+ "first_block": 26162368,
+ "in": {
+  "before_snapshot": 4,
+  "senders": [
+   {
+    "address": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+    "before_snapshot": 4,
+    "transfers": 4,
+    "units": "178182496881"
+   }
+  ],
+  "transfers": 4
+ },
+ "in_transfers": [
+  {
+   "before_snapshot": true,
+   "block": 26162368,
+   "from": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+   "tx": "0x4706b94c5888f9edc24fec5bdb6f0c362542d08218722f0cc77c123a35e28056",
+   "units": "43750000000"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26162823,
+   "from": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+   "tx": "0xddec0cfa43b4e3462a00b7b614f19110d21fc574a141bd131081a17c20e5b7f7",
+   "units": "46005871191"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26241517,
+   "from": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+   "tx": "0x70cbc7469eaeb4424043441375f04cb51578c4f522545545f6d229ee28a724bb",
+   "units": "10631250000"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26292149,
+   "from": "0x9a47f3289794e9bbc6a3c571f6d96ad4e7baed16",
+   "tx": "0x477e4c930d8ffb1281ab9fcae985409d1b751b273a881c2ece89a5ecd906c4d8",
+   "units": "77795375690"
+  }
+ ],
+ "model_wgnk_v2_option1": "178.182496881",
+ "out": {
+  "before_snapshot": 0,
+  "recipients": [],
+  "transfers": 0
+ },
+ "out_transfers": [],
+ "transactions_with_net_change": [
+  {
+   "net_units": "43750000000",
+   "tx": "0x4706b94c5888f9edc24fec5bdb6f0c362542d08218722f0cc77c123a35e28056"
+  },
+  {
+   "net_units": "46005871191",
+   "tx": "0xddec0cfa43b4e3462a00b7b614f19110d21fc574a141bd131081a17c20e5b7f7"
+  },
+  {
+   "net_units": "10631250000",
+   "tx": "0x70cbc7469eaeb4424043441375f04cb51578c4f522545545f6d229ee28a724bb"
+  },
+  {
+   "net_units": "77795375690",
+   "tx": "0x477e4c930d8ffb1281ab9fcae985409d1b751b273a881c2ece89a5ecd906c4d8"
+  }
+ ]
+}

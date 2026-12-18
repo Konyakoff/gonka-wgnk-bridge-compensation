@@ -1,0 +1,16 @@
+{
+ "address": "0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96",
+ "direct_calls_before_snapshot": 11,
+ "out_transactions": 13,
+ "out_transactions_before_snapshot": 11,
+ "senders_before_snapshot": [
+  [
+   "0x862304f5d061828b8bbfa293a686ae57a9e7597b",
+   6
+  ],
+  [
+   "0x9f318458ae4973a8eb189c482b0447a2d6ae6492",
+   5
+  ]
+ ]
+}

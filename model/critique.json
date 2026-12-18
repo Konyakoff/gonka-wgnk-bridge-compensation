@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-11T11:29:05.372044+00:00",
+ "generated_utc": "2026-12-18T03:30:43.094005+00:00",
  "option": "v1",
  "p0": 0.1427372322301924,
  "totals_v1": {
-  "gnk": 13037518.529839,
-  "money": 294211.163330841,
-  "value": 2155150.4734299066,
-  "n": 929
+  "gnk": 13037036.948983563,
+  "money": 294211.16332907375,
+  "value": 2155081.733909739,
+  "n": 982
  },
  "checks": {
   "address_groups": {
    "id": "address_groups",
-   "pairs": 67,
+   "pairs": 68,
    "pairs_merged": 1,
    "pairs_via_hub": 9,
-   "pairs_would_merge_under_v01_rule": 58,
+   "pairs_would_merge_under_v01_rule": 59,
    "grouping_by_plain_transfers": false,
    "groups": 3,
    "addresses": 6,
@@ -35,7 +35,7 @@
     "honest_wgnk": 0.0
    },
    "otc_checked": true,
-   "history_addresses": 104,
+   "history_addresses": 106,
    "otc_pairs": [
     {
      "addr_1": "0x0041949f5ada99c8e91b5080080e1ff72ff3a5c9",
@@ -279,47 +279,47 @@
   },
   "one_address_principle": {
    "id": "one_address_principle",
-   "groups_not_applied": 45,
-   "addresses_in_those_groups": 100,
+   "groups_not_applied": 46,
+   "addresses_in_those_groups": 102,
    "options": {
     "v1": {
-     "addresses_changed": 5,
-     "get_more": 4,
-     "more_usd": 888.694509723223,
-     "get_less": 1,
-     "less_usd": -0.014273723222686385,
-     "net_usd": 888.6802360000003,
+     "addresses_changed": 3,
+     "get_more": 3,
+     "more_usd": 888.6802359999999,
+     "get_less": 0,
+     "less_usd": 0.0,
+     "net_usd": 888.6802359999999,
      "outside_groups": 0,
-     "top_up_one_address_usd": 158820.41789333225,
-     "top_up_grouped_usd": 157931.74135949765,
-     "recipients_one_address": 946,
-     "recipients_grouped": 945
+     "top_up_one_address_usd": 152924.82138142642,
+     "top_up_grouped_usd": 152923.81080986833,
+     "recipients_one_address": 983,
+     "recipients_grouped": 982
     },
     "v2": {
-     "addresses_changed": 5,
-     "get_more": 4,
-     "more_usd": 860.0637538482227,
-     "get_less": 1,
-     "less_usd": -0.014273723222686385,
-     "net_usd": 860.0494801250001,
+     "addresses_changed": 3,
+     "get_more": 3,
+     "more_usd": 860.0494801249997,
+     "get_less": 0,
+     "less_usd": 0.0,
+     "net_usd": 860.0494801249997,
      "outside_groups": 0,
-     "top_up_one_address_usd": 162295.80429542862,
-     "top_up_grouped_usd": 161435.75851746852,
-     "recipients_one_address": 985,
-     "recipients_grouped": 984
+     "top_up_one_address_usd": 156054.04212110196,
+     "top_up_grouped_usd": 156053.0315495439,
+     "recipients_one_address": 1022,
+     "recipients_grouped": 1021
     },
     "v3": {
-     "addresses_changed": 8,
-     "get_more": 5,
-     "more_usd": 679.4345670416952,
-     "get_less": 3,
-     "less_usd": -9.971557125735657,
-     "net_usd": 669.4630099159596,
+     "addresses_changed": 6,
+     "get_more": 4,
+     "more_usd": 679.4202933184722,
+     "get_less": 2,
+     "less_usd": -9.95728340251297,
+     "net_usd": 669.4630099159592,
      "outside_groups": 0,
-     "top_up_one_address_usd": 175914.22200345382,
-     "top_up_grouped_usd": 175244.7521241452,
-     "recipients_one_address": 993,
-     "recipients_grouped": 991
+     "top_up_one_address_usd": 169467.5729847972,
+     "top_up_grouped_usd": 169456.72302076512,
+     "recipients_one_address": 1030,
+     "recipients_grouped": 1028
     }
    },
    "largest_v1": [
@@ -334,22 +334,14 @@
     {
      "address": "0xf91395985887892886c2b7c23ebeec71a8e58ca0",
      "change_usd": 1.0
-    },
-    {
-     "address": "0x4b42bc73423bc6fa243c2f164cb8974ac83a4cf6",
-     "change_usd": 0.014273723223019242
-    },
-    {
-     "address": "0xf5075ecad7bc7838d2f3007a43b3709e9d289a5d",
-     "change_usd": -0.014273723222686385
     }
    ],
-   "basis": "both sides before the contract rule of v0.3 (C-21)"
+   "basis": "both sides before the rule for contracts among the payees (C-21 of v0.3, replaced by C-22 … C-26 in v0.4)"
   },
   "supply": {
    "id": "supply",
    "supply_at_snapshot": 13090977.71456635,
-   "owner_wallets": 9106055.81445675,
+   "owner_wallets": 9106762.71352291,
    "pools": {
     "0x000000000004444c5dc75cb358380d2e3de08a90": 335893.498803274,
     "0x203ee836d417cf944133bbdd2c62b4bc7388c55d": 3639174.077344344,
@@ -358,10 +350,9 @@
    "lp_positions_wgnk": 3982829.673110713,
    "pool_minus_positions": 1125.8279327270575,
    "infra_balances": {
-    "0x972a7a92d92796a98801a8818bcf91f1648f2f68": 259.5,
-    "0x9008d19f58aabd9ed0d60971565aa8510560ab41": 706.899066161
+    "0x972a7a92d92796a98801a8818bcf91f1648f2f68": 259.5
    },
-   "unassigned": -5.669562597176991e-10,
+   "unassigned": 9.313225746154785e-10,
    "negative_balances": 0
   },
   "bridge_in_flight": {
@@ -372,6 +363,10 @@
    "senders": 33,
    "senders_ge_half_gnk": 27,
    "gnk_ge_half": 1509.7000000100002,
+   "senders_paid": 29,
+   "gnk_paid": 1509.90000001,
+   "senders_below_threshold": 4,
+   "gnk_below_threshold": 0.060000002999913704,
    "before_attack": {
     "n": 37,
     "gnk": 1476.0600000129998
@@ -380,7 +375,7 @@
     "n": 8,
     "gnk": 33.9
    },
-   "escrow_now_gnk": 98276.762424376,
+   "escrow_now_gnk": 92228.174566365,
    "usd_at_p0": 215.5275111801569
   },
   "untracked_tokens": {
@@ -419,7 +414,7 @@
    "usd": 102455.08594987605,
    "no_prehack_wgnk": {
     "owners": 127,
-    "usd": 99403.26870094742
+    "usd": 99403.2687009474
    },
    "holders_above_holdings": {
     "owners": 4,
@@ -429,66 +424,66 @@
    "top5_usd": 61500.32868490828,
    "top10_share": 0.7692785148091552,
    "window_a_usd": 90142.68014201139,
-   "share_of_top_up": 0.6458202518437756,
-   "top_up_usd": 158643.3464379188
+   "share_of_top_up": 0.6701473740501684,
+   "top_up_usd": 152884.4100823203
   },
   "concentration": {
    "id": "concentration",
-   "recipients": 929,
+   "recipients": 982,
    "top1": {
     "gnk": 3886258.093525961,
     "money_usd": 126430.96399041149,
     "value_usd": 681144.6879924914,
-    "share_gnk": 0.29808265158983077,
-    "share_money": 0.42972864305709446,
-    "share_value": 0.3160543527656584,
+    "share_gnk": 0.29809366259631215,
+    "share_money": 0.42972864305967573,
+    "share_value": 0.31606443378681603,
     "category": "lp"
    },
-   "top10_share_value": 0.5992921839030327,
-   "top10_money_share": 0.819073047070014,
-   "median_value_usd": 59.221586794429605,
-   "below_100_usd": 538,
+   "top10_share_value": 0.5993112992138413,
+   "top10_money_share": 0.819073047074934,
+   "median_value_usd": 48.097211391550644,
+   "below_100_usd": 592,
    "lp": {
     "owners": 14,
     "gnk": 4801369.446272028,
     "money_usd": 172335.6930061037,
-    "share_gnk": 0.36827325961478957,
-    "share_money": 0.5857551122637448
+    "share_gnk": 0.3682868634230854,
+    "share_money": 0.5857551122672632
    },
    "totals": {
-    "gnk": 13037518.529839,
-    "money": 294211.163330841,
-    "value": 2155150.4734299066,
-    "n": 929
+    "gnk": 13037036.948983563,
+    "money": 294211.16332907375,
+    "value": 2155081.733909739,
+    "n": 982
    }
   },
   "cutoff": {
    "id": "cutoff",
    "note": "владельцы без позиций ликвидности; вариант 1: убытки после границы не возмещаются, прибыль вычитается",
    "at_warning": {
-    "money_usd": 122254.02036211453,
-    "gnk": 8237716.190155758,
+    "money_usd": 122254.02036211452,
+    "gnk": 8236465.2779630665,
     "owners_money": 149
    },
    "at_blockaid_18_28": {
     "money_usd": 14493.43737010376,
-    "gnk": 8241576.976836218,
+    "gnk": 8240326.064643526,
     "owners_money": 54,
-    "delta_money_usd": -107760.58299201078,
+    "delta_money_usd": -107760.58299201076,
     "delta_gnk": 3860.786680459976
    },
    "at_media_22_30": {
-    "money_usd": 121161.95843788306,
-    "gnk": 8238599.520139366,
+    "money_usd": 121161.95843788305,
+    "gnk": 8237348.607946676,
     "owners_money": 143,
     "delta_money_usd": -1092.0619242314715,
-    "delta_gnk": 883.3299836087972
+    "delta_gnk": 883.3299836097285
    },
    "at_hack_start": {
     "money_usd": 0.0,
-    "gnk": 8241576.976836218,
+    "gnk": 8240326.064643526,
     "owners_money": 0,
-    "delta_money_usd": -122254.02036211453,
+    "delta_money_usd": -122254.02036211452,
     "delta_gnk": 3860.786680459976
    },
    "buys_window_a": {
@@ -518,7 +513,7 @@
    "refunded_owners_still_holding": 105,
    "wgnk_held_by_refunded": 10548203.441122653,
    "refund_usd_of_those": 253956.33516123256,
-   "post_hack_wgnk_in_wallets": 11639989.72340075,
+   "post_hack_wgnk_in_wallets": 11639730.453931998,
    "swaps": 0,
    "synced_to_block": 26475970,
    "collected_at": "2026-11-23T06:41:21.350680+00:00"
@@ -532,63 +527,63 @@
     "vwap_1h": {
      "price": 0.14314177815012571,
      "swaps": 13,
-     "delta_gnk": 140.365046886247,
-     "gnk_value_of_payout_usd": 1866213.5850263673
+     "delta_gnk": 140.36504688623972,
+     "gnk_value_of_payout_usd": 1866144.650686397
     },
     "vwap_6h": {
      "price": 0.14201265623888026,
      "swaps": 54,
      "delta_gnk": -253.4045721287912,
-     "gnk_value_of_payout_usd": 1851492.6371860574
+     "gnk_value_of_payout_usd": 1851424.246609583
     },
     "vwap_24h": {
      "price": 0.1428805236181846,
      "swaps": 118,
      "delta_gnk": 49.80863198984298,
-     "gnk_value_of_payout_usd": 1862807.4742251805
+     "gnk_value_of_payout_usd": 1862738.6657003912
     },
     "vwap_72h": {
      "price": 0.14729299681129152,
      "swaps": 327,
      "delta_gnk": 1536.1609925175726,
-     "gnk_value_of_payout_usd": 1920335.17524273
+     "gnk_value_of_payout_usd": 1920264.2417553256
     },
     "vwap_7d": {
      "price": 0.1529674378696337,
      "swaps": 816,
-     "delta_gnk": 3321.5663230796927,
-     "gnk_value_of_payout_usd": 1994315.8056873453
+     "delta_gnk": 3321.5663230797,
+     "gnk_value_of_payout_usd": 1994242.1394977623
     },
     "vwap_30d": {
      "price": 0.16639125064378685,
      "swaps": 2425,
      "delta_gnk": 7060.443825075759,
-     "gnk_value_of_payout_usd": 2169329.0134714562
+     "gnk_value_of_payout_usd": 2169248.882630634
     },
     "last_trade": {
      "price": 0.143149728093,
      "swaps": null,
      "delta_gnk": 143.11548515114555,
-     "gnk_value_of_payout_usd": 1866317.2325539018
+     "gnk_value_of_payout_usd": 1866248.2943853913
     }
    },
    "owners_affected": 31,
-   "deducted_gnk_at_p0": 56448.43899809401
+   "deducted_gnk_at_p0": 56448.438998094
   },
   "recipients_quality": {
    "id": "recipients_quality",
    "by_kind": {
     "derived": {
-     "n": 803,
-     "gnk": 12271170.172699211
+     "n": 830,
+     "gnk": 12269457.66531503
     },
     "no_outgoing_tx": {
-     "n": 121,
-     "gnk": 766052.2672924766
+     "n": 125,
+     "gnk": 766057.3556777939
     },
     "contract": {
-     "n": 5,
-     "gnk": 296.08984730500003
+     "n": 27,
+     "gnk": 1521.9279907379998
     }
    }
   },
@@ -596,8 +591,8 @@
    "id": "passive_after_warning",
    "lp_owners_with_money_at_warning": 19,
    "money_in_positions_at_warning_usd": 1231.2112178991297,
-   "money_in_positions_at_freeze_usd": 1002.9900053448728,
-   "lp_loss_after_warning_usd": 669.3720730361202,
+   "money_in_positions_at_freeze_usd": 999.6741307810896,
+   "lp_loss_after_warning_usd": 672.6879475999034,
    "positions_open_at_warning": 30,
    "lp_owners_differ_between_options": 3
   },
@@ -631,133 +626,177 @@
   },
   "unattributed_money": {
    "id": "unattributed_money",
-   "cases": 3585,
-   "txs": 1972,
+   "cases": 3586,
+   "txs": 1973,
    "addresses": 544,
    "by_kind": {
     "money in both directions": 1177,
     "moved tokens outside the currency list": 350,
-    "only received money": 1997,
+    "only received money": 1998,
     "other payer": 30,
     "transaction sender, only paid": 31
    },
    "lp_sender_or_nft_recipient_without_row": 0,
    "lp_cases": [],
    "addresses_in_register": 43,
-   "addresses_with_a_payout": 8
+   "addresses_with_a_payout": 15
   },
   "contract_payees": {
    "id": "contract_payees",
-   "contracts": 26,
+   "contracts": 33,
    "by_decision": {
-    "not_paid": {
-     "contracts": 17,
-     "v1_gnk": 956.239696376,
-     "v1_usdt": 40.0,
+    "pay_beneficiaries": {
+     "contracts": 5,
+     "v1_gnk": 3931.500437083,
+     "v1_usdt": 153.81090399999994,
      "v1_usdc": 0.0,
      "v1_eth": 0.00022960700000000016,
-     "v2_gnk": 956.239696376,
-     "v2_usdt": 40.0,
+     "v2_gnk": 3931.500437083,
+     "v2_usdt": 162.1923405876349,
      "v2_usdc": 0.0,
      "v2_eth": 0.0007570277289979521,
-     "v3_gnk": 956.239696376,
-     "v3_usdt": 40.0,
+     "v3_gnk": 3931.500437083,
+     "v3_usdt": 201.30593600000003,
      "v3_usdc": 0.0,
      "v3_eth": 0.0015691789999999998
     },
-    "pay_beneficiaries": {
-     "contracts": 4,
-     "v1_gnk": 3492.400789834,
-     "v1_usdt": 113.81090399999995,
+    "pay_contract": {
+     "contracts": 28,
+     "v1_gnk": 1521.9279907380003,
+     "v1_usdt": 0.0,
      "v1_usdc": 0.0,
      "v1_eth": 0.0015704440000000042,
-     "v2_gnk": 3492.400789834,
-     "v2_usdt": 163.3449905876349,
+     "v2_gnk": 1521.9279907380003,
+     "v2_usdt": 41.15265,
      "v2_usdc": 0.0,
      "v2_eth": 0.0015704440000000042,
-     "v3_gnk": 3492.400789834,
-     "v3_usdt": 416.219236,
+     "v3_gnk": 1521.9279907380003,
+     "v3_usdt": 254.91329999999996,
+     "v3_usdc": 0.0,
+     "v3_eth": 0.0015704440000000042
+    }
+   },
+   "conservation_max_diff": 4.311857537686592e-10,
+   "by_reason": {
+    "holder_of_record": {
+     "contracts": 25,
+     "decision": "pay_contract",
+     "v1_gnk": 1234.902810846,
+     "v1_usdt": 0.0,
+     "v1_usdc": 0.0,
+     "v1_eth": 0.0015704440000000042,
+     "v2_gnk": 1234.902810846,
+     "v2_usdt": 41.15265,
+     "v2_usdc": 0.0,
+     "v2_eth": 0.0015704440000000042,
+     "v3_gnk": 1234.902810846,
+     "v3_usdt": 254.91329999999996,
      "v3_usdc": 0.0,
      "v3_eth": 0.0015704440000000042
     },
-    "pay_contract": {
-     "contracts": 5,
-     "v1_gnk": 296.08984730500003,
+    "ledger_accounts": {
+     "contracts": 1,
+     "decision": "pay_beneficiaries",
+     "v1_gnk": 2.011983079,
      "v1_usdt": 0.0,
      "v1_usdc": 0.0,
      "v1_eth": 0.0,
-     "v2_gnk": 296.08984730500003,
+     "v2_gnk": 2.011983079,
      "v2_usdt": 0.0,
      "v2_usdc": 0.0,
      "v2_eth": 0.0,
-     "v3_gnk": 296.08984730500003,
-     "v3_usdt": 0.0,
-     "v3_usdc": 0.0,
-     "v3_eth": 0.0
-    }
-   },
-   "conservation_max_diff": 9.013092494569719e-10,
-   "not_paid_by_reason": {
-    "not_confirmed": {
-     "contracts": 6,
-     "v1_gnk": 34.596645061,
-     "v1_usdt": 0.0,
-     "v1_usdc": 0.0,
-     "v1_eth": 0.0,
-     "v2_gnk": 34.596645061,
-     "v2_usdt": 0.0,
-     "v2_usdc": 0.0,
-     "v2_eth": 0.0,
-     "v3_gnk": 34.596645061,
+     "v3_gnk": 2.011983079,
      "v3_usdt": 0.0,
      "v3_usdc": 0.0,
      "v3_eth": 0.0
     },
-    "other_network": {
+    "ledger_offers": {
      "contracts": 1,
-     "v1_gnk": 431.15999168,
+     "decision": "pay_beneficiaries",
+     "v1_gnk": 600.0,
+     "v1_usdt": 0.0,
+     "v1_usdc": 0.0,
+     "v1_eth": 0.0,
+     "v2_gnk": 600.0,
+     "v2_usdt": 0.0,
+     "v2_usdc": 0.0,
+     "v2_eth": 0.0,
+     "v3_gnk": 600.0,
+     "v3_usdt": 0.0,
+     "v3_usdc": 0.0,
+     "v3_eth": 0.0
+    },
+    "ledger_pool_shares": {
+     "contracts": 1,
+     "decision": "pay_beneficiaries",
+     "v1_gnk": 2892.400789834,
+     "v1_usdt": 113.81090399999995,
+     "v1_usdc": 0.0,
+     "v1_eth": 0.0,
+     "v2_gnk": 2892.400789834,
+     "v2_usdt": 122.1923405876349,
+     "v2_usdc": 0.0,
+     "v2_eth": 0.0,
+     "v3_gnk": 2892.400789834,
+     "v3_usdt": 161.30593600000003,
+     "v3_usdc": 0.0,
+     "v3_eth": 0.0
+    },
+    "wallet": {
+     "contracts": 3,
+     "decision": "pay_contract",
+     "v1_gnk": 287.02517989200004,
+     "v1_usdt": 0.0,
+     "v1_usdc": 0.0,
+     "v1_eth": 0.0,
+     "v2_gnk": 287.02517989200004,
+     "v2_usdt": 0.0,
+     "v2_usdc": 0.0,
+     "v2_eth": 0.0,
+     "v3_gnk": 287.02517989200004,
+     "v3_usdt": 0.0,
+     "v3_usdc": 0.0,
+     "v3_eth": 0.0
+    },
+    "wrapped_token_holders": {
+     "contracts": 2,
+     "decision": "pay_beneficiaries",
+     "v1_gnk": 437.08766417000004,
      "v1_usdt": 40.0,
      "v1_usdc": 0.0,
      "v1_eth": 0.00022960700000000016,
-     "v2_gnk": 431.15999168,
+     "v2_gnk": 437.08766417000004,
      "v2_usdt": 40.0,
      "v2_usdc": 0.0,
      "v2_eth": 0.0007570277289979521,
-     "v3_gnk": 431.15999168,
+     "v3_gnk": 437.08766417000004,
      "v3_usdt": 40.0,
      "v3_usdc": 0.0,
      "v3_eth": 0.0015691789999999998
-    },
-    "protocol_service": {
-     "contracts": 10,
-     "v1_gnk": 490.483059635,
-     "v1_usdt": 0.0,
-     "v1_usdc": 0.0,
-     "v1_eth": 0.0,
-     "v2_gnk": 490.483059635,
-     "v2_usdt": 0.0,
-     "v2_usdc": 0.0,
-     "v2_eth": 0.0,
-     "v3_gnk": 490.483059635,
-     "v3_usdt": 0.0,
-     "v3_usdc": 0.0,
-     "v3_eth": 0.0
     }
    },
    "unassigned": {
-    "v1_unassigned_gnk": 3.878306163114221e-05,
-    "v1_unassigned_usdt": 1.5260455327082562e-06,
-    "v2_unassigned_gnk": 3.878306163114221e-05,
-    "v2_unassigned_usdt": 1.6384289108618807e-06,
-    "v3_unassigned_gnk": 3.878306163114221e-05,
-    "v3_unassigned_usdt": 2.162887688091152e-06
+    "v1_unassigned_gnk": 197.30266026364362,
+    "v1_unassigned_usdt": 40.000003293237604,
+    "v1_unassigned_eth": 0.00022960700000000016,
+    "v2_unassigned_gnk": 197.30266026364362,
+    "v2_unassigned_usdt": 40.00000353576324,
+    "v2_unassigned_eth": 0.0007570277289979521,
+    "v3_unassigned_gnk": 197.30266026364362,
+    "v3_unassigned_usdt": 40.000004667556055,
+    "v3_unassigned_eth": 0.0015691789999999998
    },
    "beneficiaries": [
+    "0x05008c08a20579ca5b9511f4a7b446479863e5e1",
+    "0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4",
+    "0x3692dea4346c95eb3957d8022c40373ab2a21369",
+    "0x45a6e007c874ffc6321d6fb90eac272dd6864bfa",
     "0x57fb054732068abc075e72b26b8ace60c1d28dcf",
+    "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
     "0x74eb970cb623634168904a92ca4c54d2d25a6e64",
-    "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+    "0x824b8734da970f4746ee10248ee2a7b596881139",
     "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
-    "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c"
+    "0xde5ce22a56ed76bf7054121500b23a718399feb7"
    ]
   },
   "pending_burns": {
@@ -770,8 +809,10 @@
    "refund_usd_of_those": 26353.433619857977,
    "pre_hack_pending_wgnk": 6048.587858011,
    "pre_hack_pending_owners": 4,
+   "pre_hack_completed_by_upgrade_wgnk": 6048.587858011,
+   "pre_hack_completed_by_upgrade_owners": 4,
    "pre_hack_pending_old_wgnk": 5007.028,
-   "escrow_now_gnk": 98276.762424376
+   "escrow_now_gnk": 92228.174566365
   },
   "fixes": {
    "id": "fixes",

@@ -1,7 +1,7 @@
 """Три варианта компенсаций с отсечкой по официальному предупреждению Gonka (19.11.2026 00:24:07 UTC).
 
 Окно А — от начала атаки до предупреждения (обязательство): формула без изменений.
-Окно Б — после предупреждения до заморозки данных (право, не обязательство):
+Окно Б — после предупреждения до первой публикации правил, блок 26 476 573 (до v0.3 — до заморозки данных; право, не обязательство):
     net_Б = потрачено_Б − получено_Б (деньги за WGNK, включая операции LP и изменение позиций LP);
     net_Б ≤ 0 → вычитается целиком во всех вариантах (на взломе никто не зарабатывает);
     net_Б > 0 → в расчёт идёт φ · net_Б:  вариант 1 — φ = 0;  вариант 2 — φ = k (средний K(t) покупок владельца,
@@ -19,13 +19,21 @@ from collections import defaultdict
 import pandas as pd
 
 from .lite import Paths, save_json, save_parquet
-from .exploit_const import FREEZE_TS, GRADIENT, GRADIENT_ALT_0913, KEY_BLOCK, SNAP_BLOCK, WARN_TS, ex_paths
-from .exploit_model import GAS, KIND_TOKENS, TOKEN_ALIAS, _eth_price, _load, balances, pool_legs
+from .exploit_const import (FREEZE_BLOCK, FREEZE_TS, GRADIENT, GRADIENT_ALT_0913, KEY_BLOCK, RESERVE_SNAP_BLOCK, RESERVE_SNAP_TS, SNAP_BLOCK, WARN_TS,
+                            WINDOW_B_END_BLOCK, WINDOW_B_END_HASH, WINDOW_B_END_TS, ex_paths)
+from .exploit_model import GAS, KIND_TOKENS, TOKEN_ALIAS, _eth_price, _load, balances, escrow_available, pool_legs
 
 VARIANTS = ("v1", "v2", "v3")
 ALL_V = list(VARIANTS) + ["v0_ignore_b", "v2_exp", "v2_ladder10", "v2_ladder0913"]
 PAY = ("gnk", "usdt", "usdc", "dai", "eth")
-DUST_USD = 0.01
+DUST_USD = 0.01          # порог выплаты, USD
+
+
+def gnk_listed(gnk, p0: float):
+    """v0.4 (C-32): один порог выплаты для всего — 0,01 USD. GNK-часть (WGNK v2 или нативные GNK) идёт в выплату, если по цене до
+    взлома p₀ она стоит не меньше 0,01 USD (до v0.3 порог GNK-части был 0,5 GNK — 0,07 USD, в семь раз выше порога для денег).
+    Работает и для числа, и для столбца. Пороги «кто сторона сделки» (1 WGNK) и «получатель комиссии» (10 %) — другие правила."""
+    return gnk * p0 >= DUST_USD
 
 
 # ── Коэффициент K(t) ────────────────────────────────────────────────────────
@@ -89,19 +97,28 @@ def category_a(r: dict) -> str:
 # ── Расчёт ──────────────────────────────────────────────────────────────────
 
 CONTRACT_DECISIONS = ("pay_contract", "pay_beneficiaries", "not_paid")
+POOL_REASONS = ("pool_shares", "ledger_pool_shares")          # причины, при которых получатель — поставщик ликвидности
 
 
 def contract_rule(vt: pd.DataFrame, notes: pd.DataFrame, bens: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """v0.3 (C-21): контракты среди получателей. Сумма владельца-контракта считается как у всех; правило меняет только адресата.
+    """Контракты среди получателей (v0.3: C-21; v0.4: C-22 — правило «держатель по реестру»). Сумма владельца-контракта
+    считается как у всех; правило меняет только адресата.
 
-    registers/contract_payee_notes.csv (ведётся руками, с доказательствами) даёт каждому контракту одно из трёх решений:
-      pay_contract      — кошелёк: токенами распоряжается его владелец, выплата идёт на адрес контракта;
-      pay_beneficiaries — блокчейн показывает, чьи это токены или деньги (доли пула на снимке, единственный
-                          вкладчик, владелец контракта, оплативший его сделки): сумма делится по долям из
-                          registers/contract_beneficiaries.csv; неразделённый остаток
-                          (доля, записанная на служебный контракт) не выплачивается;
-      not_paid          — токен, присланный на адрес, не достанется пострадавшему, а установить его по данным Ethereum
-                          нельзя: выплата не производится и в итоги не входит (строка остаётся в таблице контрактов).
+    registers/contract_payee_notes.csv (ведётся руками, с доказательствами) даёт каждому контракту решение:
+      pay_contract      — токен возвращается на адрес, где лежал на снимке: кошелёк (wallet) или любой другой контракт
+                          (holder_of_record). Это правило по умолчанию;
+      pay_beneficiaries — исключение: опубликованный код показывает, что токен, присланный на адрес, не достанется никому,
+                          и сумма делится по собственному учёту контракта — доли из registers/contract_beneficiaries.csv:
+                          чистая позиция в пуле (ledger_pool_shares), заявки (ledger_offers), счета (ledger_accounts),
+                          держатели обёрнутого токена моста в другой сети (wrapped_token_holders). Столбец scope: all —
+                          получатель несёт свою долю во всех валютах строки; wgnk — только в GNK-части (деньги строки моста
+                          ему не идут).
+                          v0.4 (C-30): причины money_payer («деньги возвращаются на адрес, с которого ушли», пункт 6 правила)
+                          больше нет. Сделка принадлежит адресу, получившему WGNK, — контракту, как любому другому адресу;
+                          контракт без WGNK на снимке получает свою сумму на свой адрес (pay_contract);
+                          Неразделённый остаток (держатель без адреса в Ethereum, контракт в другой сети, служебные доли)
+                          не выпускается; он перечислен в registers/contract_amounts_not_issued.csv;
+      not_paid          — в v0.4 не используется (в v0.3 — 17 контрактов); оставлено для совместимости.
     Возвращает таблицу владельцев после правила и таблицу «что стало с суммой каждого контракта». Результат получателя
     по его собственным сделкам с суммой контракта не сальдируется; если у получателя есть прибыль, которую пришлось бы
     вычесть, расчёт останавливается — такое решение нужно принять явно."""
@@ -111,6 +128,8 @@ def contract_rule(vt: pd.DataFrame, notes: pd.DataFrame, bens: pd.DataFrame) -> 
         return vt, pd.DataFrame()
     if not set(notes["decision"]) <= set(CONTRACT_DECISIONS) or notes["payee_eth_address"].duplicated().any():
         raise ValueError("contract_payee_notes.csv: unknown decision or an address listed twice")
+    if (notes["reason"] == "money_payer").any():
+        raise ValueError("contract_payee_notes.csv: the reason money_payer is not used since v0.4 - a trade belongs to the address that received the WGNK")
     pay_cols = [f"{v}_pay_{k}" for v in ALL_V for k in PAY]
     idx = {e: i for i, e in zip(vt.index, vt["entity"])}
     grp = {c: g for c, g in bens.groupby("contract_eth_address")} if bens is not None and len(bens) else {}
@@ -136,31 +155,34 @@ def contract_rule(vt: pd.DataFrame, notes: pd.DataFrame, bens: pd.DataFrame) -> 
             for b in grp[c].itertuples(index=False):
                 share = int(b.share_numerator) / int(b.share_denominator)
                 a = b.beneficiary_eth_address
+                wgnk_only = str(getattr(b, "scope", "all")) == "wgnk"            # v0.4: получатель несёт долю только в GNK-части
+                cols_b = [col for col in pay_cols if not wgnk_only or col.endswith("_pay_gnk")]
                 if a in idx:
                     j = idx[a]
                     if vt.at[j, "addresses"] != a or vt.at[j, "is_hacker"] or min(float(vt.at[j, f"{v}_m_usd"]) for v in VARIANTS) < -0.005:
                         raise ValueError(f"{a}: a beneficiary of {c} is an owner of several addresses, the attacker, or has a gain to deduct")
-                    for col in pay_cols:
+                    for col in cols_b:
                         vt.at[j, col] += own[col] * share
                     vt.at[j, "via_contract_wgnk"] += rec["honest_wgnk"] * share
-                    if not bool(vt.at[j, "has_b"]):               # своих сделок после предупреждения нет: доля φ — та, что у контракта
+                    if not bool(vt.at[j, "has_b"]) and not wgnk_only:   # своих сделок после предупреждения нет: доля φ — та, что у контракта (если получатель несёт и деньги строки)
                         for v in ALL_V:
                             vt.at[j, f"{v}_phi"] = float(vt.at[i, f"{v}_phi"])
                     if vt.at[j, "category"] == "transfers":
-                        vt.at[j, "category"] = "lp" if n.reason == "pool_shares" else "holder"
+                        vt.at[j, "category"] = "lp" if n.reason in POOL_REASONS else "holder"
                 else:                                      # адреса ещё нет среди владельцев: строка только с долей контракта
                     r = {k_: (0.0 if isinstance(v_, float) else v_) for k_, v_ in vt.loc[i].to_dict().items()}
-                    r.update({"entity": a, "addresses": a, "category": "lp" if n.reason == "pool_shares" else vt.at[i, "category"], "has_b": False,
+                    r.update({"entity": a, "addresses": a, "category": "lp" if n.reason in POOL_REASONS else vt.at[i, "category"], "has_b": False,
                               "contract_decision": "", "via_contract_wgnk": rec["honest_wgnk"] * share,
-                              "b_first_ts": None, "b_last_ts": None, **{f"{v}_phi": float(vt.at[i, f"{v}_phi"]) for v in ALL_V},
-                              **{col: own[col] * share for col in pay_cols}})
+                              "b_first_ts": None, "b_last_ts": None, **{f"{v}_phi": 1.0 if wgnk_only else float(vt.at[i, f"{v}_phi"]) for v in ALL_V},
+                              **{col: own[col] * share for col in cols_b}})
                     new_rows.append(r)
                 to.append(a)
             rec["paid_to"] = ";".join(to)
             total = sum(int(b.share_numerator) / int(b.share_denominator) for b in grp[c].itertuples(index=False))
+            total_money = sum(int(b.share_numerator) / int(b.share_denominator) for b in grp[c].itertuples(index=False) if str(getattr(b, "scope", "all")) != "wgnk")
             if total > 1 + 1e-12:
                 raise ValueError(f"{c}: the shares of the beneficiaries add up to more than one")
-            rec.update({f"{v}_unassigned_{k}": own[f"{v}_pay_{k}"] * (1 - total) for v in VARIANTS for k in PAY})
+            rec.update({f"{v}_unassigned_{k}": own[f"{v}_pay_{k}"] * (1 - (total if k == "gnk" else total_money)) for v in VARIANTS for k in PAY})
         log.append(rec)
     if new_rows:
         with warnings.catch_warnings():                        # pandas предупреждает о пустых (None) полях новой строки — это ожидаемо
@@ -178,7 +200,7 @@ def _finalize(t: pd.DataFrame, p0: float, eth_usd: float) -> pd.DataFrame:
     t = t.copy()                                               # таблица собрана построчно: копия убирает фрагментацию
     for v in ALL_V:
         t[f"{v}_money_usd"] = t[f"{v}_pay_usdt"] + t[f"{v}_pay_usdc"] + t[f"{v}_pay_dai"] + t[f"{v}_pay_eth"] * eth_usd
-        t[f"{v}_paid"] = (~t["is_hacker"]) & ((t[f"{v}_pay_gnk"] > 0.5) | (t[f"{v}_money_usd"] > DUST_USD))
+        t[f"{v}_paid"] = (~t["is_hacker"]) & (gnk_listed(t[f"{v}_pay_gnk"], p0) | (t[f"{v}_money_usd"] > DUST_USD))
         t[f"{v}_value_usd"] = t[f"{v}_pay_gnk"] * p0 + t[f"{v}_money_usd"]
     t["differs"] = ((t["v1_value_usd"] - t["v3_value_usd"]).abs() > 0.01) | ((t["v1_value_usd"] - t["v2_value_usd"]).abs() > 0.01)
     return t
@@ -189,6 +211,8 @@ def compute(paths: Paths, apply_contract_rule: bool = True) -> dict:
     d = _load(ex)
     meta, p0 = d["meta"], d["p0"]
     t1_block = int(meta["t1_block"])
+    if int(meta["s_end_block"]) != WINDOW_B_END_BLOCK:
+        raise ValueError(f"the data set ends at block {meta['s_end_block']}, window B ends at block {WINDOW_B_END_BLOCK}: run tools/collect_window_b_end.py")
     part = pd.read_parquet(ex.model / "parquet" / "participants.parquet")
     deltas = pd.read_parquet(ex.model / "parquet" / "tx_deltas.parquet")
     pos = pd.read_parquet(ex.model / "parquet" / "lp_positions.parquet")
@@ -258,7 +282,7 @@ def compute(paths: Paths, apply_contract_rule: bool = True) -> dict:
             st[e]["b_first_ts"] = min(st[e].get("b_first_ts") or r.ts, r.ts)
             st[e]["b_last_ts"] = max(st[e].get("b_last_ts") or r.ts, r.ts)
 
-    # Позиции LP: до взлома → T₁ — окно А; T₁ → заморозка — окно Б.
+    # Позиции LP: до взлома → T₁ — окно А; T₁ → конец окна Б (T₂) — окно Б.
     lp_state = defaultdict(lambda: defaultdict(float))
     for r in pos.itertuples(index=False):
         k = TOKEN_ALIAS.get(r.money_token)
@@ -312,7 +336,8 @@ def compute(paths: Paths, apply_contract_rule: bool = True) -> dict:
         r = {"entity": e, "addresses": row["addresses"], "is_hacker": bool(row["is_hacker"]),
              "b0_wallet": row["b0_wallet"], "b0_pending_burn": row["b0_pending_burn"], "lp_w_before": row["lp_w_before"],
              "lp_u_before": lp_state[e]["u_snap"], "lp_u_t1": lp_state[e]["u_t1"], "lp_u_end": lp_state[e]["u_end"],
-             "honest_wgnk": row["honest_wgnk"], "g_credited": row["g_credited"], "wgnk_end_wallet": row["wgnk_end_wallet"],
+             "honest_wgnk": row["honest_wgnk"], "g_credited": row["g_credited"], "g_upgrade": float(row.get("g_upgrade", 0.0) or 0.0),
+             "wgnk_end_wallet": row["wgnk_end_wallet"],
              "burn_pending_post": row["burn_pending_post"],
              "net_a_usd": net_a, "net_b_usd": net_b, "k_eff": keff["ladder"], "k_eff_exp": keff["exp"], "k_eff_ladder10": keff["ladder10"],
              **{k: float(st[e].get(k, 0.0)) for k in ("a_w_in", "a_usd_out", "a_w_out", "a_usd_in", "a_lp_usd", "a_n_tx",
@@ -345,7 +370,7 @@ def compute(paths: Paths, apply_contract_rule: bool = True) -> dict:
     vt, crule = contract_rule(vt, notes, bens)
     save_parquet(crule if len(crule) else pd.DataFrame({"contract": []}), ex.model / "parquet" / "contract_rule.parquet")
     vt = _finalize(vt, p0, eth_usd)
-    vt = vt.sort_values("v3_value_usd", ascending=False).reset_index(drop=True)
+    vt = vt.sort_values(["v3_value_usd", "entity"], ascending=[False, True]).reset_index(drop=True)   # equal values: by address, so the order of rows does not depend on the run
     save_parquet(vt, ex.model / "parquet" / "variants.parquet")
     save_parquet(deltas, ex.model / "parquet" / "tx_deltas_windows.parquet")
 
@@ -392,7 +417,7 @@ def compute(paths: Paths, apply_contract_rule: bool = True) -> dict:
                 top = max(val, key=val.get)
                 for a in ad:
                     money = sum(parts[a][f"{v}_pay_{k}"] * (eth_usd if k == "eth" else 1.0) for k in PAY if k != "gnk")
-                    if a != top and parts[a][f"{v}_pay_gnk"] <= 0.5 and money <= DUST_USD:
+                    if a != top and not gnk_listed(parts[a][f"{v}_pay_gnk"], p0) and money <= DUST_USD:
                         for k in PAY:
                             parts[top][f"{v}_pay_{k}"] += parts[a][f"{v}_pay_{k}"]
                             parts[a][f"{v}_pay_{k}"] = 0.0
@@ -400,29 +425,37 @@ def compute(paths: Paths, apply_contract_rule: bool = True) -> dict:
             pay_rows += [{**keep, **x} for x in parts.values()]
         return _finalize(pd.DataFrame(pay_rows), p0, eth_usd)
 
-    pt = payees_of(vt).sort_values("v3_value_usd", ascending=False).reset_index(drop=True)
+    pt = payees_of(vt).sort_values(["v3_value_usd", "entity"], ascending=[False, True]).reset_index(drop=True)
     save_parquet(pt, ex.model / "parquet" / "payees.parquet")
     # получатели до правила о контрактах: по ним считается цена правила «один адрес — один человек» (самопроверка)
-    pt0 = payees_of(vt0).sort_values("v3_value_usd", ascending=False).reset_index(drop=True)
+    pt0 = payees_of(vt0).sort_values(["v3_value_usd", "entity"], ascending=[False, True]).reset_index(drop=True)
     save_parquet(pt0, ex.model / "parquet" / "payees_before_contract_rule.parquet")
 
     # Заявки GNK → WGNK «в пути»: GNK заперты в мосте, WGNK не выпущены. Возвращаются отправителю в сети Gonka во всех вариантах.
     flight = bridge_in_flight(ex, d)
     save_parquet(flight, ex.model / "parquet" / "bridge_in_flight.parquet")
     fl = flight.groupby("gonka_sender")["gnk"].sum() if len(flight) else pd.Series(dtype=float)
-    fl = fl[fl >= 0.5]
+    fl = fl[gnk_listed(fl, p0)]              # v0.4 (C-32): тот же порог 0,01 USD по цене до взлома, на отправителя
     in_flight = {"requests": int(len(flight)), "senders": int(flight["gonka_sender"].nunique()) if len(flight) else 0,
                  "gnk_all": float(flight["gnk"].sum()) if len(flight) else 0.0, "recipients": int(len(fl)), "gnk": float(fl.sum()),
                  "after_attack_gnk": float(flight.loc[flight["after_attack"], "gnk"].sum()) if len(flight) else 0.0}
-    escrow_gnk = float(((d["gonka"].get("escrow") or {}).get("now") or {}).get("gnk") or 0.0)
+    escrow_gnk = escrow_available(d)        # v0.4 (C-29): за вычетом выплаченного мостом по записям, завершённым при обновлении v0.2.17
 
+    # v0.4: снимок резерва моста — конец блока RESERVE_SNAP_BLOCK; в сырых данных он обязан совпасть с резервом, который берёт бюджет
+    res_ = d["forensics"]["reserves"]
+    res_snap, res_used = res_.get(str(RESERVE_SNAP_BLOCK)), (res_.get(str(KEY_BLOCK - 1)) or res_.get(str(KEY_BLOCK)))
+    if res_snap is None or (res_snap["usdt"], res_snap["usdc"]) != (res_used["usdt"], res_used["usdc"]):
+        raise ValueError(f"the bridge reserve at the snapshot block {RESERVE_SNAP_BLOCK} is missing from forensics.json or differs from the reserve of the budget")
     summ = {"p0": p0, "p0_detail": d["p0_detail"], "eth_usd_now": eth_usd, "t0_block": KEY_BLOCK, "snap_block": SNAP_BLOCK, "t1_block": t1_block, "t1_ts": WARN_TS,
-            "t2_block": meta["s_end_block"], "t2_ts": FREEZE_TS, "k_pool": k_pool, "ts_mismatch_rows": ts_mismatch,
+            "reserve_snap_block": RESERVE_SNAP_BLOCK, "reserve_snap_ts": RESERVE_SNAP_TS,
+            "t2_block": meta["s_end_block"], "t2_ts": WINDOW_B_END_TS, "t2_hash": WINDOW_B_END_HASH,
+            "first_collection_block": FREEZE_BLOCK, "first_collection_ts": FREEZE_TS,      # заморозка данных 23.11.2026 04:30:00 UTC: до v0.3 — конец окна Б
+            "k_pool": k_pool, "ts_mismatch_rows": ts_mismatch,
             "entities_missing_in_base": missing,
-            "gradient": [{"until_ts": int(min(u, FREEZE_TS)), "k": k} for u, k in GRADIENT],
+            "gradient": [{"until_ts": int(min(u, WINDOW_B_END_TS)), "k": k} for u, k in GRADIENT],
             "windows": windows_stats(deltas, sw, d["swaps"], t1_block),
             "variants": {v: settle(pt, v, ret, d["forensics"], p0, escrow_gnk, in_flight["gnk"], in_flight["recipients"]) for v in ALL_V},
-            "bridge_in_flight": in_flight, "escrow_gnk_now": escrow_gnk,
+            "payout_threshold_usd": DUST_USD, "bridge_in_flight": in_flight, "escrow_gnk_now": escrow_gnk, "bridge_upgrade": base.get("bridge_upgrade"),
             "categories": cat_table(pt, p0), "checks": {**checks(vt0, p0, d, ret), **split_checks(vt, pt)},
             "contract_rule": contract_summary(crule, vt0, vt),
             "before_contract_rule": {v: {k_: x_[k_] for k_ in ("recipients", "cost_usd")}
@@ -443,7 +476,7 @@ def windows_stats(deltas: pd.DataFrame, sw_b: pd.DataFrame, swaps: pd.DataFrame,
                  "entities": int(deltas.loc[deltas["win"] == "B", "entity"].nunique())}}
     steps, lo = [], WARN_TS
     for until, k in GRADIENT:
-        hi = min(until, FREEZE_TS)
+        hi = min(until, WINDOW_B_END_TS)
         x = sw_b[(sw_b["ts"] > lo) & (sw_b["ts"] <= hi)]
         dd = deltas[(deltas["ts"] > lo) & (deltas["ts"] <= hi) & (deltas["win"] == "B")]
         steps.append({"from_ts": int(lo), "to_ts": int(hi), "k": k, "swaps": int(len(x)), "usd": float(x["usd"].sum()),
@@ -507,10 +540,17 @@ def bridge_in_flight(ex: Paths, d: dict) -> pd.DataFrame:
     return pd.DataFrame(rows, columns=cols)
 
 
+def open_pending(pend: pd.Series, delivered: pd.Series | float = 0.0) -> pd.Series:
+    """v0.4 (C-29): сжигания до взлома, по которым мост GNK так и не выдал, — то, что реестр возвращает нативными GNK.
+    Сжигания, завершённые мостом при обновлении v0.2.17, сюда не входят: эти GNK владелец уже получил от моста."""
+    return (pend.astype(float) - delivered).clip(lower=0.0)
+
+
 def payout_form(pend: pd.Series, held: pd.Series, gnk: pd.Series) -> tuple[pd.Series, pd.Series]:
     """Форма выплаты GNK-эквивалента (v0.2, правило P-2): (WGNK v2 на адрес Ethereum, нативные GNK в сети Gonka).
 
-    held — WGNK в кошельке и в позициях ликвидности на снимке, pend — WGNK, сожжённые до взлома и не выданные мостом. Есть
+    held — WGNK в кошельке и в позициях ликвидности на снимке, pend — WGNK, сожжённые до взлома и не выданные мостом
+    (с v0.4 — без записей, завершённых мостом при обновлении v0.2.17: open_pending). Есть
     только held — всё в WGNK v2; только pend — всё нативными GNK; есть оба — сумма делится по составу. Одна функция для
     реестра (tools/build_outputs.py) и для бюджета (settle): раньше бюджет о форме выплаты не знал."""
     share = (pend / (pend + held)).where(pend > 0, 0.0).where(held > 0, (pend > 0).astype(float))
@@ -529,12 +569,13 @@ def settle(vt: pd.DataFrame, v: str, ret: dict, fz: dict, p0: float, escrow_gnk:
     reserve = {"usdt": pre["usdt"], "usdc": pre["usdc"]}
     n_eth = int((x[f"{v}_pay_eth"] > 1e-9).sum())
     n_tok = int(sum((x[f"{v}_pay_{k}"] > 0.005).sum() for k in ("usdt", "usdc", "dai")))
-    n_gnk = int((x[f"{v}_pay_gnk"] > 0.5).sum())
+    n_gnk = int(gnk_listed(x[f"{v}_pay_gnk"], p0).sum())
     # v0.3 (C-17): стоимость рассылки считается по формам выплаты. WGNK v2 — перевод токена каждому получателю; нативные GNK
     # (сжигания до взлома и заявки без выпуска) — комиссия сети Gonka за перевод; обменов ETH на стейблкоины столько, сколько
     # стейблкоинов с ненулевой потребностью (в v0.1–v0.2: только ETH и стейблкоины получателям, 2 перевода резерва и 3 обмена).
     held = x["b0_wallet"].astype(float) + x["lp_w_before"].astype(float) + (x["via_contract_wgnk"].astype(float) if "via_contract_wgnk" in x.columns else 0.0)
-    w2, nat = payout_form(x["b0_pending_burn"].astype(float), held, x[f"{v}_pay_gnk"].astype(float))
+    pend_open = open_pending(x["b0_pending_burn"], x["g_upgrade"].astype(float) if "g_upgrade" in x.columns else 0.0)
+    w2, nat = payout_form(pend_open, held, x[f"{v}_pay_gnk"].astype(float))
     n_w2, n_nat = int((w2 > 0).sum()), int((nat > 0).sum()) + int(in_flight_recipients)
     n_swaps = sum(1 for k in ("usdt", "usdc", "dai") if tot[k] + reserve.get(k, 0.0) > 0.005)
     gonka_fee_total = max((int((dd or {}).get("fee_ngonka") or 0) for dd in ret["gnk_txs"].values()), default=0) / 1e9 * n_nat
@@ -574,6 +615,8 @@ def contract_summary(crule: pd.DataFrame, vt0: pd.DataFrame, vt: pd.DataFrame) -
         return out
     for dec, g in crule.groupby("decision"):
         out["by_decision"][dec] = {"contracts": int(len(g)), **{f"{v}_{k}": float(g[f"{v}_{k}"].sum()) for v in VARIANTS for k in PAY if k != "dai"}}
+    out["by_reason"] = {reason: {"contracts": int(len(g)), "decision": str(g["decision"].iloc[0]), **{f"{v}_{k}": float(g[f"{v}_{k}"].sum()) for v in VARIANTS for k in PAY if k != "dai"}}
+                        for reason, g in crule.groupby("reason")}
     for reason, g in crule[crule["decision"] == "not_paid"].groupby("reason"):
         out.setdefault("not_paid_by_reason", {})[reason] = {"contracts": int(len(g)), **{f"{v}_{k}": float(g[f"{v}_{k}"].sum()) for v in VARIANTS for k in PAY if k != "dai"}}
     un = [c for c in crule.columns if "_unassigned_" in c]

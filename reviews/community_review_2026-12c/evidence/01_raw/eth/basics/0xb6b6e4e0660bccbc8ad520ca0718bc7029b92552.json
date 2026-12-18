@@ -1,0 +1,83 @@
+{
+ "address": "0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552",
+ "code_bytes": {
+  "now": 61,
+  "now_second_source": 61,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 61
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72"
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72"
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "CoinbaseSmartWallet",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+  "name": "CoinbaseSmartWallet",
+  "proxy_flag": "2",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "pay_contract",
+  "published_code": "ERC-1967 proxy -> CoinbaseSmartWallet",
+  "reason": "wallet",
+  "what_it_is": "smart wallet (Coinbase Smart Wallet)"
+ },
+ "views": {
+  "REPLAYABLE_NONCE_KEY()": {
+   "now": "8453",
+   "snapshot": "8453"
+  },
+  "domainSeparator()": {
+   "now": "0x6058066c3ad992dfca6e38a9a57ddc9cee265892b161949c6ad12938097ea3c5",
+   "snapshot": "0x6058066c3ad992dfca6e38a9a57ddc9cee265892b161949c6ad12938097ea3c5"
+  },
+  "eip712Domain()": {
+   "now": "0x0f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000b6b6e4e0660bccbc8ad520ca0718bc7029b9255200000000",
+   "snapshot": "0x0f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e000000000000000000000000000000000000000000000000000000000000001200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000b6b6e4e0660bccbc8ad520ca0718bc7029b9255200000000"
+  },
+  "entryPoint()": {
+   "now": "0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789",
+   "snapshot": "0x5ff137d4b0fdcd49dca30c7cf57e578a026d2789"
+  },
+  "implementation()": {
+   "now": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+   "snapshot": "0x000100abaad02f1cfc8bbe32bd5a564817339e72"
+  },
+  "nextOwnerIndex()": {
+   "now": "2",
+   "snapshot": "2"
+  },
+  "ownerCount()": {
+   "now": "2",
+   "snapshot": "2"
+  },
+  "removedOwnersCount()": {
+   "now": "0",
+   "snapshot": "0"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "15484931838",
+  "snapshot": "15484931838",
+  "snapshot_second_source": "15484931838"
+ }
+}

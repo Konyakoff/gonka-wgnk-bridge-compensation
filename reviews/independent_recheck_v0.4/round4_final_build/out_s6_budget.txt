@@ -1,0 +1,25 @@
+in flight: requests 45 | senders 33 | paid senders 29 | GNK paid 1509.90000001 | below the threshold: {'gonka1874z8cfq6kt0jpdw92uvcp4sdk0ngtpqrc5vze': 2e-09, 'gonka187z2npr0mpduhzxgjaa8kr4mfp38netse2tneq': 0.01, 'gonka1p3d4sa3xvwwrtumgr48r5uea2qfv2pzs3kcj3f': 0.05, 'gonka1py94268mm3v2q7tja8ev8ag3extsly4q6vautn': 1e-09}
+taken from the escrow after the attack start (bridge log): 13000000.0 to {'gonka1gk48e8tz9y85j9fpeyh6gww3rks98ht2d6s26v'}
+ETH returned: log 593.4350196834333 | tx value 593.4350196834333 | admin after-before 593.4350196834334
+v1: recipients 982 | GNK part 13037036.948985191 | USDT 213385.759505 USDC 21879.208886 ETH 34.089757410 | ops ETH 67 stable 111 WGNK v2 883 native 0+29 swaps 2 | gas 0.006303981704969 ETH
+    GNK: need 13038546.877985202 = payouts 13037036.948985191 + in flight 1509.900000010 + Gonka fee 0.029; have 13092228.178283315 = returned 13000000.003716951 + escrow after the upgrade 92228.174566365; balance +53681.300298115 GNK (+7662.32 USD at p0)
+    ETH: need 681.851116039337 = to payees 34.089757410 + stablecoins 1120063.579929 USD / 1729.1468 + gas; returned 593.435019683433; shortage 88.416096355904 ETH | top-up 152884.410082 USD | excluding the community-sale part: -123866.589918 USD
+v2: recipients 1021 | GNK part 13039461.423413431 | USDT 215629.075113 USDC 22377.323014 ETH 34.313185747 | ops ETH 84 stable 156 WGNK v2 883 native 0+29 swaps 2 | gas 0.006615476881268 ETH
+    GNK: need 13040971.352413442 = payouts 13039461.423413431 + in flight 1509.900000010 + Gonka fee 0.029; have 13092228.178283315 = returned 13000000.003716951 + escrow after the upgrade 92228.174566365; balance +51256.825869874 GNK (+7316.26 USD at p0)
+    ETH: need 683.660279235641 = to payees 34.313185747 + stablecoins 1122805.009664 USD / 1729.1468 + gas; returned 593.435019683433; shortage 90.225259552208 ETH | top-up 156012.718834 USD | excluding the community-sale part: -120738.281166 USD
+v3: recipients 1029 | GNK part 13040897.735665651 | USDT 225126.849018 USDC 24304.058936 ETH 35.462575694 | ops ETH 91 stable 168 WGNK v2 883 native 0+29 swaps 2 | gas 0.006703820459237 ETH
+    GNK: need 13042407.664665660 = payouts 13040897.735665651 + in flight 1509.900000010 + Gonka fee 0.029; have 13092228.178283315 = returned 13000000.003716951 + escrow after the upgrade 92228.174566365; balance +49820.513617655 GNK (+7111.24 USD at p0)
+    ETH: need 691.416778876847 = to payees 35.462575694 + stablecoins 1134229.519491 USD / 1729.1468 + gas; returned 593.435019683433; shortage 97.981759193414 ETH | top-up 169424.845368 USD | excluding the community-sale part: -107326.154632 USD
+parameters not recomputed (texts are notes): []
+not issued: rows 14 total 1323.130592991 | by contract: {'0x00000000': 228.331556434, '0x00700052': 0.000155752, '0x203ee836': 893.295390202, '0x3ee18b22': 193.030722184, '0x43de2d77': 4.271698633, '0xd0162a98': 8.3695e-05, '0xdbc0edbc': 4.200986091}
+                     size  sum  mismatch
+section                                 
+gnk_returned          124  124         0
+in_flight             317  317         0
+model_summary          29   29         0
+not_issued             18   18         0
+parameters            119  119         0
+payout_form_summary    39   39         0
+Empty DataFrame
+Columns: [section, address, column, option, package_value, my_value, equal, note]
+Index: []

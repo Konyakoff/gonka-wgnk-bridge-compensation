@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Rebuild model/ and registers/ of this working copy from a work dir produced by tools/run_model.py.
 
-    python tools/build_outputs.py --work DIR [--baseline ../00_baseline_v0.2]
+    python tools/build_outputs.py --work DIR [--baseline ../00_baseline_v0.3]
 
 Same file names and columns as the published versions, so that verify/run.py can check the candidate the same way; v0.2 added
 the payout form (WGNK v2 to the Ethereum address / native GNK) and the kind of every payee address as extra columns.
 Static columns that do not depend on the calculation (Gonka address derived from the Ethereum key, its status) are taken
-from the published register by payee address. The baseline is a checkout of the previous published version (for v0.3:
-tag `v0.2-draft`); `registers/changes_vs_v0.2.csv` lists every payout that differs from it.
+from the published register by payee address. The baseline is a checkout of the previous published version (for v0.4:
+tag `v0.3-draft`); `registers/changes_vs_v0.3.csv` lists every payout that differs from it.
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ sys.path.insert(0, str(REPO / "code"))
 warnings.filterwarnings("ignore")
 
 from gonka_research import critique  # noqa: E402
-from gonka_research.comp_variants import payout_form  # noqa: E402
+from gonka_research.comp_variants import open_pending, payout_form  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from eip55 import checksum_address  # noqa: E402
 from gonka_research.lite import Paths  # noqa: E402
@@ -85,7 +85,7 @@ def payee_kind(addr: str, rec: dict | None) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True)
-    ap.add_argument("--baseline", default=str(REPO.parent / "00_baseline_v0.2"))
+    ap.add_argument("--baseline", default=str(REPO.parent / "00_baseline_v0.3"))
     args = ap.parse_args()
     work, base = Path(args.work), Path(args.baseline)
     paths = Paths(work)
@@ -152,14 +152,18 @@ def main() -> int:
     # Minimal units: the native part is cut down, WGNK v2 is the checked total minus the native part, so the two always add up.
     native_to = {}
     for x_ in json.loads((work / "model" / "ex_model.json").read_text()).get("pending_pre") or []:
-        if x_.get("eth_owner"):
+        if x_.get("eth_owner") and not x_.get("completed_by_upgrade"):     # v0.4 (C-29): a burn the bridge completed itself is not paid by the register
             native_to.setdefault(x_["eth_owner"].lower(), set()).add(x_["ownerAddress"])
     if any(len(v_) > 1 for v_ in native_to.values()):
         raise ValueError("one Ethereum owner of pre-attack burns maps to several Gonka addresses")
     # v0.3 (C-21): WGNK that a contract held at the snapshot and that is paid to the address behind it counts as held WGNK
     det["via_contract_wgnk"] = pt["via_contract_wgnk"].astype(float).values
     det["contract_decision"] = pt["contract_decision"].fillna("").values
-    pend = det["b0_pending_burn_wgnk"].astype(float)
+    # v0.4 (C-29): G of the formula - GNK the bridge itself delivered to the owner (burns it completed after the attack started and,
+    # since the upgrade v0.2.17, the pre-attack burns it had left pending). A pre-attack burn completed by the bridge is still part
+    # of the snapshot amount (b0_pending_burn_wgnk), is deducted as delivered, and is not "pending" for the form of payout.
+    det["bridge_delivered_gnk"] = pt["g_credited"].astype(float).values
+    pend = open_pending(det["b0_pending_burn_wgnk"], pt["g_upgrade"].astype(float).values if "g_upgrade" in pt.columns else 0.0)
     held = det["b0_wallet_wgnk"].astype(float) + det["lp_wgnk_before"].astype(float) + det["via_contract_wgnk"]
     units9 = lambda col: col.map(lambda x: int(_base_units(float(x), 9, 9)))
     p_u = units9(pend)
@@ -183,9 +187,10 @@ def main() -> int:
     if ((det["group_size"] > 1) & (pend > 0)).any():
         raise ValueError("an owner of several addresses has a pre-attack burn: the Gonka address of the native part must be taken per owner")
     # move the two columns of the contract rule to the end, after the kind of the address
-    det = det[[c for c in det.columns if c not in ("via_contract_wgnk", "contract_decision")] + ["contract_decision", "via_contract_wgnk"]]
+    tail = ["contract_decision", "via_contract_wgnk", "bridge_delivered_gnk"]
+    det = det[[c for c in det.columns if c not in tail] + tail]
     det.to_csv(reg / "register_detailed.csv", index=False)
-    # v0.3 (C-21): every contract among the payees — what it is, the decision, the amount the formula gives it and where that amount goes
+    # every contract among the payees (v0.3: C-21; v0.4: C-22) — what it is, the decision, the amount the formula gives it and where that amount goes
     notes = pd.read_csv(reg / "contract_payee_notes.csv")
     crule = pd.read_parquet(work / "model" / "parquet" / "contract_rule.parquet")
     crule = crule.set_index("contract") if len(crule) else pd.DataFrame()
@@ -204,7 +209,7 @@ def main() -> int:
                 r_[f"{v}_{name}"] = float(crule.at[a, f"{v}_{k}"]) if own else float(drow.at[a, f"{v}_{k}"])
         r_.update({"note": n_.note, "evidence": n_.evidence, "basis": n_.basis})
         crows.append(r_)
-    pd.DataFrame(crows).sort_values(["v3_wgnk_v2", "v3_usdt"], ascending=False).to_csv(model / "critique" / "contract_payees.csv", index=False)
+    pd.DataFrame(crows).sort_values(["v3_wgnk_v2", "v3_usdt", "payee_eth_address"], ascending=[False, False, True]).to_csv(model / "critique" / "contract_payees.csv", index=False)
     paid = df[df["v1_paid"] | df["v2_paid"] | df["v3_paid"]]
     simple = paid[["payee_eth_address", "gonka_address", "gonka_address_status", "category"]].copy()
     for v, n in (("v1", 1), ("v2", 2), ("v3", 3)):
@@ -234,7 +239,9 @@ def main() -> int:
     flight = pd.read_parquet(work / "model" / "parquet" / "bridge_in_flight.parquet")
     # the GNK were locked on Gonka at the attack and no WGNK existed: native GNK back to the sender; senders below the threshold are not paid
     per_sender = flight.groupby("gonka_sender")["gnk"].transform("sum")
-    flight["payout_form"] = ["native GNK to the Gonka sender" if g >= 0.5 else "below the payout threshold (0.5 GNK per sender) - not paid" for g in per_sender]
+    # v0.4 (C-32): one payout threshold for everything - 0.01 USD; a GNK amount is valued at the pre-hack price p0
+    flight["payout_form"] = ["native GNK to the Gonka sender" if g * s["p0"] >= 0.01 else "below the payout threshold (0.01 USD at the pre-hack price, per sender) - not paid"
+                             for g in per_sender]
     flight.to_csv(reg / "bridge_requests_in_flight.csv", index=False)
     params = [("p0_usd_per_wgnk", s["p0"]), ("p0_swaps_in_24h_before_attack", s["p0_detail"]["swaps"]), ("p0_volume_usd", s["p0_detail"]["usd"]),
               ("p0_volume_wgnk", s["p0_detail"]["wgnk"]), ("p0_published_in_v0.1_and_v0.2_two_v3_pools", s["p0_detail"]["p0_v02"]),
@@ -266,18 +273,78 @@ def main() -> int:
                    (f"{v}_delivery_wgnk_v2_transfers", x["n_wgnk_v2_transfers"]), (f"{v}_delivery_native_gnk_transfers", x["n_native_gnk_transfers"]),
                    (f"{v}_delivery_eth_to_stablecoin_swaps", x["n_swaps"]), (f"{v}_delivery_gas_eth", x["gas_eth"]), (f"{v}_delivery_gas_usd", x["gas_usd"]),
                    (f"{v}_delivery_gonka_fee_gnk", x["gonka_fee_total_gnk"])]
+    # ── v0.4 (C-33): rows for information; they change no amount ─────────────────────────────────────────────────────────
+    iso = lambda ts: pd.Timestamp(int(ts), unit="s", tz="UTC").strftime("%Y-%m-%dT%H:%M:%SZ")
+    # the boundary of window B and the block of the first data collection
+    params += [("data_freeze_block_first_collection", s["first_collection_block"]), ("window_B_end_time_utc", iso(s["t2_ts"])),
+               ("window_B_end_block_hash", s["t2_hash"]),
+               ("window_B_end_note", "the last block not later than the first publication of the rules (the first push of this repository to GitHub, by the record of the "
+                                     "server); up to v0.3 window B ended at the data freeze"),
+               ("eth_usd_at_calculation_note", "Chainlink ETH/USD at the first data collection (23 Nov 2026): the price the protocol top-up is valued at - a valuation "
+                                               "parameter, not the boundary of window B")]
+    # the bridge reserve: its snapshot moment, and the part that backs the wrapped USDT of the community-sale contract
+    res_raw = json.loads(gzip.decompress((REPO / "data" / "raw" / "gonka" / "reserve_holders.json.gz").read_bytes()))
+    holders = pd.DataFrame(res_raw["holders"])
+    holders.to_csv(reg / "bridge_reserve_holders_gonka.csv", index=False)        # the register is the list of holders of the raw file, as published since v0.1
+    cs = holders[holders["address_kind"].astype(str).str.contains("community-sale")]
+    if len(cs) != 1 or cs["token"].iloc[0] != "USDT":
+        raise ValueError("the community-sale contract must be exactly one holder of wrapped USDT in data/raw/gonka/reserve_holders.json.gz")
+    cs_usdt = int(cs["balance_before_units"].iloc[0]) / 1e6
+    v1r = s["variants"]["v1"]["reserve"]
+    params += [("bridge_reserve_snapshot_block", s["reserve_snap_block"]), ("bridge_reserve_snapshot_time_utc", iso(s["reserve_snap_ts"])),
+               ("bridge_reserve_snapshot_note", "the end of this block: the last block before the reserve was withdrawn from the bridge"),
+               ("bridge_reserve_usdt", v1r["usdt"]), ("bridge_reserve_usdc", v1r["usdc"]),
+               ("bridge_reserve_holders_on_gonka", int(holders["gonka_address"].nunique()))]
+    for v in OPTIONS:
+        params += [(f"{v}_reserve_owed_to_community_sale_contract_usdt", cs_usdt),
+                   (f"{v}_protocol_top_up_usd_excluding_community_sale", s["variants"][v]["cost_usd"] - cs_usdt),
+                   (f"{v}_protocol_top_up_usd_excluding_community_sale_note",
+                    "for information only, no decision on the order of payments: the protocol top-up less the part of the bridge reserve that backs the wrapped USDT of "
+                    "the community-sale contract controlled by the network's governance; a negative value is a surplus; the reserve is restored in full in every option")]
+    # the Gonka upgrade v0.2.17: pre-attack burns the bridge completed itself
+    up = s.get("bridge_upgrade")
+    if up:
+        params += [("bridge_upgrade_name", up["name"]), ("bridge_upgrade_proposal_id", up["proposal_id"]), ("bridge_upgrade_height", up["height"]),
+                   ("bridge_upgrade_records_completed", up["records"]), ("bridge_upgrade_owners", up["owners"]), ("bridge_upgrade_gnk_delivered_by_bridge", up["gnk"]),
+                   ("bridge_escrow_gnk_at_first_collection", up["escrow_at_first_collection_gnk"]), ("bridge_escrow_gnk_after_upgrade", up["escrow_after_gnk"]),
+                   ("bridge_upgrade_data_status", up["data_status"])]
+    # GNK returned to the community pool (every payment: registers/gnk_returned_to_pool.csv)
+    ret = json.loads((REPO / "data" / "raw" / "return.json").read_text())
+    DIST, ATT = "gonka1jv65s3grqf6v6jl3dp4t6c9t9rk99cd8h2rzwa", {"gonka1gk48e8tz9y85j9fpeyh6gww3rks98ht2d6s26v", "gonka1qekvfdempdq5vvqz26sts79zh6zv85su34p6u3"}
+    back = []
+    for h_, t_ in ret["gnk_txs"].items():
+        n_ = sum(int(po["amount"]) for m_ in t_.get("messages") or [] for po in (m_.get("fields") or {}).get("payouts") or [] if po.get("denom") == "ngonka" and po.get("to") == DIST)
+        back.append({"gonka_height": int(t_["height"]), "time_utc": t_["timestamp"][:19] + "Z", "depositor_gonka_address": t_["signer_address"],
+                     "depositor": "address of the attacker" if t_["signer_address"] in ATT else "address that had received GNK from the attacker",
+                     "gnk": n_ / 1e9, "ngonka": str(n_), "message": "MsgFundCommunityPool", "tx_hash": h_})
+    back = pd.DataFrame(back).sort_values(["gonka_height", "tx_hash"]).reset_index(drop=True)
+    back.to_csv(reg / "gnk_returned_to_pool.csv", index=False)
+    others = back[back["depositor"] != "address of the attacker"]
+    got = sum(int(x) for x in back["ngonka"])
+    if abs(got / 1e9 - s["variants"]["v1"]["gnk_returned"]) > 1e-6:
+        raise ValueError("registers/gnk_returned_to_pool.csv does not add up to the GNK returned in the budget")
+    params += [("gnk_taken_from_bridge_escrow", 13_000_000), ("gnk_returned_to_community_pool", got / 1e9), ("gnk_returned_payments", int(len(back))),
+               ("gnk_returned_by_attacker_addresses", sum(int(x) for x in back.loc[back["depositor"] == "address of the attacker", "ngonka"]) / 1e9),
+               ("gnk_returned_by_addresses_that_received_from_attacker", sum(int(x) for x in others["ngonka"]) / 1e9),
+               ("gnk_returned_by_addresses_that_received_from_attacker_payments", int(len(others))),
+               ("gnk_returned_by_addresses_that_received_from_attacker_addresses", int(others["depositor_gonka_address"].nunique())),
+               ("gnk_not_returned", max(0.0, 13_000_000 - got / 1e9))]
+    # one payout threshold
+    params += [("payout_threshold_usd", s["payout_threshold_usd"]), ("payout_threshold_gnk_part_at_p0", s["payout_threshold_usd"] / s["p0"]),
+               ("in_flight_recipients", s["bridge_in_flight"]["recipients"]), ("in_flight_senders_below_threshold", s["bridge_in_flight"]["senders"] - s["bridge_in_flight"]["recipients"])]
     forms = pd.DataFrame(form_rows)
     forms.to_csv(reg / "payout_form_summary.csv", index=False)
     pm = pd.DataFrame(params, columns=["parameter", "value"])
     pm.to_csv(reg / "parameters_and_totals.csv", index=False)
-    # addresses with a computed amount below the payout threshold (0.5 GNK and 0.01 USD): not paid in any option, listed for transparency
+    # addresses with a computed amount below the payout threshold (0.01 USD; the GNK part at the pre-hack price): not paid in any option, listed for transparency
     amt = lambda v: (det[f"{v}_gnk"] > 0) | (det[f"{v}_usdt"] > 0) | (det[f"{v}_usdc"] > 0) | (det[f"{v}_dai"] > 0) | (det[f"{v}_eth"] > 0)
     low = det[~(det["v1_paid"] | det["v2_paid"] | det["v3_paid"]) & (amt("v1") | amt("v2") | amt("v3")) & (det["category"] != "hacker")]
     low = low[["payee_eth_address", "payee_eth_address_checksum", "category", "v1_gnk", "v2_gnk", "v3_gnk", "v3_usdt", "v3_usdc", "v3_eth", "v3_value_usd"]]
-    low.sort_values("v3_value_usd", ascending=False).to_csv(reg / "below_payout_threshold.csv", index=False)
+    low.sort_values(["v3_value_usd", "payee_eth_address"], ascending=[False, True]).to_csv(reg / "below_payout_threshold.csv", index=False)
     from payout_changes import changes
     ch = changes(base)
-    ch.to_csv(reg / "changes_vs_v0.2.csv", index=False)
+    ch.to_csv(reg / "changes_vs_v0.3.csv", index=False)
+    ch02 = pd.read_csv(reg / "changes_vs_v0.2.csv")           # the comparison of v0.3 with v0.2, kept as published with v0.3
     ch01 = pd.read_csv(reg / "changes_vs_v0.1.csv")           # the comparison of v0.2 with v0.1, kept as published with v0.2
     with pd.ExcelWriter(reg / "Gonka_Compensation_Register_3_Options.xlsx") as xw:
         for n, o in lists.items():
@@ -285,13 +352,15 @@ def main() -> int:
         forms.to_excel(xw, sheet_name="Payout form", index=False)
         simple.to_excel(xw, sheet_name="All options", index=False)
         det.to_excel(xw, sheet_name="All addresses (detailed)", index=False)
-        ch.to_excel(xw, sheet_name="Changes vs v0.2", index=False)
+        ch.to_excel(xw, sheet_name="Changes vs v0.3", index=False)
+        ch02.to_excel(xw, sheet_name="v0.3 vs v0.2 (history)", index=False)
         ch01.to_excel(xw, sheet_name="v0.2 vs v0.1 (history)", index=False)
         flight.to_excel(xw, sheet_name="Bridge requests in flight", index=False)
         pd.read_csv(reg / "bridge_reserve_holders_gonka.csv").to_excel(xw, sheet_name="Bridge reserve (Gonka)", index=False)
         pd.read_csv(reg / "attacker_addresses.csv").to_excel(xw, sheet_name="Attacker addresses", index=False)
+        back.to_excel(xw, sheet_name="GNK returned to pool", index=False)
         pm.to_excel(xw, sheet_name="Parameters and totals", index=False)
-    print(f"register rows: {len(simple)} paid of {len(det)}; option lists: {[len(o) for o in lists.values()]}; changed vs v0.2: "
+    print(f"register rows: {len(simple)} paid of {len(det)}; option lists: {[len(o) for o in lists.values()]}; changed vs v0.3: "
           f"{ch['payee_eth_address'].nunique()} payees, {len(ch)} cells; in-flight requests: {len(flight)}; critique checks: {len(crit['checks'])}")
     return 0
 

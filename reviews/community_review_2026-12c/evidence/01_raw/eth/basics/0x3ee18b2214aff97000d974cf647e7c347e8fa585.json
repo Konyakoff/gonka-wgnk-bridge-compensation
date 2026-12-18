@@ -1,0 +1,91 @@
+{
+ "address": "0x3ee18b2214aff97000d974cf647e7c347e8fa585",
+ "code_bytes": {
+  "now": 680,
+  "now_second_source": 680,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 680
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e"
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e"
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "BridgeImplementation",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+  "name": "TokenBridge",
+  "proxy_flag": "1",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "TokenBridge -> BridgeImplementation",
+  "reason": "other_network",
+  "what_it_is": "token bridge of another network (Wormhole Token Bridge)"
+ },
+ "views": {
+  "WETH()": {
+   "now": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "snapshot": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  },
+  "chainId()": {
+   "now": "2",
+   "snapshot": "2"
+  },
+  "evmChainId()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "finality()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "governanceChainId()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "governanceContract()": {
+   "now": "0x0000000000000000000000000000000000000000000000000000000000000004",
+   "snapshot": "0x0000000000000000000000000000000000000000000000000000000000000004"
+  },
+  "implementation()": {
+   "now": "0x0fd04a68d3c3a692d6fa30384d1a87ef93554ee6",
+   "snapshot": "0x0fd04a68d3c3a692d6fa30384d1a87ef93554ee6"
+  },
+  "isFork()": {
+   "now": false,
+   "snapshot": false
+  },
+  "tokenImplementation()": {
+   "now": "0x0fd04a68d3c3a692d6fa30384d1a87ef93554ee6",
+   "snapshot": "0x0fd04a68d3c3a692d6fa30384d1a87ef93554ee6"
+  },
+  "wormhole()": {
+   "now": "0x98f3c9e6e3face36baad05fe09d375ef1464288b",
+   "snapshot": "0x98f3c9e6e3face36baad05fe09d375ef1464288b"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "2956515050280",
+  "snapshot": "431159991680",
+  "snapshot_second_source": "431159991680"
+ }
+}

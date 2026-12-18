@@ -1,0 +1,366 @@
+{
+ "0x3ee18b2214aff97000d974cf647e7c347e8fa585": {
+  "bal": 431159991680,
+  "kind_snap": "contract(680b)",
+  "kind_now": "contract(680b)",
+  "impl_snap": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+  "impl_now": "0x381752f5458282d317d12c30d2bd4d6e1fd8841e",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7": {
+  "bal": 425322289120,
+  "kind_snap": "contract(45b)",
+  "kind_now": "contract(45b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x6378457208561584c2e4d5b2dd90a4b0c20043ff": {
+  "bal": 14149828131,
+  "kind_snap": "contract(45b)",
+  "kind_now": "contract(45b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x8f0382db29d2467bb565c15138ae07ff1730eda8": {
+  "bal": 21157139468,
+  "kind_snap": "contract(761b)",
+  "kind_now": "contract(761b)",
+  "impl_snap": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+  "impl_now": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5": {
+  "bal": 15424602599,
+  "kind_snap": "contract(442b)",
+  "kind_now": "contract(442b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": "0xd25c6f0293d41758552b0b27d6f69353a1134d51",
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x3e07be15370d8b12d80a159a7ef14b9e51869497": {
+  "bal": 9899325007,
+  "kind_snap": "contract(6628b)",
+  "kind_now": "contract(6628b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x12a5c9eeca7424afccecd84ea030cb371a604892": {
+  "bal": 6398490709,
+  "kind_snap": "contract(16308b)",
+  "kind_now": "contract(16308b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x",
+   "now": "0x"
+  }
+ },
+ "0x43de2d77bf8027e25dbd179b491e8d64f38398aa": {
+  "bal": 5927672490,
+  "kind_snap": "contract(2141b)",
+  "kind_now": "contract(2141b)",
+  "impl_snap": "0x797161bcc625155d2302251404ccb93c2632658e",
+  "impl_now": "0x797161bcc625155d2302251404ccb93c2632658e",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02": {
+  "bal": 5306573288,
+  "kind_snap": "contract(2650b)",
+  "kind_now": "contract(2650b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e",
+   "now": "0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e"
+  }
+ },
+ "0xfee5fee50000062bd986e86502c5acdf989067a0": {
+  "bal": 5225827221,
+  "kind_snap": "contract(2282b)",
+  "kind_now": "contract(2282b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x000000000000000000000000000000000000dead",
+   "now": "0x000000000000000000000000000000000000dead"
+  }
+ },
+ "0xad3b67bca8935cb510c8d18bd45f0b94f54a968f": {
+  "bal": 5187614492,
+  "kind_snap": "contract(1167b)",
+  "kind_now": "contract(1167b)",
+  "impl_snap": "0x9acb6acfdebb4484da0f18eb14376d4f29c0dcdb",
+  "impl_now": "0x1a228a23d25d05a517ae115f023c5b8c7a90c366",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1": {
+  "bal": 3605002249,
+  "kind_snap": "contract(1868b)",
+  "kind_now": "contract(1868b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0xc8e45f393a5fab555f918106fc990df5d5647a10",
+   "now": "0xc8e45f393a5fab555f918106fc990df5d5647a10"
+  }
+ },
+ "0x00000688768803bbd44095770895ad27ad6b0d95": {
+  "bal": 2655462648,
+  "kind_snap": "contract(519b)",
+  "kind_now": "contract(519b)",
+  "impl_snap": "0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861",
+  "impl_now": "0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x",
+   "now": "0x"
+  }
+ },
+ "0x00700052c0608f670705380a4900e0a8080010cc": {
+  "bal": 2011983079,
+  "kind_snap": "contract(5012b)",
+  "kind_now": "contract(5012b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x6000e0d20ea0086c00900700de0ed90dd006bb30",
+   "now": "0x6000e0d20ea0086c00900700de0ed90dd006bb30"
+  }
+ },
+ "0x81463b0f960f247f704377661ec81c1fd65b5128": {
+  "bal": 1138286098,
+  "kind_snap": "contract(20273b)",
+  "kind_now": "contract(20273b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0xbf7a7b6300efef494cfe81f6c06818673f7e09d0": {
+  "bal": 853140106,
+  "kind_snap": "contract(8859b)",
+  "kind_now": "contract(8859b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23",
+   "now": "0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23"
+  }
+ },
+ "0xb36599414542f6630d411485d968f25592ca9091": {
+  "bal": 816467991,
+  "kind_snap": "contract(24383b)",
+  "kind_now": "contract(24383b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b",
+   "now": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b"
+  }
+ },
+ "0xd0162a989355b507f696feec3b835f073fe092d3": {
+  "bal": 2892400789834,
+  "kind_snap": "contract(1222b)",
+  "kind_now": "contract(1222b)",
+  "impl_snap": "0x6f16b065a2a004f3e614564d22c77cd91c0a43e3",
+  "impl_now": "0x5c0d819609eee2cdcf326f0e898a8447e06a45be",
+  "admin_now": null,
+  "beacon_now": "0xf6ef8febba67e70640d5f293c8fe3ea35906990a",
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0xa1e16bc461142117207382f02f365407722bfca7": {
+  "bal": 600000000000,
+  "kind_snap": "contract(5522b)",
+  "kind_now": "contract(5522b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0x0faeb60e1b406c2f84454f169a2512a5792e1aa8": {
+  "bal": 0,
+  "kind_snap": "contract(5067b)",
+  "kind_now": "contract(5067b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+   "now": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c"
+  }
+ },
+ "0xead01808c8b8271f0a150cafee9a9e65dc79d4f1": {
+  "bal": 0,
+  "kind_snap": "contract(10809b)",
+  "kind_now": "contract(10809b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0xa45a2e929c6d07419ac2b52fa656528f132fe613",
+   "now": "0xa45a2e929c6d07419ac2b52fa656528f132fe613"
+  }
+ },
+ "0xe6b738da243e8fa2a0ed5915645789add5de5152": {
+  "bal": 178182496881,
+  "kind_snap": "contract(171b)",
+  "kind_now": "contract(171b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0xbf2e4d86f5549af6539114e5b75fc8e7849e580c": {
+  "bal": 93357751173,
+  "kind_snap": "contract(61b)",
+  "kind_now": "contract(61b)",
+  "impl_snap": "0x00000110dcdedc9581cb5ecb8467282f2926534d",
+  "impl_now": "0x00000110dcdedc9581cb5ecb8467282f2926534d",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x",
+   "now": "0x"
+  }
+ },
+ "0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552": {
+  "bal": 15484931838,
+  "kind_snap": "contract(61b)",
+  "kind_now": "contract(61b)",
+  "impl_snap": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+  "impl_now": "0x000100abaad02f1cfc8bbe32bd5a564817339e72",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0x",
+   "now": "0x"
+  }
+ },
+ "0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96": {
+  "bal": 5367231740,
+  "kind_snap": "contract(1088b)",
+  "kind_now": "contract(1088b)",
+  "impl_snap": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+  "impl_now": "0xa9c07157c6bf557e86f291d26aba568d27996af4",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550",
+   "now": "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550"
+  }
+ },
+ "0x0d07033f478f3b585397b854df4a7163cbe8986f": {
+  "bal": 3697435673,
+  "kind_snap": "contract(1088b)",
+  "kind_now": "contract(1088b)",
+  "impl_snap": "0x0009a92f5b355cbb75a57d8a97bb6e7718a02a44",
+  "impl_now": "0x0009a92f5b355cbb75a57d8a97bb6e7718a02a44",
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": "0xa31922c36f63e823d45d723364c53985f814a032",
+   "now": "0xa31922c36f63e823d45d723364c53985f814a032"
+  }
+ },
+ "0x74eb970cb623634168904a92ca4c54d2d25a6e64": {
+  "bal": 0,
+  "kind_snap": "contract(171b)",
+  "kind_now": "contract(171b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ },
+ "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c": {
+  "bal": 0,
+  "kind_snap": "contract(171b)",
+  "kind_now": "contract(171b)",
+  "impl_snap": null,
+  "impl_now": null,
+  "admin_now": null,
+  "beacon_now": null,
+  "owner": {
+   "snap": null,
+   "now": null
+  }
+ }
+}

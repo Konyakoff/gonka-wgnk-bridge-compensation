@@ -1,0 +1,84 @@
+{
+ "address": "0xa1e16bc461142117207382f02f365407722bfca7",
+ "balance_units": {
+  "data_freeze_from_transfers": "0",
+  "snapshot_from_transfers": "600000000000"
+ },
+ "data_through_block": 26475449,
+ "first_block": 26286433,
+ "in": {
+  "before_snapshot": 2,
+  "senders": [
+   {
+    "address": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+    "before_snapshot": 2,
+    "transfers": 2,
+    "units": "600000000000"
+   }
+  ],
+  "transfers": 2
+ },
+ "in_transfers": [
+  {
+   "before_snapshot": true,
+   "block": 26286433,
+   "from": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+   "tx": "0x6e26cfcde3ffe83ead58e24938db12744063e3ae23ddc53c63f9fb781e9f1504",
+   "units": "300000000000"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26286450,
+   "from": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+   "tx": "0xb9e610c2bc1ea6b3a16fc084137839bd043a8e570ddf58bb685c66b8f1e40f33",
+   "units": "300000000000"
+  }
+ ],
+ "model_wgnk_v2_option1": "600.0",
+ "out": {
+  "before_snapshot": 0,
+  "recipients": [
+   {
+    "address": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+    "before_snapshot": 0,
+    "transfers": 2,
+    "units": "600000000000"
+   }
+  ],
+  "transfers": 2
+ },
+ "out_transfers": [
+  {
+   "before_snapshot": false,
+   "block": 26465114,
+   "to": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+   "tx": "0xdc2c70eb614d43ff48fd45a12ebc2ba4fb4cf017455200fc72ca09a8e8e1ebcd",
+   "units": "300000000000"
+  },
+  {
+   "before_snapshot": false,
+   "block": 26465118,
+   "to": "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a",
+   "tx": "0xd11a037a971fec8d43822d8837b0038a02a0e1488309882f614d991b4d4fd9bd",
+   "units": "300000000000"
+  }
+ ],
+ "transactions_with_net_change": [
+  {
+   "net_units": "300000000000",
+   "tx": "0x6e26cfcde3ffe83ead58e24938db12744063e3ae23ddc53c63f9fb781e9f1504"
+  },
+  {
+   "net_units": "300000000000",
+   "tx": "0xb9e610c2bc1ea6b3a16fc084137839bd043a8e570ddf58bb685c66b8f1e40f33"
+  },
+  {
+   "net_units": "-300000000000",
+   "tx": "0xdc2c70eb614d43ff48fd45a12ebc2ba4fb4cf017455200fc72ca09a8e8e1ebcd"
+  },
+  {
+   "net_units": "-300000000000",
+   "tx": "0xd11a037a971fec8d43822d8837b0038a02a0e1488309882f614d991b4d4fd9bd"
+  }
+ ]
+}

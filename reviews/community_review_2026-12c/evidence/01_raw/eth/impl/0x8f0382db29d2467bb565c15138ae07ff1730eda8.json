@@ -1,0 +1,26 @@
+{
+ "address": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+ "delegatecall_targets": {
+  "0x80e3c9b4fadf560c6686a4b3f549e0c919b43d55": {
+   "code_bytes": 3189,
+   "name": null,
+   "published": false
+  },
+  "0x8b966891837dd655744dcfeb5474ec1495359b7b": {
+   "code_bytes": 23523,
+   "name": null,
+   "published": false
+  },
+  "0xabcc740b8d98f5330357539ccf815e4cd5c77f38": {
+   "code_bytes": 23236,
+   "name": null,
+   "published": false
+  }
+ },
+ "transactions_traced": [
+  "0xac9b3b138b428f7a9b6da5b056af259a98ac8218f303275738b6d1392f7a563c",
+  "0xdc5bedc4f409ae01dd36385ac0da09b2250d7f1c11650b3e6ab3b4713d41cfd2",
+  "0x85474536e4f235571e22907a0bd084882a44102ab42f28c76e1f2155981417a0",
+  "0xd077e4f84503a2b8dc1a4f7424f657cd5201e0ced8a0e975fbc6de29380167da"
+ ]
+}

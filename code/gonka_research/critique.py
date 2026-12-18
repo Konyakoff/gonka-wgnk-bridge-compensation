@@ -12,6 +12,7 @@ from collections import Counter, defaultdict
 import pandas as pd
 
 from . import exploit_model as M
+from .comp_variants import gnk_listed as CV_gnk_listed
 from .lite import Paths, save_json
 from .exploit_const import (HACKER_ETH, KEY_BLOCK, MONEY, NPM_V3, POSM_V4, SNAP_BLOCK, TOPIC_WETH_DEPOSIT, TOPIC_WETH_WITHDRAWAL, WARN_TS, WETH, WGNK, ZERO,
                             ex_paths, _hex)
@@ -153,7 +154,7 @@ def clusters(d: dict) -> dict:
     g.to_csv(d["ex"].model / "critique" / "address_groups.csv", index=False)
     # Чужая прибыль вычтена из чужих GNK: в группе один адрес держал WGNK, а другой получил чистую выручку.
     cross = g[(g["members_with_gain"] > 0) & (g["members_with_b0"] > 0)]
-    wrong_gnk = g[~g["key_is_holder"] & (g["v1_pay_gnk"] > 0.5)]
+    wrong_gnk = g[~g["key_is_holder"] & CV_gnk_listed(g["v1_pay_gnk"], d["p0"])]          # v0.4 (C-32): the payout threshold, 0.01 USD at p0
     wrong_money = g[~g["key_is_payer"] & (g["v1_money_usd"] > 0.01)]
     otc = df[(df["counter_payment_usd"] >= OTC_MIN_USD) & ~df["hacker"]]
     tot = _tot(d)
@@ -223,7 +224,7 @@ def one_address_principle(d: dict) -> dict:
                              "recipients_one_address": int(s["before_contract_rule"][v]["recipients"]), "recipients_grouped": int(alt_sum["variants"][v]["recipients"])}
     top = sorted(((x, val(a, x, "v1") - val(b, x, "v1")) for x in grouped), key=lambda t: -abs(t[1]))[:5]
     res["largest_v1"] = [{"address": x, "change_usd": float(y)} for x, y in top if abs(y) > 0.005]
-    res["basis"] = "both sides before the contract rule of v0.3 (C-21)"
+    res["basis"] = "both sides before the rule for contracts among the payees (C-21 of v0.3, replaced by C-22 … C-26 in v0.4)"
     return res
 
 
@@ -235,7 +236,8 @@ def supply(d: dict) -> dict:
     v = d["v"]
     wallets = float(v["b0_wallet"].sum())
     pools = {a: float(b0.get(a, 0.0)) for a in sorted(d["pool_addrs"])}        # sorted: the file must not depend on the order of a set
-    infra = {a: float(b0.get(a, 0.0)) for a in M.INFRA if a not in d["pool_addrs"] and a != ZERO and abs(float(b0.get(a, 0.0))) > 1e-9}
+    infra = {a: float(b0.get(a, 0.0)) for a in M.INFRA                      # v0.4: a service contract that is a holder of record is counted with the owners
+             if a not in d["pool_addrs"] and a not in M.INFRA_HOLDERS and a != ZERO and abs(float(b0.get(a, 0.0))) > 1e-9}
     lp = float(v["lp_w_before"].sum())
     total = float(b0.sum())
     unassigned = total - wallets - sum(pools.values()) - sum(infra.values())
@@ -253,13 +255,16 @@ def bridge_in_flight(d: dict) -> dict:
         return {"id": "bridge_in_flight", "available": False}
     df = df.assign(already_in_register=df["eth_destination"].isin(d["ent_of"]))
     df.to_csv(d["ex"].model / "critique" / "bridge_requests_not_minted.csv", index=False)
-    big = df.groupby("gonka_sender")["gnk"].sum()
-    big = big[big >= 0.5]
+    per = df.groupby("gonka_sender")["gnk"].sum()
+    big = per[per >= 0.5]                                  # up to v0.3 the payout threshold of a sender; kept as a statistic
+    paid = per[CV_gnk_listed(per, d["p0"])]                # v0.4 (C-32): one payout threshold, 0.01 USD at the pre-hack price
     return {"id": "bridge_in_flight", "available": True, "requests": int(len(df)), "gnk": float(df["gnk"].sum()), "senders": int(df["gonka_sender"].nunique()),
             "senders_ge_half_gnk": int(len(big)), "gnk_ge_half": float(big.sum()),
+            "senders_paid": int(len(paid)), "gnk_paid": float(paid.sum()), "senders_below_threshold": int(len(per) - len(paid)),
+            "gnk_below_threshold": float(per.sum() - paid.sum()),
             "before_attack": {"n": int((~df["after_attack"]).sum()), "gnk": float(df.loc[~df["after_attack"], "gnk"].sum())},
             "after_attack": {"n": int(df["after_attack"].sum()), "gnk": float(df.loc[df["after_attack"], "gnk"].sum())},
-            "escrow_now_gnk": float(((d["gonka"].get("escrow") or {}).get("now") or {}).get("gnk") or 0.0),
+            "escrow_now_gnk": M.escrow_available(d),
             "usd_at_p0": float(df["gnk"].sum() * d["p0"])}
 
 
@@ -652,15 +657,18 @@ def unattributed_money(d: dict) -> dict:
 
 def pending_burns(d: dict) -> dict:
     v = d["v"][~d["v"]["is_hacker"]]
-    x = v[v["burn_pending_post"] > 0.5].sort_values("burn_pending_post", ascending=False)
+    x = v[v["burn_pending_post"] > 0.5].sort_values(["burn_pending_post", "entity"], ascending=[False, True])   # equal amounts: by address, so the order does not depend on the run
     x[["entity", "addresses", "category", "honest_wgnk", "burn_pending_post", "net_a_usd", "net_b_usd", "v1_pay_gnk", "v1_money_usd"]].to_csv(
         d["ex"].model / "critique" / "pending_burns_after_attack.csv", index=False)
     return {"id": "pending_burns", "owners": int(len(x)), "wgnk": float(x["burn_pending_post"].sum()), "usd_at_p0": float(x["burn_pending_post"].sum() * d["p0"]),
             "top1_wgnk": float(x["burn_pending_post"].iloc[0]) if len(x) else 0.0, "owners_also_refunded": int((x["v1_money_usd"] > 0.01).sum()),
             "refund_usd_of_those": float(x.loc[x["v1_money_usd"] > 0.01, "v1_money_usd"].sum()),
             "pre_hack_pending_wgnk": float(v["b0_pending_burn"].sum()), "pre_hack_pending_owners": int((v["b0_pending_burn"] > 0).sum()),
+            # v0.4 (C-29): из них завершено мостом при обновлении сети v0.2.17 (GNK выданы мостом, в реестр нативными GNK не идут)
+            "pre_hack_completed_by_upgrade_wgnk": float(v["g_upgrade"].sum()) if "g_upgrade" in v else 0.0,
+            "pre_hack_completed_by_upgrade_owners": int((v["g_upgrade"] > 0).sum()) if "g_upgrade" in v else 0,
             "pre_hack_pending_old_wgnk": float(sum(x["amount_gnk"] for x in (d["base"].get("pending_pre") or []) if int(x["block"]) < KEY_BLOCK - 7200)),
-            "escrow_now_gnk": float(((d["gonka"].get("escrow") or {}).get("now") or {}).get("gnk") or 0.0)}
+            "escrow_now_gnk": M.escrow_available(d)}
 
 
 # ── 14. Что изменилось в расчёте после самопроверки ─────────────────────────

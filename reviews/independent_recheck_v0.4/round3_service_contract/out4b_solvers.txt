@@ -1,0 +1,20 @@
+pre-snapshot transactions: 66 | Settlement.solver was on the allow-list at the block of the transaction: 66 | solver == transaction sender (direct call): 44 | solver is another address (a contract called by the sender, or the sender's own delegated address): 22
+distinct solvers (callers of settle): 14 | distinct transaction senders: 28
+   solver 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab 19 tx
+   solver 0xb222da0f9c22ad2addcb0b0d6b150f398e44157a 10 tx
+   solver 0xbee162fa5ae892be74f3f3e01c23da89adbccccc 5 tx
+   solver 0x95480d3f27658e73b2785d30beb0c847d78294c7 5 tx
+   solver 0xb9332b6301e5983272c30dd5b48a4e3b1664511b 4 tx
+   solver 0x4c5213672f972ae8e3d39d7e3e83d47d39e2f739 4 tx
+   solver 0x1921e0ff550c09066edd4df05d304151c45e77de 4 tx
+   solver 0x3980daa7eaad0b7e0c53cfc5c2760037270da54d 3 tx
+   solver 0x5c3593481cba011737e36ded62f1797c9f6afce1 3 tx
+   solver 0xa60ded4c899e7560dc4ca56b57fbab25c90addeb 3 tx
+   solver 0x664eeb033d68e13d2ad6933a496a62ce9a3060be 2 tx
+   solver 0x38e59dcce64ea3ddece4d98f77e70990fc8f430c 2 tx
+   solver 0xa9d635ef85bc37eb9ff9d6165481ea230ed32392 1 tx
+   solver 0xa7842153fde380a864726d0e91f14f6ffab7d46c 1 tx
+post-snapshot transactions that drew from the balance:
+    0x366a60e4927beb17a726ab02d2d61e16b6419d6ef95215ae53ee9a668cc6fec9 block 26444251 solver 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab on the allow-list: True
+    0xf1c5854186c55162c5385d6652444e1b1b72a7e5d6718bbee151f1baac847b00 block 26445279 solver 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab on the allow-list: True
+    0x3d83e8ef18bc534a5325fe8e3d5b8b7157b41d1a351e8be7aed0562d5e4d0bb5 block 26448416 solver 0x5ed864e8f37dcb4f79c5172a815d1b3a9147eaab on the allow-list: True

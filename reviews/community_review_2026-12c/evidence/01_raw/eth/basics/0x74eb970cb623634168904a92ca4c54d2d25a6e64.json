@@ -1,0 +1,91 @@
+{
+ "address": "0x74eb970cb623634168904a92ca4c54d2d25a6e64",
+ "code_bytes": {
+  "now": 171,
+  "now_second_source": 171,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 171
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "Safe",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+  "name": "SafeProxy",
+  "proxy_flag": "1",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "pay_contract",
+  "published_code": "SafeProxy",
+  "reason": "wallet",
+  "what_it_is": "multisig wallet (Safe 1.4.1, 4 of 7 owners)"
+ },
+ "views": {
+  "VERSION()": {
+   "now": "1.4.1",
+   "snapshot": "1.4.1"
+  },
+  "domainSeparator()": {
+   "now": "0xeaccc90fed2f53b63b789dda5cbd8bdbf00320225a6ce18b410133d1707990b9",
+   "snapshot": "0xeaccc90fed2f53b63b789dda5cbd8bdbf00320225a6ce18b410133d1707990b9"
+  },
+  "getChainId()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "getOwners()": {
+   "now": [
+    "0x72eb78f5cfe4dcb7d5d45bbb15dc6a0023498ab1",
+    "0x81461e9d97c52d837a54aa8153ac75a052338ebe",
+    "0x3a7528c98732d53064358fe92ace64b55d478417",
+    "0x033ac28073bccc6c1486c99d00d683f2f265dcdd",
+    "0x0531b68c07763b4a345054a07feae8540d1f7f82",
+    "0x7f2fc70cb27186e3b1b147f0055fcbd9ad81b4f8",
+    "0x2c634fd3ae410d7ba3b3c3cf51b0bed6646c3155"
+   ],
+   "snapshot": [
+    "0x72eb78f5cfe4dcb7d5d45bbb15dc6a0023498ab1",
+    "0x81461e9d97c52d837a54aa8153ac75a052338ebe",
+    "0x3a7528c98732d53064358fe92ace64b55d478417",
+    "0x033ac28073bccc6c1486c99d00d683f2f265dcdd",
+    "0x0531b68c07763b4a345054a07feae8540d1f7f82",
+    "0x7f2fc70cb27186e3b1b147f0055fcbd9ad81b4f8",
+    "0x2c634fd3ae410d7ba3b3c3cf51b0bed6646c3155"
+   ]
+  },
+  "getThreshold()": {
+   "now": "4",
+   "snapshot": "4"
+  },
+  "nonce()": {
+   "now": "45",
+   "snapshot": "41"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "0",
+  "snapshot": "0",
+  "snapshot_second_source": "0"
+ }
+}

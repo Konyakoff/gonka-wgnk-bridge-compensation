@@ -1,0 +1,58 @@
+0x17202376885264105471e8d443786bd6d49ec112
+   v1 gnk_ngonka  v0.3      2855221161043 rc1      2855221161043 rc2      2855221161043 mine      2855221161045
+   v1 usdt_units  v0.3           27473527 rc1           27473527 rc2           27473527 mine           27473527
+   v2 gnk_ngonka  v0.3      2855221161043 rc1      2855221161043 rc2      2855221161043 mine      2855221161045
+   v2 usdt_units  v0.3           27473527 rc1           27473527 rc2           27473527 mine           27473527
+   v3 gnk_ngonka  v0.3      2855221161043 rc1      2855221161043 rc2      2855221161043 mine      2855221161045
+   v3 usdt_units  v0.3           27473527 rc1           27473527 rc2           27473527 mine           27473527
+   lp_wgnk_before: {'v0.3': '2271.771225000772', 'rc1': '2271.771225000772', 'rc2': '2271.771225000772'} mine 2271.7712250020095
+0x20e63816e5704a2c05f7fc7cccd056dd554d7583
+   v1 gnk_ngonka  v0.3      3405616541470 rc1      3405616541470 rc2      3405616541470 mine      3405616541467
+   v1 usdt_units  v0.3                  0 rc1                  0 rc2                  0 mine                  0
+   v2 gnk_ngonka  v0.3      3405616541470 rc1      3405616541470 rc2      3405616541470 mine      3405616541467
+   v2 usdt_units  v0.3                  0 rc1                  0 rc2                  0 mine                  0
+   v3 gnk_ngonka  v0.3      3405616541470 rc1      3405616541470 rc2      3405616541470 mine      3405616541467
+   v3 usdt_units  v0.3                  0 rc1                  0 rc2                  0 mine                  0
+   lp_wgnk_before: {'v0.3': '3405.6165414708375', 'rc1': '3405.6165414708375', 'rc2': '3405.6165414708375'} mine 3405.6165414674397
+0x244186297b43ba43c92d68efe78c04170fbc0b10
+   v1 gnk_ngonka  v0.3   3886258093525961 rc1   3886258093525961 rc2   3886258093525961 mine   3886258093526746
+   v1 usdt_units  v0.3       126430963990 rc1       126430963990 rc2       126430963990 mine       126430963990
+   v2 gnk_ngonka  v0.3   3886258093525961 rc1   3886258093525961 rc2   3886258093525961 mine   3886258093526746
+   v2 usdt_units  v0.3       126430963990 rc1       126430963990 rc2       126430963990 mine       126430963990
+   v3 gnk_ngonka  v0.3   3886258093525961 rc1   3886258093525961 rc2   3886258093525961 mine   3886258093526746
+   v3 usdt_units  v0.3       126430963990 rc1       126430963990 rc2       126430963990 mine       126430963990
+   lp_wgnk_before: {'v0.3': '3637166.036618586', 'rc1': '3637166.036618586', 'rc2': '3637166.036618586'} mine 3637166.0366193717
+0x6c07e00cc3847b687fbde78baa184c5098116c51
+   v1 gnk_ngonka  v0.3    891355114689130 rc1    891355114689130 rc2    891355114689130 mine    891355114689977
+   v1 usdt_units  v0.3                  0 rc1                  0 rc2                  0 mine                  0
+   v2 gnk_ngonka  v0.3    891355114689130 rc1    891355114689130 rc2    891355114689130 mine    891355114689977
+   v2 usdt_units  v0.3                  0 rc1                  0 rc2                  0 mine                  0
+   v3 gnk_ngonka  v0.3    891355114689130 rc1    891355114689130 rc2    891355114689130 mine    891355114689977
+   v3 usdt_units  v0.3                  0 rc1                  0 rc2                  0 mine                  0
+   lp_wgnk_before: {'v0.3': '332302.8908073996', 'rc1': '332302.8908073996', 'rc2': '332302.8908073996'} mine 332302.89080824686
+0x94f54486593069fd969737889f957b4b8be4fbfb
+   v1 gnk_ngonka  v0.3      7055443565252 rc1      7055443565252 rc2      7055443565252 mine      7055443565252
+   v1 usdt_units  v0.3         7001415033 rc1         7001415033 rc2         7001415033 mine         7001415032
+   v2 gnk_ngonka  v0.3      7055443565252 rc1      7055443565252 rc2      7055443565252 mine      7055443565252
+   v2 usdt_units  v0.3         7001415033 rc1         7001415033 rc2         7001415033 mine         7001415032
+   v3 gnk_ngonka  v0.3      7055443565252 rc1      7055443565252 rc2      7055443565252 mine      7055443565252
+   v3 usdt_units  v0.3         7001415033 rc1         7001415033 rc2         7001415033 mine         7001415032
+   lp_wgnk_before: {'v0.3': '15.675751497999999', 'rc1': '15.675751497999999', 'rc2': '15.675751497999999'} mine 15.675751498
+0x57fb054732068abc075e72b26b8ace60c1d28dcf
+   v0.3 {'category': 'lp', 'phi_option2': '0.17646975346042376', 'b0_wallet_wgnk': '3e-09', 'lp_wgnk_before': '0.0', 'honest_wgnk': '3e-09', 'net_a_usd': '0.0', 'net_b_usd': '0.0', 'traded_after_warning': 'False', 'contract_decision': '', 'via_contract_wgnk': '2891.58490750237'}
+      {'v1_gnk_ngonka': '2891584907505', 'v1_usdt_units': '113778800', 'v1_usdc_units': '0', 'v1_eth_wei': '0', 'v1_paid': 'True', 'v2_gnk_ngonka': '2891584907505', 'v2_usdt_units': '122157872', 'v2_usdc_units': '0', 'v2_eth_wei': '0', 'v2_paid': 'True', 'v3_gnk_ngonka': '2891584907505', 'v3_usdt_units': '161260435', 'v3_usdc_units': '0', 'v3_eth_wei': '0', 'v3_paid': 'True'}
+   rc1 {'category': 'lp', 'phi_option2': '0.17646975346042376', 'b0_wallet_wgnk': '3e-09', 'lp_wgnk_before': '0.0', 'honest_wgnk': '3e-09', 'net_a_usd': '0.0', 'net_b_usd': '0.0', 'traded_after_warning': 'False', 'contract_decision': '', 'via_contract_wgnk': '2890.6400990043953'}
+      {'v1_gnk_ngonka': '2890640099007', 'v1_usdt_units': '113741623', 'v1_usdc_units': '0', 'v1_eth_wei': '0', 'v1_paid': 'True', 'v2_gnk_ngonka': '2890640099007', 'v2_usdt_units': '122117958', 'v2_usdc_units': '0', 'v2_eth_wei': '0', 'v2_paid': 'True', 'v3_gnk_ngonka': '2890640099007', 'v3_usdt_units': '161207744', 'v3_usdc_units': '0', 'v3_eth_wei': '0', 'v3_paid': 'True'}
+   rc2 {'category': 'lp', 'phi_option2': '0.17646975346042376', 'b0_wallet_wgnk': '3e-09', 'lp_wgnk_before': '0.0', 'honest_wgnk': '3e-09', 'net_a_usd': '0.0', 'net_b_usd': '0.0', 'traded_after_warning': 'False', 'contract_decision': '', 'via_contract_wgnk': '2890.6400990043953'}
+      {'v1_gnk_ngonka': '2890640099007', 'v1_usdt_units': '113741623', 'v1_usdc_units': '0', 'v1_eth_wei': '0', 'v1_paid': 'True', 'v2_gnk_ngonka': '2890640099007', 'v2_usdt_units': '122117958', 'v2_usdc_units': '0', 'v2_eth_wei': '0', 'v2_paid': 'True', 'v3_gnk_ngonka': '2890640099007', 'v3_usdt_units': '161207744', 'v3_usdc_units': '0', 'v3_eth_wei': '0', 'v3_paid': 'True'}
+   mine {'category': 'transfers', 'phi2': 1.0, 'b0_wallet': 3e-09, 'lp_w': 0.0, 'honest': 3e-09, 'net_a': 0.0, 'net_b': 0.0, 'has_b': False, 'via_wgnk': 2890.640099004395}
+      {'v1': {'gnk': 2890640099007, 'USDT': 113741623, 'USDC': 0, 'DAI': 0, 'ETH': 0}, 'v2': {'gnk': 2890640099007, 'USDT': 122117958, 'USDC': 0, 'DAI': 0, 'ETH': 0}, 'v3': {'gnk': 2890640099007, 'USDT': 161207744, 'USDC': 0, 'DAI': 0, 'ETH': 0}}
+0x74eb970cb623634168904a92ca4c54d2d25a6e64
+   v0.3 {'category': 'lp', 'phi_option2': '0.17646975346042376', 'b0_wallet_wgnk': '0.0', 'lp_wgnk_before': '0.0', 'honest_wgnk': '0.0', 'net_a_usd': '0.0', 'net_b_usd': '0.0', 'traded_after_warning': 'False', 'contract_decision': 'pay_contract', 'via_contract_wgnk': '0.8158435485683809'}
+      {'v1_gnk_ngonka': '815843548', 'v1_usdt_units': '32102', 'v1_usdc_units': '0', 'v1_eth_wei': '0', 'v1_paid': 'True', 'v2_gnk_ngonka': '815843548', 'v2_usdt_units': '34466', 'v2_usdc_units': '0', 'v2_eth_wei': '0', 'v2_paid': 'True', 'v3_gnk_ngonka': '815843548', 'v3_usdt_units': '45498', 'v3_usdc_units': '0', 'v3_eth_wei': '0', 'v3_paid': 'True'}
+   rc1 {'category': 'lp', 'phi_option2': '0.17646975346042376', 'b0_wallet_wgnk': '0.0', 'lp_wgnk_before': '0.0', 'honest_wgnk': '0.0', 'net_a_usd': '0.0', 'net_b_usd': '0.0', 'traded_after_warning': 'False', 'contract_decision': 'pay_contract', 'via_contract_wgnk': '1.7606071349614318'}
+      {'v1_gnk_ngonka': '1760607134', 'v1_usdt_units': '69276', 'v1_usdc_units': '0', 'v1_eth_wei': '0', 'v1_paid': 'True', 'v2_gnk_ngonka': '1760607134', 'v2_usdt_units': '74378', 'v2_usdc_units': '0', 'v2_eth_wei': '0', 'v2_paid': 'True', 'v3_gnk_ngonka': '1760607134', 'v3_usdt_units': '98187', 'v3_usdc_units': '0', 'v3_eth_wei': '0', 'v3_paid': 'True'}
+   rc2 {'category': 'lp', 'phi_option2': '0.17646975346042376', 'b0_wallet_wgnk': '0.0', 'lp_wgnk_before': '0.0', 'honest_wgnk': '0.0', 'net_a_usd': '0.0', 'net_b_usd': '0.0', 'traded_after_warning': 'False', 'contract_decision': 'pay_contract', 'via_contract_wgnk': '1.7606071349614318'}
+      {'v1_gnk_ngonka': '1760607134', 'v1_usdt_units': '69276', 'v1_usdc_units': '0', 'v1_eth_wei': '0', 'v1_paid': 'True', 'v2_gnk_ngonka': '1760607134', 'v2_usdt_units': '74378', 'v2_usdc_units': '0', 'v2_eth_wei': '0', 'v2_paid': 'True', 'v3_gnk_ngonka': '1760607134', 'v3_usdt_units': '98187', 'v3_usdc_units': '0', 'v3_eth_wei': '0', 'v3_paid': 'True'}
+   mine {'category': 'holder', 'phi2': 1.0, 'b0_wallet': 0.0, 'lp_w': 0.0, 'honest': 0.0, 'net_a': 0.0, 'net_b': 0.0, 'has_b': False, 'via_wgnk': 1.7606071349614318}
+      {'v1': {'gnk': 1760607134, 'USDT': 69276, 'USDC': 0, 'DAI': 0, 'ETH': 0}, 'v2': {'gnk': 1760607134, 'USDT': 74378, 'USDC': 0, 'DAI': 0, 'ETH': 0}, 'v3': {'gnk': 1760607134, 'USDT': 98187, 'USDC': 0, 'DAI': 0, 'ETH': 0}}

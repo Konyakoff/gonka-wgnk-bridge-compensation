@@ -1,0 +1,64 @@
+{
+ "in_before_snapshot": [
+  {
+   "block": 26234411,
+   "calls_into_contract": [],
+   "from": "0x3a7abf25d1f9c47fda1eb31e9ea77fa603c9b787",
+   "path_to_first_call": null,
+   "selector": "0x0d5f0e3b",
+   "to": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x0709f28fd82458c087672869d0d17bd5ba44d60058d31182582f138fd8e4dc92",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26234597,
+   "calls_into_contract": [],
+   "from": "0x3a7abf25d1f9c47fda1eb31e9ea77fa603c9b787",
+   "path_to_first_call": null,
+   "selector": "0x0d5f0e3b",
+   "to": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x74c2c14e7021e5a0fbb1bfc2894e21826516ee9dba4af82d5b927c8bccc67d2b",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26235401,
+   "calls_into_contract": [],
+   "from": "0x3a7abf25d1f9c47fda1eb31e9ea77fa603c9b787",
+   "path_to_first_call": null,
+   "selector": "0x0d5f0e3b",
+   "to": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x19487a2efe83b7689a303a5715e35d4a38f2d3478d4ef277af8e04cfd32c1cf2",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26246533,
+   "calls_into_contract": [],
+   "from": "0x3a7abf25d1f9c47fda1eb31e9ea77fa603c9b787",
+   "path_to_first_call": null,
+   "selector": "0x0d5f0e3b",
+   "to": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x72592ac8dd4ddf8fa6418d6873059b92043138a3eb4e856706d29f7d218dae57",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26246565,
+   "calls_into_contract": [],
+   "from": "0x3a7abf25d1f9c47fda1eb31e9ea77fa603c9b787",
+   "path_to_first_call": null,
+   "selector": "0x0d5f0e3b",
+   "to": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x4c2c18d755840e30dfffb308b838704783156d42d7770d17e23d5b480d81dbf9",
+   "wgnk_out_calls": []
+  }
+ ],
+ "out_after_snapshot": [],
+ "out_before_snapshot": [],
+ "summary": {
+  "callers_of_contract": [],
+  "out_txs_before_snapshot_total": 0,
+  "out_txs_read": 0,
+  "selectors_on_contract": [],
+  "tx_senders": [],
+  "wgnk_out_call_kinds": []
+ }
+}

@@ -1,0 +1,26 @@
+--- Mimic Depositor clones
+0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7
+   snapshot: smartVault 0xa9298e4ab79e68d69069039cb149c2c2ff3d6f0a | defaultTokenThreshold token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 max 0 | threshold for WGNK: token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 | tokensAcceptanceType 0 (0=deny list,1=allow list) isTokenAllowed(old WGNK) 1 | old-WGNK balance 425322289120
+   now: smartVault 0xa9298e4ab79e68d69069039cb149c2c2ff3d6f0a | defaultTokenThreshold token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 max 0 | threshold for WGNK: token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 | tokensAcceptanceType 0 (0=deny list,1=allow list) isTokenAllowed(old WGNK) 1 | old-WGNK balance 425322289120
+   smart vault priceOracle now: 0xec77222c9a2342c09a64097bcad0c1b3a3bba857
+NOT RE-READ oracle getPrice(WGNK,DAI) [on-chain feed] eth_call @ https://ethereum-rpc.publicnode.com: rpc error: {"code": 3, "message": "execution reverted", "data": "0xcb84d12b000000000000000000000000972a7a92d92796a98801a8818bcf91f1648f2f680000000000000
+   oracle on-chain price for old WGNK in DAI: None
+0x6378457208561584c2e4d5b2dd90a4b0c20043ff
+   snapshot: smartVault 0x764d8c21fd57db1101bbe274c0534cac63d2f5ef | defaultTokenThreshold token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 max 0 | threshold for WGNK: token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 | tokensAcceptanceType 0 (0=deny list,1=allow list) isTokenAllowed(old WGNK) 1 | old-WGNK balance 14149828131
+   now: smartVault 0x764d8c21fd57db1101bbe274c0534cac63d2f5ef | defaultTokenThreshold token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 max 0 | threshold for WGNK: token 0x6b175474e89094c44da98b954eedeac495271d0f min 100000000000000000000 | tokensAcceptanceType 0 (0=deny list,1=allow list) isTokenAllowed(old WGNK) 1 | old-WGNK balance 14149828131
+--- FeeCollector 0x90cbe4…: operator; FulfillHelper: guardian; TokenJar: releaser/owner
+   FeeCollector operator(): snapshot 0xa98f85f55f259ef41548251c93409f1d60e804e4 now 0xa98f85f55f259ef41548251c93409f1d60e804e4 | code bytes of that address now: 0
+   FulfillHelper guardian(): snapshot 0xf767bca575404030d3df44664eedc57b91d8bef5 now 0xf767bca575404030d3df44664eedc57b91d8bef5 | code bytes of that address now: 0
+   TokenJar releaser(): snapshot 0x4e5da24a82c6d14a54ff941750b75c711a3d68a3 now 0x4e5da24a82c6d14a54ff941750b75c711a3d68a3 | code bytes of that address now: 4334
+   TokenJar owner(): snapshot 0x000000000000000000000000000000000000dead now 0x000000000000000000000000000000000000dead | code bytes of that address now: 0
+--- money row 0x0faeb60e…: USDT transfers out of 0xad2eae16… in blocks 26448853-26449208
+   USDT Transfer events from 0xad2eae16…: 24 in 24 transactions, total 259.3705 USDT; recipients: ['0x0fc1f19abe58ff60a9dd08cd5d2433990f5a9b1c', '0x4433b9e33b2bf0a901613ce302857475d53fe010']
+   WGNK transfers into 0x0faeb60e… in the same blocks: 23 in 23 transactions; purchases whose USDT came from 0xad2eae16…: 23 ; purchases without a USDT transfer from it: 0
+   USDT transfers out of 0x0faeb60e… itself in these blocks: 0
+   senders of the purchase transactions: 8
+   owner() of 0x0faeb60e… and 0xad2eae16…: ['0xffc41198cac84a5dc43aa5b641f9105ee98bf56c', '0xffc41198cac84a5dc43aa5b641f9105ee98bf56c']
+--- money row 0xead01808…: WETH legs at blocks 26443958 and 26443964
+   WETH out of 0xa45a2e92…: [(26443958, 0.14107322882741608, '0x2873249d3a')] | WETH back: [(26443964, 0.1395027850132375, '0x116aea4427')] | net loss 0.001570443814178573 ETH (register: 0.001570444)
+     tx 0x2873249d3a from 0xa45a2e929c6d07419ac2b52fa656528f132fe613 to 0xead01808c8b8271f0a150cafee9a9e65dc79d4f1
+     tx 0x116aea4427 from 0xa45a2e929c6d07419ac2b52fa656528f132fe613 to 0xead01808c8b8271f0a150cafee9a9e65dc79d4f1
+   owner() of 0xead01808…: 0xa45a2e929c6d07419ac2b52fa656528f132fe613

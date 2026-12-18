@@ -1,0 +1,38 @@
+{
+ "getReserves()": [
+  "2892400789834",
+  "414534632",
+  "1795000331"
+ ],
+ "snapshot_block": 26443612,
+ "tokens": {
+  "BORROW_L": {
+   "address": "0x2febe4c2093b2a00be222671cbfabed233fbf649",
+   "total_supply_at_snapshot": "40019998639"
+  },
+  "BORROW_X": {
+   "address": "0x7d5a0f99698d56dad7b04ee8ff541a70df8cba97",
+   "total_supply_at_snapshot": "0"
+  },
+  "BORROW_Y": {
+   "address": "0x647b66f0262b1c100602a6f7a9cf0111e65147b1",
+   "total_supply_at_snapshot": "0"
+  },
+  "DEPOSIT_L": {
+   "address": "0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615",
+   "total_supply_at_snapshot": "74578969977"
+  },
+  "DEPOSIT_X": {
+   "address": "0xe7df68687fa91cb10a4a9c6bcf60f997632c6e32",
+   "total_supply_at_snapshot": "0"
+  },
+  "DEPOSIT_Y": {
+   "address": "0xfb70abecb814cf50bf99138a1cb1c0cf0b2dd8fe",
+   "total_supply_at_snapshot": "0"
+  }
+ },
+ "underlyingTokens()": [
+  "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+  "0xdac17f958d2ee523a2206206994597c13d831ec7"
+ ]
+}

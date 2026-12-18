@@ -1,0 +1,99 @@
+snapshot block 26443612 timestamp 1795024919 hash 0xd9b7529f2fe05659a6d2e3e8055a84dc0e4c893c0922bdf401b502b6fc0fcd12
+PASS snapshot time | chain: 1795024919 | package: 1795024919
+decimals 9
+--- WGNK balances at the snapshot vs pre-rule amount of the row (v1_wgnk_v2)
+PASS WGNK balance 0xd0162a989355b507f696feec3b835f073fe092d3 (pay_beneficiaries) | chain: 2892400789834 | package: 2892400789834
+PASS WGNK balance 0xa1e16bc461142117207382f02f365407722bfca7 (pay_beneficiaries) | chain: 600000000000 | package: 600000000000
+PASS WGNK balance 0x3ee18b2214aff97000d974cf647e7c347e8fa585 (pay_beneficiaries) | chain: 431159991680 | package: 431159991680
+PASS WGNK balance 0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7 (pay_contract) | chain: 425322289120 | package: 425322289120
+PASS WGNK balance 0x6378457208561584c2e4d5b2dd90a4b0c20043ff (pay_contract) | chain: 14149828131 | package: 14149828131
+PASS WGNK balance 0xe6b738da243e8fa2a0ed5915645789add5de5152 (pay_contract) | chain: 178182496881 | package: 178182496881
+PASS WGNK balance 0xbf2e4d86f5549af6539114e5b75fc8e7849e580c (pay_contract) | chain: 93357751173 | package: 93357751173
+PASS WGNK balance 0xb6b6e4e0660bccbc8ad520ca0718bc7029b92552 (pay_contract) | chain: 15484931838 | package: 15484931838
+PASS WGNK balance 0x8f0382db29d2467bb565c15138ae07ff1730eda8 (pay_contract) | chain: 21157139468 | package: 21157139468
+PASS WGNK balance 0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5 (pay_contract) | chain: 15424602599 | package: 15424602599
+PASS WGNK balance 0x3e07be15370d8b12d80a159a7ef14b9e51869497 (pay_contract) | chain: 9899325007 | package: 9899325007
+PASS WGNK balance 0x12a5c9eeca7424afccecd84ea030cb371a604892 (pay_contract) | chain: 6398490709 | package: 6398490709
+PASS WGNK balance 0x43de2d77bf8027e25dbd179b491e8d64f38398aa (pay_beneficiaries) | chain: 5927672490 | package: 5927672490
+PASS WGNK balance 0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96 (pay_contract) | chain: 5367231740 | package: 5367231740
+PASS WGNK balance 0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02 (pay_contract) | chain: 5306573288 | package: 5306573288
+PASS WGNK balance 0xfee5fee50000062bd986e86502c5acdf989067a0 (pay_contract) | chain: 5225827221 | package: 5225827221
+PASS WGNK balance 0xad3b67bca8935cb510c8d18bd45f0b94f54a968f (pay_contract) | chain: 5187614492 | package: 5187614492
+PASS WGNK balance 0x0d07033f478f3b585397b854df4a7163cbe8986f (pay_contract) | chain: 3697435673 | package: 3697435673
+PASS WGNK balance 0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1 (pay_contract) | chain: 3605002249 | package: 3605002249
+PASS WGNK balance 0x00000688768803bbd44095770895ad27ad6b0d95 (pay_contract) | chain: 2655462648 | package: 2655462648
+PASS WGNK balance 0x00700052c0608f670705380a4900e0a8080010cc (pay_beneficiaries) | chain: 2011983079 | package: 2011983079
+PASS WGNK balance 0x81463b0f960f247f704377661ec81c1fd65b5128 (pay_contract) | chain: 1138286098 | package: 1138286098
+PASS WGNK balance 0xbf7a7b6300efef494cfe81f6c06818673f7e09d0 (pay_contract) | chain: 853140106 | package: 853140106
+PASS WGNK balance 0xb36599414542f6630d411485d968f25592ca9091 (pay_contract) | chain: 816467991 | package: 816467991
+PASS WGNK balance 0xead01808c8b8271f0a150cafee9a9e65dc79d4f1 (pay_beneficiaries, money row) | chain: 0 | package: 0
+PASS WGNK balance 0x0faeb60e1b406c2f84454f169a2512a5792e1aa8 (pay_beneficiaries, money row) | chain: 0 | package: 0
+contracts read: 26
+   (beneficiary-contract) WGNK balance at snapshot 0x45a6e007c874ffc6321d6fb90eac272dd6864bfa 0
+   (beneficiary-contract) WGNK balance at snapshot 0xad2eae16157002a97e11b4201d111e6cd4c977ca 0
+   (beneficiary-contract) WGNK balance at snapshot 0x74eb970cb623634168904a92ca4c54d2d25a6e64 0
+--- Wormhole
+PASS outstandingBridged(WGNK) | chain: 43115999168 | package: 43115999168
+--- deBridge
+PASS debridgeId = keccak(chainId 1, token) | chain: 0x0ce1b9ac01c510835f7579a8b61aa1113905dae4a49ad997aa19736cc9c2df9c | package: 0x0ce1b9ac01c510835f7579a8b61aa1113905dae4a49ad997aa19736cc9c2df9c
+   getDebridge words: [1, 115792089237316195423570985008687907853269984665640564039457584007913129639935, 3833672490, 0, '0x972a7a92d92796a98801a8818bcf91f1648f2f68', 10000, 1]
+PASS getDebridge.balance | chain: 3833672490 | package: 3833672490
+PASS getDebridge.tokenAddress | chain: 0x972a7a92d92796a98801a8818bcf91f1648f2f68 | package: 0x972a7a92d92796a98801a8818bcf91f1648f2f68
+   chainId 1 lockedInStrategies 0 exist 1
+   getDebridgeFeeInfo words: [2094000000, 0]
+PASS getDebridgeFeeInfo.collectedFees | chain: 2094000000 | package: 2094000000
+PASS getDebridgeFeeInfo.withdrawnFees | chain: 0 | package: 0
+--- Ammalgam pool
+   tokens(0..5): ['0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615', '0xe7df68687fa91cb10a4a9c6bcf60f997632c6e32', '0xfb70abecb814cf50bf99138a1cb1c0cf0b2dd8fe', '0x2febe4c2093b2a00be222671cbfabed233fbf649', '0x7d5a0f99698d56dad7b04ee8ff541a70df8cba97', '0x647b66f0262b1c100602a6f7a9cf0111e65147b1']
+PASS tokens(0) = share token | chain: 0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615 | package: 0x42eb53e9d60340c1cd03fd04a0e27a2ad281d615
+PASS tokens(3) = debt token | chain: 0x2febe4c2093b2a00be222671cbfabed233fbf649 | package: 0x2febe4c2093b2a00be222671cbfabed233fbf649
+   totalSupply of the six accounting tokens: [74578969977, 0, 0, 40019998639, 0, 0]
+PASS share token supply | chain: 74578969977 | package: 74578969977
+PASS debt token supply | chain: 40019998639 | package: 40019998639
+PASS other four tokens: zero supply | chain: [0, 0, 0, 0] | package: [0, 0, 0, 0]
+PASS share balance 0x1a411b0fd1f368d2f413a8cbb6aad425c923015b | chain: 1000 | package: 1000
+PASS debt balance 0x1a411b0fd1f368d2f413a8cbb6aad425c923015b | chain: 0 | package: 0
+PASS share balance 0x57fb054732068abc075e72b26b8ace60c1d28dcf | chain: 74557932898 | package: 74557932898
+PASS debt balance 0x57fb054732068abc075e72b26b8ace60c1d28dcf | chain: 40019998639 | package: 40019998639
+PASS share balance 0x74eb970cb623634168904a92ca4c54d2d25a6e64 | chain: 21036079 | package: 21036079
+PASS debt balance 0x74eb970cb623634168904a92ca4c54d2d25a6e64 | chain: 0 | package: 0
+   net positions: {'0x1a411b0fd1f368d2f413a8cbb6aad425c923015b': 1000, '0x57fb054732068abc075e72b26b8ace60c1d28dcf': 34537934259, '0x74eb970cb623634168904a92ca4c54d2d25a6e64': 21036079} sum 34558971338
+PASS pool share 0x57fb054732068abc075e72b26b8ace60c1d28dcf | chain: (34537934259, 34558971338) | package: (34537934259, 34558971338)
+PASS pool share 0x74eb970cb623634168904a92ca4c54d2d25a6e64 | chain: (21036079, 34558971338) | package: (21036079, 34558971338)
+   getReserves: [2892400789834, 414534632, 1795000331] | WGNK balance of the pool 2892400789834
+--- GonkaMarketV2
+PASS market count() | chain: 4 | package: 4
+   offers(0) raw words: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   offers(1) raw words: ['0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a', '0xdac17f958d2ee523a2206206994597c13d831ec7', 0, 1, 0, 160000, 300000000000, 0, 48000000, 0, 1]
+PASS offers(1) maker present | chain: True | package: True
+PASS offers(1) escrow present | chain: True | package: True
+   offers(2) raw words: ['0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a', '0xdac17f958d2ee523a2206206994597c13d831ec7', 1, 1, 0, 170000, 300000000000, 0, 300000000000, 0, 1]
+PASS offers(2) maker present | chain: True | package: True
+PASS offers(2) escrow present | chain: True | package: True
+   offers(3) raw words: ['0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a', '0xdac17f958d2ee523a2206206994597c13d831ec7', 0, 1, 0, 150000, 400000000000, 0, 60000000, 0, 1]
+PASS offers(3) maker present | chain: True | package: True
+PASS offers(3) escrow present | chain: True | package: True
+   offers(4) raw words: ['0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a', '0xdac17f958d2ee523a2206206994597c13d831ec7', 1, 1, 0, 180000, 300000000000, 0, 300000000000, 0, 1]
+PASS offers(4) maker present | chain: True | package: True
+PASS offers(4) escrow present | chain: True | package: True
+   offers(5) raw words: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+PASS escrow of sell offers = WGNK balance | chain: 600000000000 | package: 600000000000
+--- AugustusFeeVault
+PASS getBalance(WGNK,0x08a3c2a819e3de7aca384c798269b3ce1cd0e437) | chain: 155752 | package: 155752
+PASS getBalance(WGNK,0x45a6e007c874ffc6321d6fb90eac272dd6864bfa) | chain: 2011827327 | package: 2011827327
+PASS allocatedFees(WGNK) | chain: 2011983079 | package: 2011983079
+PASS sum of the two accounts = allocatedFees = balance | chain: (2011983079, 2011983079) | package: (2011983079, 2011983079)
+--- kind of every beneficiary address NOW on Ethereum (publicnode) and at the snapshot (mevblocker)
+PASS kind 0x05008c08a20579ca5b9511f4a7b446479863e5e1 | now: key address | at snapshot: key address | nonce now 0 | register: "" | raw code bytes now 0
+PASS kind 0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 | now: key address | at snapshot: key address | nonce now 0 | register: "key address" | raw code bytes now 0
+PASS kind 0x3692dea4346c95eb3957d8022c40373ab2a21369 | now: key address | at snapshot: key address | nonce now 5226 | register: "" | raw code bytes now 0
+PASS kind 0x45a6e007c874ffc6321d6fb90eac272dd6864bfa | now: contract (45 bytes) | at snapshot: contract (45 bytes) | nonce now 1 | register: "contract: other" | raw code bytes now 45
+PASS kind 0x57fb054732068abc075e72b26b8ace60c1d28dcf | now: key address with EIP-7702 delegation -> 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b | at snapshot: key address with EIP-7702 delegation -> 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce now 756 | register: "key address with EIP-7702 delegation" | raw code bytes now 23
+PASS kind 0x64eb4bbcf7395232c7330801027cc7d53d72f1da | now: key address with EIP-7702 delegation -> 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b | at snapshot: key address with EIP-7702 delegation -> 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b | nonce now 86 | register: "key address with EIP-7702 delegation" | raw code bytes now 23
+PASS kind 0x74eb970cb623634168904a92ca4c54d2d25a6e64 | now: contract (171 bytes) | at snapshot: contract (171 bytes) | nonce now 1 | register: "contract: multisig wallet" | raw code bytes now 171
+PASS kind 0x824b8734da970f4746ee10248ee2a7b596881139 | now: key address | at snapshot: key address | nonce now 13 | register: "key address" | raw code bytes now 0
+PASS kind 0xa45a2e929c6d07419ac2b52fa656528f132fe613 | now: key address | at snapshot: key address | nonce now 271 | register: "key address" | raw code bytes now 0
+PASS kind 0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a | now: key address | at snapshot: key address | nonce now 126 | register: "key address" | raw code bytes now 0
+PASS kind 0xad2eae16157002a97e11b4201d111e6cd4c977ca | now: contract (5067 bytes) | at snapshot: contract (5067 bytes) | nonce now 1 | register: "contract: has an owner" | raw code bytes now 5067
+PASS kind 0xde5ce22a56ed76bf7054121500b23a718399feb7 | now: key address | at snapshot: key address | nonce now 111519 | register: "" | raw code bytes now 0
+RESULT eth: {'pass': 72, 'fail': 0, 'noread': 0}

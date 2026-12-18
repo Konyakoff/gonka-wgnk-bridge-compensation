@@ -1,0 +1,14 @@
+{
+ "address": "0x00000688768803bbd44095770895ad27ad6b0d95",
+ "delegatecall_targets": {
+  "0xbc2e6251d1b9dd52f53b0ef324bf36ced4de8861": {
+   "code_bytes": 13546,
+   "name": null,
+   "published": false
+  }
+ },
+ "transactions_traced": [
+  "0x77bc19541bcf9820d629af58199c88b808516483559b2741cd453ae04e3a7105",
+  "0x7acaafb03785b28dce584b5b7b671f041b97acbc08beec2ece26560cc799ba64"
+ ]
+}

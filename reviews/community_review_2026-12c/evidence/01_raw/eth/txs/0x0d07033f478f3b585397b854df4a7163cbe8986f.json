@@ -1,0 +1,272 @@
+{
+ "in_before_snapshot": [],
+ "out_after_snapshot": [],
+ "out_before_snapshot": [
+  {
+   "block": 25566249,
+   "calls_into_contract": [
+    {
+     "caller": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+     "depth": 0,
+     "selector": "0xf7ba87d9",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "depth": 3,
+     "selector": "0xadf38ba1",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+   "path_to_first_call": [
+    {
+     "from": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+     "sel": "0xf7ba87d9",
+     "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xf7ba87d9",
+   "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+   "tx": "0xa2bf387275cab3c50310cd5af6f42a730ec8845f1300f5da72ea971bded1e339",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "to": "0xdd6ba6ca291bc745671eee75bff3769de526e35d"
+    }
+   ]
+  },
+  {
+   "block": 25587148,
+   "calls_into_contract": [
+    {
+     "caller": "0x0389221acbe47f87e6eeadd42fdb70764d4c693d",
+     "depth": 0,
+     "selector": "0xf7ba87d9",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "depth": 3,
+     "selector": "0xadf38ba1",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x0389221acbe47f87e6eeadd42fdb70764d4c693d",
+   "path_to_first_call": [
+    {
+     "from": "0x0389221acbe47f87e6eeadd42fdb70764d4c693d",
+     "sel": "0xf7ba87d9",
+     "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xf7ba87d9",
+   "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+   "tx": "0x57d942599dc012a21f80388eca259725664954ef5e19931d7f13d97fbe4c6fa4",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "to": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e"
+    }
+   ]
+  },
+  {
+   "block": 25620887,
+   "calls_into_contract": [
+    {
+     "caller": "0xc41d490048d0287cc08085db0bb241a560ee5b49",
+     "depth": 0,
+     "selector": "0xda64f0f7",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "depth": 3,
+     "selector": "0xadf38ba1",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+     "depth": 6,
+     "selector": "0xfa461e33",
+     "type": "CALL"
+    }
+   ],
+   "from": "0xc41d490048d0287cc08085db0bb241a560ee5b49",
+   "path_to_first_call": [
+    {
+     "from": "0xc41d490048d0287cc08085db0bb241a560ee5b49",
+     "sel": "0xda64f0f7",
+     "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xda64f0f7",
+   "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+   "tx": "0xcd969416b77b67392830c4662f7417b81b5df94c51d5c0e5c4228b7da1c47851",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "to": "0x456cdf7c03c3c27fc1fef7edba16b75a58fc0ded"
+    }
+   ]
+  },
+  {
+   "block": 25622897,
+   "calls_into_contract": [
+    {
+     "caller": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+     "depth": 0,
+     "selector": "0xda64f0f7",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "depth": 3,
+     "selector": "0xadf38ba1",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+     "depth": 6,
+     "selector": "0xfa461e33",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+   "path_to_first_call": [
+    {
+     "from": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+     "sel": "0xda64f0f7",
+     "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xda64f0f7",
+   "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+   "tx": "0x01b2bc53c4791584f0d4b5623a4145c8e5c5ea149aba90689f6e47b2eb96b767",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "to": "0x456cdf7c03c3c27fc1fef7edba16b75a58fc0ded"
+    }
+   ]
+  },
+  {
+   "block": 25686584,
+   "calls_into_contract": [
+    {
+     "caller": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+     "depth": 0,
+     "selector": "0xda64f0f7",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x111111125421ca6dc452d289314280a0f8842a65",
+     "depth": 3,
+     "selector": "0xadf38ba1",
+     "type": "CALL"
+    },
+    {
+     "caller": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+     "depth": 6,
+     "selector": "0xfa461e33",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+   "path_to_first_call": [
+    {
+     "from": "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+     "sel": "0xda64f0f7",
+     "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xda64f0f7",
+   "to": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+   "tx": "0xb64d4b0fc51a47ccda21ef69f125b86a993207ab0cf92294c99d2c9658e10a3f",
+   "wgnk_out_calls": [
+    {
+     "call": "transfer",
+     "caller": "0x0d07033f478f3b585397b854df4a7163cbe8986f",
+     "to": "0x203ee836d417cf944133bbdd2c62b4bc7388c55d"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "callers_of_contract": [
+   [
+    "0x111111125421ca6dc452d289314280a0f8842a65",
+    5
+   ],
+   [
+    "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+    3
+   ],
+   [
+    "0x203ee836d417cf944133bbdd2c62b4bc7388c55d",
+    3
+   ],
+   [
+    "0x0389221acbe47f87e6eeadd42fdb70764d4c693d",
+    1
+   ],
+   [
+    "0xc41d490048d0287cc08085db0bb241a560ee5b49",
+    1
+   ]
+  ],
+  "out_txs_before_snapshot_total": 5,
+  "out_txs_read": 5,
+  "selectors_on_contract": [
+   [
+    "0xadf38ba1",
+    5
+   ],
+   [
+    "0xda64f0f7",
+    3
+   ],
+   [
+    "0xfa461e33",
+    3
+   ],
+   [
+    "0xf7ba87d9",
+    2
+   ]
+  ],
+  "tx_senders": [
+   [
+    "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba",
+    3
+   ],
+   [
+    "0x0389221acbe47f87e6eeadd42fdb70764d4c693d",
+    1
+   ],
+   [
+    "0xc41d490048d0287cc08085db0bb241a560ee5b49",
+    1
+   ]
+  ],
+  "wgnk_out_call_kinds": [
+   [
+    "transferFrom by 0x111111125421ca6dc452d289314280a0f8842a65",
+    4
+   ],
+   [
+    "transfer by contract itself",
+    1
+   ]
+  ]
+ }
+}

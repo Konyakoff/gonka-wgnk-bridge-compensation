@@ -1,0 +1,118 @@
+{
+ "in_before_snapshot": [
+  {
+   "block": 26262931,
+   "calls_into_contract": [
+    {
+     "caller": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+     "depth": 0,
+     "selector": "0xbe297476",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+   "path_to_first_call": [
+    {
+     "from": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+     "sel": "0xbe297476",
+     "to": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xbe297476",
+   "to": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+   "tx": "0xbfaa99654ff1a7f1e606cb80ea6dbe26fdea482d42f69eb954c6326e4fa8b481",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26263260,
+   "calls_into_contract": [
+    {
+     "caller": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+     "depth": 0,
+     "selector": "0xbe297476",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+   "path_to_first_call": [
+    {
+     "from": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+     "sel": "0xbe297476",
+     "to": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xbe297476",
+   "to": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+   "tx": "0xe36da861df7fb630f8c4e8318f5b738f4ec03cd27084b45869685372752e1a02",
+   "wgnk_out_calls": []
+  }
+ ],
+ "out_after_snapshot": [],
+ "out_before_snapshot": [
+  {
+   "block": 26264690,
+   "calls_into_contract": [
+    {
+     "caller": "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+     "depth": 0,
+     "selector": "0xc280c905",
+     "type": "CALL"
+    }
+   ],
+   "from": "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+   "path_to_first_call": [
+    {
+     "from": "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+     "sel": "0xc280c905",
+     "to": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xc280c905",
+   "to": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+   "tx": "0x848f225a45a333e367cc60d5ed21494ba9167fb5f6e02c2d368856db2224ce25",
+   "wgnk_out_calls": [
+    {
+     "call": "transfer",
+     "caller": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+     "to": "0xde5ce22a56ed76bf7054121500b23a718399feb7"
+    },
+    {
+     "call": "transfer",
+     "caller": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+     "to": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "callers_of_contract": [
+   [
+    "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+    1
+   ]
+  ],
+  "out_txs_before_snapshot_total": 1,
+  "out_txs_read": 1,
+  "selectors_on_contract": [
+   [
+    "0xc280c905",
+    1
+   ]
+  ],
+  "tx_senders": [
+   [
+    "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+    1
+   ]
+  ],
+  "wgnk_out_call_kinds": [
+   [
+    "transfer by contract itself",
+    2
+   ]
+  ]
+ }
+}

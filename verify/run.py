@@ -138,6 +138,18 @@ def main() -> int:
         if pool_ids != {p["pool_id"] for p in json.loads((raw_eth / "v4_extra.json").read_text())["pools"]}:
             problems.append("the list of Uniswap v4 pools with WGNK differs between v4_swap_events and v4_extra")
         print(f"      Uniswap v4 pools with WGNK: {len(pool_ids)}; swap events {len(ref)} in {len({h for h, _ in ref})} transactions, all in the data set: {not (need - set(rcs))}")
+    # v0.4 (C-31): window B ends at block 26,476,573; every data kind the model reads up to that block must reach it
+    from gonka_research.exploit_const import WINDOW_B_END_BLOCK, WINDOW_B_END_TS
+    meta0 = json.loads((work / "raw" / "meta.json").read_text())
+    tr_ = pd.read_parquet(raw_eth / "wgnk_transfers.parquet")
+    reserves_ = json.loads((raw_eth / "forensics.json").read_text())["reserves"]
+    last_tx = max(int(t["blockNumber"], 16) if isinstance(t["blockNumber"], str) else int(t["blockNumber"]) for t in txs_.values())
+    end_ok = (int(meta0["s_end_block"]) == WINDOW_B_END_BLOCK and int(meta0.get("window_b_end_ts") or 0) == WINDOW_B_END_TS and str(WINDOW_B_END_BLOCK) in reserves_
+              and int(tr_["block_number"].max()) <= WINDOW_B_END_BLOCK and last_tx <= WINDOW_B_END_BLOCK
+              and (not ev_p.exists() or json.loads(ev_p.read_text())["blocks"][1] == WINDOW_B_END_BLOCK))
+    if not end_ok:
+        problems.append(f"the data set does not end at the last block of window B ({WINDOW_B_END_BLOCK}): meta.json {meta0['s_end_block']}, last transaction block {last_tx}")
+    print(f"      data set ends at block {meta0['s_end_block']:,} (end of window B); last WGNK transfer in block {int(tr_['block_number'].max()):,}, last transaction in block {last_tx:,}")
     print(f"      raw data complete: internal ETH transfers {len(ints)}/{len(rcs)}, fee recipients {len(blocks & set(miners))}/{len(blocks)} blocks, "
           f"bridge request ids {int(rq_['success'].sum()) - len(no_id)}/{int(rq_['success'].sum())}")
     print("[2/5] model: balances, transactions, liquidity positions, owners …")

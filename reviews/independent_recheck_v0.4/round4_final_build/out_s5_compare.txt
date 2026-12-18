@@ -1,0 +1,95 @@
+register rows: 1357 | my active addresses: 1357 | only in the register: [] | only mine: []
+register_detailed: largest difference of a decimal amount: 8.472707122564316e-07 Counter()
+option 1: list rows 982, my recipients 982, sums of units: {'wgnk_v2_units': 13037036948983547, 'usdt_units': 213385759496, 'usdc_units': 21879208885, 'eth_wei': 34089757407000000000, 'gnk_native_ngonka': 0}
+option 2: list rows 1021, my recipients 1021, sums of units: {'wgnk_v2_units': 13039461423411788, 'usdt_units': 215629075098, 'usdc_units': 22377323008, 'eth_wei': 34313185739000000000, 'gnk_native_ngonka': 0}
+option 3: list rows 1029, my recipients 1029, sums of units: {'wgnk_v2_units': 13040897735664008, 'usdt_units': 225126849008, 'usdc_units': 24304058935, 'eth_wei': 35462575691000000000, 'gnk_native_ngonka': 0}
+below threshold: file 113 mine 113 | GNK part of these rows (option 3): 0.5006003744657237 | largest value of a row, USD: 0.007190598611013481 | rows with money: 0
+                         size    sum  mismatch
+section                                       
+below_threshold           793    793         0
+payout_list             33376  33355        21
+register_detailed       65136  65109        27
+register_detailed_info  20355  20351         4
+register_short          21611  21596        15
+mismatching cells: 67
+section                 column              
+payout_list             sum of usdt_units        3
+                        sum of wgnk_v2_units     3
+                        usdt_units               3
+                        wgnk_v2_units           12
+register_detailed       gnk_ngonka              12
+                        usdt_units               3
+                        wgnk_v2_units           12
+register_detailed_info  category                 2
+                        phi_option2              2
+register_short          gnk                      6
+                        usdt                     3
+                        wgnk_v2                  6
+                       section                                     address                column option        package_value           my_value  equal note
+8884         register_detailed  0x17202376885264105471e8d443786bd6d49ec112            gnk_ngonka     v1        2855221161043      2855221161045  False     
+8893         register_detailed  0x17202376885264105471e8d443786bd6d49ec112         wgnk_v2_units     v1        2855221161043      2855221161045  False     
+8900         register_detailed  0x17202376885264105471e8d443786bd6d49ec112            gnk_ngonka     v2        2855221161043      2855221161045  False     
+8909         register_detailed  0x17202376885264105471e8d443786bd6d49ec112         wgnk_v2_units     v2        2855221161043      2855221161045  False     
+8916         register_detailed  0x17202376885264105471e8d443786bd6d49ec112            gnk_ngonka     v3        2855221161043      2855221161045  False     
+8925         register_detailed  0x17202376885264105471e8d443786bd6d49ec112         wgnk_v2_units     v3        2855221161043      2855221161045  False     
+11278        register_detailed  0x20e63816e5704a2c05f7fc7cccd056dd554d7583            gnk_ngonka     v1        3405616541470      3405616541467  False     
+11287        register_detailed  0x20e63816e5704a2c05f7fc7cccd056dd554d7583         wgnk_v2_units     v1        3405616541470      3405616541467  False     
+11294        register_detailed  0x20e63816e5704a2c05f7fc7cccd056dd554d7583            gnk_ngonka     v2        3405616541470      3405616541467  False     
+11303        register_detailed  0x20e63816e5704a2c05f7fc7cccd056dd554d7583         wgnk_v2_units     v2        3405616541470      3405616541467  False     
+11310        register_detailed  0x20e63816e5704a2c05f7fc7cccd056dd554d7583            gnk_ngonka     v3        3405616541470      3405616541467  False     
+11319        register_detailed  0x20e63816e5704a2c05f7fc7cccd056dd554d7583         wgnk_v2_units     v3        3405616541470      3405616541467  False     
+12286        register_detailed  0x244186297b43ba43c92d68efe78c04170fbc0b10            gnk_ngonka     v1     3886258093525961   3886258093526746  False     
+12295        register_detailed  0x244186297b43ba43c92d68efe78c04170fbc0b10         wgnk_v2_units     v1     3886258093525961   3886258093526746  False     
+12302        register_detailed  0x244186297b43ba43c92d68efe78c04170fbc0b10            gnk_ngonka     v2     3886258093525961   3886258093526746  False     
+12311        register_detailed  0x244186297b43ba43c92d68efe78c04170fbc0b10         wgnk_v2_units     v2     3886258093525961   3886258093526746  False     
+12318        register_detailed  0x244186297b43ba43c92d68efe78c04170fbc0b10            gnk_ngonka     v3     3886258093525961   3886258093526746  False     
+12327        register_detailed  0x244186297b43ba43c92d68efe78c04170fbc0b10         wgnk_v2_units     v3     3886258093525961   3886258093526746  False     
+29979   register_detailed_info  0x57fb054732068abc075e72b26b8ace60c1d28dcf           phi_option2         0.17646975346042376                1.0  False     
+29982   register_detailed_info  0x57fb054732068abc075e72b26b8ace60c1d28dcf              category                          lp          transfers  False     
+36604        register_detailed  0x6c07e00cc3847b687fbde78baa184c5098116c51            gnk_ngonka     v1      891355114689130    891355114689977  False     
+36613        register_detailed  0x6c07e00cc3847b687fbde78baa184c5098116c51         wgnk_v2_units     v1      891355114689130    891355114689977  False     
+36620        register_detailed  0x6c07e00cc3847b687fbde78baa184c5098116c51            gnk_ngonka     v2      891355114689130    891355114689977  False     
+36629        register_detailed  0x6c07e00cc3847b687fbde78baa184c5098116c51         wgnk_v2_units     v2      891355114689130    891355114689977  False     
+36636        register_detailed  0x6c07e00cc3847b687fbde78baa184c5098116c51            gnk_ngonka     v3      891355114689130    891355114689977  False     
+36645        register_detailed  0x6c07e00cc3847b687fbde78baa184c5098116c51         wgnk_v2_units     v3      891355114689130    891355114689977  False     
+38484   register_detailed_info  0x74eb970cb623634168904a92ca4c54d2d25a6e64           phi_option2         0.17646975346042376                1.0  False     
+38487   register_detailed_info  0x74eb970cb623634168904a92ca4c54d2d25a6e64              category                          lp             holder  False     
+48387        register_detailed  0x94f54486593069fd969737889f957b4b8be4fbfb            usdt_units     v1           7001415033         7001415032  False     
+48403        register_detailed  0x94f54486593069fd969737889f957b4b8be4fbfb            usdt_units     v2           7001415033         7001415032  False     
+48419        register_detailed  0x94f54486593069fd969737889f957b4b8be4fbfb            usdt_units     v3           7001415033         7001415032  False     
+86494              payout_list  0x17202376885264105471e8d443786bd6d49ec112         wgnk_v2_units     v1        2855221161043      2855221161045  False     
+86813              payout_list  0x20e63816e5704a2c05f7fc7cccd056dd554d7583         wgnk_v2_units     v1        3405616541470      3405616541467  False     
+86956              payout_list  0x244186297b43ba43c92d68efe78c04170fbc0b10         wgnk_v2_units     v1     3886258093525961   3886258093526746  False     
+89948              payout_list  0x6c07e00cc3847b687fbde78baa184c5098116c51         wgnk_v2_units     v1      891355114689130    891355114689977  False     
+91500              payout_list  0x94f54486593069fd969737889f957b4b8be4fbfb            usdt_units     v1           7001415033         7001415032  False     
+96296              payout_list                                    option 1  sum of wgnk_v2_units     v1    13037036948983547  13037036948985178  False     
+96297              payout_list                                    option 1     sum of usdt_units     v1         213385759496       213385759495  False     
+97337              payout_list  0x17202376885264105471e8d443786bd6d49ec112         wgnk_v2_units     v2        2855221161043      2855221161045  False     
+97667              payout_list  0x20e63816e5704a2c05f7fc7cccd056dd554d7583         wgnk_v2_units     v2        3405616541470      3405616541467  False     
+97810              payout_list  0x244186297b43ba43c92d68efe78c04170fbc0b10         wgnk_v2_units     v2     3886258093525961   3886258093526746  False     
+100901             payout_list  0x6c07e00cc3847b687fbde78baa184c5098116c51         wgnk_v2_units     v2      891355114689130    891355114689977  False     
+102552             payout_list  0x94f54486593069fd969737889f957b4b8be4fbfb            usdt_units     v2           7001415033         7001415032  False     
+107535             payout_list                                    option 2  sum of wgnk_v2_units     v2    13039461423411788  13039461423413419  False     
+107536             payout_list                                    option 2     sum of usdt_units     v2         215629075098       215629075097  False     
+108576             payout_list  0x17202376885264105471e8d443786bd6d49ec112         wgnk_v2_units     v3        2855221161043      2855221161045  False     
+108917             payout_list  0x20e63816e5704a2c05f7fc7cccd056dd554d7583         wgnk_v2_units     v3        3405616541470      3405616541467  False     
+109060             payout_list  0x244186297b43ba43c92d68efe78c04170fbc0b10         wgnk_v2_units     v3     3886258093525961   3886258093526746  False     
+112195             payout_list  0x6c07e00cc3847b687fbde78baa184c5098116c51         wgnk_v2_units     v3      891355114689130    891355114689977  False     
+113857             payout_list  0x94f54486593069fd969737889f957b4b8be4fbfb            usdt_units     v3           7001415033         7001415032  False     
+118862             payout_list                                    option 3  sum of wgnk_v2_units     v3    13040897735664008  13040897735665639  False     
+118863             payout_list                                    option 3     sum of usdt_units     v3         225126849008       225126849007  False     
+122560          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10                   gnk     v1       3886258.093526     3886258.093527  False     
+122561          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10                  usdt     v1         126430.96399      126430.963991  False     
+122565          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10               wgnk_v2     v1       3886258.093526     3886258.093527  False     
+122567          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10                   gnk     v2       3886258.093526     3886258.093527  False     
+122568          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10                  usdt     v2         126430.96399      126430.963991  False     
+122572          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10               wgnk_v2     v2       3886258.093526     3886258.093527  False     
+122574          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10                   gnk     v3       3886258.093526     3886258.093527  False     
+122575          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10                  usdt     v3         126430.96399      126430.963991  False     
+122579          register_short  0x244186297b43ba43c92d68efe78c04170fbc0b10               wgnk_v2     v3       3886258.093526     3886258.093527  False     
+128545          register_short  0x6c07e00cc3847b687fbde78baa184c5098116c51                   gnk     v1        891355.114689       891355.11469  False     
+128550          register_short  0x6c07e00cc3847b687fbde78baa184c5098116c51               wgnk_v2     v1        891355.114689       891355.11469  False     
+128552          register_short  0x6c07e00cc3847b687fbde78baa184c5098116c51                   gnk     v2        891355.114689       891355.11469  False     
+128557          register_short  0x6c07e00cc3847b687fbde78baa184c5098116c51               wgnk_v2     v2        891355.114689       891355.11469  False     
+128559          register_short  0x6c07e00cc3847b687fbde78baa184c5098116c51                   gnk     v3        891355.114689       891355.11469  False     
+128564          register_short  0x6c07e00cc3847b687fbde78baa184c5098116c51               wgnk_v2     v3        891355.114689       891355.11469  False     

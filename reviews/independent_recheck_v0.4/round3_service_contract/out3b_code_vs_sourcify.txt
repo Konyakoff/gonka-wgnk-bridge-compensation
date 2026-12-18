@@ -1,0 +1,3 @@
+chain code at snapshot == Sourcify onchainBytecode: True 32332 32332
+recompiled == onchain (after immutables?): False | transformations: ['immutable', 'immutable', 'immutable', 'immutable', 'immutable', 'immutable', 'immutable', 'immutable', 'immutable', 'immutable', 'immutable']
+proxyResolution: {'isProxy': False, 'proxyType': None, 'implementations': []}

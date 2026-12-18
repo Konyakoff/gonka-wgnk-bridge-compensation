@@ -3,14 +3,16 @@
 that the data set does not have yet.
 
     python tools/collect_v4_swaps.py [--rpc-logs URL] [--skip-initialize]      # public Ethereum RPC, no API key
+    ETH_RPC_LOGS=<node> python tools/collect_v4_swaps.py                       # the node for eth_getLogs from the environment
 
 Why (v0.3): the transaction set of v0.1 and v0.2 was built from WGNK `Transfer` logs plus liquidity events. A Uniswap v4
 swap that buys WGNK in one pool and sells it in another is settled inside the PoolManager and emits no WGNK transfer, so
-such transactions were missing (three of them between the attack and the data freeze).
+such transactions were missing (three of them between the attack and the data freeze). Since v0.4 the scan reaches the end
+of window B, block 26,476,573 (up to v0.3: the data freeze, block 26,475,449).
 
 Writes data/raw/eth/v4_swap_events.json.gz — the reference list the checks compare the data set with:
   pools_initialize        every `Initialize` event of the PoolManager with WGNK as one of the currencies (the list of pools);
-  swap, donate            every `Swap` / `Donate` event of those pools from the attack to the data freeze;
+  swap, donate            every `Swap` / `Donate` event of those pools from the attack to the end of window B;
   modify_liquidity_txs    the transactions with a `ModifyLiquidity` event of those pools in the same blocks (cross-check of
                           data/raw/eth/v4_modify.parquet);
   v3_collect_protocol     for reference only: Uniswap's protocol-fee collections from the two v3 pools (no WGNK moves, the
@@ -25,6 +27,7 @@ from __future__ import annotations
 import argparse
 import gzip
 import json
+import os
 import time
 import urllib.request
 from pathlib import Path
@@ -34,7 +37,7 @@ RAW = REPO / "data" / "raw" / "eth"
 WGNK = "0x972a7a92d92796a98801a8818bcf91f1648f2f68"
 POOL_MANAGER = "0x000000000004444c5dc75cb358380d2e3de08a90"
 V3_POOLS = ("0x203ee836d417cf944133bbdd2c62b4bc7388c55d", "0xdbc0edbced03c87a7f287f9949e01c012511f117")
-KEY_BLOCK, FREEZE_BLOCK = 26_443_607, 26_475_449
+KEY_BLOCK, END_BLOCK = 26_443_607, 26_476_573      # attack start; end of window B (v0.4, C-31; the data freeze was block 26,475,449)
 SCAN_FROM = 24_800_000                    # well before the first pool with WGNK (block 25,248,811)
 TOPICS = {"initialize": "0xdd466e674ea557f56295e2d0218a125ea4b4f0f6f3307b95f85e6110838d6438",
           "swap": "0x40e9cecb9f5f1f1c5b9c97dec2917b7ee92e57ba5563708daca94dd84ad7112f",
@@ -77,7 +80,7 @@ def get_logs(url: str, flt: dict, lo: int, hi: int) -> list:
         if r.get("result") is not None:
             out += r["result"]
             b, fails = e + 1, 0
-        elif (r.get("error") or {}).get("code") == -32005 and step > 50:
+        elif step > 50:                                  # the node refuses the range (too many blocks or logs): a smaller step
             step //= 2
         else:
             fails += 1
@@ -104,7 +107,7 @@ def wz(name: str, obj, **kw) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--rpc-logs", default="https://rpc.mevblocker.io")
+    ap.add_argument("--rpc-logs", default=os.environ.get("ETH_RPC_LOGS", "https://rpc.mevblocker.io"))
     ap.add_argument("--skip-initialize", action="store_true", help="take the list of pools from v4_extra.json.gz instead of scanning Initialize events")
     args = ap.parse_args()
     known = {p["pool_id"]: p for p in jz("v4_extra.json.gz")["pools"]}
@@ -113,18 +116,18 @@ def main() -> int:
         init_rows = [{"pool_id": p["pool_id"], "block": int(p["block"]), "currency0": p["currency0"], "currency1": p["currency1"]} for p in known.values()]
         init_src = "v4_extra.json.gz (no scan)"
     else:
-        init = (get_logs(args.rpc_logs, {"address": POOL_MANAGER, "topics": [TOPICS["initialize"], None, w32]}, SCAN_FROM, FREEZE_BLOCK)
-                + get_logs(args.rpc_logs, {"address": POOL_MANAGER, "topics": [TOPICS["initialize"], None, None, w32]}, SCAN_FROM, FREEZE_BLOCK))
+        init = (get_logs(args.rpc_logs, {"address": POOL_MANAGER, "topics": [TOPICS["initialize"], None, w32]}, SCAN_FROM, END_BLOCK)
+                + get_logs(args.rpc_logs, {"address": POOL_MANAGER, "topics": [TOPICS["initialize"], None, None, w32]}, SCAN_FROM, END_BLOCK))
         init_rows = sorted(({"pool_id": l["topics"][1], "block": int(l["blockNumber"], 16), "currency0": "0x" + l["topics"][2][-40:],
                              "currency1": "0x" + l["topics"][3][-40:]} for l in init), key=lambda r: (r["block"], r["pool_id"]))
-        init_src = f"PoolManager Initialize events with WGNK as currency0 or currency1, blocks {SCAN_FROM:,}-{FREEZE_BLOCK:,}"
+        init_src = f"PoolManager Initialize events with WGNK as currency0 or currency1, blocks {SCAN_FROM:,}-{END_BLOCK:,}"
     ids = sorted({r["pool_id"] for r in init_rows})
     if set(ids) != set(known):
         raise SystemExit(f"pools with WGNK on chain differ from v4_extra.json.gz: on chain only {sorted(set(ids) - set(known))}, in the data only {sorted(set(known) - set(ids))}")
     print("pools with WGNK:", len(ids), flush=True)
 
     def events(topic: str) -> list:
-        ev = get_logs(args.rpc_logs, {"address": POOL_MANAGER, "topics": [TOPICS[topic], ids]}, KEY_BLOCK, FREEZE_BLOCK)
+        ev = get_logs(args.rpc_logs, {"address": POOL_MANAGER, "topics": [TOPICS[topic], ids]}, KEY_BLOCK, END_BLOCK)
         return sorted(ev, key=lambda l: (int(l["blockNumber"], 16), int(l["logIndex"], 16)))
 
     swap = [{"block": int(l["blockNumber"], 16), "tx_hash": l["transactionHash"], "log_index": int(l["logIndex"], 16), "pool_id": l["topics"][1],
@@ -133,10 +136,12 @@ def main() -> int:
     modify_txs = sorted({l["transactionHash"] for l in events("modify_liquidity")})
     cp = []
     for p in V3_POOLS:
-        cp += get_logs(args.rpc_logs, {"address": p, "topics": [TOPICS["v3_collect_protocol"]]}, KEY_BLOCK, FREEZE_BLOCK)
+        cp += get_logs(args.rpc_logs, {"address": p, "topics": [TOPICS["v3_collect_protocol"]]}, KEY_BLOCK, END_BLOCK)
     cp_rows = sorted(({"block": int(l["blockNumber"], 16), "tx_hash": l["transactionHash"], "log_index": int(l["logIndex"], 16), "pool": l["address"].lower(),
                        "amount0": str(int(l["data"][2:66], 16)), "amount1": str(int(l["data"][66:130], 16))} for l in cp), key=lambda r: (r["block"], r["log_index"]))
-    out = {"source": f"public Ethereum RPC eth_getLogs ({args.rpc_logs}), PoolManager {POOL_MANAGER}", "blocks": [KEY_BLOCK, FREEZE_BLOCK], "topics": TOPICS,
+    # the address of a node given in the environment may carry a key: it is never written into the data
+    node = args.rpc_logs if args.rpc_logs in RPC_ANY else "a node given in the environment, address not recorded"
+    out = {"source": f"Ethereum RPC eth_getLogs ({node}), PoolManager {POOL_MANAGER}", "blocks": [KEY_BLOCK, END_BLOCK], "topics": TOPICS,
            "pools_source": init_src, "pools_initialize": init_rows, "swap": swap, "donate": donate, "modify_liquidity_txs": modify_txs,
            "v3_collect_protocol_note": "reference only: Uniswap's protocol-fee collections from the two v3 pools; no WGNK moves; not part of the transaction set",
            "v3_collect_protocol": cp_rows}

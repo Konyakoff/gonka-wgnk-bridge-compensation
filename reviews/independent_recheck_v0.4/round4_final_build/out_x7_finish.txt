@@ -1,0 +1,48 @@
+payout-cell view: addresses 1357 | cells 20355 | differing 15 | paid flags 4071 differing 0
+   0x244186297b43ba43c92d68efe78c04170fbc0b10 v1 GNK: package 3886258093525961 mine 3886258093526746 diff +0.000000785 = +0.000000112 USD
+   0x244186297b43ba43c92d68efe78c04170fbc0b10 v2 GNK: package 3886258093525961 mine 3886258093526746 diff +0.000000785 = +0.000000112 USD
+   0x244186297b43ba43c92d68efe78c04170fbc0b10 v3 GNK: package 3886258093525961 mine 3886258093526746 diff +0.000000785 = +0.000000112 USD
+   0x6c07e00cc3847b687fbde78baa184c5098116c51 v1 GNK: package 891355114689130 mine 891355114689977 diff +0.000000847 = +0.000000121 USD
+   0x6c07e00cc3847b687fbde78baa184c5098116c51 v2 GNK: package 891355114689130 mine 891355114689977 diff +0.000000847 = +0.000000121 USD
+   0x6c07e00cc3847b687fbde78baa184c5098116c51 v3 GNK: package 891355114689130 mine 891355114689977 diff +0.000000847 = +0.000000121 USD
+   0x94f54486593069fd969737889f957b4b8be4fbfb v1 USDT: package 7001415033 mine 7001415032 diff -0.000001000 = -0.000001000 USD
+   0x94f54486593069fd969737889f957b4b8be4fbfb v2 USDT: package 7001415033 mine 7001415032 diff -0.000001000 = -0.000001000 USD
+   0x94f54486593069fd969737889f957b4b8be4fbfb v3 USDT: package 7001415033 mine 7001415032 diff -0.000001000 = -0.000001000 USD
+   0x20e63816e5704a2c05f7fc7cccd056dd554d7583 v1 GNK: package 3405616541470 mine 3405616541467 diff -0.000000003 = -0.000000000 USD
+   0x20e63816e5704a2c05f7fc7cccd056dd554d7583 v2 GNK: package 3405616541470 mine 3405616541467 diff -0.000000003 = -0.000000000 USD
+   0x20e63816e5704a2c05f7fc7cccd056dd554d7583 v3 GNK: package 3405616541470 mine 3405616541467 diff -0.000000003 = -0.000000000 USD
+   0x17202376885264105471e8d443786bd6d49ec112 v1 GNK: package 2855221161043 mine 2855221161045 diff +0.000000002 = +0.000000000 USD
+   0x17202376885264105471e8d443786bd6d49ec112 v2 GNK: package 2855221161043 mine 2855221161045 diff +0.000000002 = +0.000000000 USD
+   0x17202376885264105471e8d443786bd6d49ec112 v3 GNK: package 2855221161043 mine 2855221161045 diff +0.000000002 = +0.000000000 USD
+   sum of differences per option, USD (GNK part at p0): {'v1': -7.671955742325562e-07, 'v2': -7.671955742325562e-07, 'v3': -7.671955742325562e-07}
+   largest GNK difference: 8.47e-07 WGNK = 1.2089843569897296e-07 USD at p0
+changes vs v0.3, mine (base units): 228 cells at 76 addresses | of them base-unit noise at the five liquidity providers: 15 | others: 213 at 71 addresses
+   package file: 213 rows at 71 addresses | only mine (not noise): [] | only in the file: []
+   values of the common rows (the file keeps full decimals, the units are floored; tolerance below one base unit): differing 0
+   currencies changed: {'GNK': 189, 'USDT': 16, 'ETH': 6, 'USDC': 2} | corrections in the file: {'C-22': 42, 'C-24': 9, 'C-23': 3, 'C-24, C-32': 3, 'C-25': 12, 'C-27': 3, 'C-29': 9, 'C-30': 10, 'C-31': 8, 'C-32': 114}
+  seller of 264.27 WGNK                      0x1e215ecf v1: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid False | v2: money rc1 1.026536 -> mine 0.203942 (pkg 0.203942), GNK rc1 0.000000000 -> mine 0.000000000, paid True | v3: money rc1 4.106144 -> mine 0.815768 (pkg 0.815768), GNK rc1 0.000000000 -> mine 0.000000000, paid True
+      category b_only phi2 0.250000 net_b 0.815768 | rc1 phi2 0.25 pkg phi2 0.25
+  LP in range of the pool of the sale        0xd9a22cd1 v1: money rc1 406.823879 -> mine 406.823879 (pkg 406.823879), GNK rc1 5748.037431948 -> mine 5748.037431948, paid True | v2: money rc1 414.212449 -> mine 414.932713 (pkg 414.932713), GNK rc1 5748.037431948 -> mine 5748.037431948, paid True | v3: money rc1 440.778332 -> mine 444.094207 (pkg 444.094207), GNK rc1 5748.037431948 -> mine 5748.037431948, paid True
+      category lp phi2 0.217568 net_b 37.270328 | rc1 phi2 0.21760238002783852 pkg phi2 0.21756808212007792
+  LP of the pool of the sale, out of range   0x30d87c1c v1: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 850.606929922 -> mine 850.606929922, paid True | v2: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 850.606929922 -> mine 850.606929922, paid True | v3: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 850.606929922 -> mine 850.606929922, paid True
+      category lp phi2 1.000000 net_b 0.000000 | rc1 phi2 1.0 pkg phi2 1.0
+  LP 0x17202376                              0x17202376 v1: money rc1 27.473527 -> mine 27.473527 (pkg 27.473527), GNK rc1 2855.221161044 -> mine 2855.221161045, paid True | v2: money rc1 27.473527 -> mine 27.473527 (pkg 27.473527), GNK rc1 2855.221161044 -> mine 2855.221161045, paid True | v3: money rc1 27.473527 -> mine 27.473527 (pkg 27.473527), GNK rc1 2855.221161044 -> mine 2855.221161045, paid True
+      category lp phi2 1.000000 net_b -24.638805 | rc1 phi2 1.0 pkg phi2 1.0
+  LP 0x20e63816                              0x20e63816 v1: money rc1 760.510834 -> mine 760.510834 (pkg 760.510834), GNK rc1 3405.616541471 -> mine 3405.616541467, paid True | v2: money rc1 760.510834 -> mine 760.510834 (pkg 760.510834), GNK rc1 3405.616541471 -> mine 3405.616541467, paid True | v3: money rc1 760.510834 -> mine 760.510834 (pkg 760.510834), GNK rc1 3405.616541471 -> mine 3405.616541467, paid True
+      category lp phi2 1.000000 net_b 0.000000 | rc1 phi2 1.0 pkg phi2 1.0
+  sender of 5 WGNK                           0x24e5085c v1: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 60.000000000 -> mine 60.000000000, paid True | v2: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 60.000000000 -> mine 60.000000000, paid True | v3: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 60.000000000 -> mine 60.000000000, paid True
+      category holder phi2 1.000000 net_b 0.000000 | rc1 phi2 1.0 pkg phi2 1.0
+  receiver of 5 WGNK                         0xab089864 v1: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid False | v2: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid False | v3: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid False
+      category transfers phi2 1.000000 net_b 0.000000 | rc1 phi2 - pkg phi2 1.0
+  R3 contract                                0x0faeb60e v1: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid False | v2: money rc1 0.000000 -> mine 41.152650 (pkg 41.152650), GNK rc1 0.000000000 -> mine 0.000000000, paid True | v3: money rc1 0.000000 -> mine 254.913300 (pkg 254.913300), GNK rc1 0.000000000 -> mine 0.000000000, paid True
+      category b_only phi2 0.161438 net_b 254.913300 | rc1 phi2 0.16143783003868376 pkg phi2 0.16143783003868376
+  R3 multisig                                0xffc41198 v1: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid None | v2: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid None | v3: money rc1 0.000000 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid None
+  R3 contract                                0xead01808 v1: money rc1 0.000000 -> mine 2.715528 (pkg 2.715528), GNK rc1 0.000000000 -> mine 0.000000000, paid True | v2: money rc1 0.000000 -> mine 2.715528 (pkg 2.715528), GNK rc1 0.000000000 -> mine 0.000000000, paid True | v3: money rc1 0.000000 -> mine 2.715528 (pkg 2.715528), GNK rc1 0.000000000 -> mine 0.000000000, paid True
+      category trader_loss phi2 1.000000 net_b 0.000000 | rc1 phi2 1.0 pkg phi2 1.0
+  R3 key                                     0xa45a2e92 v1: money rc1 2.715528 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid None | v2: money rc1 2.715528 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid None | v3: money rc1 2.715528 -> mine 0.000000 (pkg 0.000000), GNK rc1 0.000000000 -> mine 0.000000000, paid None
+  R4 money change at the five addresses, v1 0.0 USD
+  R4 money change at the five addresses, v2 -0.10233 USD
+  R4 money change at the five addresses, v3 0.025498 USD
+pool row 0xd0162a98 in my computation: category holder_traded | phi2 0.17646975346042382 | net_b 47.495032 | has_b True | k_pool of option 2 0.2175680821200779
+   0x57fb0547 own row: True | my category transfers | pkg lp | amounts equal in all options: True
+   0x74eb970c own row: False | my category holder | pkg lp | amounts equal in all options: True

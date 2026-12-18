@@ -7,7 +7,7 @@ The GNK part of a payout is paid as WGNK v2 to the payee's Ethereum address; onl
 attack (and the GNK → WGNK requests that were never minted) are paid as native GNK on Gonka. The script checks that
 every address is a well-formed Ethereum address that is listed once and is not the attacker's, that the WGNK v2 amount
 rests on WGNK the address really had at the snapshot (the wallet balance is recomputed here from the raw transfer log,
-independently of the model), that the two forms add up to the checked total, and (v0.3, C-21) that every contract of the register has a decision and is paid only as that decision says.
+independently of the model), that the two forms add up to the checked total, and (v0.3: C-21; v0.4: C-22 … C-26) that every contract of the register has a decision and is paid only as that decision says.
 Exit code 1 on any problem.
 """
 from __future__ import annotations
@@ -111,13 +111,17 @@ def main() -> int:
     fl_ = pd.read_csv(reg / "bridge_requests_in_flight.csv")
     bad_s = [s for s in fl_["gonka_sender"] if not re.fullmatch(r"gonka1[0-9a-z]{38}", str(s))]
     per_sender = fl_.groupby("gonka_sender")["gnk"].transform("sum")
-    want = ["native GNK to the Gonka sender" if g >= 0.5 else "below the payout threshold (0.5 GNK per sender) - not paid" for g in per_sender]
+    # v0.4 (C-32): one payout threshold for everything - 0.01 USD; a GNK amount is valued at the pre-hack price p0
+    p0_ = float(pd.read_csv(reg / "parameters_and_totals.csv").set_index("parameter").at["p0_usd_per_wgnk", "value"])
+    listed = per_sender * p0_ >= 0.01
+    want = ["native GNK to the Gonka sender" if ok_ else "below the payout threshold (0.01 USD at the pre-hack price, per sender) - not paid" for ok_ in listed]
     if bad_s or list(fl_["payout_form"]) != want:
         problems.append(f"requests in flight: malformed sender or payout form ({len(bad_s)})")
-    refunded = fl_[per_sender >= 0.5]
+    refunded = fl_[listed]
     out["requests_in_flight"] = {"requests": int(len(fl_)), "senders": int(fl_["gonka_sender"].nunique()), "gnk": float(fl_["gnk"].sum()),
                                  "senders_refunded": int(refunded["gonka_sender"].nunique()), "gnk_refunded": float(refunded["gnk"].sum()),
-                                 "senders_below_threshold": int(fl_.loc[per_sender < 0.5, "gonka_sender"].nunique()), "gnk_below_threshold": float(fl_.loc[per_sender < 0.5, "gnk"].sum())}
+                                 "senders_below_threshold": int(fl_.loc[~listed, "gonka_sender"].nunique()), "gnk_below_threshold": float(fl_.loc[~listed, "gnk"].sum()),
+                                 "payout_threshold_usd": 0.01}
 
     # 5. kind of every payee address now, against the kind recorded on 19 Nov 2026
     code = json.loads(gzip.decompress((REPO / "data" / "raw" / "eth" / "payee_code.json.gz").read_bytes()))
@@ -175,13 +179,104 @@ def main() -> int:
               for k, g in table[table["payee_eth_address"].isin(set(notes["payee_eth_address"]) - set(bens["beneficiary_eth_address"]))].groupby("decision")}
     by_reason = {k: {"contracts": int(len(g)), "v1_wgnk_v2": float(g["v1_wgnk_v2"].sum()), "v3_usdt": float(g["v3_usdt"].sum())}
                  for k, g in table[table["decision"] == "not_paid"].groupby("reason")}
+    # v0.4 (C-23 … C-26): the shares of contract_beneficiaries.csv against the raw data they are derived from, and the parts that
+    # are not issued against what the listed shares leave over
+    by_reason_all = {k: {"contracts": int(len(g)), "decision": str(g["decision"].iloc[0]), **{f"{v}_wgnk_v2": float(g[f"{v}_wgnk_v2"].sum()) for v in OPTIONS}, "v3_usdt": float(g["v3_usdt"].sum())}
+                     for k, g in table[table["payee_eth_address"].isin(set(notes["payee_eth_address"]) - set(bens["beneficiary_eth_address"]))].groupby("reason")}
+    ev = json.loads(gzip.decompress((REPO / "data" / "raw" / "eth" / "contract_evidence.json.gz").read_bytes()))
+    br_path = REPO / "data" / "raw" / "bridges" / "bridged_wgnk.json.gz"
+    br = json.loads(gzip.decompress(br_path.read_bytes())) if br_path.exists() else None
+    ni_path = reg / "contract_amounts_not_issued.csv"
+    ni = pd.read_csv(ni_path, dtype=str) if ni_path.exists() else pd.DataFrame(columns=["contract_eth_address", "part", "wgnk_units", "wgnk", "reason", "evidence"])
+    why = dict(zip(notes["payee_eth_address"], notes["reason"]))
+    num = {(b.contract_eth_address, b.beneficiary_eth_address): (int(b.share_numerator), int(b.share_denominator)) for b in bens.itertuples(index=False)}
+    not_issued = {"rows": int(len(ni)), "wgnk": 0.0, "by_contract": {}}
+    for c, g in bens.groupby("contract_eth_address"):
+        r_ = why.get(c)
+        units = round(float(trow.at[c, "v1_wgnk_v2"]) * 1e9)                         # the contract's amount in base units (9 decimals)
+        left = units - sum(units * int(n_) // int(d_) for n_, d_ in zip(g["share_numerator"], g["share_denominator"]))
+        listed = int(ni.loc[ni["contract_eth_address"] == c, "wgnk_units"].astype(int).sum())
+        if abs(left - listed) > len(g) + 1:                                          # one unit of rounding per share
+            problems.append(f"{c}: the listed shares leave {left} units of WGNK, contract_amounts_not_issued.csv lists {listed}")
+        if listed:
+            not_issued["by_contract"][c] = listed / 1e9
+            not_issued["wgnk"] += listed / 1e9
+        if r_ == "ledger_pool_shares":
+            st = ev["share_tokens"][c]
+            sh, debt = {k: int(v) for k, v in st["holders_at_snapshot"].items()}, {k: int(v) for k, v in st["debt_token"]["holders_at_snapshot"].items()}
+            net = {a: sh.get(a, 0) - debt.get(a, 0) for a in set(sh) | set(debt)}
+            if any(int(v) for v in st["other_tokens_supply_at_snapshot"].values()) or min(net.values()) < 0:
+                problems.append(f"{c}: the pool has other accounting tokens in supply or a negative net position - the split by net position does not hold")
+            for (c_, a), (n_, d_) in num.items():
+                if c_ == c and (n_ != net.get(a) or d_ != sum(net.values())):
+                    problems.append(f"{c}: the share of {a} is not its net position in the pool's books ({net.get(a)} of {sum(net.values())})")
+        elif r_ == "ledger_offers":
+            mo = ev["ledgers"]["market_offers"]
+            makers = {o["maker"] for o in mo["offers"].values() if o["sells"] and o["status"] == 0 and int(o["escrow"])}
+            if mo["wgnk_in_escrow_of_sell_offers"] != mo["wgnk_balance"] or makers != set(g["beneficiary_eth_address"]) or len(makers) != 1:
+                problems.append(f"{c}: the beneficiaries are not exactly the makers of the sell offers that hold the contract's WGNK")
+        elif r_ == "ledger_accounts":
+            fv = ev["ledgers"]["fee_vault_accounts"]
+            if not (fv["sum_of_accounts"] == fv["allocatedFees"] == fv["wgnk_balance"]):
+                problems.append(f"{c}: the accounts read do not add up to the vault's allocated fees and balance")
+            for (c_, a), (n_, d_) in num.items():
+                if c_ == c and (str(n_) != fv["accounts"].get(a) or str(d_) != fv["wgnk_balance"]):
+                    problems.append(f"{c}: the share of {a} is not its balance in the vault's books")
+        elif r_ == "wrapped_token_holders":
+            if br is None:
+                problems.append("data/raw/bridges/bridged_wgnk.json.gz is missing")
+                continue
+            want = {}
+            if c == br["ethereum"]["wormhole"]["bridge"]:
+                arb, bal = br["arbitrum"], int(br["ethereum"]["wormhole"]["wgnk_balance_units"])
+                if int(arb["total_supply_units"]) + int(br["solana"]["supply_units_now"]) * 10 != bal or int(br["ethereum"]["wormhole"]["outstandingBridged_8_decimals"]) * 10 != bal:
+                    problems.append(f"{c}: the wrapped supply on the other networks does not equal the bridge's balance")
+                pm = arb["uniswap_v4"]
+                pos = [p_ for pool in pm["pools"] for p_ in pool["positions"] if int(p_["liquidity"]) > 0]
+                direct = {h["address"]: int(h["units"]) for h in arb["holders"] if h["kind_on_arbitrum"].startswith("key address") and h["kind_on_ethereum_now"].startswith("key address")}
+                if len(pm["pools"]) == 1 and len({p_["owner_at_block"] for p_ in pos}) == 1 and pos[0]["owner_kind_on_ethereum_now"].startswith("key address"):
+                    o_ = pos[0]["owner_at_block"]
+                    want[o_] = int(pm["token_balance_units"]) - int(pm["protocol_fees_accrued_units"]) + direct.get(o_, 0)
+                else:
+                    problems.append(f"{c}: more than one Uniswap v4 pool, position or owner on Arbitrum - the share of the position owner must be computed per position")
+            else:
+                hyp, bal = br["hyperevm"], int(br["ethereum"]["debridge"]["wgnk_balance_units"])
+                if int(hyp["total_supply_units"]) != int(br["ethereum"]["debridge"]["locked_balance_units"]) or \
+                        int(br["ethereum"]["debridge"]["locked_balance_units"]) + int(br["ethereum"]["debridge"]["collected_fees_units"]) != bal:
+                    problems.append(f"{c}: the gate's books (locked balance, collected fees) and the wrapped supply do not add up to its balance")
+                want = {h["address"]: int(h["units"]) for h in hyp["holders"] if h["kind_on_hyperevm"].startswith("key address") and h["kind_on_ethereum_now"].startswith("key address")}
+            got = {a: n_ for (c_, a), (n_, d_) in num.items() if c_ == c}
+            if got != want or any(d_ != bal for (c_, a), (n_, d_) in num.items() if c_ == c):
+                problems.append(f"{c}: the beneficiaries are not exactly the key-address holders of the wrapped token with their units: {sorted(set(got) ^ set(want))[:3]}")
+            if (g["scope"] != "wgnk").any():
+                problems.append(f"{c}: a holder of a wrapped token must receive a share of the WGNK part only (scope wgnk)")
+    not_issued.update({"contract_rule_rows": int(ni["contract_eth_address"].isin(set(bens["contract_eth_address"])).sum()), "contract_rule_wgnk": not_issued["wgnk"]})
+    # v0.4 (C-33, audit finding F-10): WGNK that lay in the two Uniswap v3 pools and in the Uniswap v4 PoolManager above all liquidity
+    # positions at the snapshot (protocol fees not collected, rounding) is booked to no address by the pools: it is listed as not
+    # issued, like the same record of the pool on Arbitrum. The three rows must equal the reconciliation of the model.
+    rec_ = json.loads((REPO / "model" / "checks_reconciliation.json").read_text())
+    uni = {p_.lower(): v_["pool_balance"] - v_["positions"] for p_, v_ in rec_["lp_vs_pool_snap"].items()}
+    uni["0x000000000004444c5dc75cb358380d2e3de08a90"] = rec_["lp_vs_pm_snap"]["pool_manager_balance"] - rec_["lp_vs_pm_snap"]["positions_v4"]
+    uni_w = 0.0
+    for a_, left_ in uni.items():
+        listed = int(ni.loc[ni["contract_eth_address"] == a_, "wgnk_units"].astype(int).sum())
+        if abs(listed / 1e9 - left_) > 1e-6:
+            problems.append(f"{a_}: the pool holds {left_:.9f} WGNK above its positions at the snapshot, contract_amounts_not_issued.csv lists {listed / 1e9:.9f}")
+        not_issued["by_contract"][a_] = listed / 1e9
+        uni_w += listed / 1e9
+    not_issued.update({"uniswap_pools_rows": int(ni["contract_eth_address"].isin(set(uni)).sum()), "uniswap_pools_wgnk": uni_w, "wgnk": not_issued["wgnk"] + uni_w})
+    stray = sorted(set(ni["contract_eth_address"]) - set(bens["contract_eth_address"]) - set(uni))
+    if stray:
+        problems.append(f"contract_amounts_not_issued.csv lists a part of an address that is neither a contract with beneficiaries nor a Uniswap pool: {stray[:3]}")
+    if (table["decision"] == "not_paid").any():
+        problems.append("v0.4 has no contract with the decision not_paid: a part that cannot be delivered is listed in contract_amounts_not_issued.csv")
     deleg = paid_any[now.str.contains("7702")]
     if ((det["payee_address_kind"] == "") | det["payee_address_kind"].isna()).ne(det["payee_is_contract"].isna()).any():
         problems.append("payee_is_contract must be empty exactly where the kind of the address was not read")
     out["address_kind"] = {"read_at_block": code["read_at_block"], "read_at_utc": code["block_time_utc"], "by_kind": now.value_counts().to_dict(),
                            "key_addresses_that_got_a_7702_delegation_since_19_nov": int(((then == "eoa") & now.str.contains("7702")).sum()),
                            "contracts": int(len(contracts)), "contracts_in_the_register": int(len(notes)), "contracts_by_decision": by_dec,
-                           "contracts_not_paid_by_reason": by_reason,
+                           "contracts_not_paid_by_reason": by_reason, "contracts_by_reason": by_reason_all, "wgnk_not_issued": not_issued,
                            "delegated_7702": {"payees": int(len(deleg)), **{f"{v}_wgnk_v2": float(deleg.loc[deleg[f"{v}_paid"], f"{v}_wgnk_v2"].sum()) for v in OPTIONS}},
                            "contracts_wgnk_v2": {v: float(contracts[f"{v}_wgnk_v2"].sum()) for v in OPTIONS},
                            "contracts_usdt": {v: float(contracts[f"{v}_usdt"].sum()) for v in OPTIONS},

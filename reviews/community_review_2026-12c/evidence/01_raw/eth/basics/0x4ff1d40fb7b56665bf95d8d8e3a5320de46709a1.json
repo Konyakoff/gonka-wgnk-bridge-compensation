@@ -1,0 +1,50 @@
+{
+ "address": "0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1",
+ "code_bytes": {
+  "now": 1868,
+  "now_second_source": 1868,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 1868
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": false,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "not published",
+  "reason": "not_confirmed",
+  "what_it_is": "contract with an owner key"
+ },
+ "views": {
+  "owner()": {
+   "now": "0xc8e45f393a5fab555f918106fc990df5d5647a10",
+   "snapshot": "0xc8e45f393a5fab555f918106fc990df5d5647a10"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "3605002249",
+  "snapshot": "3605002249",
+  "snapshot_second_source": "3605002249"
+ }
+}

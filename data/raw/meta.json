@@ -1,7 +1,7 @@
 {
  "collected_at": "2026-11-23T04:56:39.694493+00:00",
- "s_end_block": 26475449,
- "s_end_time": "2026-11-23T04:30:00+00:00",
+ "s_end_block": 26476573,
+ "s_end_time": "2026-11-23T08:15:11+00:00",
  "t1_block": 26445519,
  "t1_time": "2026-11-19T00:24:07+00:00",
  "warn_ts": 1795047847,
@@ -23,5 +23,30 @@
   "price_usdt": "0.143149728093",
   "tx_hash": "0x972ba4302f46ceeef0cb660fa55ddf024764194f860293c24cfff2637e85382e"
  },
- "first_swap_after_key": "2026-11-18 18:04:59+00:00"
+ "first_swap_after_key": "2026-11-18 18:04:59+00:00",
+ "first_collection_block": 26475449,
+ "first_collection_time": "2026-11-23T04:30:00+00:00",
+ "window_b_end_ts": 1795421711,
+ "window_b_end_hash": "0x773d54b9ded9edeb548ada2abcab32847166df74f86f480b8d2bfb8b3ee026a2",
+ "window_b_extension": {
+  "read_at_utc": "2026-12-16T09:26:01Z",
+  "script": "tools/collect_window_b_end.py",
+  "blocks": [
+   26475450,
+   26476573
+  ],
+  "wgnk_transfers_added": 2,
+  "swaps_added": 1,
+  "transactions_added": [
+   "0x4fb63027dbf45379208d58c3e9bbd6cda13db5d03f37a4b4b5a9b48b90438e17",
+   "0xd85a8b57465b92509823d057f8cb42475a8e6a01f4698f7a89db2d0796e20c9e"
+  ],
+  "eth_usd_buckets_added": [
+   26476225
+  ],
+  "state_values_read": 2445,
+  "state_values_changed": 119,
+  "logs": "two nodes, identical: WGNK Transfer; all logs of the two Uniswap v3 pools; PoolManager Swap / ModifyLiquidity / Donate of the pools with WGNK and Initialize with WGNK; pool-factory events",
+  "state": "archive eth_call at the last block: lp_extra, v4_extra, lp_fees (tag end), balances_end, forensics.reserves"
+ }
 }

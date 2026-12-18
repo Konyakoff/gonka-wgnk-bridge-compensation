@@ -1,0 +1,23 @@
+{
+ "address": "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c",
+ "balance_units": {
+  "data_freeze_from_transfers": "0",
+  "snapshot_from_transfers": "0"
+ },
+ "data_through_block": 26475449,
+ "first_block": null,
+ "in": {
+  "before_snapshot": 0,
+  "senders": [],
+  "transfers": 0
+ },
+ "in_transfers": [],
+ "model_wgnk_v2_option1": "0.0",
+ "out": {
+  "before_snapshot": 0,
+  "recipients": [],
+  "transfers": 0
+ },
+ "out_transfers": [],
+ "transactions_with_net_change": []
+}

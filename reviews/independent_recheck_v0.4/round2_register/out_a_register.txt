@@ -1,0 +1,149 @@
+== sha256
+ v0.4 f14ffb82fac235bab6a048145049f0524360781e783c0f8ccbf246bab8e07e7d registers/register_detailed.csv
+ v0.4 84b0029bf77720f46341ad37fc98ec66c4bfa73cd86de25f9abec6b0d6a0ed7d registers/contract_beneficiaries.csv
+ v0.4 7b563cbf251f1f9bb3a9c0fed3a4e30f25a282020fbe3d209c83b2bdf1d73c86 registers/contract_payee_notes.csv
+ v0.4 a023bfce0282be205065ffa87bbe48e6cb43cfc8a75a4d93f96509787d8075fd registers/contract_amounts_not_issued.csv
+ v0.4 2a6c249cde4508088bab0d5118c664c15fe239fa5cd2bc60edf9735baf246d07 registers/changes_vs_v0.3.csv
+ v0.4 ae2421b36d941c0e305f7a2341f8439135fa89952bbe50c4594b4ef76dbb00fa registers/change_reasons_v0.4.csv
+ v0.4 fa046a2ecebc103ec4837869adaf191923a815f4c28f0028b179d1efff43c260 model/critique/contract_payees.csv
+ v0.4 48ea22836c1209ed079a2cb66e6448afea2973f36e6031d405cd6bfd080e761d model/summary_three_options.json
+ v0.4 6e668c26f5ea8c5430f98c0e92767c2e0f98a9dd8b753f4fbb2b658181886f07 data/raw/bridges/bridged_wgnk.json.gz
+ v0.4 bb07341df82cda1a15b90b44cef033bbe1862c0a5b2651097c02d75a7855b61d data/raw/eth/contract_evidence.json.gz
+ v0.3 d549ef7068d84d638854e00ba9ff5938da008098c0de46b1b1cc29c4cf3955d2 registers/register_detailed.csv
+ v0.3 250c87a39d7d1e1ed67d2a673596381c502eff924ea5b1cfede4a8b548fffacf registers/contract_beneficiaries.csv
+ v0.3 8fc473bba3f153543d12143d770346cf61ee232c52043cdfd76c2530dcb530c4 model/critique/contract_payees.csv
+rows v0.3 1353 v0.4 1357 | notes v0.3 28 v0.4 29 | contract_payees v0.3 28 v0.4 29
+v0.3: not_paid 17 pay_beneficiaries 4 pay_contract 7
+pre-rule columns v0.3 table == v0.4 table for the 21 contracts: mismatches 0 (string compare, 21x12 cells)
+address set: only in expected ['0xffc41198cac84a5dc43aa5b641f9105ee98bf56c'] | only in v0.4 []
+   expected-only row 0xffc41198cac84a5dc43aa5b641f9105ee98bf56c all zero: True {}
+cells compared (addresses x 3 options x 5 currencies): 20370 addresses 1358
+largest absolute difference: 5.237e-13 ('0x57fb054732068abc075e72b26b8ace60c1d28dcf', ('v1', 'gnk'))
+cells differing by more than 1e-6: 0
+   UNTOUCHED CHANGED 0xdb7dca046cea17daf308b3ff8f18774dc0872230 payee_address_kind key address -> key address with EIP-7702 delegation
+untouched addresses 1319 cells compared as strings (all 70 columns): 92330 differences 1
+rows of v0.3 missing in v0.4: ['0xffc41198cac84a5dc43aa5b641f9105ee98bf56c'] | new rows in v0.4: ['0x05008c08a20579ca5b9511f4a7b446479863e5e1', '0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4', '0x3692dea4346c95eb3957d8022c40373ab2a21369', '0x45a6e007c874ffc6321d6fb90eac272dd6864bfa', '0xad2eae16157002a97e11b4201d111e6cd4c977ca']
+touched addresses: other columns that changed (not amounts/units/value/paid):
+    0x00000688768803bbd44095770895ad27ad6b0d95 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x00700052c0608f670705380a4900e0a8080010cc [('contract_decision', 'not_paid', 'pay_beneficiaries')]
+    0x12a5c9eeca7424afccecd84ea030cb371a604892 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x3e07be15370d8b12d80a159a7ef14b9e51869497 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x3ee18b2214aff97000d974cf647e7c347e8fa585 [('contract_decision', 'not_paid', 'pay_beneficiaries')]
+    0x43de2d77bf8027e25dbd179b491e8d64f38398aa [('contract_decision', 'not_paid', 'pay_beneficiaries')]
+    0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x57fb054732068abc075e72b26b8ace60c1d28dcf [('via_contract_wgnk', '2891.58490750237', '2890.6400990043953')]
+    0x6378457208561584c2e4d5b2dd90a4b0c20043ff [('contract_decision', 'not_paid', 'pay_contract')]
+    0x64eb4bbcf7395232c7330801027cc7d53d72f1da [('via_contract_wgnk', '0.0', '1.85e-07')]
+    0x74eb970cb623634168904a92ca4c54d2d25a6e64 [('via_contract_wgnk', '0.8158435485683809', '1.7606071349614318')]
+    0x81463b0f960f247f704377661ec81c1fd65b5128 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x824b8734da970f4746ee10248ee2a7b596881139 [('phi_option2', '1.0', '0.39372331535591376'), ('via_contract_wgnk', '0.0', '238.129269496')]
+    0x8f0382db29d2467bb565c15138ae07ff1730eda8 [('contract_decision', 'not_paid', 'pay_contract')]
+    0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5 [('contract_decision', 'not_paid', 'pay_contract')]
+    0xad3b67bca8935cb510c8d18bd45f0b94f54a968f [('contract_decision', 'not_paid', 'pay_contract')]
+    0xb36599414542f6630d411485d968f25592ca9091 [('contract_decision', 'not_paid', 'pay_contract')]
+    0xbf7a7b6300efef494cfe81f6c06818673f7e09d0 [('contract_decision', 'not_paid', 'pay_contract')]
+    0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7 [('contract_decision', 'not_paid', 'pay_contract')]
+    0xde5ce22a56ed76bf7054121500b23a718399feb7 [('via_contract_wgnk', '0.0', '0.023853000000000003')]
+    0xfee5fee50000062bd986e86502c5acdf989067a0 [('contract_decision', 'not_paid', 'pay_contract')]
+unit columns vs exact amounts (floor):
+  cells 570 off by one unit or more: 3
+    ('0xa45a2e929c6d07419ac2b52fa656528f132fe613', 'v1', 'eth', 1570444000000004.2, 1570444000000000)
+    ('0xa45a2e929c6d07419ac2b52fa656528f132fe613', 'v2', 'eth', 1570444000000004.2, 1570444000000000)
+    ('0xa45a2e929c6d07419ac2b52fa656528f132fe613', 'v3', 'eth', 1570444000000004.2, 1570444000000000)
+via_contract_wgnk mismatches: 0 []
+contract_decision column vs notes mismatches: [] | notes rows not in register: []
+rows with payee_is_contract=True not in notes: []
+paid flag v0.3 cells 4059 mismatches per candidate rule: {'gnk>0.5 or money_usd>0.01': 0, 'gnk>=0.5 or money_usd>=0.01': 0, 'any amount>0': 450, 'gnk>0.5 or any single money>0.01': 0}
+paid flag v0.4 cells 4071 mismatches per candidate rule: {'gnk>0.5 or money_usd>0.01': 0, 'gnk>=0.5 or money_usd>=0.01': 0, 'any amount>0': 456, 'gnk>0.5 or any single money>0.01': 0}
+paid flags expected (rule gnk>0.5 or money_usd>0.01 on MY amounts) vs v0.4: 4071 cells, mismatches 0 []
+touched rows near the threshold or unpaid with a non-zero amount:
+   not paid: 0x05008c08a20579ca5b9511f4a7b446479863e5e1 v1 gnk 0.000261015 money_usd 0.0
+   not paid: 0x05008c08a20579ca5b9511f4a7b446479863e5e1 v2 gnk 0.000261015 money_usd 0.0
+   not paid: 0x05008c08a20579ca5b9511f4a7b446479863e5e1 v3 gnk 0.000261015 money_usd 0.0
+   not paid: 0x3692dea4346c95eb3957d8022c40373ab2a21369 v1 gnk 6.5253e-05 money_usd 0.0
+   not paid: 0x3692dea4346c95eb3957d8022c40373ab2a21369 v2 gnk 6.5253e-05 money_usd 0.0
+   not paid: 0x3692dea4346c95eb3957d8022c40373ab2a21369 v3 gnk 6.5253e-05 money_usd 0.0
+   not paid: 0xde5ce22a56ed76bf7054121500b23a718399feb7 v1 gnk 0.390301 money_usd 0.0
+   not paid: 0xde5ce22a56ed76bf7054121500b23a718399feb7 v2 gnk 0.390301 money_usd 0.0
+   not paid: 0xde5ce22a56ed76bf7054121500b23a718399feb7 v3 gnk 0.390301 money_usd 0.0
+changes file rows 79 currencies ['GNK', 'USDT'] options ['1', '2', '3']
+changed cells: mine 79 file 79 only mine [] only file []
+value mismatches in changes file: 0
+changed addresses 25 reasons rows 25 changed without reason [] reason without change []
+empty reasons in changes file: 0 | reason text differs from reasons table: 0
+changed cells smaller than 1e-6: [(('0x64eb4bbcf7395232c7330801027cc7d53d72f1da', '1', 'GNK'), 1.85e-07), (('0x64eb4bbcf7395232c7330801027cc7d53d72f1da', '2', 'GNK'), 1.85e-07), (('0x64eb4bbcf7395232c7330801027cc7d53d72f1da', '3', 'GNK'), 1.85e-07)]
+paid flags changed v0.3->v0.4: 52
+    ('0x00000688768803bbd44095770895ad27ad6b0d95', 'v1', 'False', 'True')
+    ('0x00000688768803bbd44095770895ad27ad6b0d95', 'v2', 'False', 'True')
+    ('0x00000688768803bbd44095770895ad27ad6b0d95', 'v3', 'False', 'True')
+    ('0x12a5c9eeca7424afccecd84ea030cb371a604892', 'v1', 'False', 'True')
+    ('0x12a5c9eeca7424afccecd84ea030cb371a604892', 'v2', 'False', 'True')
+    ('0x12a5c9eeca7424afccecd84ea030cb371a604892', 'v3', 'False', 'True')
+    ('0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02', 'v1', 'False', 'True')
+    ('0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02', 'v2', 'False', 'True')
+    ('0x28bf6006d87de7f44445905aa4f5cb8c0d8cba02', 'v3', 'False', 'True')
+    ('0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4', 'v1', None, 'True')
+    ('0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4', 'v2', None, 'True')
+    ('0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4', 'v3', None, 'True')
+    ('0x3e07be15370d8b12d80a159a7ef14b9e51869497', 'v1', 'False', 'True')
+    ('0x3e07be15370d8b12d80a159a7ef14b9e51869497', 'v2', 'False', 'True')
+    ('0x3e07be15370d8b12d80a159a7ef14b9e51869497', 'v3', 'False', 'True')
+    ('0x45a6e007c874ffc6321d6fb90eac272dd6864bfa', 'v1', None, 'True')
+    ('0x45a6e007c874ffc6321d6fb90eac272dd6864bfa', 'v2', None, 'True')
+    ('0x45a6e007c874ffc6321d6fb90eac272dd6864bfa', 'v3', None, 'True')
+    ('0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1', 'v1', 'False', 'True')
+    ('0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1', 'v2', 'False', 'True')
+    ('0x4ff1d40fb7b56665bf95d8d8e3a5320de46709a1', 'v3', 'False', 'True')
+    ('0x6378457208561584c2e4d5b2dd90a4b0c20043ff', 'v1', 'False', 'True')
+    ('0x6378457208561584c2e4d5b2dd90a4b0c20043ff', 'v2', 'False', 'True')
+    ('0x6378457208561584c2e4d5b2dd90a4b0c20043ff', 'v3', 'False', 'True')
+    ('0x81463b0f960f247f704377661ec81c1fd65b5128', 'v1', 'False', 'True')
+    ('0x81463b0f960f247f704377661ec81c1fd65b5128', 'v2', 'False', 'True')
+    ('0x81463b0f960f247f704377661ec81c1fd65b5128', 'v3', 'False', 'True')
+    ('0x8f0382db29d2467bb565c15138ae07ff1730eda8', 'v1', 'False', 'True')
+    ('0x8f0382db29d2467bb565c15138ae07ff1730eda8', 'v2', 'False', 'True')
+    ('0x8f0382db29d2467bb565c15138ae07ff1730eda8', 'v3', 'False', 'True')
+    ('0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5', 'v1', 'False', 'True')
+    ('0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5', 'v2', 'False', 'True')
+    ('0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5', 'v3', 'False', 'True')
+    ('0xad2eae16157002a97e11b4201d111e6cd4c977ca', 'v2', None, 'True')
+    ('0xad2eae16157002a97e11b4201d111e6cd4c977ca', 'v3', None, 'True')
+    ('0xad3b67bca8935cb510c8d18bd45f0b94f54a968f', 'v1', 'False', 'True')
+    ('0xad3b67bca8935cb510c8d18bd45f0b94f54a968f', 'v2', 'False', 'True')
+    ('0xad3b67bca8935cb510c8d18bd45f0b94f54a968f', 'v3', 'False', 'True')
+    ('0xb36599414542f6630d411485d968f25592ca9091', 'v1', 'False', 'True')
+    ('0xb36599414542f6630d411485d968f25592ca9091', 'v2', 'False', 'True')
+    ('0xb36599414542f6630d411485d968f25592ca9091', 'v3', 'False', 'True')
+    ('0xbf7a7b6300efef494cfe81f6c06818673f7e09d0', 'v1', 'False', 'True')
+    ('0xbf7a7b6300efef494cfe81f6c06818673f7e09d0', 'v2', 'False', 'True')
+    ('0xbf7a7b6300efef494cfe81f6c06818673f7e09d0', 'v3', 'False', 'True')
+    ('0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7', 'v1', 'False', 'True')
+    ('0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7', 'v2', 'False', 'True')
+    ('0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7', 'v3', 'False', 'True')
+    ('0xfee5fee50000062bd986e86502c5acdf989067a0', 'v1', 'False', 'True')
+    ('0xfee5fee50000062bd986e86502c5acdf989067a0', 'v2', 'False', 'True')
+    ('0xfee5fee50000062bd986e86502c5acdf989067a0', 'v3', 'False', 'True')
+    ('0xffc41198cac84a5dc43aa5b641f9105ee98bf56c', 'v2', 'True', None)
+    ('0xffc41198cac84a5dc43aa5b641f9105ee98bf56c', 'v3', 'True', None)
+v1 recipients mine 945 summary 945 (v0.3: 929 )
+    gnk  mine(paid rows) 13038277.442734623  mine(all rows) 13038288.361776626  summary 13038277.442734627  diff(paid) -3.725e-09  v0.3 summary 13037518.529839000 delta 758.912895627
+    usdt mine(paid rows) 213385.759505369  mine(all rows) 213385.759505369  summary 213385.759505369  diff(paid) 0.000e+00  v0.3 summary 213385.759507136 delta -0.000001767
+    usdc mine(paid rows) 21879.208886070  mine(all rows) 21879.208886070  summary 21879.208886070  diff(paid) 7.276e-12  v0.3 summary 21879.208886070 delta 0.000000000
+    dai  mine(paid rows) 0.000000000  mine(all rows) 0.000000000  summary 0.000000000  diff(paid) 0.000e+00  v0.3 summary 0.000000000 delta 0.000000000
+    eth  mine(paid rows) 34.089757410  mine(all rows) 34.089757410  summary 34.089757410  diff(paid) 0.000e+00  v0.3 summary 34.089757410 delta 0.000000000
+    recipients_gnk mine 846 summary 846 recipients_money mine 162 summary 162
+v2 recipients mine 984 summary 984 (v0.3: 968 )
+    gnk  mine(paid rows) 13040701.917162865  mine(all rows) 13040712.836204866  summary 13040701.917162867  diff(paid) -1.863e-09  v0.3 summary 13039943.004267240 delta 758.912895627
+    usdt mine(paid rows) 215628.546784459  mine(all rows) 215628.546784459  summary 215628.546784459  diff(paid) -2.910e-11  v0.3 summary 215628.546786356 delta -0.000001897
+    usdc mine(paid rows) 22377.954235265  mine(all rows) 22377.954235265  summary 22377.954235265  diff(paid) 7.276e-12  v0.3 summary 22377.954235265 delta -0.000000000
+    dai  mine(paid rows) 0.000000000  mine(all rows) 0.000000000  summary 0.000000000  diff(paid) 0.000e+00  v0.3 summary 0.000000000 delta 0.000000000
+    eth  mine(paid rows) 34.313185747  mine(all rows) 34.313185747  summary 34.313185747  diff(paid) 0.000e+00  v0.3 summary 34.313185747 delta 0.000000000
+    recipients_gnk mine 846 summary 846 recipients_money mine 213 summary 213
+v3 recipients mine 992 summary 992 (v0.3: 976 )
+    gnk  mine(paid rows) 13042138.229415083  mine(all rows) 13042149.148457086  summary 13042138.229415083  diff(paid) 0.000e+00  v0.3 summary 13041379.316519458 delta 758.912895625
+    usdt mine(paid rows) 225124.298633994  mine(all rows) 225124.298633994  summary 225124.298633994  diff(paid) 2.910e-11  v0.3 summary 225124.298636499 delta -0.000002505
+    usdc mine(paid rows) 24306.583821399  mine(all rows) 24306.583821399  summary 24306.583821399  diff(paid) 7.276e-12  v0.3 summary 24306.583821399 delta -0.000000000
+    dai  mine(paid rows) 0.000000000  mine(all rows) 0.000000000  summary 0.000000000  diff(paid) 0.000e+00  v0.3 summary 0.000000000 delta 0.000000000
+    eth  mine(paid rows) 35.462575694  mine(all rows) 35.462575694  summary 35.462575694  diff(paid) 0.000e+00  v0.3 summary 35.462575694 delta 0.000000000
+    recipients_gnk mine 846 summary 846 recipients_money mine 230 summary 230

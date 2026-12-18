@@ -1,0 +1,55 @@
+{
+ "address": "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5",
+ "code_bytes": {
+  "now": 442,
+  "now_second_source": 442,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 442
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": "0xd25c6f0293d41758552b0b27d6f69353a1134d51",
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": "0xd25c6f0293d41758552b0b27d6f69353a1134d51",
+   "implementation": null
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x544e62df13d6273e64b06ac1afd925c8dcbc6569",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "FeeCollector",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x544e62df13d6273e64b06ac1afd925c8dcbc6569",
+  "name": "BeaconProxy",
+  "proxy_flag": "1",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "BeaconProxy -> FeeCollector",
+  "reason": "protocol_service",
+  "what_it_is": "fee collector of a protocol"
+ },
+ "views": {
+  "operator()": {
+   "now": "0xa98f85f55f259ef41548251c93409f1d60e804e4",
+   "snapshot": "0xa98f85f55f259ef41548251c93409f1d60e804e4"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "86336892526",
+  "snapshot": "15424602599",
+  "snapshot_second_source": "15424602599"
+ }
+}

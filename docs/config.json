@@ -1,0 +1,16 @@
+{
+  "repo": "Konyakoff/gonka-wgnk-bridge-compensation",
+  "token_contract": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+  "min_transfer_units": "1000000000",
+  "boundary_block": 26476573,
+  "boundary_time": 1795421711,
+  "boundary_note": "The first publication of the compensation rules: 23 Nov 2026 08:15:11 UTC. boundary_block 26476573 is the last Ethereum block not later than that moment (block time 1795421711 = boundary_time, hash 0x773d54b9ded9edeb548ada2abcab32847166df74f86f480b8d2bfb8b3ee026a2).",
+  "max_block_age_hours": 24,
+  "future_tolerance_seconds": 300,
+  "rpc_endpoints": [
+    "https://ethereum-rpc.publicnode.com",
+    "https://mainnet.gateway.tenderly.co"
+  ],
+  "contact_public_key_spki_b64": "MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxYQrLLhgp4xCoe+zkeL+MU9jpNBXErBvKy6V7Er+WSVh+CFao9EPn0YdunSOGq3nCCAZ9F/bu+Jx/UkMzqaPbh30jCUXefpwLFokJ2oSqBxjrozCHLbmTAgCCusG5KeFnzq8LTCKtCCcwseMlVeQqX8CWA0kCO+z1ArNPN+o7sTlHW8lyL6UVLYFfKOMmGZqeyKOFW9Ut37sY9/SFJXE3jZ9akWvMGTo7D2TC4VlDvgQ/CoIixtspEda0iJgAwYTAHuI4WSWpkHKFEd3YLaI4JKoRsQcfHhMuvltAi/uAMIt6WMwsLt5dPrwW4t9R4EY+rYBecUMPrW3QIlmoX0rAeZB5kLOCF1inxysmoEzNdX7wTz3GGIQcO69UY3YdxRQ/Qgireb1nxe9iv/nnMBHCWb5jzXYsA9S3w7sEgSWxCTRrrY2TUwnD7z6ejjuZHibbM7MvtUyre2BfPFnGNJQrZzrEZXuS4pDQnUAjHvyM97bznX5+bOTLOVPNRLJ8H34GuIeeS6Fjiyca4atKl+Lpxz+B/uRGDGVgWHuxIFfiUmlFm9OTM8ecScvftBIRcPD4n+s/5l4VQ16EpeAM0mvs9IDoMcSIsRoMhwM2bOKJFgU0UXmhoj0YvUH3hOvkS4DwO23q5hlQX2yPdXkpyNiLPtpf0JRqgY++jBJQ2iU4XMCAwEAAQ==",
+  "contact_key_note": "RSA-4096 public key (SPKI DER, base64) that encrypts the optional contact. The private key is not in the repository."
+}

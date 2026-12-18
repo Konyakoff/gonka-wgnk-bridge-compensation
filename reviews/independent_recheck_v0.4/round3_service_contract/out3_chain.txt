@@ -1,0 +1,45 @@
+node: https://rpc.mevblocker.io | head block: 26622912
+chainId: 1  -> PASS
+snapshot block hash: 0xd9b7529f2fe05659a6d2e3e8055a84dc0e4c893c0922bdf401b502b6fc0fcd12
+snapshot block time (UTC): 2026-11-18 18:01:59
+WGNK decimals(): 9  -> PASS
+WGNK symbol(): WGNK
+WGNK totalSupply() at snapshot: 13090977.714566352  -> PASS
+code of the contract at the snapshot: bytes: 16165
+keccak256 of the runtime code at the snapshot: 0x744d58584e38d214eb190629f131d5cf8b8703bd68e04452f9692177c37c4bc9
+code at the snapshot == code now: True  -> PASS
+balanceOf(contract) at snapshot: 706.899066161  -> PASS
+balanceOf(contract) one block earlier: 706.899066161
+balanceOf(contract) now (latest): 8386.803309308
+balanceOf(token contract itself) at snapshot: 259.500000000  -> PASS
+v3 pool 0x203ee836d417cf944133bbdd2c62b4bc7388c55d token0(): 0x972a7a92d92796a98801a8818bcf91f1648f2f68  -> PASS
+v3 pool 0x203ee836d417cf944133bbdd2c62b4bc7388c55d protocolFees().token0 at snapshot: 892.889501174  -> PASS
+v3 pool 0x203ee836d417cf944133bbdd2c62b4bc7388c55d protocolFees().token1 (raw units of the other token): 88121
+v3 pool 0x203ee836d417cf944133bbdd2c62b4bc7388c55d WGNK balance at snapshot: 3639174.077344346
+v3 pool 0xdbc0edbced03c87a7f287f9949e01c012511f117 token0(): 0x972a7a92d92796a98801a8818bcf91f1648f2f68  -> PASS
+v3 pool 0xdbc0edbced03c87a7f287f9949e01c012511f117 protocolFees().token0 at snapshot: 4.200729171  -> PASS
+v3 pool 0xdbc0edbced03c87a7f287f9949e01c012511f117 protocolFees().token1 (raw units of the other token): 1
+v3 pool 0xdbc0edbced03c87a7f287f9949e01c012511f117 WGNK balance at snapshot: 8887.924895822
+v4 PoolManager protocolFeesAccrued(WGNK) at snapshot: 228.331555280  -> PASS
+v4 PoolManager WGNK balance at snapshot: 335893.498803274
+sum of the three protocol-fee readings (claimed values): 1125.421785625
+GPv2Settlement.authenticator(): 0x2c4c28ddbdac9c5e7055b4c863b72ea0149d8afe
+GPv2Settlement.vaultRelayer(): 0xc92e8bdf79f0507f65a392b0ab4667716bfe0110
+GPv2Settlement.vault(): 0xba12222222228d8ba445958a75a0704d566bf2c8
+authenticator.manager() at snapshot: 0xa03be496e67ec29bc62f01a428683d7f9c204930
+authenticator.manager() now: 0xa03be496e67ec29bc62f01a428683d7f9c204930
+authenticator proxy admin (EIP-1967 slot) at snapshot: 0xca771eda0c70aa7d053ab1b25004559b918fe662
+authenticator implementation (EIP-1967 slot) at snapshot: 0x0000000000000000000000000000000000000000
+second node https://eth.drpc.org: balanceOf(contract) at snapshot: 706.899066161  -> PASS
+second node https://eth.drpc.org: balanceOf(token contract) at snapshot: 259.500000000  -> PASS
+second node https://eth.drpc.org: v4 protocolFeesAccrued(WGNK): 228.331555280  -> PASS
+second node https://eth.drpc.org: v3 0x203ee836 protocolFees().token0: 892.889501174  -> PASS
+second node https://eth.drpc.org: snapshot block hash equal: True  -> PASS
+second node https://eth.llamarpc.com: could not read the past state: eth_call failed: https://eth.llamarpc.com: HTTP 525
+second node https://1rpc.io/eth: balanceOf(contract) at snapshot: 706.899066161  -> PASS
+second node https://1rpc.io/eth: balanceOf(token contract) at snapshot: 259.500000000  -> PASS
+second node https://1rpc.io/eth: v4 protocolFeesAccrued(WGNK): 228.331555280  -> PASS
+second node https://1rpc.io/eth: v3 0x203ee836 protocolFees().token0: 892.889501174  -> PASS
+second node https://1rpc.io/eth: snapshot block hash equal: True  -> PASS
+
+OVERALL STEP 3: PASS

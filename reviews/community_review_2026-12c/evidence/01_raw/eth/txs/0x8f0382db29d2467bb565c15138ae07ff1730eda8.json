@@ -1,0 +1,221 @@
+{
+ "in_before_snapshot": [
+  {
+   "block": 26074216,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0x9b60c789",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0x9b60c789",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x9b60c789",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0xcc01586bfc0d2b4b52d6f94a6eb2fcf3d2a0ecd50f1b1d7ef9bd849cf686b74e",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26074236,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0x9b60c789",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0x9b60c789",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x9b60c789",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0x329b0b9dd2f083688d2081c0b30843276d1696eecf296c54f1971e4b7ee81fab",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26074241,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0x9b60c789",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0x9b60c789",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x9b60c789",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0x85474536e4f235571e22907a0bd084882a44102ab42f28c76e1f2155981417a0",
+   "wgnk_out_calls": []
+  },
+  {
+   "block": 26161751,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0xa978efc1",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0xa978efc1",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0xa978efc1",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0xd077e4f84503a2b8dc1a4f7424f657cd5201e0ced8a0e975fbc6de29380167da",
+   "wgnk_out_calls": []
+  }
+ ],
+ "out_after_snapshot": [],
+ "out_before_snapshot": [
+  {
+   "block": 26222739,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0x5b326f37",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0x5b326f37",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x5b326f37",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0x505dc2e02179c1d62e7b7e1ba2300451fdf0f51d8c92b825e7b7c42cd22435db",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x6a000f20005980200259b80c5102003040001068",
+     "to": "0x006d0e0d006109f0020f3050000a713780b7b000"
+    }
+   ]
+  },
+  {
+   "block": 26222760,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0x5b326f37",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0x5b326f37",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x5b326f37",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0xac9b3b138b428f7a9b6da5b056af259a98ac8218f303275738b6d1392f7a563c",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x6a000f20005980200259b80c5102003040001068",
+     "to": "0x006d0e0d006109f0020f3050000a713780b7b000"
+    }
+   ]
+  },
+  {
+   "block": 26222814,
+   "calls_into_contract": [
+    {
+     "caller": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "depth": 0,
+     "selector": "0x5b326f37",
+     "type": "CALL"
+    }
+   ],
+   "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+   "path_to_first_call": [
+    {
+     "from": "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+     "sel": "0x5b326f37",
+     "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+     "type": "CALL"
+    }
+   ],
+   "selector": "0x5b326f37",
+   "to": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+   "tx": "0xdc5bedc4f409ae01dd36385ac0da09b2250d7f1c11650b3e6ab3b4713d41cfd2",
+   "wgnk_out_calls": [
+    {
+     "call": "transferFrom",
+     "caller": "0x6a000f20005980200259b80c5102003040001068",
+     "to": "0x006d0e0d006109f0020f3050000a713780b7b000"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "callers_of_contract": [
+   [
+    "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+    3
+   ]
+  ],
+  "out_txs_before_snapshot_total": 3,
+  "out_txs_read": 3,
+  "selectors_on_contract": [
+   [
+    "0x5b326f37",
+    3
+   ]
+  ],
+  "tx_senders": [
+   [
+    "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e",
+    3
+   ]
+  ],
+  "wgnk_out_call_kinds": [
+   [
+    "transferFrom by 0x6a000f20005980200259b80c5102003040001068",
+    3
+   ]
+  ]
+ }
+}

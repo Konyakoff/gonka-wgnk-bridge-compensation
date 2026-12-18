@@ -1,0 +1,55 @@
+{
+ "address": "0xad3b67bca8935cb510c8d18bd45f0b94f54a968f",
+ "code_bytes": {
+  "now": 1167,
+  "now_second_source": 1167,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 1167
+ },
+ "eip1967": {
+  "now": {
+   "admin": "0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9",
+   "beacon": null,
+   "implementation": "0x1a228a23d25d05a517ae115f023c5b8c7a90c366"
+  },
+  "snapshot": {
+   "admin": "0xa8ecb78e0655823478a671a4bb4d8af08ec3ebe9",
+   "beacon": null,
+   "implementation": "0x9acb6acfdebb4484da0f18eb14376d4f29c0dcdb"
+  }
+ },
+ "has_abi": false,
+ "implementation": "0x1a228a23d25d05a517ae115f023c5b8c7a90c366",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x1a228a23d25d05a517ae115f023c5b8c7a90c366",
+  "name": null,
+  "proxy_flag": "1",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "TransparentUpgradeableProxy -> not published",
+  "reason": "not_confirmed",
+  "what_it_is": "upgradeable proxy; the logic behind it is not published"
+ },
+ "views": {
+  "version()": {
+   "now": "0x000000000000000000000000000000000000000b",
+   "snapshot": "0x000000000000000000000000000000000000000b"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "5187614492",
+  "snapshot": "5187614492",
+  "snapshot_second_source": "5187614492"
+ }
+}

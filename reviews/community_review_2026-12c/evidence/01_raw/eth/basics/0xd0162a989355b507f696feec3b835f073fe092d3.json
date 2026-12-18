@@ -1,0 +1,71 @@
+{
+ "address": "0xd0162a989355b507f696feec3b835f073fe092d3",
+ "code_bytes": {
+  "now": 1222,
+  "now_second_source": 1222,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 1222
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": "0xf6ef8febba67e70640d5f293c8fe3ea35906990a",
+   "implementation": "0x5c0d819609eee2cdcf326f0e898a8447e06a45be"
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": "0xf6ef8febba67e70640d5f293c8fe3ea35906990a",
+   "implementation": "0x6f16b065a2a004f3e614564d22c77cd91c0a43e3"
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x5c0d819609eee2cdcf326f0e898a8447e06a45be",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "AmmalgamPair",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x5c0d819609eee2cdcf326f0e898a8447e06a45be",
+  "name": "PairBeaconProxy",
+  "proxy_flag": "1",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "pay_beneficiaries",
+  "published_code": "PairBeaconProxy -> AmmalgamPair",
+  "reason": "pool_shares",
+  "what_it_is": "liquidity pool of another protocol (Ammalgam pair WGNK/USDT)"
+ },
+ "views": {
+  "externalLiquidity()": {
+   "now": "0",
+   "snapshot": "1300000000000"
+  },
+  "fragileLiquidityShares()": {
+   "now": "0",
+   "snapshot": "0"
+  },
+  "getReserves()": {
+   "now": "0x000000000000000000000000000000000000000000000000000015ea50a817ce000000000000000000000000000000000000000000000000000000000d702a10000000000000000000000000000000000000000000000000000000006b1dbda3",
+   "snapshot": "0x000000000000000000000000000000000000000000000000000002a17085894a0000000000000000000000000000000000000000000000000000000018b54be8000000000000000000000000000000000000000000000000000000006afd880b"
+  },
+  "referenceReserves()": {
+   "now": "0x0000000000000000000000000000000000000000000000000000168c4ad53629000000000000000000000000000000000000000000000000000000000d091948",
+   "snapshot": "0x00000000000000000000000000000000000000000000000000000285b84d38c50000000000000000000000000000000000000000000000000000000019b7f220"
+  },
+  "underlyingTokens()": {
+   "now": "0x000000000000000000000000972a7a92d92796a98801a8818bcf91f1648f2f68000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7",
+   "snapshot": "0x000000000000000000000000972a7a92d92796a98801a8818bcf91f1648f2f68000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "24096119723982",
+  "snapshot": "2892400789834",
+  "snapshot_second_source": "2892400789834"
+ }
+}

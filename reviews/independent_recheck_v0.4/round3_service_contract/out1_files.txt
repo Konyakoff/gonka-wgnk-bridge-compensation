@@ -1,0 +1,242 @@
+HEAD = b2ff076 | parent of HEAD = 96e64ff
+worktree dirty lines: 0
+
+== registers/register_detailed.csv: header same=True; rows 1357 -> 1358; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,0x9008d19f58aabd9ed0d60971565aa8510560ab41,1,0x9008d19f58aabd9ed0d60971565aa8510560ab41,,not checked - claim needed,F
+   order of the old rows preserved: False
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== registers/register.csv: header same=True; rows 992 -> 993; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,,not checked - claim needed,holder,706.899066,0.0,0.0,0.0,0.0,706.899066,0.0,706.899066,0.0,0.0,0.0,0.0,706.899066,0.
+   order of the old rows preserved: False
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== registers/option_1_payouts.csv: header same=True; rows 945 -> 946; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,0x9008D19f58AAbD9eD0D60971565AA8510560ab41,contract: other,holder,706.899066161,0.0,0.0,0.0,0.0,,706899066161,0,0,0,0
+   order of the old rows preserved: True
+   rank is 1..N without gaps: True
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== registers/option_2_payouts.csv: header same=True; rows 984 -> 985; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,0x9008D19f58AAbD9eD0D60971565AA8510560ab41,contract: other,holder,706.899066161,0.0,0.0,0.0,0.0,,706899066161,0,0,0,0
+   order of the old rows preserved: True
+   rank is 1..N without gaps: True
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== registers/option_3_payouts.csv: header same=True; rows 992 -> 993; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,0x9008D19f58AAbD9eD0D60971565AA8510560ab41,contract: other,holder,706.899066161,0.0,0.0,0.0,0.0,,706899066161,0,0,0,0
+   order of the old rows preserved: True
+   rank is 1..N without gaps: True
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== registers/below_payout_threshold.csv: header same=True; rows 152 -> 152; added 0, removed 0 (exact string compare, rank ignored)
+   order of the old rows preserved: False
+   rows with the address in new file: 0 | in old file: 0
+   RESULT: PASS
+
+== registers/changes_vs_v0.3.csv: header same=True; rows 79 -> 82; added 3, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,1,GNK,0.0,706.899066161,706.899066161,D-22,C-27,A settlement contract of an exchange protocol that held this WGNK at 
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,2,GNK,0.0,706.899066161,706.899066161,D-22,C-27,A settlement contract of an exchange protocol that held this WGNK at 
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,3,GNK,0.0,706.899066161,706.899066161,D-22,C-27,A settlement contract of an exchange protocol that held this WGNK at 
+   order of the old rows preserved: True
+   rows with the address in new file: 3 | in old file: 0
+   RESULT: PASS
+
+== registers/change_reasons_v0.4.csv: header same=True; rows 25 -> 26; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,D-22,C-27,A settlement contract of an exchange protocol that held this WGNK at the snapshot. Up to v0.3 the calculati
+   order of the old rows preserved: True
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== registers/contract_payee_notes.csv: header same=True; rows 29 -> 30; added 1, removed 0 (exact string compare, rank ignored)
+   +  0x9008d19f58aabd9ed0d60971565aa8510560ab41 | 0x9008d19f58aabd9ed0d60971565aa8510560ab41,settlement contract of an exchange protocol (CoW Protocol GPv2Settlement),GPv2Settlement (Sourcify, exact match),pay_
+   order of the old rows preserved: True
+   rows with the address in new file: 1 | in old file: 0
+   RESULT: PASS
+
+== new row in register_detailed.csv
+   payee_eth_address = 0x9008d19f58aabd9ed0d60971565aa8510560ab41
+   owner_group = 0x9008d19f58aabd9ed0d60971565aa8510560ab41
+   group_size = 1
+   all_addresses = 0x9008d19f58aabd9ed0d60971565aa8510560ab41
+   gonka_address = 
+   gonka_address_status = not checked - claim needed
+   gonka_key_already_signed = False
+   category = holder
+   b0_wallet_wgnk = 706.899066161
+   b0_pending_burn_wgnk = 0.0
+   lp_wgnk_before = 0.0
+   honest_wgnk = 706.899066161
+   net_a_usd = 0.0
+   net_b_usd = 0.0
+   traded_after_warning = False
+   phi_option2 = 1.0
+   v1_gnk = 706.899066161
+   v1_usdt = 0.0
+   v1_usdc = 0.0
+   v1_dai = 0.0
+   v1_eth = 0.0
+   v1_gnk_ngonka = 706899066161
+   v1_usdt_units = 0
+   v1_usdc_units = 0
+   v1_dai_wei = 0
+   v1_eth_wei = 0
+   v1_value_usd = 100.9008161699288
+   v1_paid = True
+   v2_gnk = 706.899066161
+   v2_usdt = 0.0
+   v2_usdc = 0.0
+   v2_dai = 0.0
+   v2_eth = 0.0
+   v2_gnk_ngonka = 706899066161
+   v2_usdt_units = 0
+   v2_usdc_units = 0
+   v2_dai_wei = 0
+   v2_eth_wei = 0
+   v2_value_usd = 100.9008161699288
+   v2_paid = True
+   v3_gnk = 706.899066161
+   v3_usdt = 0.0
+   v3_usdc = 0.0
+   v3_dai = 0.0
+   v3_eth = 0.0
+   v3_gnk_ngonka = 706899066161
+   v3_usdt_units = 0
+   v3_usdc_units = 0
+   v3_dai_wei = 0
+   v3_eth_wei = 0
+   v3_value_usd = 100.9008161699288
+   v3_paid = True
+   payee_eth_address_checksum = 0x9008D19f58AAbD9eD0D60971565AA8510560ab41
+   v1_gnk_native = 0.0
+   v1_wgnk_v2 = 706.899066161
+   v1_gnk_native_ngonka = 0
+   v1_wgnk_v2_units = 706899066161
+   v2_gnk_native = 0.0
+   v2_wgnk_v2 = 706.899066161
+   v2_gnk_native_ngonka = 0
+   v2_wgnk_v2_units = 706899066161
+   v3_gnk_native = 0.0
+   v3_wgnk_v2 = 706.899066161
+   v3_gnk_native_ngonka = 0
+   v3_wgnk_v2_units = 706899066161
+   gnk_native_gonka_address = 
+   payee_address_kind = contract: other
+   payee_is_contract = True
+   contract_decision = pay_contract
+   via_contract_wgnk = 0.0
+   detailed-row checks all true: True 0 false
+
+== new row in register.csv
+   {'payee_eth_address': '0x9008d19f58aabd9ed0d60971565aa8510560ab41', 'gonka_address': '', 'gonka_address_status': 'not checked - claim needed', 'category': 'holder', 'option1_gnk': '706.899066', 'option1_usdt': '0.0', 'option1_usdc': '0.0', 'option1_dai': '0.0', 'option1_eth': '0.0', 'option1_wgnk_v2': '706.899066', 'option1_gnk_native': '0.0', 'option2_gnk': '706.899066', 'option2_usdt': '0.0', 'option2_usdc': '0.0', 'option2_dai': '0.0', 'option2_eth': '0.0', 'option2_wgnk_v2': '706.899066', 'option2_gnk_native': '0.0', 'option3_gnk': '706.899066', 'option3_usdt': '0.0', 'option3_usdc': '0.0', 'option3_dai': '0.0', 'option3_eth': '0.0', 'option3_wgnk_v2': '706.899066', 'option3_gnk_native': '0.0', 'payee_address_kind': 'contract: other', 'payee_eth_address_checksum': '0x9008D19f58AAbD9eD0D60971565AA8510560ab41'}
+   checks: [True, True, True, True]
+   register.csv: max decimals of optionN_wgnk_v2 over all rows = 6; rows deviating from register_detailed by more than rounding: 0
+
+== order of rows
+   registers/register_detailed.csv: positions that differ 299; file sorted by ['v3_value_usd'] descending: True; ties by address ascending: True; moved rows without an equal-valued neighbour: 0
+   registers/below_payout_threshold.csv: positions that differ 44; file sorted by ['v3_value_usd'] descending: True; ties by address ascending: True; moved rows without an equal-valued neighbour: 0
+   registers/register.csv: positions that differ 42; file sorted by ['option3_gnk'] descending: False; ties by address ascending: False; moved rows without an equal-valued neighbour: 0
+
+== new row in option_1_payouts.csv: rank 390, wgnk_v2 706.899066161, units 706899066161, kind contract: other, value_usd 100.9008161699288 -> PASS
+
+== new row in option_2_payouts.csv: rank 397, wgnk_v2 706.899066161, units 706899066161, kind contract: other, value_usd 100.9008161699288 -> PASS
+
+== new row in option_3_payouts.csv: rank 412, wgnk_v2 706.899066161, units 706899066161, kind contract: other, value_usd 100.9008161699288 -> PASS
+
+== totals recomputed from the payout lists (Decimal sums of the printed values)
+   96e64ff option 1: rows 945 (unique addresses 945); wgnk_v2 13037082.4984164291234169; gnk_native 1194.9443181948902705; GNK total 13038277.4427346240136874; units 13037082498416417; usdt 213385.759505369280647234; usdc 21879.2088860703283041; eth 34.08975740962776435413
+   96e64ff option 2: rows 984 (unique addresses 984); wgnk_v2 13039506.9728446701324169; gnk_native 1194.9443181948902705; GNK total 13040701.9171628650226874; units 13039506972844658; usdt 215628.546784459039766934; usdc 22377.95423526534344520; eth 34.313185747415663487914
+   96e64ff option 3: rows 992 (unique addresses 992); wgnk_v2 13040943.2850968887554169; gnk_native 1194.9443181948902705; GNK total 13042138.2294150836456874; units 13040943285096878; usdt 225124.298633994271664794; usdc 24306.5838213990634812; eth 35.46257569391341348453
+   b2ff076 option 1: rows 946 (unique addresses 946); wgnk_v2 13037789.3974825901234169; gnk_native 1194.9443181948902705; GNK total 13038984.3418007850136874; units 13037789397482578; usdt 213385.759505369280647234; usdc 21879.2088860703283041; eth 34.08975740962776435413
+   b2ff076 option 2: rows 985 (unique addresses 985); wgnk_v2 13040213.8719108311324169; gnk_native 1194.9443181948902705; GNK total 13041408.8162290260226874; units 13040213871910819; usdt 215628.546784459039766934; usdc 22377.95423526534344520; eth 34.313185747415663487914
+   b2ff076 option 3: rows 993 (unique addresses 993); wgnk_v2 13041650.1841630497554169; gnk_native 1194.9443181948902705; GNK total 13042845.1284812446456874; units 13041650184163039; usdt 225124.298633994271664794; usdc 24306.5838213990634812; eth 35.46257569391341348453
+   option 1: recipients 945 -> 946; dGNK = 706.8990661610000000; d units = 706899066161; other currencies unchanged -> PASS
+   option 2: recipients 984 -> 985; dGNK = 706.8990661610000000; d units = 706899066161; other currencies unchanged -> PASS
+   option 3: recipients 992 -> 993; dGNK = 706.8990661610000000; d units = 706899066161; other currencies unchanged -> PASS
+
+== registers/parameters_and_totals.csv: which parameters changed, and do the printed totals agree with my sums
+   parameters added/removed: []
+   changed: v1_recipients: 945 -> 946 (delta 1)
+   changed: v1_total_gnk: 13038277.442734627 -> 13038984.341800788 (delta 706.899066161)
+   changed: v1_total_eth: 34.089757409627765 -> 34.08975740962776 (delta -5E-15)
+   changed: v1_protocol_top_up_usd: 158751.8407073075 -> 158852.75209503563 (delta 100.91138772813)
+   changed: v1_top_up_gnk_from_pool: 41109.406593309584 -> 41816.30565947095 (delta 706.899066161366)
+   changed: v1_top_up_eth: 88.41585791995965 -> 88.41586403370206 (delta 0.00000611374241)
+   changed: v1_share_of_community_pool: 0.009627696643917261 -> 0.009633816536604077 (delta 0.000006119892686816)
+   changed: v2_recipients: 984 -> 985 (delta 1)
+   changed: v2_total_gnk: 13040701.917162867 -> 13041408.816229029 (delta 706.899066162)
+   changed: v2_protocol_top_up_usd: 162226.31512129479 -> 162327.2265090229 (delta 100.91138772811)
+   changed: v2_top_up_gnk_from_pool: 43533.881021549794 -> 44240.78008771116 (delta 706.899066161366)
+   changed: v2_top_up_eth: 90.2250806212869 -> 90.22508673502932 (delta 0.00000611374242)
+   changed: v2_share_of_community_pool: 0.009838410330800402 -> 0.009844530223487217 (delta 0.000006119892686815)
+   changed: v3_recipients: 992 -> 993 (delta 1)
+   changed: v3_total_gnk: 13042138.229415083 -> 13042845.128481245 (delta 706.899066162)
+   changed: v3_protocol_top_up_usd: 175843.32849941714 -> 175944.23988714523 (delta 100.91138772809)
+   changed: v3_top_up_gnk_from_pool: 44970.193273765835 -> 45677.0923399272 (delta 706.899066161365)
+   changed: v3_top_up_eth: 97.98150601132477 -> 97.98151212506718 (delta 0.00000611374241)
+   changed: v3_share_of_community_pool: 0.010664230512894772 -> 0.010670350405581584 (delta 0.000006119892686812)
+   changed: v1_total_wgnk_v2: 13037082.498416431 -> 13037789.397482593 (delta 706.899066162)
+   changed: v2_total_wgnk_v2: 13039506.972844673 -> 13040213.871910833 (delta 706.899066160)
+   changed: v3_total_wgnk_v2: 13040943.28509689 -> 13041650.184163049 (delta 706.899066159)
+   changed: v1_delivery_wgnk_v2_transfers: 844 -> 845 (delta 1)
+   changed: v1_delivery_gas_eth: 0.006065545750589 -> 0.006071659493009001 (delta 0.000006113742420001)
+   changed: v1_delivery_gas_usd: 10.488219024884568 -> 10.498790583026135 (delta 0.010571558141567)
+   changed: v2_delivery_wgnk_v2_transfers: 844 -> 845 (delta 1)
+   changed: v2_delivery_gas_eth: 0.006377040926888001 -> 0.006383154669308001 (delta 0.000006113742420000)
+   changed: v2_delivery_gas_usd: 11.02683991219742 -> 11.037411470338988 (delta 0.010571558141568)
+   changed: v3_delivery_wgnk_v2_transfers: 844 -> 845 (delta 1)
+   changed: v3_delivery_gas_eth: 0.006465384504857 -> 0.006471498247277 (delta 0.000006113742420)
+   changed: v3_delivery_gas_usd: 11.179598927343067 -> 11.190170485484634 (delta 0.010571558141567)
+   option 1: file recipients 946 vs mine 946; file total_gnk 13038984.341800788 vs mine 13038984.3418007850136874 (diff 2.9863126E-9); file wgnk_v2 13037789.397482593 vs mine 13037789.3974825901234169
+       usdt: file 213385.7595053693 vs mine 213385.759505369280647234 (diff 1.9352766E-11)
+       usdc: file 21879.208886070322 vs mine 21879.2088860703283041 (diff -6.3041E-12)
+       eth: file 34.08975740962776 vs mine 34.08975740962776435413 (diff -4.35413E-15)
+   option 2: file recipients 985 vs mine 985; file total_gnk 13041408.816229029 vs mine 13041408.8162290260226874 (diff 2.9773126E-9); file wgnk_v2 13040213.871910833 vs mine 13040213.8719108311324169
+       usdt: file 215628.54678445906 vs mine 215628.546784459039766934 (diff 2.0233066E-11)
+       usdc: file 22377.954235265337 vs mine 22377.95423526534344520 (diff -6.44520E-12)
+       eth: file 34.313185747415666 vs mine 34.313185747415663487914 (diff 2.512086E-15)
+   option 3: file recipients 993 vs mine 993; file total_gnk 13042845.128481245 vs mine 13042845.1284812446456874 (diff 3.543126E-10); file wgnk_v2 13041650.184163049 vs mine 13041650.1841630497554169
+       usdt: file 225124.29863399424 vs mine 225124.298633994271664794 (diff -3.1664794E-11)
+       usdc: file 24306.583821399057 vs mine 24306.5838213990634812 (diff -6.4812E-12)
+       eth: file 35.462575693913415 vs mine 35.46257569391341348453 (diff 1.51547E-15)
+   706.899066161 * p0 = 100.9008161699287989493593764 USD; top-up delta v1 = 100.91138772813
+
+== cross-check: payout lists vs register_detailed.csv (HEAD)
+   option 1: paid rows in detailed 946, rows in list 946, same address set True, value mismatches 0
+   option 2: paid rows in detailed 985, rows in list 985, same address set True, value mismatches 0
+   option 3: paid rows in detailed 993, rows in list 993, same address set True, value mismatches 0
+
+== changes_vs_v0.3.csv: rows of the address
+   ['0x9008d19f58aabd9ed0d60971565aa8510560ab41', '1', 'GNK', '0.0', '706.899066161', '706.899066161', 'D-22', 'C-27']
+   ['0x9008d19f58aabd9ed0d60971565aa8510560ab41', '2', 'GNK', '0.0', '706.899066161', '706.899066161', 'D-22', 'C-27']
+   ['0x9008d19f58aabd9ed0d60971565aa8510560ab41', '3', 'GNK', '0.0', '706.899066161', '706.899066161', 'D-22', 'C-27']
+   RESULT: PASS
+
+== change_reasons_v0.4.csv row: [['0x9008d19f58aabd9ed0d60971565aa8510560ab41', 'D-22', 'C-27', 'A settlement contract of an exchange protocol that held this WGNK at the snapshot. Up to v0.3 the calculation treated it as infrastructure and its balance was in no row; under the rule of v0.4 the token is returned to the address where it lay - the holder of record.']]
+   RESULT: PASS
+
+== contract_payee_notes.csv row:
+   payee_eth_address: 0x9008d19f58aabd9ed0d60971565aa8510560ab41
+   what_it_is: settlement contract of an exchange protocol (CoW Protocol GPv2Settlement)
+   published_code: GPv2Settlement (Sourcify, exact match)
+   decision: pay_contract
+   reason: holder_of_record
+   note: Smart contract, code published. Trades of users pass through it; what stays in it are fees and surplus of the protocol, which only solvers admitted by the protocol can move in a settlement. Up to v0.3 the calculation treated the address as infrastructure and its balance was in no row. The token is returned to the address where it lay at the snapshot, like the fees of the other protocols.
+   evidence: balanceOf = 706.899066161 WGNK at block 26443612; before the snapshot 66 trades with WGNK passed through it (66 transfers in, 66 out, 22 senders, 18 Jun - 17 Nov 2026), 47 of them left a remainder; no WGNK was ever drawn from the balance
+   basis: contract analysis of 13 Dec 2026
+   RESULT: PASS
+
+== baseline v0.3: occurrences of the address in registers/*.csv
+   (no lines above = absent in every CSV of the baseline registers)
+
+OVERALL STEP 1: PASS
+
+== addendum: order of register.csv
+   96e64ff : register.csv follows the order of register_detailed.csv: True
+   b2ff076 : register.csv follows the order of register_detailed.csv: True
+   register.csv: positions that differ 42 | of them between rows with different v3_value_usd: 0

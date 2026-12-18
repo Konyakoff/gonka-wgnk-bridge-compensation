@@ -1,0 +1,139 @@
+{
+ "address": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+ "code_bytes": {
+  "now": 2141,
+  "now_second_source": 2141,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 2141
+ },
+ "eip1967": {
+  "now": {
+   "admin": "0xe4427af3555cd9303d728c491364fadfdd7494fe",
+   "beacon": null,
+   "implementation": "0x797161bcc625155d2302251404ccb93c2632658e"
+  },
+  "snapshot": {
+   "admin": "0xe4427af3555cd9303d728c491364fadfdd7494fe",
+   "beacon": null,
+   "implementation": "0x797161bcc625155d2302251404ccb93c2632658e"
+  }
+ },
+ "has_abi": true,
+ "implementation": "0x797161bcc625155d2302251404ccb93c2632658e",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": "DeBridgeGate",
+  "proxy_flag": "0",
+  "published": true
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x797161bcc625155d2302251404ccb93c2632658e",
+  "name": "TransparentUpgradeableProxy",
+  "proxy_flag": "1",
+  "published": true
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "TransparentUpgradeableProxy -> DeBridgeGate",
+  "reason": "protocol_service",
+  "what_it_is": "gate contract of a cross-chain bridge"
+ },
+ "views": {
+  "BPS_DENOMINATOR()": {
+   "now": "10000",
+   "snapshot": "10000"
+  },
+  "DEFAULT_ADMIN_ROLE()": {
+   "now": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "snapshot": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "DEPLOY_PREFIX()": {
+   "now": "2",
+   "snapshot": "2"
+  },
+  "GOVMONITORING_ROLE()": {
+   "now": "0x2b36fa99e118fa8485d488becf749a974743fbeb6a7aa57e663893bf5d69a3c1",
+   "snapshot": "0x2b36fa99e118fa8485d488becf749a974743fbeb6a7aa57e663893bf5d69a3c1"
+  },
+  "SUBMISSION_PREFIX()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "callProxy()": {
+   "now": "0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824",
+   "snapshot": "0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824"
+  },
+  "deBridgeTokenDeployer()": {
+   "now": "0x8244d6ffe0695b30b2bad424683ee3bc534ea464",
+   "snapshot": "0x8244d6ffe0695b30b2bad424683ee3bc534ea464"
+  },
+  "excessConfirmations()": {
+   "now": "3",
+   "snapshot": "3"
+  },
+  "feeContractUpdater()": {
+   "now": "0x0000000000000000000000000000000000000000",
+   "snapshot": "0x0000000000000000000000000000000000000000"
+  },
+  "feeProxy()": {
+   "now": "0xc2bac0db5b18b0c3225581ba14bd0b448c623636",
+   "snapshot": "0xc2bac0db5b18b0c3225581ba14bd0b448c623636"
+  },
+  "gap0()": {
+   "now": "0",
+   "snapshot": "0"
+  },
+  "gap1()": {
+   "now": "0x0000000000000000000000000000000000000000",
+   "snapshot": "0x0000000000000000000000000000000000000000"
+  },
+  "getChainId()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "globalFixedNativeFee()": {
+   "now": "1000000000000000",
+   "snapshot": "1000000000000000"
+  },
+  "globalTransferFeeBps()": {
+   "now": "10",
+   "snapshot": "10"
+  },
+  "lockedClaim()": {
+   "now": "1",
+   "snapshot": "1"
+  },
+  "nonce()": {
+   "now": "187225",
+   "snapshot": "185750"
+  },
+  "paused()": {
+   "now": false,
+   "snapshot": false
+  },
+  "signatureVerifier()": {
+   "now": "0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c",
+   "snapshot": "0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c"
+  },
+  "version()": {
+   "now": "421",
+   "snapshot": "421"
+  },
+  "weth()": {
+   "now": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "snapshot": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  },
+  "wethGate()": {
+   "now": "0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59",
+   "snapshot": "0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "5927672490",
+  "snapshot": "5927672490",
+  "snapshot_second_source": "5927672490"
+ }
+}

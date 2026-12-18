@@ -1,0 +1,24 @@
+totalAssetsAndShares(withInterest=0) at the snapshot:
+   DEPOSIT_L  assets 74657024735 shares 74578969977
+   DEPOSIT_X  assets 0 shares 0
+   DEPOSIT_Y  assets 0 shares 0
+   BORROW_L   assets 40030441060 shares 40019998639
+   BORROW_X   assets 0 shares 0
+   BORROW_Y   assets 0 shares 0
+   assets per share: DEPOSIT_L 1.001046605  BORROW_L 1.000260930
+   net position in ASSETS (liquidity units): {'0x57fb': 34605524578.47803, '0x74eb': 21058095.475369938, 'factory': 1001.0466054710071} sum 34626583675.0
+     0x57fb share by assets 99.939182286% -> 2890.641697803 WGNK | by share units (package) 99.939127010% -> 2890.640099004 WGNK
+     0x74eb share by assets 0.060814823% -> 1.759008413 WGNK | by share units (package) 0.060870096% -> 1.760607135 WGNK
+     factory share by assets 0.000002891% -> 0.000083619 WGNK | by share units (package) 0.000002894% -> 0.000083695 WGNK
+totalAssetsAndShares(withInterest=1) at the snapshot:
+   DEPOSIT_L  assets 74657471005 shares 74579014558
+   DEPOSIT_X  assets 0 shares 0
+   DEPOSIT_Y  assets 0 shares 0
+   BORROW_L   assets 40030887330 shares 40019998639
+   BORROW_X   assets 0 shares 0
+   BORROW_Y   assets 0 shares 0
+   assets per share: DEPOSIT_L 1.001051991  BORROW_L 1.000272081
+   net position in ASSETS (liquidity units): {'0x57fb': 34605479837.28486, '0x74eb': 21058208.764343664, 'factory': 1001.0519909315641} sum 34626539047.10119
+     0x57fb share by assets 99.939181881% -> 2890.641686072 WGNK | by share units (package) 99.939127010% -> 2890.640099004 WGNK
+     0x74eb share by assets 0.060815228% -> 1.759020143 WGNK | by share units (package) 0.060870096% -> 1.760607135 WGNK
+     factory share by assets 0.000002891% -> 0.000083619 WGNK | by share units (package) 0.000002894% -> 0.000083695 WGNK

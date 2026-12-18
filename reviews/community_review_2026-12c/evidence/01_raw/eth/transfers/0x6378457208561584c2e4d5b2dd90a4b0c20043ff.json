@@ -1,0 +1,87 @@
+{
+ "address": "0x6378457208561584c2e4d5b2dd90a4b0c20043ff",
+ "balance_units": {
+  "data_freeze_from_transfers": "14149828131",
+  "snapshot_from_transfers": "14149828131"
+ },
+ "data_through_block": 26475449,
+ "first_block": 26234411,
+ "in": {
+  "before_snapshot": 5,
+  "senders": [
+   {
+    "address": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+    "before_snapshot": 5,
+    "transfers": 5,
+    "units": "14149828131"
+   }
+  ],
+  "transfers": 5
+ },
+ "in_transfers": [
+  {
+   "before_snapshot": true,
+   "block": 26234411,
+   "from": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x0709f28fd82458c087672869d0d17bd5ba44d60058d31182582f138fd8e4dc92",
+   "units": "349734579"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26234597,
+   "from": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x74c2c14e7021e5a0fbb1bfc2894e21826516ee9dba4af82d5b927c8bccc67d2b",
+   "units": "696613198"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26235401,
+   "from": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x19487a2efe83b7689a303a5715e35d4a38f2d3478d4ef277af8e04cfd32c1cf2",
+   "units": "6858725647"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26246533,
+   "from": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x72592ac8dd4ddf8fa6418d6873059b92043138a3eb4e856706d29f7d218dae57",
+   "units": "3674056180"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26246565,
+   "from": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+   "tx": "0x4c2c18d755840e30dfffb308b838704783156d42d7770d17e23d5b480d81dbf9",
+   "units": "2570698527"
+  }
+ ],
+ "model_wgnk_v2_option1": "14.149828131",
+ "out": {
+  "before_snapshot": 0,
+  "recipients": [],
+  "transfers": 0
+ },
+ "out_transfers": [],
+ "transactions_with_net_change": [
+  {
+   "net_units": "349734579",
+   "tx": "0x0709f28fd82458c087672869d0d17bd5ba44d60058d31182582f138fd8e4dc92"
+  },
+  {
+   "net_units": "696613198",
+   "tx": "0x74c2c14e7021e5a0fbb1bfc2894e21826516ee9dba4af82d5b927c8bccc67d2b"
+  },
+  {
+   "net_units": "6858725647",
+   "tx": "0x19487a2efe83b7689a303a5715e35d4a38f2d3478d4ef277af8e04cfd32c1cf2"
+  },
+  {
+   "net_units": "3674056180",
+   "tx": "0x72592ac8dd4ddf8fa6418d6873059b92043138a3eb4e856706d29f7d218dae57"
+  },
+  {
+   "net_units": "2570698527",
+   "tx": "0x4c2c18d755840e30dfffb308b838704783156d42d7770d17e23d5b480d81dbf9"
+  }
+ ]
+}

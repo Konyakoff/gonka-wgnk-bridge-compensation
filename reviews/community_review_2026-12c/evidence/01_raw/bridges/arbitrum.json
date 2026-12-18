@@ -1,0 +1,52 @@
+{
+ "block_at_snapshot_time": 525393119,
+ "decimals": 9,
+ "holders_at_snapshot": [
+  {
+   "address": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+   "balance_of_at_block": "238159988319",
+   "code_bytes": 24009,
+   "code_bytes_on_ethereum_same_address": 0,
+   "owner()": "0x2bad8182c09f50c8318d769245bea52c32be46cd",
+   "units": "238159988319"
+  },
+  {
+   "address": "0x824b8734da970f4746ee10248ee2a7b596881139",
+   "balance_of_at_block": "3360",
+   "code_bytes": 23,
+   "code_bytes_on_ethereum_same_address": 0,
+   "units": "3360"
+  },
+  {
+   "address": "0x3e0954d9b32f823aff2f66173ffed5f453dedd93",
+   "balance_of_at_block": "1",
+   "code_bytes": 23,
+   "code_bytes_on_ethereum_same_address": 23,
+   "units": "1"
+  }
+ ],
+ "named_by_reviewer": {
+  "0x3e0954d9b32f823aff2f66173ffed5f453dedd93": {
+   "balance_at_snapshot": "1",
+   "balance_now": "6",
+   "code_bytes_arbitrum": 23,
+   "code_bytes_ethereum": 23,
+   "nonce_ethereum": 132840
+  },
+  "0x824b8734da970f4746ee10248ee2a7b596881139": {
+   "balance_at_snapshot": "3360",
+   "balance_now": "996876269792",
+   "code_bytes_arbitrum": 23,
+   "code_bytes_ethereum": 0,
+   "nonce_ethereum": 13
+  }
+ },
+ "snapshot_time": 1795024919,
+ "sum_of_holders": "238159991680",
+ "total_supply_at_snapshot": {
+  "alchemy": "238159991680",
+  "second_source": "238159991680"
+ },
+ "transfer_events_to_snapshot": 13,
+ "wrapped_token": "0xe4ca751f10bfec5ee60630fd6378c40a87a94281"
+}

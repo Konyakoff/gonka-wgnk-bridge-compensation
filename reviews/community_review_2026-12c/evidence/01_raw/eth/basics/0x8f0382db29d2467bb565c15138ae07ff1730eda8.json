@@ -1,0 +1,55 @@
+{
+ "address": "0x8f0382db29d2467bb565c15138ae07ff1730eda8",
+ "code_bytes": {
+  "now": 761,
+  "now_second_source": 761,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 761
+ },
+ "eip1967": {
+  "now": {
+   "admin": "0x09ff1e36cb0b40743be9e8b344b8bdc63f77aceb",
+   "beacon": null,
+   "implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b"
+  },
+  "snapshot": {
+   "admin": "0x09ff1e36cb0b40743be9e8b344b8bdc63f77aceb",
+   "beacon": null,
+   "implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b"
+  }
+ },
+ "has_abi": false,
+ "implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+ "implementation_source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": "0x8b966891837dd655744dcfeb5474ec1495359b7b",
+  "name": null,
+  "proxy_flag": "1",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "not published",
+  "reason": "not_confirmed",
+  "what_it_is": "proxy with an admin; receives fees from a swap aggregator"
+ },
+ "views": {
+  "owner()": {
+   "now": "0",
+   "snapshot": "0"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "21157139468",
+  "snapshot": "21157139468",
+  "snapshot_second_source": "21157139468"
+ }
+}

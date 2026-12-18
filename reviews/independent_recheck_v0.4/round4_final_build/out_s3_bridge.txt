@@ -1,0 +1,25 @@
+bridge log, WGNK records: 1159 {('BRIDGE_PENDING', 'from the mint block on'): 72, ('BRIDGE_COMPLETED', 'from the mint block on'): 1, ('BRIDGE_PENDING', 'before the mint block'): 8, ('BRIDGE_COMPLETED', 'before the mint block'): 1078}
+  pending records at blocks 26,443,607..26,443,612 (after the attack start, before the mint): []
+my list: pending burns before block 26443613 -> 8 records, 6048587858011 ngonka = 6048.587858011 GNK; 4 Gonka owners
+package file: records 8 | status provisional | total_ngonka 6048587858011 | escrow_paid_out_ngonka 6048587858011
+  ids only mine: [] | only in the file: []
+  records whose owner / amount / block / receipt / epoch differ between the bridge log and the file: []
+  file total equals my total: True | escrow paid out equals my total: True
+PR 2405 list: sections {'voided_incident': 72, 'voided_invalid': 9, 'rechecked_pre_incident': 8}
+  rechecked_pre_incident: 8 records, 6048.587858011 GNK | equal to my list (epoch, block, receipt, owner, amount): True | only PR: [] | only mine: []
+  other pending records of the log: 81 | of them in the voided sections of the PR: 81 | voided records in the PR: 81
+   ethereum_25473317_1ed2f0ca415f5a4501783981 gonka18w0ph530r2g9jr50mw2jlh88gwypdylrwllahj 1.0 -> Ethereum owner 0x1f53749569718294ddccbc54fb0b71ebb35d6b68 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_25474451_2cd4c819ef1faf3415ea3cc0 gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9 5.0 -> Ethereum owner 0x0cbd86289b101d8f057893cda45221ec49ae2689 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_25474781_c89d67fbc86984ac4246924f gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9 1.0 -> Ethereum owner 0x0cbd86289b101d8f057893cda45221ec49ae2689 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_25474834_2c7868a29b9ab109171cd747 gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9 0.008 -> Ethereum owner 0x0cbd86289b101d8f057893cda45221ec49ae2689 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_25475296_26a8a0e7190d372e27f53f25 gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9 0.02 -> Ethereum owner 0x0cbd86289b101d8f057893cda45221ec49ae2689 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_26149258_f1d982209bf2799af55b9f50 gonka18w0ph530r2g9jr50mw2jlh88gwypdylrwllahj 4000.0 -> Ethereum owner 0x1f53749569718294ddccbc54fb0b71ebb35d6b68 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_26149505_c9bb42bd42747d63a70199d4 gonka1gqq55lvdmmh9zjqtrj2cl5t6ypt47t7jnspvdg 1000.0 -> Ethereum owner 0xd8af674fdd0cc0bbdc362f4fcb72b6c33c73e042 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+   ethereum_26442974_3127d49e52fc6a2a68f947d8 gonka1cthutc4nkt8avqf90ctl5mahvzq06z2sdk67kd 1041.559858011 -> Ethereum owner 0xa6fb7eea3b74f4c1515cd2d98c780beeb4f20860 (burn events with this block and amount: 1 , gonka address recorded for the burn: [None] )
+delivered by the bridge per Ethereum owner (term G of the upgrade): {'0x1f53749569718294ddccbc54fb0b71ebb35d6b68': 4001.0, '0x0cbd86289b101d8f057893cda45221ec49ae2689': 6.028, '0xd8af674fdd0cc0bbdc362f4fcb72b6c33c73e042': 1000.0, '0xa6fb7eea3b74f4c1515cd2d98c780beeb4f20860': 1041.559858011}
+escrow at the first collection: 98276.762424376 | minus the 8 records: 92228.174566365
+requests: 1504 | successful: 1495 | mint events: 1451 | distinct request ids in mint events: 1451 | mint events block range: 25196134 26443613
+  successful without a request id: 0 | success flag vs code of the id file differs: 0 | duplicate ids among successful: 0
+  mint events without a successful request: 1 ['0xe093c5e948031b162cf34989500684e1af5b8aa01ac1ac403e4a99b39de2c717']
+in flight: 45 requests, 1509.960000013 GNK, 33 senders | after the attack start: 8 requests, 33.9 GNK
+senders by amount: [np.float64(1e-09), np.float64(2e-09), np.float64(0.01), np.float64(0.05), np.float64(0.1), np.float64(0.1), np.float64(0.8), np.float64(1.0)] ...

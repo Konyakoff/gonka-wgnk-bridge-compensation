@@ -1,0 +1,45 @@
+{
+ "address": "0x81463b0f960f247f704377661ec81c1fd65b5128",
+ "code_bytes": {
+  "now": 20273,
+  "now_second_source": 20273,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 20273
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": false,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "not published",
+  "reason": "not_confirmed",
+  "what_it_is": "trading robot"
+ },
+ "views": {},
+ "wgnk_balance_units": {
+  "now": "1138286098",
+  "snapshot": "1138286098",
+  "snapshot_second_source": "1138286098"
+ }
+}

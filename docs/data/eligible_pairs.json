@@ -1,0 +1,2433 @@
+{
+ "boundary_block": 26476573,
+ "min_transfer_units": "1000000000",
+ "note": "sender_checked=false: the package does not hold the sender of that transaction; the robot reads it from the chain. a2_kind is the package's reading of the address (key address / with EIP-7702 delegation / unknown); contracts are not listed.",
+ "pairs": {
+  "0x04d58d44cd35532cfb07f2542c5385387331e8d5": [
+   {
+    "a2": "0xb982c65bcdb887365a3a0e04268ea674bb88f92e",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26441250,
+    "evidence_tx": "0x69d1562b91a6fca911a23850d7b9be4335326f6b54772a141f61170ab66e64aa",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T10:09:23Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x05169f43c26d7716425dd2900c43738cf6754241": [
+   {
+    "a2": "0xbef7e37357271a5be86a4316016f1725d13f30e1",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 25569907,
+    "evidence_tx": "0xb4883fcd49946a952f3fe85fae4a1cc7c7eef8255efe5fb7db14717c872edaec",
+    "sender_checked": true,
+    "time_utc": "2026-07-19T23:01:11Z",
+    "total": "4030",
+    "transfers": 5
+   }
+  ],
+  "0x059393720b30f18bd5f11fb48a4a66eef7ca10f0": [
+   {
+    "a2": "0xe6f06c653888835edeeff3b215fc18fe56ab708b",
+    "a2_kind": "key address",
+    "amount": "109.924913804",
+    "block": 26070067,
+    "evidence_tx": "0xd536a352afcb9dd2299c5979fa8651cc8e5f8c674804e2836bf6651d41608978",
+    "sender_checked": true,
+    "time_utc": "2026-09-27T16:44:35Z",
+    "total": "109.924913804",
+    "transfers": 1
+   }
+  ],
+  "0x08805b6deb956e39636d702c2301d4408645cedb": [
+   {
+    "a2": "0xa54b646ac2841c82b208847b503dabe14705977b",
+    "a2_kind": "key address",
+    "amount": "6278",
+    "block": 26446380,
+    "evidence_tx": "0x002041776d4ec6a42499ab4c0109e9b33ee89f41b605207d5e872330aa2baf3e",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T03:16:47Z",
+    "total": "6278",
+    "transfers": 1
+   }
+  ],
+  "0x09290294d07f38fbc328e38abb65ed8334fb5674": [
+   {
+    "a2": "0x95ff8c0d17809ede589f23f1791c8f7a16893740",
+    "a2_kind": "key address",
+    "amount": "24.18",
+    "block": 25983447,
+    "evidence_tx": "0xf906806f8b898d9b17c2945a194d199e20c898bf1d11dae7f9d27b69e691ff1e",
+    "sender_checked": true,
+    "time_utc": "2026-09-15T14:25:35Z",
+    "total": "24.18",
+    "transfers": 1
+   }
+  ],
+  "0x0c3b579224f8f13afa28f7e3ffaf40d97df9af25": [
+   {
+    "a2": "0x21220851669a1d325ba5d3f0e6d3a6a5b6216f77",
+    "a2_kind": "key address",
+    "amount": "39746.268814938",
+    "block": 25932656,
+    "evidence_tx": "0x7ff35c48db6432ed5b8084abaddebab4c75368035cfb51e664ac5fe35638f1b5",
+    "sender_checked": true,
+    "time_utc": "2026-09-08T12:30:23Z",
+    "total": "39746.268814938",
+    "transfers": 1
+   },
+   {
+    "a2": "0x281f18f0af0ed14d40ed73e697e710edf27a7aa3",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26444069,
+    "evidence_tx": "0x5ef6774b95fc0322a2ce3e99fa894734eb9bc957c9dda0b8312a108dd9d669af",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T19:33:23Z",
+    "total": "413066.926262977",
+    "transfers": 2
+   }
+  ],
+  "0x0d20fa78800f9b4ea8967caa420adbe3260e6384": [
+   {
+    "a2": "0xd46223b86687774ce138d964702852cea8612e33",
+    "a2_kind": "key address",
+    "amount": "40",
+    "block": 26435538,
+    "evidence_tx": "0xe690737d60c3c18b990a5ba23d12f804fae73b4ba289159432e62248d7a7cebd",
+    "sender_checked": true,
+    "time_utc": "2026-11-17T15:03:47Z",
+    "total": "40",
+    "transfers": 1
+   }
+  ],
+  "0x0dceb9da36c0aaf69e24febecf5a841fe5d63aa0": [
+   {
+    "a2": "0xd46223b86687774ce138d964702852cea8612e33",
+    "a2_kind": "key address",
+    "amount": "697.882735886",
+    "block": 26444170,
+    "evidence_tx": "0x5cbb60822f4242177e3b141c80fe3d9c55af36b6a8b88db0998012bd3815bd94",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T19:53:35Z",
+    "total": "697.882735886",
+    "transfers": 1
+   }
+  ],
+  "0x0dd2cee7439c118811a8fd0c1620187690d03c62": [
+   {
+    "a2": "0x702c3d5e6cbfa3b3561a19c5db31a07780a3c80b",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 25450309,
+    "evidence_tx": "0xd318ab1b2dba76ec060098e953c61fbca3284a95029f188d7d7dcfb98fe643fd",
+    "sender_checked": true,
+    "time_utc": "2026-07-03T06:51:23Z",
+    "total": "10",
+    "transfers": 1
+   }
+  ],
+  "0x111ac775b6a84b4bbbaf8d9fb69441f9192c0e7a": [
+   {
+    "a2": "0xd0e62a74c42c2d516594b372b0a19bae860ecdcd",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 25732859,
+    "evidence_tx": "0xf8c9b0c785b2a18b257711b2517a168830a24770aff644af85523cc5892bb8dc",
+    "sender_checked": true,
+    "time_utc": "2026-08-11T16:10:35Z",
+    "total": "15154.470916291",
+    "transfers": 10
+   }
+  ],
+  "0x134c62759028af2514ec39bb3a30f316a7559bc1": [
+   {
+    "a2": "0xed399f792d88a71b2487a17b58ad7b0242c3723c",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26156173,
+    "evidence_tx": "0xc2f36688bdad625aa4bc4cfb79b358c0ab1046d0115478c3ea7af879510219e3",
+    "sender_checked": true,
+    "time_utc": "2026-10-09T16:53:23Z",
+    "total": "10934.793335932",
+    "transfers": 7
+   }
+  ],
+  "0x136dc30aaea4a0007193eccebed0d991959d822c": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "35",
+    "block": 26377188,
+    "evidence_tx": "0x27ca6d5132af35ffb48e47b3e7c5557b954dea153ac60d5d28cba374166a2c50",
+    "sender_checked": true,
+    "time_utc": "2026-11-09T11:58:47Z",
+    "total": "35",
+    "transfers": 1
+   },
+   {
+    "a2": "0x4c6e85eb36d68f12b13cdf60b5aab6586e2b4857",
+    "a2_kind": "key address",
+    "amount": "38.6452",
+    "block": 25781056,
+    "evidence_tx": "0xb15cad809643fa62a1e740576719fa81d2cb38511a38d21443d6eb55240de34f",
+    "sender_checked": true,
+    "time_utc": "2026-08-18T09:23:35Z",
+    "total": "38.6452",
+    "transfers": 1
+   }
+  ],
+  "0x14ae239ea6da853fa987a67d61c85b56af41115f": [
+   {
+    "a2": "0xd8af674fdd0cc0bbdc362f4fcb72b6c33c73e042",
+    "a2_kind": "key address",
+    "amount": "2000",
+    "block": 26443715,
+    "evidence_tx": "0x5abeaf31bfa6681a1890e6117cc054214c28bed54a2012c2e4f53b4262700f6e",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:22:35Z",
+    "total": "2000",
+    "transfers": 1
+   }
+  ],
+  "0x18b0003a313c828f75519a51c4dbbd13215c61ac": [
+   {
+    "a2": "0x990981a88258a582dcbd53c60a2db34dd4476150",
+    "a2_kind": "key address",
+    "amount": "1377",
+    "block": 25974152,
+    "evidence_tx": "0x72607ab4a39d35ad8261f450eaf135ce78475cb7b54a5d62d2f746b05a3b64e4",
+    "sender_checked": true,
+    "time_utc": "2026-09-14T07:19:11Z",
+    "total": "9406.55",
+    "transfers": 8
+   },
+   {
+    "a2": "0x99a56e9b3b996ff9dd6d8c7dac98569bc3cc4eca",
+    "a2_kind": "key address",
+    "amount": "63.11116",
+    "block": 25439685,
+    "evidence_tx": "0x134315ff32da9741d0c4dcde6537cfcb37b6d9bcbdb6d00a004fa94769f0bc04",
+    "sender_checked": true,
+    "time_utc": "2026-07-01T19:14:47Z",
+    "total": "5024.03116",
+    "transfers": 4
+   }
+  ],
+  "0x1b61668435a1491593a4abef248f2c8b500db63f": [
+   {
+    "a2": "0x8dfefa3a02180205a24e28c0f363801e3517ec4e",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 25702574,
+    "evidence_tx": "0x1590e29d7e728c92b3e83516cc2c1e9c667d62a3500d6ec8a9b88c3aca4b9e5b",
+    "sender_checked": true,
+    "time_utc": "2026-08-07T10:44:35Z",
+    "total": "100",
+    "transfers": 1
+   },
+   {
+    "a2": "0xb6407041a986d9464c5926cee5c80210d83b6189",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 25702604,
+    "evidence_tx": "0xbe139ebc827d62e4b18c6722489ad175147ecd6c5587af4b691d5bd92e8698bd",
+    "sender_checked": true,
+    "time_utc": "2026-08-07T10:50:35Z",
+    "total": "100",
+    "transfers": 1
+   }
+  ],
+  "0x1c11241222f3a739e5712c555cf1503be8b988e4": [
+   {
+    "a2": "0x5ce61b3420c262b73e2cfb5bacea9543aa0e6cbd",
+    "a2_kind": "key address",
+    "amount": "2940",
+    "block": 26456018,
+    "evidence_tx": "0x4d420a9761d129ac033287102eda632216a0fcd1e2558ed61022409272a941d2",
+    "sender_checked": true,
+    "time_utc": "2026-11-20T11:29:59Z",
+    "total": "7540",
+    "transfers": 2
+   }
+  ],
+  "0x1dcc3d285a99a0c6e064d9f2e61a97891161de7f": [
+   {
+    "a2": "0xbe16490059b446b5e06ccac4b4c02c3e56fff6c0",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25309774,
+    "evidence_tx": "0xc9479e9932bf64ff1dd0f59e7112f520f5ce64508929bb46da7c52de412b6734",
+    "sender_checked": true,
+    "time_utc": "2026-06-13T16:32:59Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x1e7014a6bf4be45ddff2d6b4a7065ca945428614": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "50",
+    "block": 26140326,
+    "evidence_tx": "0x9cacafa4bd1457ec1e4e9be53f8accbe390ef43c91a5e5aca138c38420748fb8",
+    "sender_checked": true,
+    "time_utc": "2026-10-07T11:51:47Z",
+    "total": "50",
+    "transfers": 1
+   }
+  ],
+  "0x1ed619579291c0c38b165e0d26911cc5490b639b": [
+   {
+    "a2": "0x58b9cea2e0d639357dd7ecfda93ebc201798e0f5",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 25645643,
+    "evidence_tx": "0xd022c02f86b71b1f27a1929df4c61f846328320e8d524a0bd39f9a0982682795",
+    "sender_checked": true,
+    "time_utc": "2026-07-30T12:22:23Z",
+    "total": "5",
+    "transfers": 1
+   },
+   {
+    "a2": "0xb66c4dd6bd116217c7737aae0710889fb8c939a5",
+    "a2_kind": "key address",
+    "amount": "1000.001459458",
+    "block": 25978041,
+    "evidence_tx": "0xe7bd147025415771efdcfe5b67d5fd4c419bf7ed5c437bc2714802325a6f7f30",
+    "sender_checked": true,
+    "time_utc": "2026-09-14T20:19:47Z",
+    "total": "1000.001459458",
+    "transfers": 1
+   }
+  ],
+  "0x20d07b7641c3b7b2b6604ac3de6380c42b4c1ad6": [
+   {
+    "a2": "0xa38158d4d6676ba8ee222d069c211ee2b0606a33",
+    "a2_kind": "key address",
+    "amount": "20.973",
+    "block": 26311868,
+    "evidence_tx": "0x6334e326bb447930bbd3e6c74338774399f07b7a10d7b314858a1027c09368aa",
+    "sender_checked": true,
+    "time_utc": "2026-10-31T09:32:11Z",
+    "total": "20.973",
+    "transfers": 1
+   }
+  ],
+  "0x20e63816e5704a2c05f7fc7cccd056dd554d7583": [
+   {
+    "a2": "0x08f202352e64b1e191eafc2dfc7e44a241ea10b6",
+    "a2_kind": "key address",
+    "amount": "27.279",
+    "block": 25990753,
+    "evidence_tx": "0x25b368e3424b8e5354c60d2a25a82328d4b52ae98c6180b2068936205b975efa",
+    "sender_checked": true,
+    "time_utc": "2026-09-16T14:51:59Z",
+    "total": "27.279",
+    "transfers": 1
+   },
+   {
+    "a2": "0xb43eb3519a6e960950739a6f6433edbf67490b6c",
+    "a2_kind": "key address",
+    "amount": "1000",
+    "block": 26375671,
+    "evidence_tx": "0x2091558ebd298409e574c996b27b31022b46e5890906d33f310dface926f9bda",
+    "sender_checked": true,
+    "time_utc": "2026-11-09T06:55:11Z",
+    "total": "42642.535600541",
+    "transfers": 3
+   }
+  ],
+  "0x24e5085cd1e003e3282ff528e33b4e2236dc18f6": [
+   {
+    "a2": "0xab089864088fa535008955228f5300ac3debcd28",
+    "a2_kind": "unknown",
+    "amount": "5",
+    "block": 26476246,
+    "evidence_tx": "0xd85a8b57465b92509823d057f8cb42475a8e6a01f4698f7a89db2d0796e20c9e",
+    "sender_checked": true,
+    "time_utc": "2026-11-23T07:09:47Z",
+    "total": "5",
+    "transfers": 1
+   }
+  ],
+  "0x25244138269e1c0ea0babc4bb4a6b9dda8711bc2": [
+   {
+    "a2": "0x18e87d79ce59528685b01c524914952b49be2de5",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "26",
+    "block": 25770354,
+    "evidence_tx": "0xf9067464f3eef5045c86568335f6cd7e356ba581a1d93ebc1b4356d0adb9d6af",
+    "sender_checked": true,
+    "time_utc": "2026-08-16T21:35:35Z",
+    "total": "26",
+    "transfers": 1
+   }
+  ],
+  "0x2568db3570323e2fe8816d40b738a770ad195733": [
+   {
+    "a2": "0xefdffcb918c7177963ed70f012876526d145bc75",
+    "a2_kind": "key address",
+    "amount": "14000",
+    "block": 26444213,
+    "evidence_tx": "0x8699335d86dfbd65518c4e568dfd5da469f6f5fe9ba8b0028979a0d4a491a127",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T20:02:11Z",
+    "total": "154107.872511999",
+    "transfers": 11
+   }
+  ],
+  "0x25df4239adf8aeb5217a807d859955d954cb2d6d": [
+   {
+    "a2": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "10",
+    "block": 25473499,
+    "evidence_tx": "0x8dff42dec08384738717c2c84e6b73ed9f1137a25afe4f2b2f6c8105997d9859",
+    "sender_checked": true,
+    "time_utc": "2026-07-06T12:29:23Z",
+    "total": "2106",
+    "transfers": 6
+   }
+  ],
+  "0x26afc72cffeeea5c2f8f0f5a771607d4f897f577": [
+   {
+    "a2": "0x40852f5b5aaf2472b7d245668d556c26c0f13383",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26116070,
+    "evidence_tx": "0xf1961d4e9240cce903154a838e3a1ffe1c37db6fcd15bc140fc221478db41975",
+    "sender_checked": true,
+    "time_utc": "2026-10-04T02:42:23Z",
+    "total": "101",
+    "transfers": 2
+   },
+   {
+    "a2": "0x4fc905ded8645bb94db2b5b0341b8128019f6e4c",
+    "a2_kind": "key address",
+    "amount": "44.3576",
+    "block": 26114182,
+    "evidence_tx": "0x5467bdbd044267eb4c229fa77ee47fb79b7afa24497e5cab4fca2120c5200ec7",
+    "sender_checked": true,
+    "time_utc": "2026-10-03T20:23:59Z",
+    "total": "44.3576",
+    "transfers": 1
+   },
+   {
+    "a2": "0x5f64c34ad22dd730d23c71dafe90fe2066bc235e",
+    "a2_kind": "key address",
+    "amount": "39.1103",
+    "block": 26092371,
+    "evidence_tx": "0x8616576387147580a831c893b2e38dacaa7bc5e8c493d625a39a755ce2ba9c08",
+    "sender_checked": true,
+    "time_utc": "2026-09-30T19:25:11Z",
+    "total": "39.1103",
+    "transfers": 1
+   }
+  ],
+  "0x279d0b34593761ce385ddedbdae401153c9c34f2": [
+   {
+    "a2": "0x25d9b3881c4984c12740a0ff30f25712a0e74213",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26216293,
+    "evidence_tx": "0xf5328898c9a5de56d89927b3ff6d8c068842a3fcf240965360abca167b669279",
+    "sender_checked": true,
+    "time_utc": "2026-10-18T01:54:47Z",
+    "total": "73030.703232754",
+    "transfers": 6
+   },
+   {
+    "a2": "0x32f540fe7ab1e994121dad127b315a5ccf7f4f3b",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26209973,
+    "evidence_tx": "0x1ab9a1f9def824945c09fd39309c97945d2315b7cbbf009e5a4559d699a7b263",
+    "sender_checked": true,
+    "time_utc": "2026-10-17T04:46:23Z",
+    "total": "10",
+    "transfers": 1
+   }
+  ],
+  "0x29eb5f07e8cfdf0ec945e6ef4fb36a14fa9b6da7": [
+   {
+    "a2": "0xf6a43d5c55d63151e2ba65a718f30c56692500ec",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "126394",
+    "block": 26203630,
+    "evidence_tx": "0xee2fbf2a5fefaea27e2b3da4deb5fa721a85a086917da5f86f5169e4f55e567f",
+    "sender_checked": true,
+    "time_utc": "2026-10-16T07:34:47Z",
+    "total": "126394",
+    "transfers": 1
+   }
+  ],
+  "0x2c209bdf9f090b67d92838316d21d6f4cf2a9cc4": [
+   {
+    "a2": "0x7663fa051733a27ff0e2bab71d8102f5dd10468c",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "10000",
+    "block": 26061568,
+    "evidence_tx": "0x89226ea0668a089e1d99ca94b56e656324df417d9908b9ed5bad31a4f8cdbcf4",
+    "sender_checked": true,
+    "time_utc": "2026-09-26T12:16:35Z",
+    "total": "20000",
+    "transfers": 2
+   }
+  ],
+  "0x2c9424813025d835fc652976c0c45c68905f5198": [
+   {
+    "a2": "0xd431aeef3559422edc4795419721bc17c6f5fc74",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "20",
+    "block": 26159354,
+    "evidence_tx": "0xcbae9dba3f87562f0aa27b5a84f365eb8daf620a2789cbbe0efe6dbcccddb808",
+    "sender_checked": true,
+    "time_utc": "2026-10-10T03:30:47Z",
+    "total": "20",
+    "transfers": 1
+   }
+  ],
+  "0x2f3f0184edb2c60d34c0583b6ba415a9e4b1e4b4": [
+   {
+    "a2": "0x528b30207f1b7b60bdbdb4e4726b6bad720ca3e9",
+    "a2_kind": "key address",
+    "amount": "4.882327548",
+    "block": 26140957,
+    "evidence_tx": "0x4295b4a9b188b26f9e1941cb0b5aa6652e3d5e7d7c2189d13196be4dfdf9eecc",
+    "sender_checked": true,
+    "time_utc": "2026-10-07T13:58:23Z",
+    "total": "100.882327548",
+    "transfers": 3
+   }
+  ],
+  "0x2fe34b335e61b0f9cb3f18319eaa6f6609f985cb": [
+   {
+    "a2": "0xb8c7a1518363d5d6266e77dc753cc7021a490cff",
+    "a2_kind": "key address",
+    "amount": "84.4325",
+    "block": 26334199,
+    "evidence_tx": "0xb1e611840dcce6692d8f495a9d41abac40afb223290c497e7d074606c96cce98",
+    "sender_checked": true,
+    "time_utc": "2026-11-03T12:13:11Z",
+    "total": "84.4325",
+    "transfers": 1
+   }
+  ],
+  "0x339989d747f94f8db486f20e50e95390a883b094": [
+   {
+    "a2": "0x4fa15a23bc907a05980d024ad296c749756ed86e",
+    "a2_kind": "key address",
+    "amount": "200",
+    "block": 26449212,
+    "evidence_tx": "0x5a8939296c5cebd75ec500e4e87a4cbd59fe2c0109a9ef8163b719e51e025076",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T12:45:23Z",
+    "total": "200",
+    "transfers": 1
+   }
+  ],
+  "0x34b9a31cd689bb73707f671b4cededad87afd99f": [
+   {
+    "a2": "0x8dcea22381c00d75299b93f14e99b9684d6de097",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26443893,
+    "evidence_tx": "0xe4a7a4381117ade7875a41535d193db766cc68d42c69d22e3a65c1ae740971a4",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:58:11Z",
+    "total": "10",
+    "transfers": 1
+   }
+  ],
+  "0x3bf2b25731b93fa558af086ce73281c05ff57582": [
+   {
+    "a2": "0xbffaaa8f6ed010260666a358032575aaeaeabac4",
+    "a2_kind": "key address",
+    "amount": "40.1351",
+    "block": 25753987,
+    "evidence_tx": "0xb98d89de4a46c471ec654519e5547937e35205c3c9e37edb705c3f88f7cdfb41",
+    "sender_checked": true,
+    "time_utc": "2026-08-14T14:51:23Z",
+    "total": "40.1351",
+    "transfers": 1
+   }
+  ],
+  "0x3e2c7cc2cdd7023eaf2ae445fa403cb852c77be9": [
+   {
+    "a2": "0x3bcd00ece2b943657cb186cd0e31a87d6007b817",
+    "a2_kind": "key address",
+    "amount": "209",
+    "block": 25982369,
+    "evidence_tx": "0x85132facfa1a708e0f8fc143446edf44961bdfafa74b60024d68f695d132d3f2",
+    "sender_checked": true,
+    "time_utc": "2026-09-15T10:48:47Z",
+    "total": "209",
+    "transfers": 1
+   },
+   {
+    "a2": "0x676b6626fd723f37bd5f3638bdc782f82731ef9e",
+    "a2_kind": "key address",
+    "amount": "35",
+    "block": 26075015,
+    "evidence_tx": "0x12698d30da2ac25d3029ef4555b4aacb87b87bc4cac97ba65147599aa5a507f9",
+    "sender_checked": true,
+    "time_utc": "2026-09-28T09:19:59Z",
+    "total": "35",
+    "transfers": 1
+   },
+   {
+    "a2": "0x7e00df9cd6fe38239e259957af38944b7531f8d4",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25811075,
+    "evidence_tx": "0x58b1ddd4945f58d80f5fb52640bf4daf658f0f527acc16792d79d3b2287a36f8",
+    "sender_checked": true,
+    "time_utc": "2026-08-22T13:46:35Z",
+    "total": "460",
+    "transfers": 2
+   },
+   {
+    "a2": "0x8c29e37615d76319528afc8dde7bc5f70cba54a8",
+    "a2_kind": "key address",
+    "amount": "16.5",
+    "block": 25984194,
+    "evidence_tx": "0x6543d3a1c1e80d21a639bc3a35cda5c0037727dcfeebe7c609ef0ef836790ea7",
+    "sender_checked": true,
+    "time_utc": "2026-09-15T16:55:35Z",
+    "total": "154.5",
+    "transfers": 2
+   },
+   {
+    "a2": "0x8e9076ad728ebffb5e9e7f811c05d6d387fb2c47",
+    "a2_kind": "key address",
+    "amount": "55",
+    "block": 25998242,
+    "evidence_tx": "0xf2c16b8f7549123745f0f7c00e60e4be56211ab1d547e7d4e5fa8d09f97e63a0",
+    "sender_checked": true,
+    "time_utc": "2026-09-17T15:55:59Z",
+    "total": "55",
+    "transfers": 1
+   },
+   {
+    "a2": "0xb3d540a4374bff0a36f6f377c74199f881a54e37",
+    "a2_kind": "key address",
+    "amount": "247",
+    "block": 25988683,
+    "evidence_tx": "0x9cd3a7a09bf734ab580a75c9f8c6b2c4a16e416399a36cc6b854a6014bdaac04",
+    "sender_checked": true,
+    "time_utc": "2026-09-16T07:56:47Z",
+    "total": "247",
+    "transfers": 1
+   },
+   {
+    "a2": "0xe1eed6387d9612136634a7915ca9e605854d3034",
+    "a2_kind": "key address",
+    "amount": "351.4",
+    "block": 25998487,
+    "evidence_tx": "0x1fde8b5083c36bb5d8db644c094811a22b691ac19471624800f8f44c405316fc",
+    "sender_checked": true,
+    "time_utc": "2026-09-17T16:44:59Z",
+    "total": "351.4",
+    "transfers": 1
+   },
+   {
+    "a2": "0xec29d20eee67173320ffd5edab38b30141dd25ae",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26133390,
+    "evidence_tx": "0x035af2fc5f730f4bfdfc5edf965450b14620beb3c3c9131b2f2b18259392663c",
+    "sender_checked": true,
+    "time_utc": "2026-10-06T12:39:35Z",
+    "total": "354",
+    "transfers": 2
+   }
+  ],
+  "0x416435a7bd78d6e1e2f7b579216cf273c07a0176": [
+   {
+    "a2": "0x328f6f72b6446cdd29e90fc54223235baf6d9814",
+    "a2_kind": "key address",
+    "amount": "38",
+    "block": 26277845,
+    "evidence_tx": "0xa6e38e7ff4e2c567304c376783924ea3e5487eb9e8e8efa55d4ba9c81ae2baf1",
+    "sender_checked": true,
+    "time_utc": "2026-10-26T15:45:59Z",
+    "total": "38",
+    "transfers": 1
+   }
+  ],
+  "0x428ac96da2790db74316d20c6d10cd176383d734": [
+   {
+    "a2": "0xd7807c7a630f94b0abb35a088917bc0a63c429f5",
+    "a2_kind": "key address",
+    "amount": "23884.275745352",
+    "block": 26443694,
+    "evidence_tx": "0x893bed00f927eefafe9a61573b61b62b34e843527306bdb2eeffc05c01af305d",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:18:23Z",
+    "total": "46904.241684335",
+    "transfers": 2
+   }
+  ],
+  "0x4310cd0c6b443731f46a3bdf1a65bfa78f2566ac": [
+   {
+    "a2": "0x427b64ce188e86819fe66087090c26c530a00a62",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26364758,
+    "evidence_tx": "0x7381f847dd98607b3b98e8484713b5217ab023c2d8e7dc9670e3c23cda025980",
+    "sender_checked": true,
+    "time_utc": "2026-11-07T18:25:35Z",
+    "total": "34999",
+    "transfers": 5
+   },
+   {
+    "a2": "0x89cf1dbdd607fdc05cbe7f41bdb657e85fdc4784",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26112566,
+    "evidence_tx": "0x38852f6aa5c4ab725ecc175a785077dc871500882292d83047f5f4d82330df86",
+    "sender_checked": true,
+    "time_utc": "2026-10-03T14:59:47Z",
+    "total": "4990",
+    "transfers": 2
+   },
+   {
+    "a2": "0xa04a141f87d81cda61def1a72996294ef1e465ec",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "1",
+    "block": 26112869,
+    "evidence_tx": "0xfff4da0cad7f1b0aa116b158dbb99cca4f8d310fb59c42d0390e336e0d04fe28",
+    "sender_checked": true,
+    "time_utc": "2026-10-03T16:00:23Z",
+    "total": "68501",
+    "transfers": 10
+   }
+  ],
+  "0x48268cbb11f4f34949236ed5843033d9c3f3650b": [
+   {
+    "a2": "0xecb4dd479a3210b96fe2b93124b96ca3d44727e6",
+    "a2_kind": "key address",
+    "amount": "55.4429",
+    "block": 26260647,
+    "evidence_tx": "0xec80f4661bba6919989f3c5d635936582550f46eb27851f176f4bed5b8093b4a",
+    "sender_checked": true,
+    "time_utc": "2026-10-24T06:15:47Z",
+    "total": "55.4429",
+    "transfers": 1
+   }
+  ],
+  "0x48336bdcea6d90867eb721df00845f4ae0d50961": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "123",
+    "block": 26250211,
+    "evidence_tx": "0x7a47afd3e110e2c0f75901d115412290a5cdc24eca3d3db48fa3a08d5bb1088c",
+    "sender_checked": true,
+    "time_utc": "2026-10-22T19:20:35Z",
+    "total": "123",
+    "transfers": 1
+   }
+  ],
+  "0x4912311f7b4b125b31b37524bbecac94c333072b": [
+   {
+    "a2": "0x3d19e42957bebbd62c95f80c681d4b9090e4bc23",
+    "a2_kind": "key address",
+    "amount": "7",
+    "block": 25573881,
+    "evidence_tx": "0xe4a8c645513474a034c74f986c7bd88c42a83da4fd51ed858372642edffffbe9",
+    "sender_checked": true,
+    "time_utc": "2026-07-20T12:19:11Z",
+    "total": "7",
+    "transfers": 1
+   }
+  ],
+  "0x4b1bb2f16721ad266e5c9e83e34608c41e15954a": [
+   {
+    "a2": "0x0176cce6d697602bef7451e07f80250517cd6d02",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26445716,
+    "evidence_tx": "0x86300087f7eda06f9626ab9ed025713cb5a8702f1781642d9d0043e317fb68eb",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T01:03:35Z",
+    "total": "80",
+    "transfers": 3
+   }
+  ],
+  "0x4ea0494b80e0b4e3297758b8e7ccd53a4ee59d86": [
+   {
+    "a2": "0x4a5359a2995bfc36ab1d7d4a7c9b189bbad26a18",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25757724,
+    "evidence_tx": "0x6203d9b40439f5020aa060374a1319f6435dd52f366d05d70efd408b133720b9",
+    "sender_checked": true,
+    "time_utc": "2026-08-15T03:21:47Z",
+    "total": "60000",
+    "transfers": 2
+   },
+   {
+    "a2": "0x6fd0f8600ed01403b48d8388b42a157cede1a8ea",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "100",
+    "block": 26034449,
+    "evidence_tx": "0x60bc5b60a8221f7ee4b38577ed4d1e61b8ff98103a61c81aaaed566d1c6952dd",
+    "sender_checked": true,
+    "time_utc": "2026-09-22T17:14:35Z",
+    "total": "67750",
+    "transfers": 5
+   }
+  ],
+  "0x52dbf6b39f71953e478e2fee19994b852c22a16b": [
+   {
+    "a2": "0x2e9bd87353d2a5acd1e2ed194a1b89326610509b",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26203224,
+    "evidence_tx": "0xb924678a3132a000b116cf0cc8b54716c95b6843ed109259cbe5f1ba65202d24",
+    "sender_checked": true,
+    "time_utc": "2026-10-16T06:13:11Z",
+    "total": "150",
+    "transfers": 2
+   }
+  ],
+  "0x5344c9fc20a210772d0ff074fd340dbc72d8cdd5": [
+   {
+    "a2": "0x8847fe1575cf7df99f2eeb878aa6b6ea861f3d02",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25360559,
+    "evidence_tx": "0x3135f6c4105afc29c0d7bd78bb5edd4be71f40cc4cbe9f55ef6bcc1481782a38",
+    "sender_checked": true,
+    "time_utc": "2026-06-20T18:21:47Z",
+    "total": "31",
+    "transfers": 2
+   },
+   {
+    "a2": "0x9c7e13b11ad0f6b922e72322718b567051090d98",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "1",
+    "block": 25360594,
+    "evidence_tx": "0x79aa7f849dc93c59bda714c3b403e804c286ccc0000f2fc6baaabd8aa1f20ea7",
+    "sender_checked": true,
+    "time_utc": "2026-06-20T18:28:47Z",
+    "total": "1",
+    "transfers": 1
+   },
+   {
+    "a2": "0xf21cae7e35ab0c8d784cada2cc8f06dadffea91a",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25360693,
+    "evidence_tx": "0x5b1951f1e699e5d9649db0ebf09ea2d28366af97b38350da576adeb25922c1a6",
+    "sender_checked": true,
+    "time_utc": "2026-06-20T18:48:35Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x54a591ce0e5268f0c5fd24a9642243bb604bf8f1": [
+   {
+    "a2": "0x2f9ae2ac8598ea694e96e3c4b745476a21649bb5",
+    "a2_kind": "key address",
+    "amount": "30",
+    "block": 25984015,
+    "evidence_tx": "0xfabe4d0f9554e053a8b39ac494187e881bb2c256b6a7acbf38d77c918c09ad4f",
+    "sender_checked": true,
+    "time_utc": "2026-09-15T16:19:35Z",
+    "total": "30",
+    "transfers": 1
+   }
+  ],
+  "0x54e40e6442d7d395d136ff34a6ea9ee788a591e6": [
+   {
+    "a2": "0x9df59ccf737746743b6a1789a954982926d7d0c1",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "4400",
+    "block": 25490582,
+    "evidence_tx": "0xaad77005705a4f24a82a605972e4f0c20a21d4e9ce9a97190c359b4175ae9726",
+    "sender_checked": true,
+    "time_utc": "2026-07-08T21:37:11Z",
+    "total": "18055.085461183",
+    "transfers": 4
+   },
+   {
+    "a2": "0xf5e560de074e3610e7daab19d9a093b9e279bc37",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "945",
+    "block": 25404953,
+    "evidence_tx": "0x4badf7bf31be57c3aeb155d39cccefca132975a3e48233300d1923806f24de76",
+    "sender_checked": true,
+    "time_utc": "2026-06-26T23:00:23Z",
+    "total": "2022.338965046",
+    "transfers": 2
+   }
+  ],
+  "0x57332cae5d5a032bf90d2b7a057661bc03b55226": [
+   {
+    "a2": "0x5ce61b3420c262b73e2cfb5bacea9543aa0e6cbd",
+    "a2_kind": "key address",
+    "amount": "50",
+    "block": 26456183,
+    "evidence_tx": "0x0d0615acdd6e1245a3a67692a4c1ad7d1912f3295297d13148cd164d12ddd71f",
+    "sender_checked": true,
+    "time_utc": "2026-11-20T12:03:47Z",
+    "total": "50",
+    "transfers": 1
+   }
+  ],
+  "0x57fb054732068abc075e72b26b8ace60c1d28dcf": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "50",
+    "block": 26079334,
+    "evidence_tx": "0xa36176a50b8daa8ba1cf69960389269f41dd773d3b732fdcce3e1b7fd0b668c5",
+    "sender_checked": true,
+    "time_utc": "2026-09-28T23:47:23Z",
+    "total": "50",
+    "transfers": 1
+   }
+  ],
+  "0x584e427fa6071d6e856e918f5abb73d7766e6675": [
+   {
+    "a2": "0x5f1bd5b635d6abf00eb211ff03b9f4b8da82f3a8",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25489447,
+    "evidence_tx": "0x28dab1dc3cf04d38af19f502b874b951a6979892f4241adc440be38c71ee1c8d",
+    "sender_checked": true,
+    "time_utc": "2026-07-08T17:49:23Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x5c91bb3d4f9469f0f008593b42ca14e14ecadf7c": [
+   {
+    "a2": "0xaf01d4a2d80d821bbe74c950dabd6e5076977ff7",
+    "a2_kind": "key address",
+    "amount": "54.7",
+    "block": 25431076,
+    "evidence_tx": "0x6269787d7b6f36fd9f4732530377732df58cbe8d635b664fab9cb0a2a39e1268",
+    "sender_checked": true,
+    "time_utc": "2026-06-30T14:25:59Z",
+    "total": "54.7",
+    "transfers": 1
+   }
+  ],
+  "0x5dd12be7b70e6a33afa9e19f56eeacbbdb2f1a06": [
+   {
+    "a2": "0x9d7d700ac1aff9073a216b3c8b7c3585c4ce7954",
+    "a2_kind": "key address",
+    "amount": "202.4272",
+    "block": 25812861,
+    "evidence_tx": "0x97eed6f12c50891199afabc8c401348009c4fe6f1aac96fab1260a5498c8c31e",
+    "sender_checked": true,
+    "time_utc": "2026-08-22T19:44:59Z",
+    "total": "202.4272",
+    "transfers": 1
+   }
+  ],
+  "0x5eabd4ce75f5c36a8cde3b5f3b59c6548e68178f": [
+   {
+    "a2": "0x2f9a50829687e02eeabf298a25d310cfbf591f3a",
+    "a2_kind": "key address",
+    "amount": "42.3154",
+    "block": 26084041,
+    "evidence_tx": "0x513d70e19edae8664c14cd21f2296589b31bad1b59be3a9e70f2f13412841364",
+    "sender_checked": true,
+    "time_utc": "2026-09-29T15:32:23Z",
+    "total": "42.3154",
+    "transfers": 1
+   },
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "20",
+    "block": 26096205,
+    "evidence_tx": "0x5b29a05fe6780b406317802edc5397db4a550bb7f0df5de79fea1b63be569ff8",
+    "sender_checked": true,
+    "time_utc": "2026-10-01T08:14:35Z",
+    "total": "20",
+    "transfers": 1
+   }
+  ],
+  "0x5ece1060e462d803d1c8f6b66e10118f06e3089b": [
+   {
+    "a2": "0x4422bfd3397300c853add791cb1eb3b922292cc2",
+    "a2_kind": "key address",
+    "amount": "11939.76791515",
+    "block": 26443718,
+    "evidence_tx": "0xe06e0f4aa0c2d780b1686c92fa9e32f321cf731e6c8477e31cd7ba3a62afc315",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:23:11Z",
+    "total": "11939.76791515",
+    "transfers": 1
+   }
+  ],
+  "0x602de20654787d9f94a0d87c83123cdfe3735c3c": [
+   {
+    "a2": "0xfb59c00159849136b6b12e2d6a24f943cc179e75",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26082598,
+    "evidence_tx": "0xff105762e22f385312bf276d489176d932fb11bbbaece4b2a6134368a3dcc3f3",
+    "sender_checked": true,
+    "time_utc": "2026-09-29T10:43:11Z",
+    "total": "2.000000001",
+    "transfers": 2
+   }
+  ],
+  "0x64eb4bbcf7395232c7330801027cc7d53d72f1da": [
+   {
+    "a2": "0x7a2c086808dbb1c2c4b84dfe8c661578e48e4884",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 25682230,
+    "evidence_tx": "0x9c05b5635f82e14c04c0c6aef3fb6840baae5855db66f01d105493ec3d350a62",
+    "sender_checked": true,
+    "time_utc": "2026-08-04T14:44:35Z",
+    "total": "10",
+    "transfers": 1
+   },
+   {
+    "a2": "0xd2258665c96d2500e167cb3f1355fa4f34aa1bfb",
+    "a2_kind": "key address",
+    "amount": "12",
+    "block": 25686998,
+    "evidence_tx": "0x1cdb7fde4902f4b29d4f5db6617e4391fcff0be4d0262b04c573e55bd08d9628",
+    "sender_checked": true,
+    "time_utc": "2026-08-05T06:41:11Z",
+    "total": "30012.089241236",
+    "transfers": 2
+   }
+  ],
+  "0x652a99469c19bace758de95cd348e4228963914b": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "2.137737661",
+    "block": 26286371,
+    "evidence_tx": "0x79060e4a144e52d2366e17704d87591861e349618dc71d03d55856350919a81d",
+    "sender_checked": true,
+    "time_utc": "2026-10-27T20:14:23Z",
+    "total": "2.137737661",
+    "transfers": 1
+   }
+  ],
+  "0x68e9f6e19685262186a556781b4331d8c67191ea": [
+   {
+    "a2": "0x9617bd4f529332004f31c56a543554b3d1d11156",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26088894,
+    "evidence_tx": "0x0cb4aa9f1a62ea239ae45f87bdfb1d310a45fabcf62a37dc6349140af770145c",
+    "sender_checked": true,
+    "time_utc": "2026-09-30T07:46:59Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x6c05c7c5bbfef5e5f3b07eb1ef0e2ac203e91582": [
+   {
+    "a2": "0x6147397ed1560255437021b83eff2d233e6aa216",
+    "a2_kind": "key address",
+    "amount": "152.270672926",
+    "block": 26441661,
+    "evidence_tx": "0xe106ab188902ba0d84acdf2d889bcb755a38d0bfb0d9c92a8efce52a535df202",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T11:31:35Z",
+    "total": "152.270672926",
+    "transfers": 1
+   }
+  ],
+  "0x6d325e635ce9608c7fd72fcd7336a075acd07c5c": [
+   {
+    "a2": "0x39d12d83852b558d59d30ccbd8ec701aa40bfaf6",
+    "a2_kind": "key address",
+    "amount": "226.0008",
+    "block": 25794653,
+    "evidence_tx": "0xd48dd3bf5ab7f1c78ef5c3cde3984c57c53c9a34edea6182a1d78c825af9e352",
+    "sender_checked": true,
+    "time_utc": "2026-08-20T06:51:23Z",
+    "total": "226.0008",
+    "transfers": 1
+   }
+  ],
+  "0x72f34112d237558a74a744f154921ba31708fa4a": [
+   {
+    "a2": "0x7663fa051733a27ff0e2bab71d8102f5dd10468c",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "25000",
+    "block": 25947429,
+    "evidence_tx": "0xfada79fee3e65b360694e5b77593fffc5d414d653cfd0358cfd7a8cb68a87c31",
+    "sender_checked": true,
+    "time_utc": "2026-09-10T13:56:47Z",
+    "total": "25000",
+    "transfers": 1
+   }
+  ],
+  "0x7516b081815e564fa03fc30631f68360d1e7774a": [
+   {
+    "a2": "0xd46223b86687774ce138d964702852cea8612e33",
+    "a2_kind": "key address",
+    "amount": "555.531514126",
+    "block": 26444217,
+    "evidence_tx": "0x1da5a1bb5b5dc0bae2d44ad6539901544856f5645c0b28a7bb1a955527d0f137",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T20:02:59Z",
+    "total": "555.531514126",
+    "transfers": 1
+   }
+  ],
+  "0x75bbded46be059da7a3985f1d560c5629abefdf3": [
+   {
+    "a2": "0xda458dac866affcc77574182a50de980139c983a",
+    "a2_kind": "key address",
+    "amount": "56.70950898",
+    "block": 26343601,
+    "evidence_tx": "0x55eecd79a6e11a403ba143cedd20335103639cdc4d23e3a1283ee15cd2171c82",
+    "sender_checked": true,
+    "time_utc": "2026-11-04T19:40:23Z",
+    "total": "10083.12885878",
+    "transfers": 3
+   }
+  ],
+  "0x75c36cf0447f2cde4c2fa2d7f100a16fcf7b048f": [
+   {
+    "a2": "0xe5d98bc87720f63e2747f8d56d7627f77b26560d",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "10000",
+    "block": 26344660,
+    "evidence_tx": "0xaef1416022cba5bf4adc340283435ae95b5b2f7698f9ca043b0e2731b8fd7e7c",
+    "sender_checked": true,
+    "time_utc": "2026-11-04T23:12:23Z",
+    "total": "10000",
+    "transfers": 1
+   },
+   {
+    "a2": "0xee3c1120c621af330a9b60f2a0061493d2e35526",
+    "a2_kind": "key address",
+    "amount": "20000",
+    "block": 26331277,
+    "evidence_tx": "0x581230201ff47812e5370a3533f45ef037abbc5ed02ad57ab1d90d457cd5a07e",
+    "sender_checked": true,
+    "time_utc": "2026-11-03T02:27:35Z",
+    "total": "22179",
+    "transfers": 2
+   }
+  ],
+  "0x7663fa051733a27ff0e2bab71d8102f5dd10468c": [
+   {
+    "a2": "0x2c209bdf9f090b67d92838316d21d6f4cf2a9cc4",
+    "a2_kind": "key address",
+    "amount": "50000",
+    "block": 26444417,
+    "evidence_tx": "0x801643c41037350ab0bf93da7cbe05dabcb93250ba3c9dbe11900c1a83173e13",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T20:42:59Z",
+    "total": "170075",
+    "transfers": 11
+   },
+   {
+    "a2": "0x72f34112d237558a74a744f154921ba31708fa4a",
+    "a2_kind": "key address",
+    "amount": "50000",
+    "block": 26444433,
+    "evidence_tx": "0xa944d5559de6ae79b188285c8abe813a4d9a10ca461a4dd25e8f2d201a73f194",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T20:46:11Z",
+    "total": "175100",
+    "transfers": 12
+   },
+   {
+    "a2": "0x9936d0d7b95534f29ee4acfa9c4c1953eac600f6",
+    "a2_kind": "key address",
+    "amount": "15",
+    "block": 25488676,
+    "evidence_tx": "0xa79ed4bf7032d098e36a790e4a6edfa7da7e984f20a8cda57c6a809f163ad3da",
+    "sender_checked": true,
+    "time_utc": "2026-07-08T15:14:23Z",
+    "total": "20",
+    "transfers": 2
+   }
+  ],
+  "0x774364783c17770523fa306606f35cfebe4f3603": [
+   {
+    "a2": "0x8180b9a7cbe693d81a0dcacabb6fe72bdaa2f7bb",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 25602041,
+    "evidence_tx": "0x488ebc214dafea5e60fc3f819cd2248e7e29cc189ecb4cb7dfe98cbcc85914da",
+    "sender_checked": true,
+    "time_utc": "2026-07-24T10:36:35Z",
+    "total": "34438.316171542",
+    "transfers": 15
+   }
+  ],
+  "0x7b920cca113de96160459912d4a5df6e976554bf": [
+   {
+    "a2": "0x60e02e7761e62931bff6207440c8a91bde7d39d9",
+    "a2_kind": "key address",
+    "amount": "1155.938026422",
+    "block": 26443689,
+    "evidence_tx": "0x37fa3f4c861b88eecdac55b0aff716992b6be4797ea0b0ab7ac5b41d8390a14a",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:17:23Z",
+    "total": "1155.938026422",
+    "transfers": 1
+   }
+  ],
+  "0x7d9968443e56577e3ee3f3d2fc9e489710f128f6": [
+   {
+    "a2": "0x94439d20cc95773012fe86c2d27a3773015a5491",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26449096,
+    "evidence_tx": "0xdbf9a41ca89ff9c3cb1e042240f44eeea0d239cf4f0ebf543b482f11253d1bf5",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T12:22:11Z",
+    "total": "10",
+    "transfers": 1
+   }
+  ],
+  "0x7f6d9ad83cd2100ced2e2dd5080a1d1712a0cfe9": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "2",
+    "block": 26379809,
+    "evidence_tx": "0x50e64f11e8d48fb14d52956e603d89be1929fa199006a244a96a8b4762941554",
+    "sender_checked": true,
+    "time_utc": "2026-11-09T20:44:59Z",
+    "total": "2",
+    "transfers": 1
+   }
+  ],
+  "0x802ac881ff4a51c5fb6ee9a89a346443b04a6522": [
+   {
+    "a2": "0x87948b939297aa432259155b6c80e617f2945aa8",
+    "a2_kind": "key address",
+    "amount": "554",
+    "block": 25619649,
+    "evidence_tx": "0xcb144667af86b879ba9acc880dc008871d5c9540f8fef0ba65e8d9b5f7d4e5f8",
+    "sender_checked": true,
+    "time_utc": "2026-07-26T21:26:11Z",
+    "total": "554",
+    "transfers": 1
+   }
+  ],
+  "0x80d2e770e628f17b74b76307b56a67d17316945f": [
+   {
+    "a2": "0xc86e89189fdf36acd8a846ea7a6b688c77c144d5",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26347469,
+    "evidence_tx": "0xd4389483fa40381e9bdd77d2f950ec34842a2362cc1662f8b5c8f78320f7960f",
+    "sender_checked": true,
+    "time_utc": "2026-11-05T08:34:47Z",
+    "total": "10",
+    "transfers": 1
+   }
+  ],
+  "0x80deae117bf503a887789c0c77af7ab2a77f02b9": [
+   {
+    "a2": "0x25df4239adf8aeb5217a807d859955d954cb2d6d",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26181708,
+    "evidence_tx": "0x73374c60b69b84314feb069154e1711eee6177cae90579d563ab94ee4a2cc036",
+    "sender_checked": true,
+    "time_utc": "2026-10-13T06:14:47Z",
+    "total": "2500",
+    "transfers": 2
+   },
+   {
+    "a2": "0x310878a5c5602c91df94c970da97a4784cbead5f",
+    "a2_kind": "key address",
+    "amount": "51.0116",
+    "block": 26205765,
+    "evidence_tx": "0xa2ebf1a045de63eb55d12eccea313da8ba8fb0183e4d06ae80028233746c4fa0",
+    "sender_checked": true,
+    "time_utc": "2026-10-16T14:42:23Z",
+    "total": "51.0116",
+    "transfers": 1
+   },
+   {
+    "a2": "0x53a7f05fa8672b3682086e1b94ce55a155edd0bc",
+    "a2_kind": "key address",
+    "amount": "75.5158",
+    "block": 26377525,
+    "evidence_tx": "0x9ef1e76de5766b4e3971b7b6884d68721cf3b7ca24a307d05ff30b60e247c77d",
+    "sender_checked": true,
+    "time_utc": "2026-11-09T13:06:23Z",
+    "total": "75.5158",
+    "transfers": 1
+   },
+   {
+    "a2": "0x725e5bb69de3a806c95d3440f5bae4be79f874a1",
+    "a2_kind": "key address",
+    "amount": "34.4673",
+    "block": 26004750,
+    "evidence_tx": "0xed31a3449fba5f4b7af1149177373578e6ba7ca2ea2e19743e64e22133dcc74c",
+    "sender_checked": true,
+    "time_utc": "2026-09-18T13:41:47Z",
+    "total": "34.4673",
+    "transfers": 1
+   },
+   {
+    "a2": "0x7a2c086808dbb1c2c4b84dfe8c661578e48e4884",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26164630,
+    "evidence_tx": "0xdb06d872de8f181a6aa4237cbb2431f8c832576547b273f3ef05dc4dab265dc3",
+    "sender_checked": true,
+    "time_utc": "2026-10-10T21:09:23Z",
+    "total": "4788",
+    "transfers": 2
+   },
+   {
+    "a2": "0xb98440a2199b6301eb6f14a2711d33595d6b2dd2",
+    "a2_kind": "key address",
+    "amount": "46.7971",
+    "block": 26175922,
+    "evidence_tx": "0x9c892e67fff3a36e612a34403a7520dbbd89f4b71ee3655f3e796684b61ec3fa",
+    "sender_checked": true,
+    "time_utc": "2026-10-12T10:53:59Z",
+    "total": "46.7971",
+    "transfers": 1
+   },
+   {
+    "a2": "0xba997326af8239459306225b443ed8b821556ec0",
+    "a2_kind": "key address",
+    "amount": "137.8693",
+    "block": 26039902,
+    "evidence_tx": "0xb77254283ce69ad5b52481fc6409f1470428c25a6907727cd8a9667ef1b7a413",
+    "sender_checked": true,
+    "time_utc": "2026-09-23T11:32:11Z",
+    "total": "137.8693",
+    "transfers": 1
+   },
+   {
+    "a2": "0xd2258665c96d2500e167cb3f1355fa4f34aa1bfb",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 25913279,
+    "evidence_tx": "0x97672d1519cb15f0780df78b39a652d62f5efbd97665db1776b34f4dc85144a8",
+    "sender_checked": true,
+    "time_utc": "2026-09-05T19:39:35Z",
+    "total": "7761",
+    "transfers": 3
+   }
+  ],
+  "0x8180b9a7cbe693d81a0dcacabb6fe72bdaa2f7bb": [
+   {
+    "a2": "0x774364783c17770523fa306606f35cfebe4f3603",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "1",
+    "block": 25931834,
+    "evidence_tx": "0x8d5ba1cedbe63cb0b5f760d73c8fa65d4262349f84d225ea3a213b22dce5ff31",
+    "sender_checked": true,
+    "time_utc": "2026-09-08T09:44:35Z",
+    "total": "11",
+    "transfers": 2
+   }
+  ],
+  "0x81f53aaa1558e9514bdbefbfebd8a34e74afa40a": [
+   {
+    "a2": "0x3bf3d3edf01b3b32c6da935ceee20df24e918a8d",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 26446020,
+    "evidence_tx": "0xc9b1843c9072c2267c7df58a6b61fab0f8d466fe9713182ee01b2b0c2d5cd7c9",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T02:04:35Z",
+    "total": "13042.073901019",
+    "transfers": 2
+   }
+  ],
+  "0x83657ce84ede30baa04cdbdd57579db62f709c39": [
+   {
+    "a2": "0x665e77633f4fd664814fcec7996f320773c93cdf",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26353682,
+    "evidence_tx": "0xecb5b5f0cbab34264a87d9bfc5a030665ade24ae9211260c4b1c527d8df34944",
+    "sender_checked": true,
+    "time_utc": "2026-11-06T05:21:23Z",
+    "total": "10",
+    "transfers": 1
+   }
+  ],
+  "0x8851a6924db7ed6c60ef86377c4ecfe8db4dc89b": [
+   {
+    "a2": "0xbb8b862c243f36442fd3151deee0f605eaa1e304",
+    "a2_kind": "key address",
+    "amount": "14236.137069384",
+    "block": 26443684,
+    "evidence_tx": "0x4d4d2d5e689a8863ac954090a52c553aad5ab0acde61fcb6c0eb66fe2ddb6a30",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:16:23Z",
+    "total": "14236.137069384",
+    "transfers": 1
+   }
+  ],
+  "0x89cf1dbdd607fdc05cbe7f41bdb657e85fdc4784": [
+   {
+    "a2": "0x4310cd0c6b443731f46a3bdf1a65bfa78f2566ac",
+    "a2_kind": "key address",
+    "amount": "3",
+    "block": 26112956,
+    "evidence_tx": "0x16007d10adc73437d3622c461a097a824971f9c4079157411ffc0149fa1e8593",
+    "sender_checked": true,
+    "time_utc": "2026-10-03T16:17:59Z",
+    "total": "4102",
+    "transfers": 3
+   },
+   {
+    "a2": "0xa04a141f87d81cda61def1a72996294ef1e465ec",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "1",
+    "block": 26263406,
+    "evidence_tx": "0xa11ef92094b4594422301bc734d01c2623d62eabc879c00edec348df87dd577b",
+    "sender_checked": true,
+    "time_utc": "2026-10-24T15:28:47Z",
+    "total": "9500",
+    "transfers": 2
+   }
+  ],
+  "0x8d6d12fdf67cf0bffd7cf41c556bd0557b709f04": [
+   {
+    "a2": "0x619f33cedfc3c06be56a0a21351abe8a83cc6c41",
+    "a2_kind": "key address",
+    "amount": "2080.467359071",
+    "block": 26444334,
+    "evidence_tx": "0x1755445d46ce89dfedc85a443e575fdd8ba3cad92aa5d845364d8cb676cdf984",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T20:26:23Z",
+    "total": "2080.467359071",
+    "transfers": 1
+   }
+  ],
+  "0x8efe828012bcf94f81b5c826b919ea2aa01aa343": [
+   {
+    "a2": "0x63674e59fffe5887ca08cce87a5cee547def602d",
+    "a2_kind": "key address",
+    "amount": "28.4981",
+    "block": 25996179,
+    "evidence_tx": "0xe43f793bef05cda0d2548e0b80beb94a0a5fd982a45c3beb82bc0adda3b5d88f",
+    "sender_checked": true,
+    "time_utc": "2026-09-17T09:00:59Z",
+    "total": "28.4981",
+    "transfers": 1
+   }
+  ],
+  "0x8f6d3fef3eea758b8493e51f89a2866b80d77a8d": [
+   {
+    "a2": "0xee8cbb46ae5ac2bf71adf7c13c838d47f61053ea",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25644822,
+    "evidence_tx": "0xad67fbef9c9ef1c91dbce97efd7049b272d351546d9e383bed54bd8f41b8bc7a",
+    "sender_checked": true,
+    "time_utc": "2026-07-30T09:37:47Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x9111f2945220040d906719051f8fe94dc5304475": [
+   {
+    "a2": "0x43e13851cdf0ad797c180c11c73a5b738a3fce20",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "379.093574383",
+    "block": 26444223,
+    "evidence_tx": "0xa5f6d4672dbc5a2039222bbfe32473f14434aaac92c0ee429599ef623b9cc4b0",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T20:04:11Z",
+    "total": "379.093574383",
+    "transfers": 1
+   }
+  ],
+  "0x94439d20cc95773012fe86c2d27a3773015a5491": [
+   {
+    "a2": "0x7d9968443e56577e3ee3f3d2fc9e489710f128f6",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26199475,
+    "evidence_tx": "0x0e8ae11f4d7c1cae8f3554726e02f0d28fd6535d8f45c71101e0b76e3851d790",
+    "sender_checked": true,
+    "time_utc": "2026-10-15T17:40:59Z",
+    "total": "13010",
+    "transfers": 3
+   }
+  ],
+  "0x97770fe47d4a6ff1cf6cb733716399a5e686630d": [
+   {
+    "a2": "0xfc5fa4d289ff806550895eb0c1daf636f47a4576",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25617842,
+    "evidence_tx": "0x1986ebe79f264b4093cbb14b7736d175b1df4a06e5b94a1f4a0e2e2376854ac5",
+    "sender_checked": true,
+    "time_utc": "2026-07-26T15:23:59Z",
+    "total": "1",
+    "transfers": 1
+   }
+  ],
+  "0x97fdf7f21ceab55c5e867e60cd8260e109e7acee": [
+   {
+    "a2": "0xc056427d56eb0666067591bbf04fe13334f0c9dc",
+    "a2_kind": "key address",
+    "amount": "12705.079832877",
+    "block": 26445800,
+    "evidence_tx": "0xa551de0915bcea2a51ad4dd59c0245ed332c4daeacd3b0ce874fa5dd9c29c7d5",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T01:20:23Z",
+    "total": "52304.125450497",
+    "transfers": 6
+   }
+  ],
+  "0x9a0581f52f5843cb418c1d7178bfc48df0df6646": [
+   {
+    "a2": "0x7d9968443e56577e3ee3f3d2fc9e489710f128f6",
+    "a2_kind": "key address",
+    "amount": "5000",
+    "block": 26429998,
+    "evidence_tx": "0x52efbf0d695db03215e654a7315e5d784f539ac87eeaa08c82f341d8162e1ca3",
+    "sender_checked": true,
+    "time_utc": "2026-11-16T20:31:35Z",
+    "total": "16000",
+    "transfers": 2
+   }
+  ],
+  "0x9a0bfac3c94a5f14de3cbf5df4b3f213559afd62": [
+   {
+    "a2": "0xd46223b86687774ce138d964702852cea8612e33",
+    "a2_kind": "key address",
+    "amount": "4717.92772225",
+    "block": 26444160,
+    "evidence_tx": "0x9e7d5bdf0cba52905910f2352abd114060f0279d886d023a3d8872108ae52136",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T19:51:35Z",
+    "total": "4717.92772225",
+    "transfers": 1
+   }
+  ],
+  "0x9b061fec32e844a3231d623189a8ef26250e4724": [
+   {
+    "a2": "0x2eaba2ff9c09d9f4609f8d706f4b64750b3e5ab2",
+    "a2_kind": "key address",
+    "amount": "46.7997",
+    "block": 26135884,
+    "evidence_tx": "0x7a07b11430d88a151c8e5a8c5ca77294da10c995fb2107cc5d4b74dcb32d81e4",
+    "sender_checked": true,
+    "time_utc": "2026-10-06T20:59:59Z",
+    "total": "46.7997",
+    "transfers": 1
+   }
+  ],
+  "0x9df59ccf737746743b6a1789a954982926d7d0c1": [
+   {
+    "a2": "0x54e40e6442d7d395d136ff34a6ea9ee788a591e6",
+    "a2_kind": "key address",
+    "amount": "3289.957378114",
+    "block": 25379589,
+    "evidence_tx": "0x594c765092324a7c37d367c2db2da6490f5d0bbbc8d901929de490b8ed60e461",
+    "sender_checked": true,
+    "time_utc": "2026-06-23T10:02:47Z",
+    "total": "37022.117866849",
+    "transfers": 10
+   },
+   {
+    "a2": "0xf5e560de074e3610e7daab19d9a093b9e279bc37",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "3860",
+    "block": 25431334,
+    "evidence_tx": "0x1e4de8101884be03121daf2eb3053f8851cfa0d265110bd2bb6056f694c35255",
+    "sender_checked": true,
+    "time_utc": "2026-06-30T15:17:47Z",
+    "total": "6304",
+    "transfers": 2
+   }
+  ],
+  "0xa04a141f87d81cda61def1a72996294ef1e465ec": [
+   {
+    "a2": "0x4310cd0c6b443731f46a3bdf1a65bfa78f2566ac",
+    "a2_kind": "key address",
+    "amount": "3000",
+    "block": 26181319,
+    "evidence_tx": "0x3dfe406680d16fa6160b6aec4b39d5289439a3b20bc05ad91faf41582f7f92ca",
+    "sender_checked": true,
+    "time_utc": "2026-10-13T04:56:23Z",
+    "total": "94399",
+    "transfers": 10
+   },
+   {
+    "a2": "0x89cf1dbdd607fdc05cbe7f41bdb657e85fdc4784",
+    "a2_kind": "key address",
+    "amount": "13",
+    "block": 26156533,
+    "evidence_tx": "0xfb3ac6d8cceae5af69105ca8aabdf968b3bfc812ae09549903d335d8b62166cd",
+    "sender_checked": true,
+    "time_utc": "2026-10-09T18:05:35Z",
+    "total": "8613",
+    "transfers": 2
+   }
+  ],
+  "0xa0d3943547ea575015684f7eb22b4f2dec0b6e21": [
+   {
+    "a2": "0x517c944b51f82c1458a3922ed92e65e5e0ad154d",
+    "a2_kind": "key address",
+    "amount": "11219",
+    "block": 26127898,
+    "evidence_tx": "0xf368b7dab5f713fafa8d7578f3d07f3ce80cad92aeee55ee295a552559b972d9",
+    "sender_checked": true,
+    "time_utc": "2026-10-05T18:15:59Z",
+    "total": "32412",
+    "transfers": 2
+   },
+   {
+    "a2": "0xa643d559d4e8aa67c0d02e220b9d870717782e27",
+    "a2_kind": "key address",
+    "amount": "4",
+    "block": 26098233,
+    "evidence_tx": "0x53ef2b6182ebd80ace21be193f1f19252db5418c06b377252c7acc806224bab3",
+    "sender_checked": true,
+    "time_utc": "2026-10-01T15:02:23Z",
+    "total": "4",
+    "transfers": 1
+   }
+  ],
+  "0xa2a3aae7f747211cf0ca2b7c7b3fd2e942f9618a": [
+   {
+    "a2": "0xde559d0171920844740ab43486f2efcc7d86976f",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26444726,
+    "evidence_tx": "0x548de0dd27fb62f6d51386968187b552a4dbbed3f62fd82787c865329eac87f7",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T21:45:23Z",
+    "total": "100",
+    "transfers": 1
+   }
+  ],
+  "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a": [
+   {
+    "a2": "0xbdb91bb07fcbb5e712a30445da5b68384f10499e",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 25962824,
+    "evidence_tx": "0x0d0f3d6f50536d68e528595f1e393192042805e964b2c2ea5b5ab73580280936",
+    "sender_checked": true,
+    "time_utc": "2026-09-12T17:27:23Z",
+    "total": "151.529184059",
+    "transfers": 3
+   }
+  ],
+  "0xa54b646ac2841c82b208847b503dabe14705977b": [
+   {
+    "a2": "0x08805b6deb956e39636d702c2301d4408645cedb",
+    "a2_kind": "key address",
+    "amount": "71.827",
+    "block": 26097989,
+    "evidence_tx": "0x4c3518869fa5756fe12fcaa186c81d1d05d19e06559889fd1e9cf8c8019890d1",
+    "sender_checked": true,
+    "time_utc": "2026-10-01T14:13:11Z",
+    "total": "71.827",
+    "transfers": 1
+   }
+  ],
+  "0xa8c2679f1f824949ad3e2e06e68a0f2aacf84a56": [
+   {
+    "a2": "0xd46223b86687774ce138d964702852cea8612e33",
+    "a2_kind": "key address",
+    "amount": "199725.890388957",
+    "block": 26444135,
+    "evidence_tx": "0x719113bd65de8c1609ad0b079266c9fe57edbfbe2c5f94707b50bcfb5663c64f",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T19:46:35Z",
+    "total": "199725.890388957",
+    "transfers": 1
+   }
+  ],
+  "0xaa4ce0c9a19e4232f1b6c62e9e68add98938efaf": [
+   {
+    "a2": "0x07deb7bf75d03d7970f4aa7be823d59e8104937c",
+    "a2_kind": "key address",
+    "amount": "39",
+    "block": 25737401,
+    "evidence_tx": "0x0acdefcde46b57fd88889cc52798ef746fcbd8b1dd311e52318ba9370735a5a7",
+    "sender_checked": true,
+    "time_utc": "2026-08-12T07:24:35Z",
+    "total": "39",
+    "transfers": 1
+   }
+  ],
+  "0xab2c27ada2e714c3e5e017d926b684c1bcca45fb": [
+   {
+    "a2": "0x192baa0ccc51c405ef673f7bb532339ba7592dbd",
+    "a2_kind": "key address",
+    "amount": "20",
+    "block": 26376581,
+    "evidence_tx": "0x478218feabcc3772ab974e23493a3c8f6550cd2a3d14b2045ff186f342964090",
+    "sender_checked": true,
+    "time_utc": "2026-11-09T09:57:23Z",
+    "total": "148.437258487",
+    "transfers": 2
+   }
+  ],
+  "0xafb89a0b1a77bd4fdabaa2779360ca0b132ac501": [
+   {
+    "a2": "0x7a3d118e9f6d53c00b4cda299f71f34e3cdcab44",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26224620,
+    "evidence_tx": "0xa49f325565bdc0a488a3c735b7b23c0adf111409de55d4bcab9641f85b9aeb3d",
+    "sender_checked": true,
+    "time_utc": "2026-10-19T05:46:11Z",
+    "total": "25000",
+    "transfers": 5
+   }
+  ],
+  "0xaff514468f817fe945b26301854ebfe6d769df90": [
+   {
+    "a2": "0x181d7cd5311b0c16cff2c704303d203d400fd295",
+    "a2_kind": "key address",
+    "amount": "45596.528862366",
+    "block": 26444975,
+    "evidence_tx": "0xbabd7a49fce35f22cc216059d55f4afe48c8e40b2ce3ae46e02213ef69376ecb",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T22:35:11Z",
+    "total": "72284.022279301",
+    "transfers": 5
+   }
+  ],
+  "0xb22986d9ad625ad8cc1dc678311b3b1fc281dd20": [
+   {
+    "a2": "0x2506ab0eb1c67942cf6410c91708e5d9960fd438",
+    "a2_kind": "key address",
+    "amount": "40.4854",
+    "block": 25744998,
+    "evidence_tx": "0xb0cd6c17fd0a8035066d99ef911adf633ead822ddca8c679ed80609555e9f57d",
+    "sender_checked": true,
+    "time_utc": "2026-08-13T08:47:59Z",
+    "total": "40.4854",
+    "transfers": 1
+   }
+  ],
+  "0xb3ee9326aa3a05752a06c13117517036945cf941": [
+   {
+    "a2": "0x068e291f13ad58c81a0a0f8a05c3c207ceaacde5",
+    "a2_kind": "key address",
+    "amount": "84.745288878",
+    "block": 26443776,
+    "evidence_tx": "0xb03ac5a2765e080605d3dd1c61fa1627210618de64755b2ad5adcdcfee9fa5e3",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:34:47Z",
+    "total": "84.745288878",
+    "transfers": 1
+   }
+  ],
+  "0xb453f5d7b990498d4e59cc5bece4231264b61ad8": [
+   {
+    "a2": "0xc8d3d83392710ff4bda2306e8cede3f26a2fac7d",
+    "a2_kind": "key address",
+    "amount": "38.3546",
+    "block": 25780467,
+    "evidence_tx": "0xdd12d7a5940feec38d6bdcc687c597452c34ad0a3e99f99ec96f414c63dd2e9f",
+    "sender_checked": true,
+    "time_utc": "2026-08-18T07:25:23Z",
+    "total": "38.3546",
+    "transfers": 1
+   }
+  ],
+  "0xb7a2b427daea85d6eb82d95d110f20d6946d1ac9": [
+   {
+    "a2": "0x853fa126415d37563fa35f7e8b682aa0146f92d1",
+    "a2_kind": "key address",
+    "amount": "124",
+    "block": 26021325,
+    "evidence_tx": "0xa7a2251b72a7f5ba046a52e6bfefa1c8740ef356ee22c31b875f1338db8609e0",
+    "sender_checked": true,
+    "time_utc": "2026-09-20T21:10:11Z",
+    "total": "124",
+    "transfers": 1
+   }
+  ],
+  "0xb7f736f1a08bae2bb4fff91b9ba7da7047b9f3ff": [
+   {
+    "a2": "0x1e67758d6d7e3bdd5f816b3e196b701050e6a717",
+    "a2_kind": "key address",
+    "amount": "237",
+    "block": 26132940,
+    "evidence_tx": "0xe47835da444c4aa854a6dcb765421e359bb89ff472da6d913602e0f5a48cc355",
+    "sender_checked": true,
+    "time_utc": "2026-10-06T11:09:35Z",
+    "total": "237",
+    "transfers": 1
+   }
+  ],
+  "0xb96e251ece7e8eb0d4903d8b486027d2a28a94e1": [
+   {
+    "a2": "0xf5b14661f696a6cc55083f2a1b9af8b06294a96f",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "6334.92709516",
+    "block": 26451004,
+    "evidence_tx": "0x942ac22a8455cc99c40ffc7cc0c7ab75e2f1c183c9d4d8d9dd925984ef4482c8",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T18:44:23Z",
+    "total": "6450.535868171",
+    "transfers": 2
+   }
+  ],
+  "0xbb9cf493a40d424df9e53f2bd5b5530c52ae072a": [
+   {
+    "a2": "0x3ca4574212574176ed9272fad84ea9507528263f",
+    "a2_kind": "key address",
+    "amount": "40.139290449",
+    "block": 26387035,
+    "evidence_tx": "0x830bc1f7c64df27c506911af363c8832b3c15578258837edb768011670c0a21d",
+    "sender_checked": true,
+    "time_utc": "2026-11-10T20:54:47Z",
+    "total": "40.139290449",
+    "transfers": 1
+   }
+  ],
+  "0xbd3ca5a43f72e45faf4b142832110842113dc9f8": [
+   {
+    "a2": "0x244186297b43ba43c92d68efe78c04170fbc0b10",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "100",
+    "block": 25278833,
+    "evidence_tx": "0xa89dca2c1896530c46bab11e30f14e778bfdae4fd687350590a975f608456780",
+    "sender_checked": true,
+    "time_utc": "2026-06-09T09:00:35Z",
+    "total": "2500100",
+    "transfers": 4
+   },
+   {
+    "a2": "0xa06ad2e0339375124d255f1fab201964ef707e18",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "10000",
+    "block": 25279573,
+    "evidence_tx": "0x4cd31cf9118c18041690b31216f453efa4edd5f8ee6d1a5aeab776a62d2a18d1",
+    "sender_checked": true,
+    "time_utc": "2026-06-09T11:29:11Z",
+    "total": "10000",
+    "transfers": 1
+   },
+   {
+    "a2": "0xdf9f1857b655263c2e8669e7e57a8e4fa57115db",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 25886285,
+    "evidence_tx": "0xc49e9e5bde2987e2f67897a4bfa6ff68de220a1c1b27d01ed974c90eae0e3e40",
+    "sender_checked": true,
+    "time_utc": "2026-09-02T01:21:35Z",
+    "total": "200100",
+    "transfers": 2
+   }
+  ],
+  "0xbf2de4b6bad34811b9fc2eee1510007d1ffcfc07": [
+   {
+    "a2": "0x960463117fedae80b857604b07cbfbbefff0334c",
+    "a2_kind": "key address",
+    "amount": "6461.820843933",
+    "block": 26443782,
+    "evidence_tx": "0x3ad3e9d057a49265e0cba57032d6d4e6813636239af358f1a79a636c70d31539",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:35:59Z",
+    "total": "6461.820843933",
+    "transfers": 1
+   }
+  ],
+  "0xc6bfa7a6dc8be7d6adf9c2b96467291cdfd3b1af": [
+   {
+    "a2": "0x28c040f3f7ac068d41a1fd4491974dc602a02669",
+    "a2_kind": "key address",
+    "amount": "2",
+    "block": 25572770,
+    "evidence_tx": "0x65ab0aec88b54643d34be060dc8c490b3864218c41eda9325cd6d6c9355ecf96",
+    "sender_checked": true,
+    "time_utc": "2026-07-20T08:36:11Z",
+    "total": "2",
+    "transfers": 1
+   }
+  ],
+  "0xc995f4e797bd5eb48823ae3dbf08aa8f5368653b": [
+   {
+    "a2": "0x09a04692868373575e9ee009517b06bda6c6c48e",
+    "a2_kind": "key address",
+    "amount": "68.0155",
+    "block": 26182386,
+    "evidence_tx": "0xf2dc718cc92020000780dc38a760a74f0f0e06dc610702ed1bae9bd85bfcab5b",
+    "sender_checked": true,
+    "time_utc": "2026-10-13T08:30:59Z",
+    "total": "68.0155",
+    "transfers": 1
+   }
+  ],
+  "0xcadb0d9812dd021ff4e21ab01b892c29c8eb668e": [
+   {
+    "a2": "0xa660235c5b0b7c1fd9ec6d7c159a6fcf4d3abca2",
+    "a2_kind": "key address",
+    "amount": "40.1351",
+    "block": 25754278,
+    "evidence_tx": "0xe9d6395fce997fbf4840c1e94c8a743e3e9e76d376f973003ab3fc15bd281b23",
+    "sender_checked": true,
+    "time_utc": "2026-08-14T15:49:35Z",
+    "total": "40.1351",
+    "transfers": 1
+   }
+  ],
+  "0xce09912dd5d84fc7a01ee54cbf558b6ec43ee232": [
+   {
+    "a2": "0xbd53c7501bf6ba69aa77a45f46dcf702719813d8",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25545968,
+    "evidence_tx": "0xff82c0110ce5c058224ba81f16fc8809afcc08b97d511d4fa130f020b977c9fd",
+    "sender_checked": true,
+    "time_utc": "2026-07-16T14:56:35Z",
+    "total": "1",
+    "transfers": 1
+   },
+   {
+    "a2": "0xbf3d7fe420cef062226384c90cbe2f21c5070e50",
+    "a2_kind": "key address",
+    "amount": "1",
+    "block": 25546389,
+    "evidence_tx": "0x5c17f491255b3e257288d97af6b0c6db854eaef34bcc8a4f6cdbd5fa0e0a8b28",
+    "sender_checked": true,
+    "time_utc": "2026-07-16T16:21:23Z",
+    "total": "123",
+    "transfers": 2
+   }
+  ],
+  "0xd2258665c96d2500e167cb3f1355fa4f34aa1bfb": [
+   {
+    "a2": "0x25df4239adf8aeb5217a807d859955d954cb2d6d",
+    "a2_kind": "key address",
+    "amount": "4932",
+    "block": 25913341,
+    "evidence_tx": "0x2897191359938d1eaccb3730ab7a6912d38676859cb017c82efebb43cf1593f9",
+    "sender_checked": true,
+    "time_utc": "2026-09-05T19:51:59Z",
+    "total": "4932",
+    "transfers": 1
+   }
+  ],
+  "0xd27d2993722a40f5eccdb3467b75491dc5c72ccb": [
+   {
+    "a2": "0x76305a712b4064790f9872dcf9892cb098418724",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 25552717,
+    "evidence_tx": "0xab99b1514b1ca111ef47f8bd10006bf8b750289f2a15b6e1243c852825592783",
+    "sender_checked": true,
+    "time_utc": "2026-07-17T13:30:35Z",
+    "total": "5",
+    "transfers": 1
+   }
+  ],
+  "0xd2f2066acb91d1bc97850b690d1a01c4c42aa60f": [
+   {
+    "a2": "0x0c4b30d5a047c6ab864d03ced5f50ba42dd62e69",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 25330820,
+    "evidence_tx": "0xb39aa2ad1cb595fc407ea05565fe769a321ca31dc6b2327000a76d8e4c5018bc",
+    "sender_checked": true,
+    "time_utc": "2026-06-16T14:56:23Z",
+    "total": "359",
+    "transfers": 2
+   }
+  ],
+  "0xd3224e0d7a1fd685a19ebd9c37bd3dfe78587692": [
+   {
+    "a2": "0x365d52b1c45742b1ca58c003571399b5401bafe7",
+    "a2_kind": "key address",
+    "amount": "200.0456",
+    "block": 26089895,
+    "evidence_tx": "0xec04b04ce7611e56ca4f8ddaead3b0f589011dc4e420f64a91b7f5abe05e7a3c",
+    "sender_checked": true,
+    "time_utc": "2026-09-30T11:08:11Z",
+    "total": "200.0456",
+    "transfers": 1
+   },
+   {
+    "a2": "0x6f1acc48a0cfaf12792a8b4337bef5c3c4c3f29b",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 25518258,
+    "evidence_tx": "0x04c8330b153098e27d55517b78348b57a615f30c44cd55606dbe87085c8a2f6e",
+    "sender_checked": true,
+    "time_utc": "2026-07-12T18:13:35Z",
+    "total": "100",
+    "transfers": 1
+   },
+   {
+    "a2": "0x8cf8250b3b56d7494a940318956fef5cc661b7f6",
+    "a2_kind": "key address",
+    "amount": "200",
+    "block": 25530862,
+    "evidence_tx": "0xb94cb4ad3ff941d9fdf4862eff7b9e0ed64d7681bb237ab8b027b12afe11a5c7",
+    "sender_checked": true,
+    "time_utc": "2026-07-14T12:23:59Z",
+    "total": "200",
+    "transfers": 1
+   },
+   {
+    "a2": "0x9491d9bf3f3390f5077ec864f41eee8f6e94feac",
+    "a2_kind": "key address",
+    "amount": "67.1207",
+    "block": 26449870,
+    "evidence_tx": "0x4e77646b3248e557718d3d08936c99da5f1b2365d556a8af639cee5f30dd4c7c",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T14:57:35Z",
+    "total": "67.1207",
+    "transfers": 1
+   },
+   {
+    "a2": "0x9fc7469b6b010f1a65b9ea1489f6fcdf751d2b89",
+    "a2_kind": "key address",
+    "amount": "146.5852",
+    "block": 26032406,
+    "evidence_tx": "0xd63c96d199ba9838f27d32ea3e61873f0a429c8b3fee32ada13a0a7556fb234c",
+    "sender_checked": true,
+    "time_utc": "2026-09-22T10:23:35Z",
+    "total": "146.5852",
+    "transfers": 1
+   },
+   {
+    "a2": "0xaf6e48f97406a5a2483138e7b313ce0f047c49cf",
+    "a2_kind": "key address",
+    "amount": "67.1207",
+    "block": 26449882,
+    "evidence_tx": "0xa2607730503e40104073f7680e340b99203d442012bd5ea2450bf5f3ebc637c5",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T14:59:59Z",
+    "total": "67.1207",
+    "transfers": 1
+   },
+   {
+    "a2": "0xb8c24d661c76ecf1ab5a9640bd0c80cb8ded7b97",
+    "a2_kind": "key address",
+    "amount": "149.1552",
+    "block": 26305572,
+    "evidence_tx": "0x72134597ce5cdad263cefc51cb914e6dbfbeb8fca24bdee2e6e473d5de580cd2",
+    "sender_checked": true,
+    "time_utc": "2026-10-30T12:28:35Z",
+    "total": "149.1552",
+    "transfers": 1
+   },
+   {
+    "a2": "0xe2e9633a893efd44c609f4f900a1918972925b3a",
+    "a2_kind": "key address",
+    "amount": "97.4745",
+    "block": 26017404,
+    "evidence_tx": "0x5afca78d734c40663daa018c75683cfbcf55c8a44ff4cd57ace3c5cedd28543e",
+    "sender_checked": true,
+    "time_utc": "2026-09-20T08:03:23Z",
+    "total": "97.4745",
+    "transfers": 1
+   },
+   {
+    "a2": "0xf34161525f9fba0f1042144caabafb4538e4278a",
+    "a2_kind": "key address",
+    "amount": "1821.82",
+    "block": 26457109,
+    "evidence_tx": "0x21125698a8c17f28fefe49af52ab53b0136474b284208ce7f7271b9d0a5b5b84",
+    "sender_checked": true,
+    "time_utc": "2026-11-20T15:09:59Z",
+    "total": "1821.82",
+    "transfers": 1
+   }
+  ],
+  "0xd3f40f56ad262514abb1da7ad565697a7d79ae31": [
+   {
+    "a2": "0xe081118b1bce10c48a4a092e039520f19f6cc8fc",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 26412780,
+    "evidence_tx": "0xfdb59ec08d3f118e30b7cb5f9a9e9b59a70da9046bb78743f26da07dc0d5d289",
+    "sender_checked": true,
+    "time_utc": "2026-11-14T10:59:23Z",
+    "total": "144730",
+    "transfers": 2
+   }
+  ],
+  "0xd431aeef3559422edc4795419721bc17c6f5fc74": [
+   {
+    "a2": "0x2c9424813025d835fc652976c0c45c68905f5198",
+    "a2_kind": "key address",
+    "amount": "20",
+    "block": 26159346,
+    "evidence_tx": "0xa6b5435b1f80a120c85912db2af4901d02525a6c2f08bff28bf908ed36f4c1a2",
+    "sender_checked": true,
+    "time_utc": "2026-10-10T03:29:11Z",
+    "total": "127040",
+    "transfers": 5
+   }
+  ],
+  "0xd44f4a2033f18ba58f138bb683c3428511bdbdf9": [
+   {
+    "a2": "0xbb9684d6abf5685062c93caeb982e929688c7da2",
+    "a2_kind": "key address",
+    "amount": "95.911806241",
+    "block": 25977266,
+    "evidence_tx": "0x8e62a6c8ae15595149e806ed1aef99ed84ec50e5b8965068277543f0501abda5",
+    "sender_checked": true,
+    "time_utc": "2026-09-14T17:43:35Z",
+    "total": "95.911806241",
+    "transfers": 1
+   }
+  ],
+  "0xd4ddb2428756bb368c2fe837c931cffe96bd5256": [
+   {
+    "a2": "0x5e02d88f3fa5e286ed25c5be2cb3e418ad038e08",
+    "a2_kind": "key address",
+    "amount": "151",
+    "block": 26406771,
+    "evidence_tx": "0xe3813474af35e8a0eba5fa7717403a95d48a2baa0cb899a17f12c033eab83e44",
+    "sender_checked": true,
+    "time_utc": "2026-11-13T14:54:47Z",
+    "total": "2151",
+    "transfers": 2
+   }
+  ],
+  "0xd63197b1916420e07b44e1e1d0f6f05fa6c2d992": [
+   {
+    "a2": "0xfd88e006cd3931c41c08e1ee62edfa651e34b66a",
+    "a2_kind": "key address",
+    "amount": "69.4036",
+    "block": 26381109,
+    "evidence_tx": "0xde6f3ec2c28d28676a4da9041355940ac13772f424f36656127ea50244dd6603",
+    "sender_checked": true,
+    "time_utc": "2026-11-10T01:05:59Z",
+    "total": "69.4036",
+    "transfers": 1
+   }
+  ],
+  "0xd81d71d57920322819e9ed7776375dbf4958e8db": [
+   {
+    "a2": "0x4b42bc73423bc6fa243c2f164cb8974ac83a4cf6",
+    "a2_kind": "key address",
+    "amount": "1000",
+    "block": 25913024,
+    "evidence_tx": "0xc414552ef1ccb7e938fc2d855c14884925c53a0f58b3a2245006073169a32ff5",
+    "sender_checked": true,
+    "time_utc": "2026-09-05T18:48:23Z",
+    "total": "188267",
+    "transfers": 8
+   }
+  ],
+  "0xdc1f70596fe922f43e11b699b23bf04052e95f64": [
+   {
+    "a2": "0x53972f5b47b836da1c49c23228a6cf00ba8d52b9",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 26212680,
+    "evidence_tx": "0xc71162d0d6d59fae937d006f477b9380e907a0cbc07f9336bb9ed19b71b4aadc",
+    "sender_checked": true,
+    "time_utc": "2026-10-17T13:49:47Z",
+    "total": "5",
+    "transfers": 1
+   },
+   {
+    "a2": "0x97cb0a85d5e303af56026bc6f54b342874710ef0",
+    "a2_kind": "key address",
+    "amount": "116",
+    "block": 26213087,
+    "evidence_tx": "0x5066739afe991edce9bc40678193ec4c2e5fee941a164fbfdc597a08334ec6f9",
+    "sender_checked": true,
+    "time_utc": "2026-10-17T15:11:35Z",
+    "total": "116",
+    "transfers": 1
+   }
+  ],
+  "0xdc7a3d4b40a5ef61860d0ea1849ffb639731eb86": [
+   {
+    "a2": "0xda73c86a59d936f41f56f1da381b5d55e23d32ea",
+    "a2_kind": "key address",
+    "amount": "671.2065",
+    "block": 26452088,
+    "evidence_tx": "0x930d3eb3e862ac3eb2194c973fe00564cdfa98cd05eba928aa5b775e0859b249",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T22:21:35Z",
+    "total": "671.2065",
+    "transfers": 1
+   }
+  ],
+  "0xddf2163205e63c5b17c81647be1b73f918535d38": [
+   {
+    "a2": "0xd138dac26f780c6e8b28931f3e05b53184624184",
+    "a2_kind": "key address",
+    "amount": "300022.649948201",
+    "block": 26047964,
+    "evidence_tx": "0x01468ba122daeb9784da6eb5896d9c06e06583b67d14c41e64c4527bd0cf076e",
+    "sender_checked": true,
+    "time_utc": "2026-09-24T14:39:11Z",
+    "total": "300022.649948201",
+    "transfers": 1
+   }
+  ],
+  "0xde761784d4b3675b5a73e7a33ed57ac171c539dd": [
+   {
+    "a2": "0x1e7014a6bf4be45ddff2d6b4a7065ca945428614",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 25904912,
+    "evidence_tx": "0x562b9e3a4e48f76bb8954e426f637f7ee9ca881ae99f49fa130bbd451d56c21d",
+    "sender_checked": true,
+    "time_utc": "2026-09-04T15:40:23Z",
+    "total": "202",
+    "transfers": 2
+   }
+  ],
+  "0xe0fec8892152553f5be98be8a5d7999d09afb6c1": [
+   {
+    "a2": "0x833ef6ea31fed534e2191ff64573d9a37feccf48",
+    "a2_kind": "key address",
+    "amount": "750",
+    "block": 26211481,
+    "evidence_tx": "0x883224950ca78172e930907f836130e314c072a67a036bba7f9bdc03f6ca0a58",
+    "sender_checked": true,
+    "time_utc": "2026-10-17T09:49:11Z",
+    "total": "750",
+    "transfers": 1
+   }
+  ],
+  "0xe21e4368475e76eca763e9c37915fd65221812c7": [
+   {
+    "a2": "0x422d97d004715320ea334546eadcfbd5242f3b33",
+    "a2_kind": "key address",
+    "amount": "448",
+    "block": 26082928,
+    "evidence_tx": "0xe0ee9000d9be5b7483fd4aeaa7dae47e106a97384028c3299b15f1d64c2c22fb",
+    "sender_checked": true,
+    "time_utc": "2026-09-29T11:49:23Z",
+    "total": "448",
+    "transfers": 1
+   }
+  ],
+  "0xe4a9941e3535e9d3b59b79f805d63a1a89fca828": [
+   {
+    "a2": "0xe5e8f6ab9aa52373cf3adacec2e8db5523b16677",
+    "a2_kind": "key address",
+    "amount": "66.6819",
+    "block": 26347918,
+    "evidence_tx": "0x4700301842827bd48ff1def09748b2ac7d79236e408cf37fddbe76e1fedbafc7",
+    "sender_checked": true,
+    "time_utc": "2026-11-05T10:04:59Z",
+    "total": "66.6819",
+    "transfers": 1
+   }
+  ],
+  "0xed89972f494ba61e327d9b5dc86622f0acbb8d36": [
+   {
+    "a2": "0x55ae3b6f0bb034363804b5c25ec2360e91590df3",
+    "a2_kind": "key address",
+    "amount": "122.193720869",
+    "block": 26213211,
+    "evidence_tx": "0xd97fc753fe44d25b2caeba32f1a80b686baed6a758e83fcf9fe1133c3a292b10",
+    "sender_checked": true,
+    "time_utc": "2026-10-17T15:36:23Z",
+    "total": "122.193720869",
+    "transfers": 1
+   }
+  ],
+  "0xef34782298287a143d36b04530240d935ed3f59d": [
+   {
+    "a2": "0x54cd6d665f53b0b38ffc5de3119183f65bb4d1a9",
+    "a2_kind": "key address",
+    "amount": "400",
+    "block": 25494934,
+    "evidence_tx": "0xe07d148900f376596765343fbda2e23f9f8ef67e01ad02bacb5fe12f2627918f",
+    "sender_checked": true,
+    "time_utc": "2026-07-09T12:10:23Z",
+    "total": "1700",
+    "transfers": 3
+   },
+   {
+    "a2": "0xee0bed92bf3d1ca6915b84414befdf4a666a8a03",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "507.656869812",
+    "block": 26017478,
+    "evidence_tx": "0xb04b05fad4d12f6d9394c3f6f799592184c7d0459b6df1923897bf473669730e",
+    "sender_checked": true,
+    "time_utc": "2026-09-20T08:18:23Z",
+    "total": "507.656869812",
+    "transfers": 1
+   }
+  ],
+  "0xefdffcb918c7177963ed70f012876526d145bc75": [
+   {
+    "a2": "0x2568db3570323e2fe8816d40b738a770ad195733",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "100",
+    "block": 25839541,
+    "evidence_tx": "0x4fa904ff2e99f59563bca9fc2828d1112b198dba867fd855891f4be57aa8136b",
+    "sender_checked": true,
+    "time_utc": "2026-08-26T12:59:11Z",
+    "total": "20673.695537066",
+    "transfers": 2
+   }
+  ],
+  "0xf5075ecad7bc7838d2f3007a43b3709e9d289a5d": [
+   {
+    "a2": "0x4b42bc73423bc6fa243c2f164cb8974ac83a4cf6",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26444118,
+    "evidence_tx": "0xf09e2776912aba979e3e13e5b1f2002d1f1d17425afc447ee9b39b73edcb795f",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T19:43:11Z",
+    "total": "40298",
+    "transfers": 5
+   },
+   {
+    "a2": "0x896f28cad92851ef45087e001f8f5cedd057a364",
+    "a2_kind": "key address",
+    "amount": "100",
+    "block": 26444065,
+    "evidence_tx": "0xb5f445bb48b2768f3eb74a9c2aff29a44296b0f15f61996dab6cd101db481068",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T19:32:35Z",
+    "total": "40100",
+    "transfers": 2
+   },
+   {
+    "a2": "0xd81d71d57920322819e9ed7776375dbf4958e8db",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 25380783,
+    "evidence_tx": "0x0a0d9ccb4c80124a8a5dc8ffa1fd03f21cb59ecf67c862fd23c4beaf06c56bff",
+    "sender_checked": true,
+    "time_utc": "2026-06-23T14:03:11Z",
+    "total": "47020",
+    "transfers": 5
+   }
+  ],
+  "0xf5b14661f696a6cc55083f2a1b9af8b06294a96f": [
+   {
+    "a2": "0xb96e251ece7e8eb0d4903d8b486027d2a28a94e1",
+    "a2_kind": "key address with EIP-7702 delegation",
+    "amount": "500",
+    "block": 26447410,
+    "evidence_tx": "0x2978ae9bb6b31e2999748fcc4ed691a6660cc7d67cc1b4a1e5fec378a2d1f0ae",
+    "sender_checked": true,
+    "time_utc": "2026-11-19T06:43:23Z",
+    "total": "500",
+    "transfers": 1
+   }
+  ],
+  "0xf67dfe46d0ae075999cec2518a17b0a360766fb1": [
+   {
+    "a2": "0x8af8e9e28a86050b2e41988feac0fd5752910fe4",
+    "a2_kind": "key address",
+    "amount": "5",
+    "block": 25902545,
+    "evidence_tx": "0xea530f26cc0f543609feff923b91e76d6206ee0698ee8f4901f9af8716b8debf",
+    "sender_checked": true,
+    "time_utc": "2026-09-04T07:45:47Z",
+    "total": "17113",
+    "transfers": 4
+   }
+  ],
+  "0xf818f54abefa5f9da7206c7b317a871747bf7b1b": [
+   {
+    "a2": "0x09ad69148213c891cbb2de4a9e93b4ccac2f3a99",
+    "a2_kind": "key address",
+    "amount": "42.8667",
+    "block": 26066231,
+    "evidence_tx": "0x94a8c4787d9afe89f5f87918e39d13251f5db176ccb2f8ffd9e8a1736ee50aa8",
+    "sender_checked": true,
+    "time_utc": "2026-09-27T03:53:35Z",
+    "total": "42.8667",
+    "transfers": 1
+   },
+   {
+    "a2": "0x69cb0cb35b0b20025f7496f78849ab068072dbb5",
+    "a2_kind": "key address",
+    "amount": "13.994494791",
+    "block": 25592656,
+    "evidence_tx": "0x3c551865b46e4b824d9e77de672511a594a901c9b4b2ab601feaa1765ffe2ca5",
+    "sender_checked": true,
+    "time_utc": "2026-07-23T03:09:47Z",
+    "total": "13.994494791",
+    "transfers": 1
+   }
+  ],
+  "0xf91395985887892886c2b7c23ebeec71a8e58ca0": [
+   {
+    "a2": "0x24cbf0feb93c200487f5ee4bb27495000145c4b5",
+    "a2_kind": "key address",
+    "amount": "120.466890752",
+    "block": 26443728,
+    "evidence_tx": "0x6fd976de81572d06f1f72f162c79bc3f473f4b5b03024fe01ce984df5ff5f7b8",
+    "sender_checked": true,
+    "time_utc": "2026-11-18T18:25:11Z",
+    "total": "120.466890752",
+    "transfers": 1
+   }
+  ],
+  "0xf9966f6af47b0822ee21ec45c4d0ce33f3f5789f": [
+   {
+    "a2": "0xb0e96be0275ce60c7be40830994a0cd9c022df9b",
+    "a2_kind": "key address",
+    "amount": "75.6546",
+    "block": 25753649,
+    "evidence_tx": "0xad892bde2daa26b74616a2872b76af76984e74d16fa14815d0677fffc40b2658",
+    "sender_checked": true,
+    "time_utc": "2026-08-14T13:43:35Z",
+    "total": "75.6546",
+    "transfers": 1
+   }
+  ],
+  "0xfb581fa2f137d28076e5ef8134c49759fe0a1cad": [
+   {
+    "a2": "0x13c8a46be5e63733f4c3e3857ace093718bd5f1e",
+    "a2_kind": "key address",
+    "amount": "40",
+    "block": 25791664,
+    "evidence_tx": "0xb0d0e8c11602a1bdd201a0bab974e2f8fbaeb15db48cad896e8a6464eb2c6d70",
+    "sender_checked": true,
+    "time_utc": "2026-08-19T20:52:35Z",
+    "total": "40",
+    "transfers": 1
+   },
+   {
+    "a2": "0x3998b687f3dab78abf279e6bf0bea9ae2ee40f6c",
+    "a2_kind": "key address",
+    "amount": "3.609621945",
+    "block": 25419081,
+    "evidence_tx": "0x053ca4296976b0897e9bce8dad4f55bc9003ecbe7b8df43edcb780e0ebe5ff02",
+    "sender_checked": true,
+    "time_utc": "2026-06-28T22:16:23Z",
+    "total": "3.609621945",
+    "transfers": 1
+   },
+   {
+    "a2": "0x696d0a1aaafcf9fffd537d6dc4b24c19873cde25",
+    "a2_kind": "key address",
+    "amount": "10",
+    "block": 25835340,
+    "evidence_tx": "0x2a3502e9def5faac01e4d75548f7e881a585baa8af0504977d132ddb2bbd60fc",
+    "sender_checked": true,
+    "time_utc": "2026-08-25T22:56:11Z",
+    "total": "100",
+    "transfers": 2
+   }
+  ]
+ },
+ "rule": "address 1 itself sent >= 1 WGNK to address 2 by a direct transfer at a block <= boundary_block",
+ "token_contract": "0x972a7a92d92796a98801a8818bcf91f1648f2f68",
+ "transfer_log": "data/raw/eth/wgnk_transfers.parquet of the package, complete up to the boundary block"
+}

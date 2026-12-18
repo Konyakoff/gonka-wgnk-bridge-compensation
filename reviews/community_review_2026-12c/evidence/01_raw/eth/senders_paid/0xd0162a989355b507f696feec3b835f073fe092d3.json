@@ -1,0 +1,28 @@
+{
+ "address": "0xd0162a989355b507f696feec3b835f073fe092d3",
+ "direct_calls_before_snapshot": 2,
+ "out_transactions": 129,
+ "out_transactions_before_snapshot": 9,
+ "senders_before_snapshot": [
+  [
+   "0x1d042c727d3f0b228a7438378e531773d1d8e353",
+   4
+  ],
+  [
+   "0x57fb054732068abc075e72b26b8ace60c1d28dcf",
+   2
+  ],
+  [
+   "0x382ff51b68797cb6c9d4d395571f15cda7cda907",
+   1
+  ],
+  [
+   "0x55fb58d7c1b069fb78b26e8457dc10dae766171c",
+   1
+  ],
+  [
+   "0xff1763413db14103832874def1f2c3676f312441",
+   1
+  ]
+ ]
+}

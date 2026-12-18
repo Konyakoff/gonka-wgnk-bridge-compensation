@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Recompute the model from data/raw of this working copy and diff the payouts against the previous published register (v0.2).
+"""Recompute the model from data/raw of this working copy and diff the payouts against the previous published register (v0.3).
 
-    python tools/run_model.py --work DIR [--baseline ../00_baseline_v0.2] [--out diff.csv]
+    python tools/run_model.py --work DIR [--baseline ../00_baseline_v0.3] [--out diff.csv]
 
 No network. Writes DIR/model/... (as verify/run.py does) and prints every payee whose payout changed in any option/currency.
 """
@@ -51,7 +51,7 @@ def materialise(work: Path) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True)
-    ap.add_argument("--baseline", default=str(REPO.parent / "00_baseline_v0.2"))
+    ap.add_argument("--baseline", default=str(REPO.parent / "00_baseline_v0.3"))
     ap.add_argument("--out", default="")
     args = ap.parse_args()
     work = Path(args.work)

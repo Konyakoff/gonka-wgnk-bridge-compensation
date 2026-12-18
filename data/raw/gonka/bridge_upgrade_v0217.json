@@ -1,0 +1,150 @@
+{
+ "what": "WGNK burns made before the attack that the Gonka bridge had left pending and that the upgrade v0.2.17 completes: the bridge itself delivers the GNK to the owners from its escrow. Input of the calculation (term G of the formula; escrow available to the register).",
+ "proposal_id": 124,
+ "upgrade_name": "v0.2.17",
+ "upgrade_height": 7585000,
+ "voting_end_utc": "2026-12-17T09:28:01Z",
+ "records_n": 8,
+ "owners_n": 4,
+ "total_ngonka": "6048587858011",
+ "total_gnk": 6048.587858011,
+ "escrow_account": "gonka1cjwjmyguyjaey70cgxxclxjh4wph3c8w0vvv63",
+ "escrow_paid_out_ngonka": "6048587858011",
+ "escrow_at_first_collection_2026_11_23_ngonka": "98276762424376",
+ "status": "on-chain",
+ "provenance": "read from the Gonka chain after the upgrade v0.2.17 executed (node https://node2.gonka.ai:8443/chain-api, height 7594170, 2026-12-18T03:29:45Z)",
+ "prepared_at_utc": "2026-12-18T03:29:45Z",
+ "source": "tools/collect_bridge_upgrade.py: gov proposal, bridge_transaction records, balance of the bridge escrow account",
+ "upgrade_block_time_utc": "2026-12-17T13:38:39Z",
+ "proposal": {
+  "status": "PROPOSAL_STATUS_PASSED",
+  "voting_end_time": "2026-12-17T09:28:01.055565973Z",
+  "final_tally_result": {
+   "yes_count": "326626",
+   "abstain_count": "0",
+   "no_count": "0",
+   "no_with_veto_count": "0"
+  },
+  "plan_name": "v0.2.17",
+  "plan_height": 7585000,
+  "tally_now": {
+   "yes_count": "326626",
+   "abstain_count": "0",
+   "no_count": "0",
+   "no_with_veto_count": "0"
+  }
+ },
+ "gonka_height_at_read": 7594170,
+ "gonka_block_time_at_read": "2026-12-18T03:29:35.293926978Z",
+ "records": [
+  {
+   "id": "ethereum_25473317_1ed2f0ca415f5a4501783981",
+   "chain_id": "ethereum",
+   "epoch": 319,
+   "ethereum_block": 25473317,
+   "receipt_index": 429,
+   "owner": "gonka18w0ph530r2g9jr50mw2jlh88gwypdylrwllahj",
+   "amount_ngonka": "1000000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_25474451_2cd4c819ef1faf3415ea3cc0",
+   "chain_id": "ethereum",
+   "epoch": 319,
+   "ethereum_block": 25474451,
+   "receipt_index": 218,
+   "owner": "gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9",
+   "amount_ngonka": "5000000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_25474781_c89d67fbc86984ac4246924f",
+   "chain_id": "ethereum",
+   "epoch": 319,
+   "ethereum_block": 25474781,
+   "receipt_index": 176,
+   "owner": "gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9",
+   "amount_ngonka": "1000000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_25474834_2c7868a29b9ab109171cd747",
+   "chain_id": "ethereum",
+   "epoch": 319,
+   "ethereum_block": 25474834,
+   "receipt_index": 150,
+   "owner": "gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9",
+   "amount_ngonka": "8000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_25475296_26a8a0e7190d372e27f53f25",
+   "chain_id": "ethereum",
+   "epoch": 319,
+   "ethereum_block": 25475296,
+   "receipt_index": 256,
+   "owner": "gonka177n0eqqgvfwua54hpvyv23yk99cpgufn06zxa9",
+   "amount_ngonka": "20000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_26149258_f1d982209bf2799af55b9f50",
+   "chain_id": "ethereum",
+   "epoch": 418,
+   "ethereum_block": 26149258,
+   "receipt_index": 181,
+   "owner": "gonka18w0ph530r2g9jr50mw2jlh88gwypdylrwllahj",
+   "amount_ngonka": "4000000000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_26149505_c9bb42bd42747d63a70199d4",
+   "chain_id": "ethereum",
+   "epoch": 418,
+   "ethereum_block": 26149505,
+   "receipt_index": 257,
+   "owner": "gonka1gqq55lvdmmh9zjqtrj2cl5t6ypt47t7jnspvdg",
+   "amount_ngonka": "1000000000000",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  },
+  {
+   "id": "ethereum_26442974_3127d49e52fc6a2a68f947d8",
+   "chain_id": "ethereum",
+   "epoch": 461,
+   "ethereum_block": 26442974,
+   "receipt_index": 30,
+   "owner": "gonka1cthutc4nkt8avqf90ctl5mahvzq06z2sdk67kd",
+   "amount_ngonka": "1041559858011",
+   "status_at_first_collection_2026_11_23": "BRIDGE_PENDING",
+   "status": "BRIDGE_COMPLETED",
+   "status_source": "chain"
+  }
+ ],
+ "escrow_before_upgrade": {
+  "ngonka": "98276762424376",
+  "how": "historic state at heights 7584999 and 7585000"
+ },
+ "escrow_after_upgrade": {
+  "ngonka": "92228174566365",
+  "how": "historic state at heights 7584999 and 7585000"
+ },
+ "voided_records": {
+  "n": 81,
+  "status": "BRIDGE_VOIDED",
+  "seen": "81 of 81 records are BRIDGE_VOIDED; statuses seen: bridge incident (72): BRIDGE_VOIDED 72; invalid receipt (9): BRIDGE_VOIDED 9"
+ }
+}

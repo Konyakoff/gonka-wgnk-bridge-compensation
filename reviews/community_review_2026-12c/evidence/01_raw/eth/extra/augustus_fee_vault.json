@@ -1,0 +1,26 @@
+{
+ "accounts": {
+  "0x08a3c2a819e3de7aca384c798269b3ce1cd0e437": {
+   "fees_at_snapshot": "155752",
+   "fees_now": "155752"
+  },
+  "0x45a6e007c874ffc6321d6fb90eac272dd6864bfa": {
+   "fees_at_snapshot": "2011827327",
+   "fees_now": "8079733121"
+  },
+  "0x9cd6abd67960ee65157eccc39dcfcdbf7b6beef8": {
+   "fees_at_snapshot": "0",
+   "fees_now": "0"
+  },
+  "0xc85f5d432b7fa25287c7e0cb88139a1a4c37f565": {
+   "fees_at_snapshot": "0",
+   "fees_now": "33729702442"
+  }
+ },
+ "allocatedFees": "2011983079",
+ "getUnallocatedFees": "0",
+ "register_selector": "0x45f32b0b",
+ "snapshot_block": 26443612,
+ "sum_of_accounts_at_snapshot": "2011983079",
+ "wgnk_balance": "2011983079"
+}

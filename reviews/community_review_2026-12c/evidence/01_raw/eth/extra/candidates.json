@@ -1,0 +1,1287 @@
+{
+ "0x00000688768803bbd44095770895ad27ad6b0d95": {
+  "code_bytes_now": 519,
+  "code_bytes_snapshot": 519,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": false,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0x00000688"
+  ],
+  "source_name": null,
+  "transactions_sent": 1
+ },
+ "0x0389221acbe47f87e6eeadd42fdb70764d4c693d": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x0d07033f"
+  ],
+  "transactions_sent": 10695
+ },
+ "0x07295c3597eb6cb11d83caaf707eb5c8d3243cac": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "authorizer() контракта 0x63784572 (сейчас)",
+   "authorizer() контракта 0x63784572 (снимок)"
+  ],
+  "source_name": "Authorizer",
+  "transactions_sent": 1
+ },
+ "0x08a3c2a819e3de7aca384c798269b3ce1cd0e437": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "счёт в учёте AugustusFeeVault"
+  ],
+  "transactions_sent": 117
+ },
+ "0x08b2cbf90d29e567a57b943eeb2a3479ffcc5d94": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xbf7a7b63"
+  ],
+  "transactions_sent": 1870
+ },
+ "0x09e2ed299377c5a0552ce5d9b2863b4690aede5e": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0x8f0382db"
+  ],
+  "transactions_sent": 147
+ },
+ "0x0a45dcd332083d412c047f7a20ce804a3fc32c25": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xd0162a98"
+  ],
+  "transactions_sent": 5188
+ },
+ "0x0ab01bfd9c632553cf7de2d3f064152ea918504e": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x3ee18b22"
+  ],
+  "transactions_sent": 13460
+ },
+ "0x0bde59981fdeac219ce9e618d27f193438bff786": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 7 транзакций с выводом WGNK из 0x81463b0f"
+  ],
+  "transactions_sent": 246157
+ },
+ "0x0ec003496fe8b4f7c9b427b6dffd78b1df89db1c": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "200.0",
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0xb3659941"
+  ],
+  "transactions_sent": 665
+ },
+ "0x12a5c9eeca7424afccecd84ea030cb371a604892": {
+  "code_bytes_now": 16308,
+  "code_bytes_snapshot": 16308,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": false,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0x12a5c9ee"
+  ],
+  "source_name": null,
+  "transactions_sent": 1
+ },
+ "0x19b3eb3af5d93b77a5619b047de0eed7115a19e7": {
+  "code_bytes_now": 170,
+  "code_bytes_snapshot": 170,
+  "getOwners()": 5,
+  "getThreshold()": "0x0000000000000000000000000000000000000003",
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "pendingOwner() контракта 0xb3659941 (сейчас)",
+   "pendingOwner() контракта 0xb3659941 (снимок)",
+   "предложен проверяющим для 0xb3659941"
+  ],
+  "source_name": "Proxy",
+  "transactions_sent": 1
+ },
+ "0x1d042c727d3f0b228a7438378e531773d1d8e353": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 4 транзакций с выводом WGNK из 0xd0162a98"
+  ],
+  "transactions_sent": 19805
+ },
+ "0x1e9585392a631f74238035478f71479bff3929dc": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xad3b67bc"
+  ],
+  "transactions_sent": 283
+ },
+ "0x25e230d3a350feee5829f4c5aff8ec9eb05fda06": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xbf7a7b63"
+  ],
+  "transactions_sent": 1824
+ },
+ "0x2bfd1fc5e25a8f55c2e849492ad7966ea8a0dd9e": {
+  "code_bytes_now": 23,
+  "code_bytes_snapshot": 23,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом и делегированием EIP-7702",
+  "register_category": "transfers",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "owner() контракта 0x28bf6006 (сейчас)",
+   "owner() контракта 0x28bf6006 (снимок)"
+  ],
+  "transactions_sent": 1
+ },
+ "0x32045f399d642f9f029799f5397266c26087ca7d": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x8f0382db"
+  ],
+  "transactions_sent": 0
+ },
+ "0x34495dca57890d33999fd34d0b66b28c45cf2048": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x3ee18b22"
+  ],
+  "transactions_sent": 8669
+ },
+ "0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x43de2d77"
+  ],
+  "transactions_sent": 0
+ },
+ "0x382ff51b68797cb6c9d4d395571f15cda7cda907": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0xd0162a98"
+  ],
+  "transactions_sent": 349
+ },
+ "0x391276932b5105c2db8ee928dfd8872564d6d246": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x43de2d77"
+  ],
+  "transactions_sent": 2870
+ },
+ "0x3b9edf9bc6f3479b4d9e296a3cd349207fc04a55": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x63784572"
+  ],
+  "transactions_sent": 28
+ },
+ "0x3e0954d9b32f823aff2f66173ffed5f453dedd93": {
+  "code_bytes_now": 23,
+  "code_bytes_snapshot": 23,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом и делегированием EIP-7702",
+  "register_category": "trader_profit",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x3ee18b22"
+  ],
+  "transactions_sent": 132840
+ },
+ "0x3e8cb56202748d0d9f61ac10241294bf8e371b24": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder_traded",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "6427.775584666",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x28bf6006"
+  ],
+  "transactions_sent": 71
+ },
+ "0x45a6e007c874ffc6321d6fb90eac272dd6864bfa": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "счёт в учёте AugustusFeeVault"
+  ],
+  "source_name": "SmartVault",
+  "transactions_sent": 1
+ },
+ "0x463cf0d06fe64940555dde15f384a193743e588d": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0xcd654003"
+  ],
+  "transactions_sent": 51
+ },
+ "0x4679170bdabd52fcf2ed2c89991f1317b08e7aba": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0x0d07033f"
+  ],
+  "transactions_sent": 10612
+ },
+ "0x4e5da24a82c6d14a54ff941750b75c711a3d68a3": {
+  "code_bytes_now": 4334,
+  "code_bytes_snapshot": 4334,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "owner()": "0x000000000000000000000000000000000000dead",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "releaser() контракта 0xfee5fee5 (сейчас)",
+   "releaser() контракта 0xfee5fee5 (снимок)"
+  ],
+  "source_name": "ExchangeReleaser",
+  "transactions_sent": 1
+ },
+ "0x55fb58d7c1b069fb78b26e8457dc10dae766171c": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0xd0162a98"
+  ],
+  "transactions_sent": 1132
+ },
+ "0x57fb054732068abc075e72b26b8ace60c1d28dcf": {
+  "code_bytes_now": 23,
+  "code_bytes_snapshot": 23,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом и делегированием EIP-7702",
+  "register_category": "lp",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "2891.5849075053698",
+  "roles": [
+   "отправитель 2 транзакций с выводом WGNK из 0xd0162a98"
+  ],
+  "transactions_sent": 756
+ },
+ "0x5f53c9ecbf867d8b1e99a0f4d66d49bd3ec3ff47": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x28bf6006"
+  ],
+  "transactions_sent": 10
+ },
+ "0x6000e0d20ea0086c00900700de0ed90dd006bb30": {
+  "code_bytes_now": 11250,
+  "code_bytes_snapshot": 11250,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "owner() контракта 0x00700052 (сейчас)",
+   "owner() контракта 0x00700052 (снимок)"
+  ],
+  "source_name": "AugustusGovernance",
+  "transactions_sent": 1
+ },
+ "0x6378457208561584c2e4d5b2dd90a4b0c20043ff": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "getTokensSource() контракта 0x63784572 (сейчас)",
+   "getTokensSource() контракта 0x63784572 (снимок)"
+  ],
+  "source_name": "Depositor",
+  "transactions_sent": 1
+ },
+ "0x63f6e86075e894ecf2351c2465fee33a375485af": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xad3b67bc"
+  ],
+  "transactions_sent": 1797
+ },
+ "0x6437e82d2cc23b081ac2dd55834289bdd5c076f9": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x8f0382db"
+  ],
+  "transactions_sent": 0
+ },
+ "0x64eb4bbcf7395232c7330801027cc7d53d72f1da": {
+  "code_bytes_now": 23,
+  "code_bytes_snapshot": 23,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом и делегированием EIP-7702",
+  "register_category": "holder",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "9.99587951",
+  "roles": [
+   "предложен проверяющим для 0x43de2d77"
+  ],
+  "transactions_sent": 86
+ },
+ "0x655bb677eb340298232b309b90349d7d6331d97c": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "trader_profit",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x3ee18b22"
+  ],
+  "transactions_sent": 28260
+ },
+ "0x6c67502ff4293b25b9b31e6375a5064ea7e7b26b": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "operator() контракта 0x0faeb60e (сейчас)",
+   "operator() контракта 0x0faeb60e (снимок)"
+  ],
+  "transactions_sent": 46
+ },
+ "0x70e59f9c304e4d5096bd408b571e2dcd99c3120b": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0xad3b67bc"
+  ],
+  "transactions_sent": 30733
+ },
+ "0x754dcfb2861547015b221e963b4133a71dbdc024": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "solver() контракта 0x3e07be15 (сейчас)",
+   "solver() контракта 0x3e07be15 (снимок)",
+   "отправитель 19 транзакций с выводом WGNK из 0x3e07be15",
+   "отправитель 2 транзакций с выводом WGNK из 0x28bf6006",
+   "предложен проверяющим для 0x3e07be15"
+  ],
+  "transactions_sent": 310519
+ },
+ "0x7556699aa8e6a7c9c69bcfaf9debd05f8192b063": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x3ee18b22"
+  ],
+  "transactions_sent": 88667
+ },
+ "0x764d8c21fd57db1101bbe274c0534cac63d2f5ef": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "smartVault() контракта 0x63784572 (сейчас)",
+   "smartVault() контракта 0x63784572 (снимок)"
+  ],
+  "source_name": "SmartVault",
+  "transactions_sent": 1
+ },
+ "0x7b49bc3ebbdf7322f31c6449320382bbec3be1b6": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 2 транзакций с выводом WGNK из 0xad3b67bc"
+  ],
+  "transactions_sent": 30976
+ },
+ "0x7d344a2d90efb4544df07b5c510fee99b81915d4": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0x81463b0f"
+  ],
+  "transactions_sent": 37390
+ },
+ "0x81463b0f960f247f704377661ec81c1fd65b5128": {
+  "code_bytes_now": 20273,
+  "code_bytes_snapshot": 20273,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": false,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0x81463b0f"
+  ],
+  "source_name": null,
+  "transactions_sent": 1
+ },
+ "0x8244d6ffe0695b30b2bad424683ee3bc534ea464": {
+  "code_bytes_now": 2141,
+  "code_bytes_snapshot": 2141,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "deBridgeTokenDeployer() контракта 0x43de2d77 (сейчас)",
+   "deBridgeTokenDeployer() контракта 0x43de2d77 (снимок)"
+  ],
+  "source_name": "TransparentUpgradeableProxy",
+  "transactions_sent": 171
+ },
+ "0x824b8734da970f4746ee10248ee2a7b596881139": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "99.456670863",
+  "roles": [
+   "предложен проверяющим для 0x3ee18b22"
+  ],
+  "transactions_sent": 13
+ },
+ "0x858efac36bb85560f24d51ff50c6822cde9f21dd": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x8f0382db"
+  ],
+  "transactions_sent": 0
+ },
+ "0x862304f5d061828b8bbfa293a686ae57a9e7597b": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 6 транзакций с выводом WGNK из 0xa243d7d2"
+  ],
+  "transactions_sent": 6257
+ },
+ "0x8a0c79f5532f3b2a16ad1e4282a5daf81928a824": {
+  "code_bytes_now": 2141,
+  "code_bytes_snapshot": 2141,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "callProxy() контракта 0x43de2d77 (сейчас)",
+   "callProxy() контракта 0x43de2d77 (снимок)"
+  ],
+  "source_name": "TransparentUpgradeableProxy",
+  "transactions_sent": 1
+ },
+ "0x8e90675e889fcf027d47b04d859aa537f7052626": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 2 транзакций с выводом WGNK из 0x00000688"
+  ],
+  "transactions_sent": 119547
+ },
+ "0x8ead9a97976b8bc5c6f08adbf9eba87b8a75f9a9": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "9.43818505",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xb3659941"
+  ],
+  "transactions_sent": 7
+ },
+ "0x90b1c35ac4ccf24a7596c8f80da0078f46be195b": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x12a5c9ee"
+  ],
+  "transactions_sent": 11532
+ },
+ "0x90cbe4bdd538d6e9b379bff5fe72c3d67a521de5": {
+  "code_bytes_now": 442,
+  "code_bytes_snapshot": 442,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0x90cbe4bd"
+  ],
+  "source_name": "BeaconProxy",
+  "transactions_sent": 1
+ },
+ "0x9111f2945220040d906719051f8fe94dc5304475": {
+  "code_bytes_now": 23,
+  "code_bytes_snapshot": 23,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом и делегированием EIP-7702",
+  "register_category": "buyer",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xb3659941"
+  ],
+  "transactions_sent": 205
+ },
+ "0x949b3b3c098348b879c9e4f15cecc8046d9c8a8c": {
+  "code_bytes_now": 2141,
+  "code_bytes_snapshot": 2141,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "signatureVerifier() контракта 0x43de2d77 (сейчас)",
+   "signatureVerifier() контракта 0x43de2d77 (снимок)"
+  ],
+  "source_name": "TransparentUpgradeableProxy",
+  "transactions_sent": 1
+ },
+ "0x9828d622368911bbae5533a5b67587951d454fa9": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xb3659941"
+  ],
+  "transactions_sent": 6848
+ },
+ "0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "owner() контракта 0xbf7a7b63 (сейчас)",
+   "owner() контракта 0xbf7a7b63 (снимок)"
+  ],
+  "transactions_sent": 65
+ },
+ "0x9f318458ae4973a8eb189c482b0447a2d6ae6492": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 7 транзакций с выводом WGNK из 0xa243d7d2"
+  ],
+  "transactions_sent": 6074
+ },
+ "0xa01f9b15081bf213beeb91d67cad13f9fd5d170b": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "trader_profit",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x3ee18b22"
+  ],
+  "transactions_sent": 14326
+ },
+ "0xa31922c36f63e823d45d723364c53985f814a032": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "owner() контракта 0x0d07033f (сейчас)",
+   "owner() контракта 0x0d07033f (снимок)"
+  ],
+  "transactions_sent": 960
+ },
+ "0xa45a2e929c6d07419ac2b52fa656528f132fe613": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "trader_loss",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "owner() контракта 0xead01808 (сейчас)",
+   "owner() контракта 0xead01808 (снимок)",
+   "отправитель 1 транзакций с выводом WGNK из 0xead01808"
+  ],
+  "transactions_sent": 269
+ },
+ "0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "lp",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "603.813161235",
+  "roles": [
+   "отправитель 2 транзакций с выводом WGNK из 0xa1e16bc4"
+  ],
+  "transactions_sent": 126
+ },
+ "0xa6f8e6d4aa059491298a315be564de242da793d7": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "101.888068971",
+  "roles": [
+   "отправитель 2 транзакций с выводом WGNK из 0x28bf6006"
+  ],
+  "transactions_sent": 229
+ },
+ "0xa87eb9f2e6edc1297c0bf99393235503cb8b5023": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 4 транзакций с выводом WGNK из 0xb3659941",
+   "отправитель 5 транзакций с выводом WGNK из 0x28bf6006"
+  ],
+  "transactions_sent": 51011
+ },
+ "0xa9298e4ab79e68d69069039cb149c2c2ff3d6f0a": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "smartVault() контракта 0xcd654003 (сейчас)",
+   "smartVault() контракта 0xcd654003 (снимок)"
+  ],
+  "source_name": "SmartVault",
+  "transactions_sent": 1
+ },
+ "0xa98f85f55f259ef41548251c93409f1d60e804e4": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "operator() контракта 0x90cbe4bd (сейчас)",
+   "operator() контракта 0x90cbe4bd (снимок)"
+  ],
+  "transactions_sent": 14090
+ },
+ "0xad3b67bca8935cb510c8d18bd45f0b94f54a968f": {
+  "code_bytes_now": 1167,
+  "code_bytes_snapshot": 1167,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": false,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0xad3b67bc"
+  ],
+  "source_name": null,
+  "transactions_sent": 2
+ },
+ "0xaee9a1e2dd120b4041eee91db60f253ab14f6b1e": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xad3b67bc"
+  ],
+  "transactions_sent": 1897
+ },
+ "0xb3afb6db38a8e72905165c1fbb96772e63560790": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xcd654003",
+   "отправитель 9 транзакций с выводом WGNK из 0x00700052"
+  ],
+  "transactions_sent": 189150
+ },
+ "0xbd92a762402a010aa903018cbe92d40432372797": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "предложен проверяющим для 0x8f0382db"
+  ],
+  "transactions_sent": 0
+ },
+ "0xbf3ce1d9c766af215f24b88be3f18c3c56ca812b": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "authorizer() контракта 0xcd654003 (сейчас)",
+   "authorizer() контракта 0xcd654003 (снимок)"
+  ],
+  "source_name": "Authorizer",
+  "transactions_sent": 1
+ },
+ "0xbf7a7b6300efef494cfe81f6c06818673f7e09d0": {
+  "code_bytes_now": 8859,
+  "code_bytes_snapshot": 8859,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "owner()": "0x9c1197cf983f0bb2b3dcc19c9dd676beff59fb23",
+  "published": false,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0xbf7a7b63"
+  ],
+  "source_name": null,
+  "transactions_sent": 1
+ },
+ "0xc2bac0db5b18b0c3225581ba14bd0b448c623636": {
+  "code_bytes_now": 2141,
+  "code_bytes_snapshot": 2141,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "feeProxy() контракта 0x43de2d77 (сейчас)",
+   "feeProxy() контракта 0x43de2d77 (снимок)"
+  ],
+  "source_name": "TransparentUpgradeableProxy",
+  "transactions_sent": 1
+ },
+ "0xc41d490048d0287cc08085db0bb241a560ee5b49": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x0d07033f"
+  ],
+  "transactions_sent": 10580
+ },
+ "0xc8e45f393a5fab555f918106fc990df5d5647a10": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "owner() контракта 0x4ff1d40f (сейчас)",
+   "owner() контракта 0x4ff1d40f (снимок)",
+   "предложен проверяющим для 0x4ff1d40f"
+  ],
+  "transactions_sent": 45
+ },
+ "0xcd654003e2fb3d5c517329cf8dc84ccd78d0b2c7": {
+  "code_bytes_now": 45,
+  "code_bytes_snapshot": 45,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "getTokensSource() контракта 0xcd654003 (сейчас)",
+   "getTokensSource() контракта 0xcd654003 (снимок)"
+  ],
+  "source_name": "Depositor",
+  "transactions_sent": 1
+ },
+ "0xd8bbeea973569abd2e8af5c9f8d5b0469a3651b3": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder",
+  "register_paid_v1": "True",
+  "register_v1_gnk": "1768.689125623",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x28bf6006",
+   "отправитель 1 транзакций с выводом WGNK из 0xb3659941"
+  ],
+  "transactions_sent": 8
+ },
+ "0xdc646aae1f225c2580d31b054a4ba17c36b3935a": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x28bf6006"
+  ],
+  "transactions_sent": 24
+ },
+ "0xde5ce22a56ed76bf7054121500b23a718399feb7": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": true,
+  "kind_now": "адрес с ключом",
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.366448",
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x43de2d77"
+  ],
+  "transactions_sent": 111515
+ },
+ "0xde5df63630b7527a41164e5d6be791a46d6497e2": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0x28bf6006"
+  ],
+  "transactions_sent": 7
+ },
+ "0xe75ed6f453c602bd696ce27af11565edc9b46b0d": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 2 транзакций с выводом WGNK из 0x81463b0f"
+  ],
+  "transactions_sent": 510444
+ },
+ "0xe99bd1c2dd70cd58e5efd47887991700e7318ce2": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0xad3b67bc"
+  ],
+  "transactions_sent": 30356
+ },
+ "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "owner() контракта 0xb3659941 (сейчас)",
+   "owner() контракта 0xb3659941 (снимок)"
+  ],
+  "transactions_sent": 26
+ },
+ "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "vault() контракта 0x0faeb60e (сейчас)",
+   "vault() контракта 0x0faeb60e (снимок)"
+  ],
+  "transactions_sent": 358297
+ },
+ "0xef2dfe6cb055fa0de1bd903db2b8b2cedbda6550": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "owner() контракта 0xa243d7d2 (сейчас)",
+   "owner() контракта 0xa243d7d2 (снимок)"
+  ],
+  "transactions_sent": 425
+ },
+ "0xf767bca575404030d3df44664eedc57b91d8bef5": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "guardian() контракта 0x3e07be15 (сейчас)",
+   "guardian() контракта 0x3e07be15 (снимок)"
+  ],
+  "transactions_sent": 76
+ },
+ "0xfc9928f6590d853752824b0b403a6ae36785e535": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 3 транзакций с выводом WGNK из 0x81463b0f"
+  ],
+  "transactions_sent": 682473
+ },
+ "0xfcf83648b8cdef62e5d03319a6f1fce16e4d6a59": {
+  "code_bytes_now": 682,
+  "code_bytes_snapshot": 682,
+  "in_register_v0.3": false,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "wethGate() контракта 0x43de2d77 (сейчас)",
+   "wethGate() контракта 0x43de2d77 (снимок)"
+  ],
+  "source_name": "WethGate",
+  "transactions_sent": 1
+ },
+ "0xfee5fee50000062bd986e86502c5acdf989067a0": {
+  "code_bytes_now": 2282,
+  "code_bytes_snapshot": 2282,
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "owner()": "0x000000000000000000000000000000000000dead",
+  "published": true,
+  "register_category": "holder",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "предложен проверяющим для 0xfee5fee5"
+  ],
+  "source_name": "TokenJar",
+  "transactions_sent": 1
+ },
+ "0xff1763413db14103832874def1f2c3676f312441": {
+  "code_bytes_now": 0,
+  "code_bytes_snapshot": 0,
+  "in_register_v0.3": false,
+  "kind_now": "адрес с ключом",
+  "register_category": null,
+  "register_paid_v1": null,
+  "register_v1_gnk": null,
+  "roles": [
+   "отправитель 1 транзакций с выводом WGNK из 0xd0162a98"
+  ],
+  "transactions_sent": 303
+ },
+ "0xffc41198cac84a5dc43aa5b641f9105ee98bf56c": {
+  "code_bytes_now": 171,
+  "code_bytes_snapshot": 171,
+  "getOwners()": 5,
+  "getThreshold()": "0x0000000000000000000000000000000000000003",
+  "in_register_v0.3": true,
+  "kind_now": "контракт",
+  "published": true,
+  "register_category": "b_only",
+  "register_paid_v1": "False",
+  "register_v1_gnk": "0.0",
+  "roles": [
+   "owner() контракта 0x0faeb60e (сейчас)",
+   "owner() контракта 0x0faeb60e (снимок)"
+  ],
+  "source_name": "SafeProxy",
+  "transactions_sent": 1
+ }
+}

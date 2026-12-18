@@ -1,0 +1,86 @@
+{
+ "address": "0x43de2d77bf8027e25dbd179b491e8d64f38398aa",
+ "balance_units": {
+  "data_freeze_from_transfers": "5927672490",
+  "snapshot_from_transfers": "5927672490"
+ },
+ "data_through_block": 26475449,
+ "first_block": 26262931,
+ "in": {
+  "before_snapshot": 2,
+  "senders": [
+   {
+    "address": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+    "before_snapshot": 2,
+    "transfers": 2,
+    "units": "2094000000000"
+   }
+  ],
+  "transfers": 2
+ },
+ "in_transfers": [
+  {
+   "before_snapshot": true,
+   "block": 26262931,
+   "from": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+   "tx": "0xbfaa99654ff1a7f1e606cb80ea6dbe26fdea482d42f69eb954c6326e4fa8b481",
+   "units": "4000000000"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26263260,
+   "from": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+   "tx": "0xe36da861df7fb630f8c4e8318f5b738f4ec03cd27084b45869685372752e1a02",
+   "units": "2090000000000"
+  }
+ ],
+ "model_wgnk_v2_option1": "5.92767249",
+ "out": {
+  "before_snapshot": 2,
+  "recipients": [
+   {
+    "address": "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+    "before_snapshot": 1,
+    "transfers": 1,
+    "units": "366448000"
+   },
+   {
+    "address": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+    "before_snapshot": 1,
+    "transfers": 1,
+    "units": "2087705879510"
+   }
+  ],
+  "transfers": 2
+ },
+ "out_transfers": [
+  {
+   "before_snapshot": true,
+   "block": 26264690,
+   "to": "0xde5ce22a56ed76bf7054121500b23a718399feb7",
+   "tx": "0x848f225a45a333e367cc60d5ed21494ba9167fb5f6e02c2d368856db2224ce25",
+   "units": "366448000"
+  },
+  {
+   "before_snapshot": true,
+   "block": 26264690,
+   "to": "0x64eb4bbcf7395232c7330801027cc7d53d72f1da",
+   "tx": "0x848f225a45a333e367cc60d5ed21494ba9167fb5f6e02c2d368856db2224ce25",
+   "units": "2087705879510"
+  }
+ ],
+ "transactions_with_net_change": [
+  {
+   "net_units": "4000000000",
+   "tx": "0xbfaa99654ff1a7f1e606cb80ea6dbe26fdea482d42f69eb954c6326e4fa8b481"
+  },
+  {
+   "net_units": "2090000000000",
+   "tx": "0xe36da861df7fb630f8c4e8318f5b738f4ec03cd27084b45869685372752e1a02"
+  },
+  {
+   "net_units": "-2088072327510",
+   "tx": "0x848f225a45a333e367cc60d5ed21494ba9167fb5f6e02c2d368856db2224ce25"
+  }
+ ]
+}

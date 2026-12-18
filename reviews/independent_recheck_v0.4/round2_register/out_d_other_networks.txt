@@ -1,0 +1,77 @@
+=========== ARBITRUM
+   block 525393119 timestamp 1795024919 (snapshot 1795024919 )
+PASS block at snapshot time: ts <= snapshot | chain: True | package: True
+   block 525393120 timestamp 1795024920 (snapshot 1795024919 )
+PASS next block is after the snapshot time | chain: True | package: True
+PASS wrapped totalSupply | chain: 238159991680 | package: 238159991680
+   decimals 9
+PASS balanceOf(PoolManager) | chain: 238159988319 | package: 238159988319
+PASS balanceOf(0x824b…) | chain: 3360 | package: 3360
+PASS balanceOf(0x3e0954d9…) | chain: 1 | package: 1
+PASS protocolFeesAccrued(token) | chain: 30722183 | package: 30722183
+PASS ownerOf(205821) | chain: 0x824b8734da970f4746ee10248ee2a7b596881139 | package: 0x824b8734da970f4746ee10248ee2a7b596881139
+PASS PoolManager balance - protocol fees + direct = numerator | chain: 238129269496 | package: 238129269496
+   getPositionLiquidity(205821): 2855844467 | package liquidity 2855844467
+   pool active liquidity (extsload, slot pools[id]+3): 2855844467
+PASS active liquidity of the pool == liquidity of position 205821 (full-range position => no other in-range liquidity) | chain: 2855844467 | package: 2855844467
+   kind of 0x824b… on Arbitrum at block: key address with EIP-7702 delegation -> 0x000000005c84f8fd50b21cac312528a64437030e | now: key address with EIP-7702 delegation -> 0x000000005c84f8fd50b21cac312528a64437030e
+   kind of PoolManager on Arbitrum: contract (24009 byte
+   topic0 ModifyLiquidity 0xf208f4912782fd25c7f114ca3723a2d5dd6f3bcc3ac8db5af63baa85f711d5ec
+   ModifyLiquidity of the pool id: step 19809905 refused: eth_getLogs @ https://arb1.arbitrum.io/rpc: rpc error: {"code": -32602, "message": "query spans 19809905 blocks (505583215 to 525393119), but only 10000000 are 
+   ModifyLiquidity of the pool id: 1 logs, blocks 505583215..525393119, step 5000000
+      block 505596248 tx 0x7e8c6ddbd9612c70fd63d36af3b618b0b8cb4c2142ff535777da485148c6cd70 sender 0xd88f38f930b7952f2db2432cb002e7abbf3dd869 ticks -887250 887250 liquidityDelta 2855844467 salt 205821
+PASS ModifyLiquidity events of the pool up to the snapshot block | chain: 1 | package: 1
+PASS the only position: sender = PositionManager, salt = NFT 205821 | chain: ('0xd88f38f930b7952f2db2432cb002e7abbf3dd869', 205821) | package: ('0xd88f38f930b7952f2db2432cb002e7abbf3dd869', 205821)
+   Initialize with token as currency1: step 19809905 refused: eth_getLogs @ https://arb1.arbitrum.io/rpc: rpc error: {"code": -32602, "message": "query spans 19809905 blocks (505583215 to 525393119), but only 10000000 are 
+   Initialize with token as currency1: 1 logs, blocks 505583215..525393119, step 5000000
+      block 505596248 pool id 0x97520af454b74b068647310db9ef51b9a98cc4e447e0d7b790477c59d847d200 currency0 0xaf88d065e77c8cc2239327c5edb3a432268e5831 currency1 0xe4ca751f10bfec5ee60630fd6378c40a87a94281
+PASS pools initialised with the token as currency1 | chain: ['0x97520af454b74b068647310db9ef51b9a98cc4e447e0d7b790477c59d847d200'] | package: ['0x97520af454b74b068647310db9ef51b9a98cc4e447e0d7b790477c59d847d200']
+   Initialize with token as currency0: step 19809905 refused: eth_getLogs @ https://arb1.arbitrum.io/rpc: rpc error: {"code": -32602, "message": "query spans 19809905 blocks (505583215 to 525393119), but only 10000000 are 
+   Initialize with token as currency0: 0 logs, blocks 505583215..525393119, step 5000000
+PASS pools initialised with the token as currency0 | chain: 0 | package: 0
+   Transfer logs of the wrapped token: step 19809905 refused: eth_getLogs @ https://arb1.arbitrum.io/rpc: rpc error: {"code": -32602, "message": "query spans 19809905 blocks (505583215 to 525393119), but only 10000000 are 
+   Transfer logs of the wrapped token: 13 logs, blocks 505583215..525393119, step 5000000
+PASS number of Transfer events | chain: 13 | package: 13
+PASS holders rebuilt from Transfer logs | chain: {'0x824b8734da970f4746ee10248ee2a7b596881139': 3360, '0x360e68faccca8ca495c1b759fd9eee466db9fb32': 238159988319, '0x3e0954d9b32f823aff2f66173ffed5f453dedd93': 1} | package: {'0x360e68faccca8ca495c1b759fd9eee466db9fb32': 238159988319, '0x824b8734da970f4746ee10248ee2a7b596881139': 3360, '0x3e0954d9b32f823aff2f66173ffed5f453dedd93': 1}
+=========== HYPEREVM
+   block 51614095 timestamp 1795024919
+PASS block at snapshot time: ts <= snapshot | chain: True | package: True
+   block 51614096 timestamp 1795024920
+PASS next block is after the snapshot time | chain: True | package: True
+PASS wrapped totalSupply at block | chain: 3833672490 | package: 3833672490
+PASS balanceOf 0x43de2d77bf8027e25dbd179b491e8d64f38398aa (gate) | chain: 2090162490 | package: 2090162490
+PASS    kind on HyperEVM at block 0x43de2d77bf8027e25dbd179b491e8d64f38398aa | chain: contract | package: contract
+      now: contract (1159 bytes)
+PASS balanceOf 0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 (beneficiary) | chain: 1631794404 | package: 1631794404
+PASS    kind on HyperEVM at block 0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 | chain: key address | package: key address
+      now: key address
+PASS balanceOf 0x6d7a3177f3500bea64914642a49d0b5c0a7dae6d (other holder) | chain: 85420000 | package: 85420000
+PASS    kind on HyperEVM at block 0x6d7a3177f3500bea64914642a49d0b5c0a7dae6d | chain: contract | package: contract
+      now: contract (2141 bytes)
+PASS balanceOf 0xde5ce22a56ed76bf7054121500b23a718399feb7 (beneficiary) | chain: 23853000 | package: 23853000
+PASS    kind on HyperEVM at block 0xde5ce22a56ed76bf7054121500b23a718399feb7 | chain: key address | package: key address
+      now: key address
+PASS balanceOf 0x6ca6b2c4eaebdc41bfa7e1c03af9af84f6f66050 (other holder) | chain: 2116141 | package: 2116141
+PASS    kind on HyperEVM at block 0x6ca6b2c4eaebdc41bfa7e1c03af9af84f6f66050 | chain: contract | package: contract
+      now: contract (16003 bytes)
+PASS balanceOf 0x05008c08a20579ca5b9511f4a7b446479863e5e1 (beneficiary) | chain: 261015 | package: 261015
+PASS    kind on HyperEVM at block 0x05008c08a20579ca5b9511f4a7b446479863e5e1 | chain: key address | package: key address
+      now: key address
+PASS balanceOf 0x3692dea4346c95eb3957d8022c40373ab2a21369 (beneficiary) | chain: 65253 | package: 65253
+PASS    kind on HyperEVM at block 0x3692dea4346c95eb3957d8022c40373ab2a21369 | chain: key address | package: key address
+      now: key address
+PASS balanceOf 0x64eb4bbcf7395232c7330801027cc7d53d72f1da (beneficiary) | chain: 185 | package: 185
+PASS    kind on HyperEVM at block 0x64eb4bbcf7395232c7330801027cc7d53d72f1da | chain: key address | package: key address
+      now: key address
+PASS balanceOf 0x5dc93e34e5d172911c4ad5ba4f117a15bbbfc06a (other holder) | chain: 1 | package: 1
+PASS    kind on HyperEVM at block 0x5dc93e34e5d172911c4ad5ba4f117a15bbbfc06a | chain: contract | package: contract
+      now: contract (21797 bytes)
+PASS balanceOf 0x8f10b468b06c6fd214b65f87778827f7d113f996 (other holder) | chain: 1 | package: 1
+PASS    kind on HyperEVM at block 0x8f10b468b06c6fd214b65f87778827f7d113f996 | chain: contract | package: contract
+      now: contract (13529 bytes)
+   sum of balances read: 3833672490
+   now: totalSupply 3833672490
+=========== SOLANA
+PASS mint supply (now) | chain: ('19300000000', 8) | package: ('19300000000', 8)
+NOT RE-READ getTokenLargestAccounts | getTokenLargestAccounts @ https://api.mainnet-beta.solana.com: http/net error: HTTP Error 429: Too Many Requests
+RESULT other networks: {'pass': 40, 'fail': 0, 'noread': 1}

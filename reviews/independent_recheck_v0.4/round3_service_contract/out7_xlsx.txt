@@ -1,0 +1,31 @@
+sheets old: ['Option 1', 'Option 2', 'Option 3', 'Payout form', 'All options', 'All addresses (detailed)', 'Changes vs v0.3', 'v0.3 vs v0.2 (history)', 'v0.2 vs v0.1 (history)', 'Bridge requests in flight', 'Bridge reserve (Gonka)', 'Attacker addresses', 'Parameters and totals']
+sheets new: ['Option 1', 'Option 2', 'Option 3', 'Payout form', 'All options', 'All addresses (detailed)', 'Changes vs v0.3', 'v0.3 vs v0.2 (history)', 'v0.2 vs v0.1 (history)', 'Bridge requests in flight', 'Bridge reserve (Gonka)', 'Attacker addresses', 'Parameters and totals']
+Option 1: rows 946 -> 947 | first column dropped as rank: True | added 1 (with the address: 1) | removed 0
+Option 2: rows 985 -> 986 | first column dropped as rank: True | added 1 (with the address: 1) | removed 0
+Option 3: rows 993 -> 994 | first column dropped as rank: True | added 1 (with the address: 1) | removed 0
+Payout form: rows 19 -> 19 | first column dropped as rank: True | added 4 (with the address: 0) | removed 4
+      + ['WGNK v2', "payee's Ethereum address", 'WGNK v2', 845, 13037789.39748259]
+      + ['ETH', "payee's Ethereum address", 'ETH', 67, 34.08975740962776]
+      + ['WGNK v2', "payee's Ethereum address", 'WGNK v2', 845, 13040213.87191083]
+      + ['WGNK v2', "payee's Ethereum address", 'WGNK v2', 845, 13041650.18416305]
+      - ['WGNK v2', "payee's Ethereum address", 'WGNK v2', 844, 13037082.49841643]
+      - ['ETH', "payee's Ethereum address", 'ETH', 67, 34.08975740962777]
+      - ['WGNK v2', "payee's Ethereum address", 'WGNK v2', 844, 13039506.97284467]
+      - ['WGNK v2', "payee's Ethereum address", 'WGNK v2', 844, 13040943.28509689]
+All options: rows 993 -> 994 | first column dropped as rank: False | added 1 (with the address: 1) | removed 0
+All addresses (detailed): rows 1358 -> 1359 | first column dropped as rank: False | added 1 (with the address: 1) | removed 0
+Changes vs v0.3: rows 80 -> 83 | first column dropped as rank: False | added 3 (with the address: 3) | removed 0
+v0.3 vs v0.2 (history): rows 140 -> 140 | first column dropped as rank: False | added 0 (with the address: 0) | removed 0
+v0.2 vs v0.1 (history): rows 158 -> 158 | first column dropped as rank: False | added 0 (with the address: 0) | removed 0
+Bridge requests in flight: rows 46 -> 46 | first column dropped as rank: False | added 0 (with the address: 0) | removed 0
+Bridge reserve (Gonka): rows 19 -> 19 | first column dropped as rank: False | added 0 (with the address: 0) | removed 0
+Attacker addresses: rows 5 -> 5 | first column dropped as rank: False | added 0 (with the address: 0) | removed 0
+Parameters and totals: rows 78 -> 78 | first column dropped as rank: False | added 31 (with the address: 0) | removed 31
+      + ['v1_recipients', 946]
+      + ['v1_total_gnk', 13038984.34180079]
+      + ['v1_total_eth', 34.08975740962776]
+      + ['v1_protocol_top_up_usd', 158852.7520950356]
+      + ['v1_top_up_gnk_from_pool', 41816.30565947095]
+      + ['v1_top_up_eth', 88.41586403370206]
+      + ['v1_share_of_community_pool', 0.009633816536604077]
+      + ['v2_recipients', 985]

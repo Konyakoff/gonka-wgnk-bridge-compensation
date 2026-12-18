@@ -1,0 +1,54 @@
+{
+ "address": "0xb36599414542f6630d411485d968f25592ca9091",
+ "code_bytes": {
+  "now": 24383,
+  "now_second_source": 24383,
+  "same_code_snapshot_and_now": true,
+  "same_code_two_sources": true,
+  "snapshot": 24383
+ },
+ "eip1967": {
+  "now": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  },
+  "snapshot": {
+   "admin": null,
+   "beacon": null,
+   "implementation": null
+  }
+ },
+ "has_abi": false,
+ "implementation": null,
+ "implementation_source": null,
+ "read_at_block": 26621426,
+ "snapshot_block": 26443612,
+ "source": {
+  "etherscan_implementation": null,
+  "name": null,
+  "proxy_flag": "0",
+  "published": false
+ },
+ "v0.3": {
+  "decision": "not_paid",
+  "published_code": "not published",
+  "reason": "protocol_service",
+  "what_it_is": "exchange contract used by many senders"
+ },
+ "views": {
+  "owner()": {
+   "now": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b",
+   "snapshot": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b"
+  },
+  "pendingOwner()": {
+   "now": "0x19b3eb3af5d93b77a5619b047de0eed7115a19e7",
+   "snapshot": "0x19b3eb3af5d93b77a5619b047de0eed7115a19e7"
+  }
+ },
+ "wgnk_balance_units": {
+  "now": "132133491035",
+  "snapshot": "816467991",
+  "snapshot_second_source": "816467991"
+ }
+}

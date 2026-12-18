@@ -1,0 +1,17 @@
+{
+ "block_at_snapshot_time": 51614095,
+ "decimals": 9,
+ "named_by_reviewer_at_snapshot": {
+  "0x05008c08a20579ca5b9511f4a7b446479863e5e1": "261015",
+  "0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4": "1631794404",
+  "0x3692dea4346c95eb3957d8022c40373ab2a21369": "65253",
+  "0x391276932b5105c2db8ee928dfd8872564d6d246": "0",
+  "0x64eb4bbcf7395232c7330801027cc7d53d72f1da": "185",
+  "0x6d7a3177f3500bea64914642a49d0b5c0a7dae6d": "85420000",
+  "0xde5ce22a56ed76bf7054121500b23a718399feb7": "23853000",
+  "0xdfc8be0ad2171adece51272bc8bdcfc6088ae5ba": "0"
+ },
+ "total_supply_at_snapshot": "3833672490",
+ "total_supply_now": "3833672490",
+ "wrapped_token": "0xdca43b4fe8331a5cdb10a8e8a98649f6ba7de4ea"
+}

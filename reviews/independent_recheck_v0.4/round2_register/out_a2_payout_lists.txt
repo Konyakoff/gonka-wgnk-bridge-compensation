@@ -1,0 +1,31 @@
+sha256 658678faa2951ec3dafa8dc591a309bd020e15d3049141f21684ff1ede180438 option_1_payouts.csv
+sha256 da5f6b39b7afc9dd2d167b309951d167fb249818130caf748526a0c6343f2cdf option_2_payouts.csv
+sha256 ff595f1f9800d16a882450661b5f457d770f34286784a126837257add8c198ef option_3_payouts.csv
+sha256 b14c2369a9069cd8fe486657ef1cd612c38e38f8e09eaf7188debd1383485457 register.csv
+sha256 70ec99d04d971e7650b938cedc87b9a1dee7d84209bcfca44ddef3f6411032a0 below_payout_threshold.csv
+option 1: payout rows 945 | paid flags 945 | only in list 0 only flagged 0 | rows with different cells 0 | routed contracts present in the list: [] | sum wgnk_v2_units 13037082498416417 gnk_native_ngonka 1194944318194 usdt_units 213385759496 usdc_units 21879208885 eth_wei 34089757407000000000
+   contracts in the payout list: 21 | not in notes: [] | notes pay_contract rows absent from the list: ['0xad2eae16157002a97e11b4201d111e6cd4c977ca']
+   rows with empty address kind in the payout list: []
+option 2: payout rows 984 | paid flags 984 | only in list 0 only flagged 0 | rows with different cells 0 | routed contracts present in the list: [] | sum wgnk_v2_units 13039506972844658 gnk_native_ngonka 1194944318194 usdt_units 215628546768 usdc_units 22377954230 eth_wei 34313185739000000000
+   contracts in the payout list: 22 | not in notes: [] | notes pay_contract rows absent from the list: []
+   rows with empty address kind in the payout list: []
+option 3: payout rows 992 | paid flags 992 | only in list 0 only flagged 0 | rows with different cells 0 | routed contracts present in the list: [] | sum wgnk_v2_units 13040943285096878 gnk_native_ngonka 1194944318194 usdt_units 225124298625 usdc_units 24306583820 eth_wei 35462575691000000000
+   contracts in the payout list: 22 | not in notes: [] | notes pay_contract rows absent from the list: []
+   rows with empty address kind in the payout list: []
+below_payout_threshold.csv rows 152 | my set (non-zero amount, never paid) 152 | only file [] | only mine []
+   small beneficiaries in the file: {'0x05008c08a20579ca5b9511f4a7b446479863e5e1': True, '0x3692dea4346c95eb3957d8022c40373ab2a21369': True, '0xde5ce22a56ed76bf7054121500b23a718399feb7': True}
+register.csv rows 992 columns ['payee_eth_address', 'gonka_address', 'gonka_address_status', 'category', 'option1_gnk', 'option1_usdt', 'option1_usdc', 'option1_dai', 'option1_eth', 'option1_wgnk_v2', 'option1_gnk_native', 'option2_gnk', 'option2_usdt', 'option2_usdc', 'option2_dai', 'option2_eth', 'option2_wgnk_v2', 'option2_gnk_native', 'option3_gnk', 'option3_usdt', 'option3_usdc', 'option3_dai', 'option3_eth', 'option3_wgnk_v2', 'option3_gnk_native', 'payee_address_kind', 'payee_eth_address_checksum']
+   register.csv vs register_detailed.csv: common columns 6 different cells 0 | addresses only in one: 365
+beneficiaries: owner group / group size
+   0x05008c08a20579ca5b9511f4a7b446479863e5e1 group 0x05008c08a2 size 1 category holder gonka status: not checked - claim needed
+   0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 group 0x35b3ccaab7 size 1 category holder gonka status: not checked - claim needed
+   0x3692dea4346c95eb3957d8022c40373ab2a21369 group 0x3692dea434 size 1 category holder gonka status: not checked - claim needed
+   0x45a6e007c874ffc6321d6fb90eac272dd6864bfa group 0x45a6e007c8 size 1 category holder gonka status: not checked - claim needed
+   0x57fb054732068abc075e72b26b8ace60c1d28dcf group 0x57fb054732 size 1 category lp gonka status: derived from signature
+   0x64eb4bbcf7395232c7330801027cc7d53d72f1da group 0x64eb4bbcf7 size 1 category holder gonka status: derived from signature
+   0x74eb970cb623634168904a92ca4c54d2d25a6e64 group 0x74eb970cb6 size 1 category lp gonka status: not checked - claim needed
+   0x824b8734da970f4746ee10248ee2a7b596881139 group 0x824b8734da size 1 category holder gonka status: derived from signature
+   0xa45a2e929c6d07419ac2b52fa656528f132fe613 group 0xa45a2e929c size 1 category trader_loss gonka status: not checked - claim needed
+   0xa4a80480bb0bd578d92a13111bd8b46c99a17f7a group 0xa4a80480bb size 1 category lp gonka status: derived from signature
+   0xad2eae16157002a97e11b4201d111e6cd4c977ca group 0xad2eae1615 size 1 category b_only gonka status: not checked - claim needed
+   0xde5ce22a56ed76bf7054121500b23a718399feb7 group 0xde5ce22a56 size 1 category holder gonka status: derived from signature

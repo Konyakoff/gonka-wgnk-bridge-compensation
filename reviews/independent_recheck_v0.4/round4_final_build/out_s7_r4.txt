@@ -1,0 +1,89 @@
+== 1. raw tables: first build -> this build
+  eth/post_txs.json.gz: keys 3043 -> 3045 | added 2 ['0x4fb63027dbf45379208d58c3e9bbd6cda13db5d03f37a4b4b5a9b48b90438e17', '0xd85a8b57465b92509823d057f8cb42475a8e6a01f4698f7a89db2d0796e20c9e'] | removed 0 | changed 0 []
+  eth/post_receipts.json.gz: keys 3043 -> 3045 | added 2 ['0x4fb63027dbf45379208d58c3e9bbd6cda13db5d03f37a4b4b5a9b48b90438e17', '0xd85a8b57465b92509823d057f8cb42475a8e6a01f4698f7a89db2d0796e20c9e'] | removed 0 | changed 0 []
+  eth/post_internal.json.gz: keys 3043 -> 3045 | added 2 ['0x4fb63027dbf45379208d58c3e9bbd6cda13db5d03f37a4b4b5a9b48b90438e17', '0xd85a8b57465b92509823d057f8cb42475a8e6a01f4698f7a89db2d0796e20c9e'] | removed 0 | changed 0 []
+  eth/block_ts.json.gz: keys 1483 -> 1485 | added 2 ['26476227', '26476246'] | removed 0 | changed 0 []
+  eth/block_miner.json.gz: keys 1483 -> 1485 | added 2 ['26476227', '26476246'] | removed 0 | changed 0 []
+  eth/eth_usd.json.gz: keys 353 -> 354 | added 1 ['26476225'] | removed 0 | changed 0 []
+  eth/otc_history.json.gz: keys 4 -> 5 | added 1 ['added'] | removed 0 | changed 1 ['history']
+  eth/twins.json.gz: keys 2094 -> 2094 | added 0 [] | removed 0 | changed 0 []
+  eth/v4_swaps_before_attack.json.gz: keys 6 -> 6 | added 0 [] | removed 0 | changed 0 []
+  eth/wgnk_mint_events.json.gz: keys 3 -> 3 | added 0 [] | removed 0 | changed 0 []
+  eth/wgnk_transfers.parquet: rows 23359 -> 23361 | added 2 | removed 0 | old rows unchanged: True | blocks of the added rows: [26476227, 26476246]
+      rows after block 26475449: 2 | after block 26476573: 0
+  db/swaps.parquet: rows 12893 -> 12894 | added 1 | removed 0 | old rows unchanged: True | blocks of the added rows: [26476227]
+      rows after block 26475449: 1 | after block 26476573: 0
+  db/lp_events.parquet: rows 519 -> 519 | added 0 | removed 0 | old rows unchanged: True
+      rows after block 26475449: 0 | after block 26476573: 0
+  eth/v4_modify.parquet: rows 236 -> 236 | added 0 | removed 0 | old rows unchanged: True
+      rows after block 26475449: 0 | after block 26476573: 0
+  db/bridge_events.parquet: rows 2603 -> 2603 | added 0 | removed 0 | old rows unchanged: True
+      rows after block 26475449: 0 | after block 26476573: 0
+  db/bridge_requests_status.parquet: rows 1504 -> 1504 | added 0 | removed 0 | old rows unchanged: True
+  db/pools.parquet: rows 4 -> 4 | added 0 | removed 0 | old rows unchanged: None
+  eth/lp_extra.json.gz: values 1271 -> 1271 | differing 5 | of them outside the 'end' state: 0 []
+  eth/lp_fees.json.gz: values 1972 -> 1972 | differing 3 | of them outside the 'end' state: 0 []
+  eth/v4_extra.json.gz: values 453 -> 453 | differing 0 | of them outside the 'end' state: 0 []
+  eth/v4_swap_events.json.gz: blocks claimed [26443607, 26475449] -> [26443607, 26476573] | swaps 445 -> 445 | donate 0 -> 0 | modify txs 162 -> 162 | pools 25 -> 25 | swap events after block 26475449 : 0 | old swap list unchanged: True
+  eth/balances_end.json.gz (USDT / USDC of the participants at the end block; not an input of the payout formula): addresses 2094 -> 2095 | changed 114
+  eth/forensics.json.gz reserves keys: ['26443606', '26443607', '26443610', '26443612', '26443613', '26445519', '26475449'] -> ['26443606', '26443607', '26443609', '26443610', '26443612', '26443613', '26445519', '26475449', '26476573'] | WGNK supply at the old and the new end block: 20810034.90041014 20810034.90041014
+== 2. changed state values by pool / position
+  eth/lp_extra.json.gz pool_balances 0x000000000004444c5dc75cb358380d2e3de08a90:
+       end/0xdac17f958d2ee523a2206206994597c13d831ec7: 77265732564123 -> 76151447113163
+  eth/lp_extra.json.gz pool_balances 0xdbc0edbced03c87a7f287f9949e01c012511f117:
+       end/0x972a7a92d92796a98801a8818bcf91f1648f2f68: 32886374874308 -> 33150644343058
+       end/0xdac17f958d2ee523a2206206994597c13d831ec7: 398447554 -> 395131680
+  eth/lp_extra.json.gz slot0 0xdbc0edbced03c87a7f287f9949e01c012511f117:
+       end/sqrt_price_x96: 284031985251303443156130312 -> 280096592300210272794566407
+       end/tick: -112626 -> -112905
+  eth/lp_fees.json.gz pools end:
+       0xdbc0edbced03c87a7f287f9949e01c012511f117/fg0: 49258775464349847834315100584166642307561 -> 49270001220839173400929550806799130951324
+       0xdbc0edbced03c87a7f287f9949e01c012511f117/tick: -112626 -> -112905
+  eth/lp_fees.json.gz v3nft v3:1304014:
+       end/extra0: 9199026870572 -> 9201229116146
+== 3. the two added transactions
+
+=== 0x4fb63027dbf45379208d58c3e9bbd6cda13db5d03f37a4b4b5a9b48b90438e17 block 26476227 win B from 0x1e215ecf2a1237796cf0bf04ac7382d088ad0275 to 0x1e215ecf2a1237796cf0bf04ac7382d088ad0275 px 1719.9384 miner 0x396343362be2a4da1ce0c1c210945346fb82aa49
+    -1 internal ETH                       0.001922692 0x5426178799ee0a0181a89b4f57efddfab49941ec -> 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+    -1 internal ETH                       0.001922692 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 -> 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973
+    -1 internal ETH                       0.000009613 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973 -> 0x3950c53ea9e8ae9f3e6eb7b89de4e0dbea9472b0
+    -1 internal ETH                       0.001913078 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973 -> 0x1e215ecf2a1237796cf0bf04ac7382d088ad0275
+   239 erc20    USDT                      3.315874000 0xdbc0edbced03c87a7f287f9949e01c012511f117 -> 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973
+   240 erc20    WGNK                    264.269468750 0x1e215ecf2a1237796cf0bf04ac7382d088ad0275 -> 0xdbc0edbced03c87a7f287f9949e01c012511f117
+   242 erc20    USDT                      3.315874000 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973 -> 0x000000000004444c5dc75cb358380d2e3de08a90
+   244 erc20    USDC                      3.311641000 0x000000000004444c5dc75cb358380d2e3de08a90 -> 0x05e436af41dce96ca73ac8619ec335249972470b
+   245 erc20    USDC                      3.311641000 0x05e436af41dce96ca73ac8619ec335249972470b -> 0x5426178799ee0a0181a89b4f57efddfab49941ec
+   246 wrap     WETH                      0.001922692 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 -> 0x5426178799ee0a0181a89b4f57efddfab49941ec
+   247 erc20    WETH                      0.001922692 0x5426178799ee0a0181a89b4f57efddfab49941ec -> 0x05e436af41dce96ca73ac8619ec335249972470b
+   249 erc20    WETH                      0.001922692 0x05e436af41dce96ca73ac8619ec335249972470b -> 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973
+   250 unwrap   WETH                      0.001922692 0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973 -> 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2
+  POOL {'ver': 'v3', 'pool': '0xdbc0edbced03c87a7f287f9949e01c012511f117', 'wgnk': 264.26946875, 'other': '0xdac17f958d2ee523a2206206994597c13d831ec7', 'amt': -3315874, 'usd': 3.315874, 'li': 241}
+  nets:
+     0x000000000004444c5dc75cb358380d2e3de08a90 {'USDT': 3.315874, 'USDC': -3.311641}
+     0x1e215ecf2a1237796cf0bf04ac7382d088ad0275 {'WGNK': -264.26946875, 'ETH': 0.001913078}
+     0x3950c53ea9e8ae9f3e6eb7b89de4e0dbea9472b0 {'ETH': 9.613e-06}
+     0x5426178799ee0a0181a89b4f57efddfab49941ec {'USDC': 3.311641, 'ETH': -0.001922692}
+     0xdbc0edbced03c87a7f287f9949e01c012511f117 {'USDT': -3.315874, 'WGNK': 264.26946875}
+  internal transfers: [('0x5426178799ee0a0181a89b4f57efddfab49941ec', '0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2', 0.001922691892679964), ('0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2', '0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973', 0.001922691892679964), ('0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973', '0x3950c53ea9e8ae9f3e6eb7b89de4e0dbea9472b0', 9.613459463399e-06), ('0xbc1d9760bd6ca468ca9fb5ff2cfbeac35d86c973', '0x1e215ecf2a1237796cf0bf04ac7382d088ad0275', 0.001913078433216565)]
+  block time 1795417559 | fee recipient 0x396343362be2a4da1ce0c1c210945346fb82aa49 | ETH/USD bucket 26476225 1719.9384
+  my journal rows: [('0x1e215ecf2a1237796cf0bf04ac7382d088ad0275', -264.26946875, {'ETH': 0.001913078}, None, None)]
+
+=== 0xd85a8b57465b92509823d057f8cb42475a8e6a01f4698f7a89db2d0796e20c9e block 26476246 win B from 0x24e5085cd1e003e3282ff528e33b4e2236dc18f6 to 0x972a7a92d92796a98801a8818bcf91f1648f2f68 px 1719.9384 miner 0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97
+    77 erc20    WGNK                      5.000000000 0x24e5085cd1e003e3282ff528e33b4e2236dc18f6 -> 0xab089864088fa535008955228f5300ac3debcd28
+  nets:
+     0x24e5085cd1e003e3282ff528e33b4e2236dc18f6 {'WGNK': -5.0}
+     0xab089864088fa535008955228f5300ac3debcd28 {'WGNK': 5.0}
+  internal transfers: []
+  block time 1795417787 | fee recipient 0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97 | ETH/USD bucket 26476225 1719.9384
+  my journal rows: [('0x24e5085cd1e003e3282ff528e33b4e2236dc18f6', -5.0, {}, None, None), ('0xab089864088fa535008955228f5300ac3debcd28', 5.0, {}, None, None)]
+  boundary research, source alchemy: transfers in 26475450..26476573: 2 | equal to the package's added transfers: True | first transfers after the end block: [(26476589, 0.123456789), (26478209, 359.703867099)]
+  boundary research, source public_hist: transfers in 26475450..26476573: 2 | equal to the package's added transfers: True | first transfers after the end block: [(26476589, 0.123456789), (26478209, 359.703867099)]
+  receipt of the sale in the boundary research vs post_receipts: logs 15 15 | equal: True
+== 4. the pool of the sale against the Swap event
+  Swap event: pool received 264.26946875 WGNK, paid 3.315874 USDT; price after 280096592300210272794566407, tick -112905, liquidity in range 66755887425
+  slot0 of the pool at the new end block: {'sqrt_price_x96': '280096592300210272794566407', 'tick': -112905} | equals the price after the swap: True | at the old end block: {'sqrt_price_x96': '284031985251303443156130312', 'tick': -112626}
+  pool balances old -> new: WGNK 32886.374874308 -> 33150.644343058 (change 264.26946875, event 264.26946875) | USDT 398.447554 -> 395.13168 (change -3.315874, event -3.315874) | equal to the event: True
+  positions of the pool with liquidity at the end block: [('v3:1301843', '0x30d87c1cea2d9fe92e80b66b636985ad339abf83', 166132935520, -81200, -79600, False), ('v3:1304014', '0xd9a22cd1c6f1520e51340e0a9505b9640d97fa3d', 66755887425, -887200, 887200, True), ('v3:1307547', '0x17202376885264105471e8d443786bd6d49ec112', 46607938301, -87600, -69000, False), ('v3:1370329', '0x20e63816e5704a2c05f7fc7cccd056dd554d7583', 5230739210, -84400, -77800, False)] | liquidity in range by the event equals the sum of positions in range: True
+  v3:1304014 owner 0xd9a22cd1c6f1520e51340e0a9505b9640d97fa3d: liquidity 66755887425 -> 66755887425; owed+fees WGNK 9199.026870572 -> 9201.229116146 (+2.202245574); owed+fees USDT 118.864529 -> 118.864529
+      position change: WGNK +263.829019636, USDT -3.315874564 | Swap event: WGNK in 264.26946875, USDT out 3.315874 | WGNK in minus position change (protocol's share of the fee): 0.440449114 = 0.1667 % of the amount in (1 % fee, 1/6 of it to the protocol = 0.1667 %)
+== 5. window-B results before and after (my journal + my positions)

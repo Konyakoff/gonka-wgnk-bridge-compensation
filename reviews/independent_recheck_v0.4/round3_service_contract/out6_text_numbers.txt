@@ -1,0 +1,5 @@
+changes_vs_v0.3.csv (HEAD): rows 82 | distinct addresses 26
+notes: decisions x reasons: {('pay_beneficiaries', 'ledger_pool_shares'): 1, ('pay_beneficiaries', 'ledger_offers'): 1, ('pay_beneficiaries', 'wrapped_token_holders'): 2, ('pay_contract', 'holder_of_record'): 19, ('pay_contract', 'wallet'): 4, ('pay_beneficiaries', 'ledger_accounts'): 1, ('pay_beneficiaries', 'money_payer'): 2}
+pay_contract / holder_of_record: contracts 19 | with WGNK v2 > 0 in option 3: 18 | sum v3_wgnk_v2: 1235.115610028 | not published: 11
+pay_contract in all: 23 sum v3_wgnk_v2: 1523.9013970549614318
+contracts in register_detailed (payee_is_contract True) with any paid flag: 23

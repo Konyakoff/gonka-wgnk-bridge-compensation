@@ -1,0 +1,19 @@
+Arbitrum v4 pool state at block: sqrtPriceX96 6600967808492285811956553739465 liquidity 2855844467 feeGrowthGlobal1X128 22869846741225477528801903432602295495
+  position principal in wrapped WGNK (L*sqrtP/2^96): 237937329284 | LP fees owed (fg1*L/2^128): 191936848 | sum 238129266132
+  PoolManager balance - protocol fees: 238129266136 | difference (balance - fees - position entitlement): 4 units
+   PASS the PoolManager balance less protocol fees is the entitlement of position 205821 (within rounding dust)
+nonces on own network (a key that has sent transactions cannot be a not-yet-deployed contract address):
+   Arbitrum 0x824b8734da970f4746ee10248ee2a7b596881139 nonce now 18
+   HyperEVM 0x35b3ccaab75fdad1ff1b8e32e4aeb0c17e5bbda4 nonce now 1
+   HyperEVM 0xde5ce22a56ed76bf7054121500b23a718399feb7 nonce now 5712
+   HyperEVM 0x05008c08a20579ca5b9511f4a7b446479863e5e1 nonce now 650
+   HyperEVM 0x3692dea4346c95eb3957d8022c40373ab2a21369 nonce now 9114
+   HyperEVM 0x64eb4bbcf7395232c7330801027cc7d53d72f1da nonce now 19
+Solana (retry, slow):
+   getTokenLargestAccounts attempt 1 refused: olana.com: http/net error: HTTP Error 429: Too Many Requests
+   getTokenLargestAccounts attempt 2 refused: olana.com: http/net error: HTTP Error 429: Too Many Requests
+   getTokenLargestAccounts attempt 3 refused: olana.com: http/net error: HTTP Error 429: Too Many Requests
+   getTokenLargestAccounts attempt 4 refused: olana.com: http/net error: HTTP Error 429: Too Many Requests
+   PASS token account 3dssiAyipXhMv7VRo8enVMSTZPu34JyY5HCBdAnQuQor mint ok True owner BtLPb8MDCi8JoDNpEuV39GxMfNfMcJKmNqEB3UUCwQsk amount 19299999999 (package 19299999999 ) owner program 11111111111111111111111111111111 | transactions 3 last 1790865064 after snapshot 0
+   PASS token account 3NwbwPKXU7gKiYoWeaFXk9mRwf2xeoyyedrh4D3ZC3sf mint ok True owner FqXNz3QcVQUTg3KN1H3RYbJz31hcr7g46HuAqVCdpujj amount 1 (package 1 ) owner program whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc | transactions 3 last 1790865064 after snapshot 0
+   PASS token account 5YJEK4tEcn6rBwHqu6SGsP6JCFJeaDo29C87t7R888vr mint ok True owner CKv9RBvngwCdaahWZNcN1ar3a2PxkAcNES4HV9UskkEi amount 0 (package 0 ) owner program None | transactions 4 last 1789512232 after snapshot 0

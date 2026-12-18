@@ -1,7 +1,7 @@
 {
- "payees_paid_in_any_option": 976,
+ "payees_paid_in_any_option": 1029,
  "address_format": {
-  "rows": 1353,
+  "rows": 1357,
   "malformed": 0,
   "checksum_mismatch": 0,
   "duplicates": 0,
@@ -9,7 +9,7 @@
  },
  "wallet_balance_at_snapshot": {
   "recomputed_from": "data/raw/eth/wgnk_transfers.parquet",
-  "rows": 1353,
+  "rows": 1357,
   "largest_difference_wgnk": 0.0
  },
  "wgnk_v2_basis": {
@@ -18,131 +18,172 @@
  },
  "payout_form": {
   "v1": {
-   "wgnk_v2_recipients": 828,
-   "wgnk_v2_units": "13036323585520790",
-   "gnk_native_recipients": 3,
-   "gnk_native_ngonka": "1194944318194",
-   "gnk_equivalent_ngonka": "13037518529838984"
+   "wgnk_v2_recipients": 883,
+   "wgnk_v2_units": "13037036948983547",
+   "gnk_native_recipients": 0,
+   "gnk_native_ngonka": "0",
+   "gnk_equivalent_ngonka": "13037036948983547"
   },
   "v2": {
-   "wgnk_v2_recipients": 828,
-   "wgnk_v2_units": "13038748059949031",
-   "gnk_native_recipients": 3,
-   "gnk_native_ngonka": "1194944318194",
-   "gnk_equivalent_ngonka": "13039943004267225"
+   "wgnk_v2_recipients": 883,
+   "wgnk_v2_units": "13039461423411788",
+   "gnk_native_recipients": 0,
+   "gnk_native_ngonka": "0",
+   "gnk_equivalent_ngonka": "13039461423411788"
   },
   "v3": {
-   "wgnk_v2_recipients": 828,
-   "wgnk_v2_units": "13040184372201251",
-   "gnk_native_recipients": 3,
-   "gnk_native_ngonka": "1194944318194",
-   "gnk_equivalent_ngonka": "13041379316519445"
+   "wgnk_v2_recipients": 883,
+   "wgnk_v2_units": "13040897735664008",
+   "gnk_native_recipients": 0,
+   "gnk_native_ngonka": "0",
+   "gnk_equivalent_ngonka": "13040897735664008"
   }
  },
  "requests_in_flight": {
   "requests": 45,
   "senders": 33,
   "gnk": 1509.960000013,
-  "senders_refunded": 27,
-  "gnk_refunded": 1509.7000000100002,
-  "senders_below_threshold": 6,
-  "gnk_below_threshold": 0.26000000300000004
+  "senders_refunded": 29,
+  "gnk_refunded": 1509.9000000100002,
+  "senders_below_threshold": 4,
+  "gnk_below_threshold": 0.060000003,
+  "payout_threshold_usd": 0.01
  },
  "address_kind": {
-  "read_at_block": 26606439,
-  "read_at_utc": "2026-12-11 10:41:47",
+  "read_at_block": 26642113,
+  "read_at_utc": "2026-12-16 09:53:23",
   "by_kind": {
-   "key address": 723,
-   "key address with EIP-7702 delegation": 246,
-   "contract: multisig wallet": 3,
-   "contract: smart account": 2,
-   "contract: has an owner": 2
+   "key address": 740,
+   "key address with EIP-7702 delegation": 259,
+   "contract: other": 17,
+   "contract: has an owner": 9,
+   "contract: multisig wallet": 2,
+   "contract: smart account": 2
   },
-  "key_addresses_that_got_a_7702_delegation_since_19_nov": 5,
-  "contracts": 7,
-  "contracts_in_the_register": 28,
+  "key_addresses_that_got_a_7702_delegation_since_19_nov": 9,
+  "contracts": 30,
+  "contracts_in_the_register": 35,
   "contracts_by_decision": {
-   "not_paid": {
-    "contracts": 17,
-    "v1_wgnk_v2": 956.239696376,
-    "v2_wgnk_v2": 956.239696376,
-    "v3_wgnk_v2": 956.239696376,
-    "v1_usdt": 40.0,
-    "v2_usdt": 40.0,
-    "v3_usdt": 40.0,
+   "pay_beneficiaries": {
+    "contracts": 5,
+    "v1_wgnk_v2": 3931.500437083,
+    "v2_wgnk_v2": 3931.500437083,
+    "v3_wgnk_v2": 3931.500437083,
+    "v1_usdt": 153.81090399999997,
+    "v2_usdt": 162.1923405876349,
+    "v3_usdt": 201.30593600000003,
     "v1_eth": 0.000229607,
     "v2_eth": 0.0007570277289979,
     "v3_eth": 0.0015691789999999
    },
-   "pay_beneficiaries": {
-    "contracts": 4,
-    "v1_wgnk_v2": 3492.400789834,
-    "v2_wgnk_v2": 3492.400789834,
-    "v3_wgnk_v2": 3492.400789834,
-    "v1_usdt": 113.81090399999997,
-    "v2_usdt": 163.3449905876349,
-    "v3_usdt": 416.219236,
+   "pay_contract": {
+    "contracts": 28,
+    "v1_wgnk_v2": 1521.927990738,
+    "v2_wgnk_v2": 1521.927990738,
+    "v3_wgnk_v2": 1521.927990738,
+    "v1_usdt": 0.0,
+    "v2_usdt": 41.15265,
+    "v3_usdt": 254.9133,
     "v1_eth": 0.001570444,
     "v2_eth": 0.001570444,
     "v3_eth": 0.001570444
-   },
-   "pay_contract": {
-    "contracts": 5,
-    "v1_wgnk_v2": 296.08984730500003,
-    "v2_wgnk_v2": 296.08984730500003,
-    "v3_wgnk_v2": 296.08984730500003,
-    "v1_usdt": 0.0,
-    "v2_usdt": 0.0,
-    "v3_usdt": 0.0,
-    "v1_eth": 0.0,
-    "v2_eth": 0.0,
-    "v3_eth": 0.0
    }
   },
-  "contracts_not_paid_by_reason": {
-   "not_confirmed": {
-    "contracts": 6,
-    "v1_wgnk_v2": 34.596645061,
-    "v3_usdt": 0.0
+  "contracts_not_paid_by_reason": {},
+  "contracts_by_reason": {
+   "holder_of_record": {
+    "contracts": 25,
+    "decision": "pay_contract",
+    "v1_wgnk_v2": 1234.902810846,
+    "v2_wgnk_v2": 1234.902810846,
+    "v3_wgnk_v2": 1234.902810846,
+    "v3_usdt": 254.9133
    },
-   "other_network": {
+   "ledger_accounts": {
     "contracts": 1,
-    "v1_wgnk_v2": 431.15999168,
-    "v3_usdt": 40.0
-   },
-   "protocol_service": {
-    "contracts": 10,
-    "v1_wgnk_v2": 490.4830596350001,
+    "decision": "pay_beneficiaries",
+    "v1_wgnk_v2": 2.011983079,
+    "v2_wgnk_v2": 2.011983079,
+    "v3_wgnk_v2": 2.011983079,
     "v3_usdt": 0.0
+   },
+   "ledger_offers": {
+    "contracts": 1,
+    "decision": "pay_beneficiaries",
+    "v1_wgnk_v2": 600.0,
+    "v2_wgnk_v2": 600.0,
+    "v3_wgnk_v2": 600.0,
+    "v3_usdt": 0.0
+   },
+   "ledger_pool_shares": {
+    "contracts": 1,
+    "decision": "pay_beneficiaries",
+    "v1_wgnk_v2": 2892.400789834,
+    "v2_wgnk_v2": 2892.400789834,
+    "v3_wgnk_v2": 2892.400789834,
+    "v3_usdt": 161.30593600000003
+   },
+   "wallet": {
+    "contracts": 3,
+    "decision": "pay_contract",
+    "v1_wgnk_v2": 287.02517989200004,
+    "v2_wgnk_v2": 287.02517989200004,
+    "v3_wgnk_v2": 287.02517989200004,
+    "v3_usdt": 0.0
+   },
+   "wrapped_token_holders": {
+    "contracts": 2,
+    "decision": "pay_beneficiaries",
+    "v1_wgnk_v2": 437.08766417000004,
+    "v2_wgnk_v2": 437.08766417000004,
+    "v3_wgnk_v2": 437.08766417000004,
+    "v3_usdt": 40.0
    }
+  },
+  "wgnk_not_issued": {
+   "rows": 14,
+   "wgnk": 1323.130592991,
+   "by_contract": {
+    "0x00700052c0608f670705380a4900e0a8080010cc": 0.000155752,
+    "0x3ee18b2214aff97000d974cf647e7c347e8fa585": 193.030722184,
+    "0x43de2d77bf8027e25dbd179b491e8d64f38398aa": 4.271698633,
+    "0xd0162a989355b507f696feec3b835f073fe092d3": 8.3695e-05,
+    "0x203ee836d417cf944133bbdd2c62b4bc7388c55d": 893.295390202,
+    "0xdbc0edbced03c87a7f287f9949e01c012511f117": 4.200986091,
+    "0x000000000004444c5dc75cb358380d2e3de08a90": 228.331556434
+   },
+   "contract_rule_rows": 11,
+   "contract_rule_wgnk": 197.30266026400002,
+   "uniswap_pools_rows": 3,
+   "uniswap_pools_wgnk": 1125.827932727
   },
   "delegated_7702": {
-   "payees": 246,
-   "v1_wgnk_v2": 6961171.847852895,
-   "v2_wgnk_v2": 6961844.852141959,
-   "v3_wgnk_v2": 6962135.238692492
+   "payees": 259,
+   "v1_wgnk_v2": 7011404.688738645,
+   "v2_wgnk_v2": 7012077.693027711,
+   "v3_wgnk_v2": 7012368.079578243
   },
   "contracts_wgnk_v2": {
-   "v1": 296.9056908535684,
-   "v2": 296.9056908535684,
-   "v3": 296.9056908535684
+   "v1": 1525.7004251999617,
+   "v2": 1525.7004251999617,
+   "v3": 1525.7004251999617
   },
   "contracts_usdt": {
-   "v1": 0.0321020143928477,
-   "v2": 41.18711612001465,
-   "v3": 254.95879867628784
+   "v1": 0.0692768064242958,
+   "v2": 41.22702859491408,
+   "v3": 255.01148707795662
   },
   "contracts_eth": {
-   "v1": 0.0,
-   "v2": 0.0,
-   "v3": 0.0
+   "v1": 0.001570444,
+   "v2": 0.001570444,
+   "v3": 0.001570444
   }
  },
  "never_sent_a_transaction": {
-  "payees": 120,
-  "v1_wgnk_v2": 766051.451448928,
-  "v2_wgnk_v2": 766051.4514489281,
-  "v3_wgnk_v2": 766051.4514489281
+  "payees": 123,
+  "v1_wgnk_v2": 766051.951448928,
+  "v2_wgnk_v2": 766051.951448928,
+  "v3_wgnk_v2": 766051.951448928
  },
  "problems": []
 }

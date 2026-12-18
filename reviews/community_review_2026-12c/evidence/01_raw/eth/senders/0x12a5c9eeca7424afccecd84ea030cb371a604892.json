@@ -1,0 +1,28 @@
+{
+ "address": "0x12a5c9eeca7424afccecd84ea030cb371a604892",
+ "direct_calls_before_snapshot": 1,
+ "out_transactions": 1,
+ "out_transactions_before_snapshot": 1,
+ "senders_all": [
+  [
+   "0x90b1c35ac4ccf24a7596c8f80da0078f46be195b",
+   1
+  ]
+ ],
+ "senders_before_snapshot": [
+  [
+   "0x90b1c35ac4ccf24a7596c8f80da0078f46be195b",
+   1
+  ]
+ ],
+ "transactions": [
+  {
+   "before_snapshot": true,
+   "block": 26026069,
+   "direct_call_to_contract": true,
+   "from": "0x90b1c35ac4ccf24a7596c8f80da0078f46be195b",
+   "to": "0x12a5c9eeca7424afccecd84ea030cb371a604892",
+   "tx": "0x1c3cf959bde02cf0f3556ce3248fac4c2774de668809119f4d1eb3e7ca84b844"
+  }
+ ]
+}
