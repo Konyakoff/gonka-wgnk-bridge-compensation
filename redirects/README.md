@@ -10,6 +10,10 @@ The rule, the checks and the limits: [redirect_form/README.md](../redirect_form/
 - `status.csv` — what the requests mean, per address 1. It is derived from the requests and rewritten in the same
   commit; `redirect_form/tools/verify_requests.py` fails if it does not match.
 
+These three files are not listed in `SHA256SUMS`: they change with every accepted request. They are checked by
+`redirect_form/tools/verify_requests.py --online --history` instead — every signature, every chain fact and the
+history of the files.
+
 **The rule: two different requests — the payout is not issued.**
 
 | `state` in `status.csv` | Meaning |
@@ -69,6 +73,10 @@ which contains this folder, show it.
   В каждой строке две подписи под одним и тем же текстом: ключом `address_1` и ключом `address_2`.
 - `status.csv` — что эти заявки означают по каждому адресу 1. Файл выводится из заявок и переписывается тем же
   коммитом; `redirect_form/tools/verify_requests.py` сообщает об ошибке, если он не совпадает.
+
+Этих трёх файлов нет в `SHA256SUMS`: они меняются с каждой принятой заявкой. Их проверяет
+`redirect_form/tools/verify_requests.py --online --history` — каждую подпись, каждый факт из блокчейна и историю
+самих файлов.
 
 **Правило: две разные заявки — выплата не выпускается.**
 

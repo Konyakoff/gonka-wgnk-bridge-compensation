@@ -267,6 +267,12 @@ workflow (a run every 20 minutes; an optional reserve node from a repository sec
 this. The rule of the form, the list of eligible pairs, the register, the method and every amount are unchanged; tag
 `v0.4-draft` and its archive stay as published. `SHA256SUMS` was regenerated.
 
+The first accepted request also showed that `SHA256SUMS` listed the three files the robot appends to
+(`redirects/requests.csv`, `requests.jsonl`, `status.csv`), so `sha256sum -c` on the default branch failed on them as
+soon as a request was recorded. These three files are no longer in `SHA256SUMS`; they are checked by
+`redirect_form/tools/verify_requests.py --online --history` (every signature, every chain fact, the history of the
+files). On tag `v0.4-draft` the three files are empty and `sha256sum -c` passes as before.
+
 ## v0.3-draft — 11 Dec 2026
 
 Corrections after the second community review (of v0.2) and our own re-check. The three options, the dividing line, the
