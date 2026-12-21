@@ -83,7 +83,7 @@ def test_workflow_never_puts_issue_text_into_a_script():
     code = "\n".join(line for line in wf.splitlines() if not line.lstrip().startswith("#"))
     runs = re.findall(r"run: (?:\|\n((?:\s{10,}.*\n?)+)|(.*))", code)
     assert runs and all("${{" not in a + b for a, b in runs)
-    assert re.findall(r"\$\{\{([^}]+)\}\}", code) == [" secrets.GITHUB_TOKEN "]
+    assert re.findall(r"\$\{\{([^}]+)\}\}", code) == [" secrets.GITHUB_TOKEN ", " secrets.REDIRECT_RPC_EXTRA "]   # both only in env:
     assert "permissions:\n  contents: write" in code and "issues: write" in code and "cancel-in-progress: false" in code
     assert all(re.fullmatch(r"[0-9a-f]{40}", ref) for ref in re.findall(r"uses: [\w/-]+@(\S+)", code))
     assert "--require-hashes" in code and "pull_request_target" not in code

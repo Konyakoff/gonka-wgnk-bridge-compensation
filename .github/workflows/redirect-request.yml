@@ -9,7 +9,7 @@ on:
   issues:
     types: [opened]
   schedule:
-    - cron: "23 * * * *"        # hourly: decides requests left open when the Ethereum nodes did not answer
+    - cron: "3,23,43 * * * *"   # every 20 minutes: decides requests left open when the Ethereum nodes did not agree
   workflow_dispatch: {}
 
 permissions:
@@ -44,6 +44,9 @@ jobs:
       - name: Decide the open requests
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional reserve Ethereum node(s) for the robot, a repository secret. The address is never printed;
+          # the robot works without it, and an answer still needs a public node to agree (redirect_form/tools/rpc.py).
+          REDIRECT_RPC_EXTRA: ${{ secrets.REDIRECT_RPC_EXTRA }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

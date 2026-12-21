@@ -5,15 +5,15 @@
 `request_text`  the JSON of the request exactly as submitted (a string — it is DATA and is never executed,
                 interpolated into a shell or echoed back);
 `created_at`    Unix time the request was created (the issue's creation time as GitHub reports it);
-`chains`        two or more independent readers of Ethereum mainnet (see rpc.py; tests pass fakes);
+`chains`        the pool of independent readers of Ethereum mainnet (see rpc.py; tests pass fakes);
 `data`          register, eligible pairs and settings (load_data());
 `existing_rows` rows already accepted (redirects/requests.jsonl).
 
 Order of checks — the cheap ones that need no network first, so junk never costs a chain read:
   1 format  2 address 1 is a payee  3 the pair is in the eligible list  4 two signatures over the rebuilt text:
   one by the key of address 1, one by the key of address 2  5 the same pair already recorded -> no-op
-  6 the evidence transfer, re-read from the chain  7 the block named in the text: real, same on every endpoint,
-  fresh.
+  6 the evidence transfer, re-read from the chain  7 the block named in the text: real, the same for the
+  readers that answer (at least two must agree, none may contradict), fresh.
 The robot never accepts free text: the signed line is rebuilt here from (address 1, address 2, block, hash).
 
 Every valid request is recorded. What it means for the payout is derived from the whole list (outcomes()):
@@ -57,6 +57,7 @@ TOPIC_TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523
 SELECTOR_TRANSFER = "0xa9059cbb"                          # transfer(address,uint256)
 ZERO = "0x" + "0" * 40
 RETRY_PAUSES = (2, 5)                                     # seconds before a chain question is asked again
+TRACE: list[str] = []                                     # what the readers answered, for the run log (see _note)
 EIP7702_PREFIX = "0xef0100"                               # a key address that delegates to code (EIP-7702)
 
 # code -> {"en", "ru"}: the robot's replies. One file for the robot and for the page ("Check a request"), so both
@@ -66,7 +67,7 @@ MESSAGES = json.loads((REPO / "docs/data/messages.json").read_text(encoding="utf
 
 
 class ChainError(Exception):
-    """A chain reader failed or two readers disagreed: nothing can be decided now."""
+    """A reader failed, or the readers of the pool did not agree: nothing can be decided now."""
 
 
 @dataclass
@@ -246,30 +247,60 @@ def outcomes(rows: list[dict]) -> list[dict]:
              "request_nos": " ".join(str(row["request_no"]) for row in g)} for g in groups.values()]
 
 
-def _agree(chains, method: str, *args):
-    """The same question to every reader; all answers must be equal.
+def _note(chain, method: str, what: str) -> None:
+    """One line for the run log: which reader answered what. Never an address of a reader, never a requester's text."""
+    if len(TRACE) < 400:
+        TRACE.append(f"{getattr(chain, 'label', 'reader')}: {method}: {what}")
 
-    Public nodes sit behind load balancers and now and then answer "not found" for something that exists (seen
-    here: 26 of 184 pairs hit such an answer in one run of check_pairs_online.py). So "not found" and a
-    disagreement are asked again after a pause; "found" is taken only from a round in which every reader gave the
-    same answer."""
+
+def _agree(chains, method: str, *args, need: int = 2):
+    """The same question to every reader of the pool; the answer is taken by agreement, not from one reader.
+
+    Public nodes sit behind load balancers: one can be down, limit the rate, or answer "not found" for something
+    that exists (seen from GitHub's servers: a public node had no receipt of a transaction that other nodes
+    returned). So no single reader is required, and no single reader is believed:
+      * "found" is taken when at least `need` readers give the same answer, at least one of them a public node,
+        and no reader gives a different answer. Readers that failed or said "not found" do not block it.
+      * two different answers decide nothing (ChainError -> the request waits and is asked again);
+      * "not found" is taken only in the last round, when no reader found anything and at least
+        max(need, min(3, number of readers)) readers said so;
+      * anything else is asked again after a pause, then decides nothing."""
     if len(chains) < 2:
         raise ChainError("two independent chain readers are required")
+    need_absent = max(need, min(3, len(chains)))
     for pause in (*RETRY_PAUSES, None):
-        answers = [getattr(c, method)(*args) for c in chains]
-        same = all(a == answers[0] for a in answers[1:])
-        if same and (answers[0] is not None or pause is None):
-            return answers[0]
+        found, absent = [], 0
+        for c in chains:
+            try:
+                a = getattr(c, method)(*args)
+            except ChainError as e:
+                _note(c, method, f"failed ({e})")
+                continue
+            if a is None:
+                absent += 1
+                _note(c, method, "not found")
+            else:
+                found.append((c, a))
+        values = []
+        for _, a in found:
+            if a not in values:
+                values.append(a)
+        if len(values) == 1 and len(found) >= need and any(getattr(c, "public", True) for c, _ in found):
+            return values[0]
+        if not values and absent >= need_absent and pause is None:
+            return None
         if pause is None:
-            raise ChainError("chain readers disagree on " + method)
+            why = "readers disagree" if len(values) > 1 else f"{len(found)} found, {absent} not found, of {len(chains)}"
+            TRACE.append(f"pool: {method}: UNDECIDED ({why})")
+            raise ChainError(f"chain readers do not agree on {method}: {why}")
         time.sleep(pause)
 
 
 def check_evidence(a1: str, a2: str, tx_hash: str, chains, config: dict) -> Result | None:
     """Check 6: address 1 itself sent WGNK to address 2 by a direct transfer, not later than the boundary block."""
-    token = config["token_contract"]
-    tx = _agree(chains, "transaction", tx_hash)
-    receipt = _agree(chains, "receipt", tx_hash)
+    token, need = config["token_contract"], int(config.get("rpc_min_agree", 2))
+    tx = _agree(chains, "transaction", tx_hash, need=need)
+    receipt = _agree(chains, "receipt", tx_hash, need=need)
     if tx is None or receipt is None:
         return _reject("evidence_not_found")
     if receipt["status"] != 1:
@@ -288,7 +319,7 @@ def check_evidence(a1: str, a2: str, tx_hash: str, chains, config: dict) -> Resu
                and int(lg["data"], 16) >= int(config["min_transfer_units"]) for lg in receipt["logs"])
     if not sent:
         return _reject("evidence_no_transfer")
-    code = _agree(chains, "code", a2)
+    code = _agree(chains, "code", a2, need=need)
     if code != "0x" and not (code.startswith(EIP7702_PREFIX) and len(code) == 48):
         return _reject("a2_is_contract")
     return None
@@ -300,7 +331,7 @@ def _topic(addr: str) -> str:
 
 def check_block(number: int, block_hash: str, created_at: int, chains, config: dict) -> Result | None:
     """Check 7: the block is real, has this hash on every endpoint, and is not older than the allowed age."""
-    block = _agree(chains, "block", number)
+    block = _agree(chains, "block", number, need=int(config.get("rpc_min_agree", 2)))
     if block is None:
         return _reject("block_not_found")
     if block["hash"] != block_hash:

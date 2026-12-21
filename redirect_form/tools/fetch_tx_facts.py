@@ -12,7 +12,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from rpc import Rpc
+from rpc import make_readers, usable
 from verify_request import ChainError, _agree
 
 ROOT = Path(__file__).resolve().parents[2]            # the repository root
@@ -24,7 +24,7 @@ def main() -> None:
     out = Path(__file__).with_name("tx_facts.json")
     facts = json.loads(out.read_text()) if out.exists() else {}
     wanted = sorted({p["evidence_tx"] for ps in pairs.values() for p in ps if not p["sender_checked"]} - set(facts))
-    chains = [Rpc(u) for u in config["rpc_endpoints"]]
+    chains = usable(make_readers(config), config)
     failed = 0
     for i, h in enumerate(wanted, 1):
         try:

@@ -80,7 +80,7 @@ For the other 890 payees nothing changes: their payout goes to the address in th
                                               redirect_form/tools/process_issues.py  (all open requests, oldest first)
                                                 └ redirect_form/tools/verify_request.py  (the decision, a pure function)
                                                      ├ docs/data/payouts.json, eligible_pairs.json, docs/config.json
-                                                     └ two independent Ethereum nodes (redirect_form/tools/rpc.py)
+                                                     └ a pool of independent Ethereum nodes (redirect_form/tools/rpc.py)
                                                               │ accepted                     │ rejected
                                                               ▼                              ▼
                                    redirects/requests.csv + .jsonl + status.csv     comment with the reason (EN+RU),
@@ -91,7 +91,7 @@ For the other 890 payees nothing changes: their payout goes to the address in th
 | Path in the repository | What it is |
 |---|---|
 | `docs/index.html`, `app.js`, `lib.js`, `i18n.js`, `style.css` | the page: plain ES modules, no build step, English and Russian |
-| `docs/config.json` | repository, token, boundary block and time, block age limit, the two nodes, the public key for the contact |
+| `docs/config.json` | repository, token, boundary block and time, block age limit, the Ethereum nodes (two for the page, the whole pool for the robot), the public key for the contact |
 | `docs/data/payouts.json`, `eligible_pairs.json` | built from the package by `redirect_form/tools/build_eligible_pairs.py` |
 | `docs/data/messages.json` | the robot's replies (EN + RU) — one file for the robot and for the page |
 | `docs/vendor/` | pinned copies of `@noble/hashes` (Keccak-256) and `@noble/secp256k1`; hashes in `VENDORED.md` |
@@ -124,11 +124,11 @@ root; everything else of the form is in `redirect_form/`.
    each recovered by `eth-account` and by `purecrypto.py`; if the two implementations ever disagree the robot
    refuses to decide. The reply says which of the two signatures is wrong, or that they are swapped.
 5. **The same pair already recorded** → no-op ("duplicate").
-6. **Evidence, re-read from the chain on two independent nodes**: the transaction exists, succeeded, is in a block
+6. **Evidence, re-read from the chain on at least two independent nodes that agree**: the transaction exists, succeeded, is in a block
    ≤ 26,476,573, `tx.from` is address 1, `tx.to` is the WGNK contract and the call is `transfer(address 2, amount)`,
    the receipt has `Transfer(address 1 → address 2)` of the WGNK contract for ≥ 1 WGNK; and address 2 has no
    contract code today (an EIP-7702 delegation of a key address is fine).
-7. **The block** (N, H): exists with this hash on both nodes; its time is not more than 24 h before the creation
+7. **The block** (N, H): exists with this hash on at least two nodes, and no node names another hash; its time is not more than 24 h before the creation
    time of the issue and not more than 5 min after it.
 
 A request that passes is **recorded**, whatever was recorded before. Then the outcome per address 1 is derived
@@ -137,9 +137,20 @@ from the whole list and written to `redirects/status.csv` in the same commit: `r
 also posts a notice in the issue of every earlier request for that address 1 (a fixed text; a label marks the
 issues that have been told, and every run sends what an earlier run failed to send).
 
-Checks 1–5 need no network and come first, so junk never costs a chain read. If the nodes do not answer or
-disagree, nothing is decided: the issue stays open with the label `redirect-retry`, later requests wait, and the
-hourly run tries again. A rejected or malformed issue never changes the files. Replies are fixed texts: nothing the
+Checks 1–5 need no network and come first, so junk never costs a chain read.
+
+**How the chain is read.** The robot asks a pool of public Ethereum nodes of different operators
+(`rpc_endpoints` and `rpc_endpoints_more` in `docs/config.json`; an optional reserve node can be added through the
+repository secret `REDIRECT_RPC_EXTRA`). A node takes part in a run only if it returns the known hash of the boundary
+block. A fact is taken when at least `rpc_min_agree` (2) nodes give the same answer, at least one of them a public
+node, and no node gives a different one; nodes that are down or answer “not found” do not block it. “Not found”
+is taken only when no node found the thing and at least three nodes said so. No single node is required and no
+single node is believed: public nodes limit the request rate, and one of them was seen answering “not found” for
+the receipt of an existing transaction. What every node answered is printed in the log of the run.
+
+If too few nodes answer, or two nodes give different answers, nothing is decided: the issue stays open with the
+label `redirect-retry`, later requests wait, and the next run (every 20 minutes) tries again. The freshness of the
+block is counted from the creation of the issue, so a waiting request does not expire. A rejected or malformed issue never changes the files. Replies are fixed texts: nothing the
 requester typed is echoed back.
 
 "Direct transfer" is checked as a direct call: the transaction is signed by address 1 **and** calls `transfer` of
@@ -154,7 +165,7 @@ Everything the outcome rests on is public, and none of it has to be taken on tru
 ```bash
 git clone https://github.com/Konyakoff/gonka-wgnk-bridge-compensation && cd gonka-wgnk-bridge-compensation
 python redirect_form/tools/verify_requests.py             # Python 3.10+, nothing to install
-python redirect_form/tools/verify_requests.py --online    # plus the chain facts, from two public Ethereum nodes
+python redirect_form/tools/verify_requests.py --online    # plus the chain facts, from the public Ethereum nodes of docs/config.json
 python redirect_form/tools/verify_requests.py --history   # plus the git history of redirects/ (a full clone, git installed)
 ```
 
@@ -213,7 +224,7 @@ the payee's own pool.
 | **Replay** of an old or someone else's request | The text binds address 1, address 2 and a block; the block must be ≤ 24 h older than the issue; an identical repeat is a no-op; signatures for one pair are useless for another | A valid signed request can be filed by anyone who sees it within 24 h — it is still exactly what both key holders signed. The attached contact may then be someone else's (it is not signed) |
 | **Spam / hostile issues** | The issue is data: never in a shell, file name or format string; strict format; fixed replies; junk costs no chain read; at most 50 issues per run; run time limit | A flood can delay honest requests and use Actions minutes. GitHub's own abuse limits apply |
 | **Repository write compromise** | Minimal workflow permissions; actions pinned by commit; dependencies pinned by hash; the robot refuses to add to files that fail their own checks; `status.csv` must equal what follows from the requests; everything is in public git history; anyone can re-run `verify_requests.py` | Someone with write access can change the rules, the list or the files. A forged row cannot pass the signature checks, but a **removed** row is visible only in git history |
-| **An Ethereum node lies or is stale** | Two independent nodes must give equal answers for every chain fact; "not found" is asked again; a disagreement decides nothing | Two colluding or equally broken providers. A third node of another operator can be added to `rpc_endpoints` |
+| **An Ethereum node lies, is stale or is down** | A pool of nodes of different operators; at least two must give the same answer for every chain fact and none may give a different one; a node must first return the known hash of the boundary block; "not found" is taken only when nobody found the thing; a disagreement decides nothing | Two colluding or equally broken providers that agree while every other node of the pool is silent. If too few nodes answer, requests wait (they do not expire) |
 | **An error in this code** | Small code without frameworks; two independent signature implementations that must agree; the page's JavaScript cross-checked against the Python; a test suite; public files re-checkable by anyone; this code pays nothing — it only writes a list | A logic error in the rule itself or in the list of eligible pairs. Both are public and reproducible from the package |
 | **GitHub itself** (issue time, account) | The issue creation time is taken from GitHub | GitHub is trusted for the time the block age is measured against. A GitHub account is needed to file a request |
 
@@ -334,9 +345,9 @@ form is opened.
 8. If the nodes in `rpc_endpoints` of `docs/config.json` are ever changed, change `connect-src` in the
    `Content-Security-Policy` line of `docs/index.html` as well; if the register changes, rebuild the two lists
    (`build_eligible_pairs.py` → `fetch_tx_facts.py` → `build_eligible_pairs.py`, then `check_pairs_online.py`).
-9. GitHub switches off the scheduled (hourly) runs of a public repository after 60 days without activity in it.
+9. GitHub switches off the scheduled runs (every 20 minutes) of a public repository after 60 days without activity in it.
    Requests left open with `redirect-retry` are then decided by the run of the next new request, or at once by
-   Actions → Redirect request → Run workflow; the hourly runs come back with Enable workflow.
+   Actions → Redirect request → Run workflow; the scheduled runs come back with Enable workflow.
 
 **Before every payout**, whoever sends payouts re-checks the file instead of trusting it:
 

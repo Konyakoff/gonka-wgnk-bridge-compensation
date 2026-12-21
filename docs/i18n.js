@@ -185,7 +185,7 @@ export const TEXTS = {
     s5_json_label: 'The request (JSON)',
     s5_robot_title: 'What happens next',
     s5_robot_1: 'The robot rebuilds the text from the two addresses and the block, and checks both signatures, ' +
-      'the register, the evidence transfer on chain (on two independent nodes) and the age of the ' +
+      'the register, the evidence transfer on chain (at least two independent nodes must agree) and the age of the ' +
       'block.',
     s5_robot_2: 'If everything holds, it adds a row to redirects/requests.csv, replies “accepted” and closes the ' +
       'issue. If not, it replies with the reason and closes the issue; the files are not touched.',
@@ -394,7 +394,7 @@ export const TEXTS = {
     s5_json_label: 'Заявка (JSON)',
     s5_robot_title: 'Что будет дальше',
     s5_robot_1: 'Робот заново соберёт текст из двух адресов и блока и проверит обе подписи, реестр, перевод-' +
-      'доказательство в блокчейне (на двух независимых узлах) и возраст блока.',
+      'доказательство в блокчейне (должны совпасть ответы не меньше двух независимых узлов) и возраст блока.',
     s5_robot_2: 'Если всё сходится, он добавит строку в redirects/requests.csv, ответит «accepted» и закроет ' +
       'обращение. Если нет — ответит с причиной и закроет обращение; файлы не меняются.',
     s5_robot_3: 'Если годные заявки для одного адреса 1 называют разные адреса 2, в redirects/status.csv для него' +

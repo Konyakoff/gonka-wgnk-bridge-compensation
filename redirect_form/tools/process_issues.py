@@ -16,12 +16,13 @@ import json
 import os
 import subprocess
 import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
 import verify_request as V
-from rpc import Rpc
+from rpc import make_readers, usable
 from verify_requests import ROOT, csv_text, load_rows, status_text, unix, verify_file
 
 LABEL = "redirect-request"
@@ -29,6 +30,7 @@ TITLE_PREFIX = "Redirect request: "
 MAX_ISSUES_PER_RUN = 50
 FILES = ("redirects/requests.csv", "redirects/requests.jsonl", "redirects/status.csv")
 NOT_ISSUED_LABEL = "redirect-not-issued"
+ROUND_PAUSES = (5, 20)                 # seconds before the chain facts of a request are asked again within one run
 
 
 class GitHub:
@@ -140,7 +142,29 @@ def publish(row: dict, root: Path = ROOT) -> None:
     git("push", root=root)
 
 
-def process(issues: list[dict], github, chains, data: V.Data, root: Path, publish_row, now=None) -> bool:
+def note(line: str) -> None:
+    """A line for the run log and, on GitHub, for the summary page of the run."""
+    print(line, flush=True)
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(line + "  \n")
+
+
+def decide(text: str, created_at: int, chains, data: V.Data, rows: list[dict], round_pauses=()) -> V.Result:
+    """verify_request, asked again within the run while the readers do not agree; what they answered goes to the log."""
+    for pause in (*round_pauses, None):
+        V.TRACE.clear()
+        result = V.verify_request(text, created_at, chains, data, rows)
+        for line in V.TRACE:
+            note("  " + line)
+        if result.status != "retry" or pause is None:
+            return result
+        note(f"  the readers did not agree; asking again in {pause} s")
+        time.sleep(pause)
+
+
+def process(issues: list[dict], github, chains, data: V.Data, root: Path, publish_row, now=None, round_pauses=()) -> bool:
     """Decide the issues in order. Returns False if the run had to stop before the end (a request waits for the
     chain readers): later requests must not overtake an earlier undecided one."""
     rows = load_rows(root)
@@ -150,9 +174,11 @@ def process(issues: list[dict], github, chains, data: V.Data, root: Path, publis
         if text is None:
             result = V.Result("rejected", "no_request_block")
         else:
-            result = V.verify_request(text, unix(issue["created_at"]), chains, data, rows)
-        print(f"issue #{number}: {result.status} {result.code}")
+            result = decide(text, unix(issue["created_at"]), chains, data, rows, round_pauses)
+        note(f"issue #{number}: {result.status} {result.code}")
         if result.status == "retry":
+            print(f"::error title=Request #{number} is waiting::The Ethereum readers did not agree or did not answer; "
+                  "the request stays open and is asked again by the next run.")
             if not any(type(lb) is dict and lb.get("name") == "redirect-retry" for lb in issue.get("labels") or []):
                 github.label(number, "redirect-retry")
                 github.comment(number, reply(result))
@@ -187,9 +213,13 @@ def main() -> int:
         event = json.load(f)
     github = GitHub(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"], os.environ.get("GITHUB_API_URL", "https://api.github.com"))
     issues = requests_to_process(github.open_issues(), event)
-    print(f"open request issues: {[i['number'] for i in issues]}")
-    chains = [Rpc(u) for u in data.config["rpc_endpoints"]]
-    return 0 if process(issues, github, chains, data, ROOT, publish) else 1
+    note(f"open request issues: {[i['number'] for i in issues]}")
+    chains = usable(make_readers(data.config), data.config, say=note)
+    note(f"readers that can be asked in this run: {len(chains)} ({sum(getattr(r, 'public', True) for r in chains)} public)")
+    if len(chains) < 2:
+        print("::warning title=Too few Ethereum readers::Fewer than two readers answered the health check; "
+              "requests cannot be decided until more of them answer.")
+    return 0 if process(issues, github, chains, data, ROOT, publish, round_pauses=ROUND_PAUSES) else 1
 
 
 if __name__ == "__main__":

@@ -446,7 +446,7 @@ request does not replace the first. An identical repeat of a recorded request ch
 reads it.
 
 **No person decides.** Requests are public. Each one is verified automatically by this rule: the eligible pair, the two
-signatures, the transfer re-read from the chain on two independent nodes, the freshness of the block. The page of the
+signatures, the transfer re-read from the chain on independent nodes (at least two must agree and none may give another answer), the freshness of the block. The page of the
 form is in `docs/`; the accepted requests and the outcome per address 1 are public files in `redirects/`, written only
 by the verifying job; the rule as the code applies it, the code and its tests are in `redirect_form/`
 ([`redirect_form/README.md`](redirect_form/README.md)). Anyone can re-check the whole list with one command,

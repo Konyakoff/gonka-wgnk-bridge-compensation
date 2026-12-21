@@ -16,14 +16,14 @@ from collections import Counter
 from pathlib import Path
 
 import verify_request as V
-from rpc import Rpc
+from rpc import make_readers, usable
 
 ROOT = Path(__file__).resolve().parents[2]            # the repository root
 
 
 def main() -> int:
     data = V.load_data(ROOT)
-    chains = [Rpc(u) for u in data.config["rpc_endpoints"]]
+    chains = usable(make_readers(data.config), data.config)
     verdicts, failed = Counter(), []
     only = {a.lower() for a in sys.argv[1:]}
     for a1, pairs in sorted(data.pairs.items()):

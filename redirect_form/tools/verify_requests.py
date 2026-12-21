@@ -117,15 +117,15 @@ def history_problems(root: Path) -> tuple[int, list[str]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--online", action="store_true", help="also read the chain facts from two public nodes")
+    ap.add_argument("--online", action="store_true", help="also read the chain facts from the public nodes of docs/config.json")
     ap.add_argument("--history", action="store_true", help="also check the git history of redirects/ (full clone)")
     args = ap.parse_args()
     data = V.load_data(ROOT)
     print("signature check:", V.ENGINE)
     chains = None
     if args.online:
-        from rpc import Rpc
-        chains = [Rpc(u) for u in data.config["rpc_endpoints"]]
+        from rpc import make_readers, usable
+        chains = usable(make_readers(data.config), data.config)
     failed = 0
     print(f"{'no':>4}  {'address 1':42}  {'address 2':42}  offline  chain")
     for row, why in verify_file(ROOT, data):

@@ -251,6 +251,22 @@ Fingerprints of `v0.4-draft`:
 `README.md`, `README.ru.md` and this file now list the fingerprints above. No data, register, method or code file was
 changed; `SHA256SUMS` was regenerated because the three text files changed.
 
+### 21 Dec 2026 — the robot of the address-change form reads Ethereum from a pool of nodes (no new tag)
+
+The first real request to change a delivery address (issue #3, filed 19 Dec 2026) was correct but stayed undecided for
+more than 30 hours. The robot asked two public Ethereum nodes and needed both; from GitHub's servers one of them
+answered “not found” for the receipt of the evidence transaction, which the other node returned. The request did not
+expire: the corrected robot decides it without any action of the requester.
+
+Changed, on the default branch only: `redirect_form/tools/` (the robot asks a pool of eight public nodes of eight
+operators; a fact needs the same answer of at least two nodes and no different answer; a node takes part only if it
+returns the known hash of the boundary block; what every node answered is printed in the run log), the tests,
+`docs/config.json` (the pool; the page still reads a recent block from the same two nodes, its Content-Security-Policy
+is unchanged), `docs/data/messages.json` (the “not decided yet” reply now says that nothing has to be redone), the
+workflow (a run every 20 minutes; an optional reserve node from a repository secret), and the texts that describe
+this. The rule of the form, the list of eligible pairs, the register, the method and every amount are unchanged; tag
+`v0.4-draft` and its archive stay as published. `SHA256SUMS` was regenerated.
+
 ## v0.3-draft — 11 Dec 2026
 
 Corrections after the second community review (of v0.2) and our own re-check. The three options, the dividing line, the

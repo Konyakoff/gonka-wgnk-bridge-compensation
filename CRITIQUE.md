@@ -761,8 +761,8 @@ Its weak points:
    (`python redirect_form/tools/verify_requests.py --online --history`, and the same file of the latest release): a row
    removed from it would turn “not issued” back into a redirect. GitHub cannot limit who writes to one folder of a
    public repository, so this check is made after the fact.
-6. **It depends on outside services.** A request is filed through GitHub and checked against two public Ethereum
-   nodes. A fake copy of the form cannot redirect a payout to a fresh address, but it can still talk a person into
+6. **It depends on outside services.** A request is filed through GitHub and checked against public Ethereum
+   nodes (a pool of several operators; if too few of them answer, a request waits). A fake copy of the form cannot redirect a payout to a fresh address, but it can still talk a person into
    revealing a seed phrase; the genuine form never asks for a key, a seed phrase, a transaction or an approval.
 7. **Not everything was tried with real wallets.** The checks of the form were made with test keys; signing with the
    common wallets was verified by their documentation.

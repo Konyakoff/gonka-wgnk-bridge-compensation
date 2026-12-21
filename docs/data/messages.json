@@ -164,7 +164,7 @@
   "ru": "Блок, названный в подписанном тексте, позже самой заявки."
  },
  "chain_unavailable": {
-  "en": "Nothing is decided yet: the Ethereum nodes did not answer or did not agree with each other. The request stays open and will be checked again automatically.",
-  "ru": "Решение пока не принято: узлы Ethereum не ответили или не согласились между собой. Заявка остаётся открытой и будет проверена снова автоматически."
+  "en": "Nothing is decided yet, and there is nothing for you to redo. The request itself is in order: its format, the register, the pair of addresses and both signatures have been checked. The robot could not read the evidence from Ethereum just now: the public nodes did not answer or did not agree with each other. The request stays open and is checked again automatically; its freshness is counted from the moment it was filed, so waiting does not make it expire.",
+  "ru": "Решение пока не принято, и переделывать вам ничего не нужно. Сама заявка в порядке: формат, реестр, пара адресов и обе подписи проверены. Робот сейчас не смог прочитать доказательство из Ethereum: открытые узлы не ответили или не согласились между собой. Заявка остаётся открытой и проверяется снова автоматически; её свежесть считается от момента подачи, поэтому от ожидания она не устареет."
  }
 }
